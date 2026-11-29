@@ -108,9 +108,9 @@ async function noI(page, which) {
       await check('LI-RESET-KEPT-PHONE', async () => {
         await mode(page, 'play'); await goTo(page, 'Adv & Disadv');
         const r = await page.evaluate(() => { const L = window.LIH.luck(), t = window.LIH.tieReset(); return Object.assign(L, {tieWord: t && t.textContent.trim()}); });
-        // The same word as Kharmic Tie's Reset (one name for the job), a spoken name that is that word and Luck's, and
-        // the hover line the card says stays.
-        return [!!r.tieWord && r.word === r.tieWord && new RegExp('^' + r.word + ' Luck\\b').test(r.spoken || '') && r.title === HOVER_LINE, r];
+        // The same word as Kharmic Tie's Reset (one name for the job), a spoken name that is that word and Luck's (B18's;
+        // with B18 removed the button is heard by its own words), and the hover line the card says stays.
+        return [!!r.tieWord && r.word === r.tieWord && (r.spoken === null || new RegExp('^' + r.word + ' Luck\\b').test(r.spoken)) && r.title === HOVER_LINE, r];
       });
       await check('LI-RESET-WORKS-PHONE', async () => {
         const before = await page.evaluate(() => window.LIH.luck());

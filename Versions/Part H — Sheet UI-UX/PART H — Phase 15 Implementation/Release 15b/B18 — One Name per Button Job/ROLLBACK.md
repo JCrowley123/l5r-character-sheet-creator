@@ -87,3 +87,7 @@ Found by a discovery run of all 213 harnesses of the live suite on B18's build, 
 ## This unit's harness follows a later unit (declared, 29 November 2026)
 
 **Release 15b B18.3 (Luck without its i)** takes away Luck's i, which two of this unit's checks used. Both now read `window.__L5R_TEST__.LI15` and keep their ids and the count (35): `BN-I-WINDOW-HEADING-PHONE` opens the same window the way Phase 4.54 opens it (`R454.show` with the heading Luck's i had) when Luck has no i, and must read the same; `BN-INFO-PHONE` expects no i on Luck's card with B18.3 and Luck's i named as before without it. 35/35 with B18.3 and without it. Reciprocal note in B18.3's ROLLBACK. This unit does not depend on B18.3, nor B18.3 on this unit.
+
+## Later units' harnesses with this unit removed (29 November 2026)
+
+B18.1's, B18.2's and B18.3's harnesses found some controls by B18's words or spoken names; the group's qualification pre-run found it (`qa/qualify/pre-run-group-removal.log`, 38/41). They now find them either way, with the same ids and counts, and pass with B18 removed. No later unit depends on B18 itself.

@@ -45,3 +45,7 @@ None needed changing. See [README.md](README.md), "Light checks".
 ## This unit's harness follows a later unit (declared, 29 November 2026)
 
 **Release 15b B18.3 (Luck without its i)** takes away Luck's i, one of the i's this unit moves. The harness now reads `window.__L5R_TEST__.LI15` (in `IE-SEAM-PHONE`) and keeps its ids and the count (11): Luck leaves its list of moved i's when it has no i, and `IE-STILL-OPENS-PHONE` opens Dark Paragon's i instead. 11/11 with B18.3 and without it. Reciprocal note in B18.3's ROLLBACK. The stylesheet is unchanged: with no i in Luck's group, its rule for that group simply matches nothing.
+
+## This unit's harness with B18 removed (29 November 2026)
+
+Found by the group's qualification pre-run (`../B18 — One Name per Button Job/qa/qualify/pre-run-group-removal.log`): with B18 removed and this unit kept, the harness found the i's on the cards that still need a choice by B18's spoken names (“… information”); without B18 they keep Phase 4.54's “Explain: …” (Part I). Now either name is accepted. The unit itself does not depend on B18. The harness now finds its controls either way, with the same ids and count, and passes with B18 removed, on the tip and with all of Release 15a removed.

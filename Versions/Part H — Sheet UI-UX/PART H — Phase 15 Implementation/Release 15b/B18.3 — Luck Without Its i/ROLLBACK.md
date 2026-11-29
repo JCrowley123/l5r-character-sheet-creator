@@ -44,3 +44,7 @@ Changed so they keep their ids and counts with this unit present or removed (eac
 | Release 15b B18.2 | `qa/info-row-end-harness.js` | its list of moved i's leaves Luck out; `IE-STILL-OPENS-PHONE` opens Dark Paragon's i |
 
 Both pass with this unit and without it (35/35, 11/11: `qa/light/tip-own/`, `qa/light/without-b183/`). Found by reading which harnesses use Luck's i, then confirmed by running every harness of the live suite on the tip (213/213, 7,562/7,562: no other harness reads it). Reciprocal notes in B18's and B18.2's ROLLBACK.
+
+## This unit's harness with B18 removed (29 November 2026)
+
+Found by the group's qualification pre-run (`../B18 — One Name per Button Job/qa/qualify/pre-run-group-removal.log`): with B18 removed and this unit kept, `LI-RESET-KEPT-PHONE` expected B18's spoken name for Luck's Reset (“Reset Luck for a new session”); without B18 the button is heard by its own words. Now either is accepted; the word is still compared with Kharmic Tie's Reset and the hover line is checked as before. The unit itself does not depend on B18. The harness now finds its controls either way, with the same ids and count, and passes with B18 removed, on the tip and with all of Release 15a removed.

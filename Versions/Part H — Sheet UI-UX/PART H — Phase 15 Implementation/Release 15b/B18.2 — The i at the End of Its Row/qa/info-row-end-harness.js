@@ -43,7 +43,8 @@ function install() {
   H.entry = (list, name) => Array.from(document.querySelectorAll('#' + list + ' .entry')).find(d => d.querySelector('.en-name').value === name) || null;
   // A row's i: the button heard "… information" on the row's first line (the row's own i, not a reminder's).
   H.rowI = d => { const row = d && d.querySelector('.adv-config-row'); if (!row) return null;
-    return Array.from(row.querySelectorAll('button')).find(b => / information$/.test(b.getAttribute('aria-label') || '') && b.getClientRects().length > 0 &&
+    // B18 names Phase 4.54's i's "… information"; with B18 removed they keep Phase 4.54's "Explain: …" (29 November 2026).
+    return Array.from(row.querySelectorAll('button')).find(b => / information$|^Explain: /.test(b.getAttribute('aria-label') || '') && b.getClientRects().length > 0 &&
       !(b.parentElement && b.parentElement.closest('button'))) || null; };
   H.gap = (d, el) => { if (!d || !el) return null; const c = d.getBoundingClientRect(), r = el.getBoundingClientRect();
     // level: the i's middle against the middle of the nearest shown element before it (its row's button, pips or badge).

@@ -46,3 +46,7 @@ It does not depend on B18: with B18 removed it still sizes the same buttons (the
 ## Harnesses that follow this unit (declared)
 
 **Phase 4.5.23 Dark Paragon (Part I), `qa/dark-paragon-harness.js`.** Only while `RS15` is on the seam, `DP-GEOMETRY-320`, `-375`, `-768` and `-1440` expect Dark Paragon's Use and Reset at this unit's 28 px or more, instead of that release's own 32 px. Same ids and count; with B18.1 removed every line runs as before. Found by the live suite on this unit's build (`README.md`, "Light checks"); every other harness passed.
+
+## This unit's harness with B18 removed (29 November 2026)
+
+Found by the group's qualification pre-run (`../B18 — One Name per Button Job/qa/qualify/pre-run-group-removal.log`): with B18 removed and this unit kept, the harness found Luck's Reset by B18's spoken name (several Resets then share the words “Reset session”) and expected every Reset to be one width, which holds only when they share B18's word. Now Luck's Reset is found on its card, and the width is compared among Resets with the same word; the 28 px height, the capitals and the letters are checked as before. The unit itself does not depend on B18. The harness now finds its controls either way, with the same ids and count, and passes with B18 removed, on the tip and with all of Release 15a removed.

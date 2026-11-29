@@ -91,8 +91,11 @@ async function resets(page) {
   await settle(page);
   const rounds = await page.evaluate(P => [window.RSH.look(document.getElementById('btnResetRounds'), P), window.RSH.look(document.getElementById('btnNextRound'), P)], LETTERS);
   const all = out.map(x => x[1]).concat([anc, rounds[0]]);
+  // The same width for the same word: with B18 every Reset reads "Reset", so all are one width; with B18 removed the
+  // round counter reads "Reset" and the others "Reset session", and each word keeps one width (29 November 2026).
+  const sameWord = r => all.find(x => x && x.text === r.text && !x.nested) || r;
   const ok = out.every(([, r, c]) => r && r.shown && near(r.h, 28) && r.textTransform === 'uppercase' && sameLetters(r, c)) &&
-    all.every(r => r && near(r.h, 28) && (r.nested || near(r.w, all[0].w)) && sameLetters(r, all[0])) && near(rounds[1].h, 28) && sameLetters(rounds[1], all[0]);
+    all.every(r => r && near(r.h, 28) && (r.nested || near(r.w, sameWord(r).w)) && sameLetters(r, all[0])) && near(rounds[1].h, 28) && sameLetters(rounds[1], all[0]);
   return [ok, {out, anc, rounds}];
 }
 // The other buttons on the same rows take the same look.
@@ -127,8 +130,9 @@ async function sameRow(page) {
       });
       await check('RS-RESET-STILL-WORKS-PHONE', async () => {
         await mode(page, 'play'); await goTo(page, 'Adv & Disadv');
-        const name = await page.evaluate(() => { const b = window.RSH.byWords(window.RSH.entry('advList', 'Luck'), /^Reset/); return b.getAttribute('aria-label') || b.textContent.trim(); });
-        await press(page, P, button(page, name));
+        // Luck's own Reset, found on its card: without B18 several Resets share the words "Reset session" (29 November 2026).
+        const name = await page.evaluate(() => { const b = window.RSH.byWords(window.RSH.entry('advList', 'Luck'), /^Reset/); b.dataset.rsh = 'luck-reset'; return b.getAttribute('aria-label') || b.textContent.trim(); });
+        await press(page, P, page.locator('[data-rsh="luck-reset"]'));
         const pips = await page.evaluate(() => window.RSH.entry('advList', 'Luck').querySelector('.adv-config-pips').getAttribute('aria-label'));
         return [pips === '3 of 3 Luck uses remaining', {name, pips}];
       });
