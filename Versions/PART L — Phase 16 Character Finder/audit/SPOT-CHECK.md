@@ -59,10 +59,10 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Rank 1 gives you a warcat that attacks when you direct it. *(Directing it is a Complex Action.)*
 - [x] A warcat that isn't attacking guards you. *(It uses the Guard Action.)*
 
-## 8. Shrine of the Seven Thunders: Core Rulebook p.232 (PDF 235)
+## 8. Shrine of the Seven Thunders: Core Rulebook p.232 (PDF 235) · **passed** (owner, 29 November 2026)
 
-- [ ] The monks rarely leave their monastery.
-- [ ] The Technique makes all three starting kiho come from the same element.
+- [x] The monks rarely leave their monastery.
+- [x] The Technique says all three starting kiho must come from the same element. *(Reworded from "makes … come from" to the book's "must".)*
 
 ## 9. Temple of Osano-Wo: Core Rulebook p.233 (PDF 236)
 
