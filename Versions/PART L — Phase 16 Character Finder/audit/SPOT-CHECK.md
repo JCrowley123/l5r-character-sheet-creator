@@ -64,10 +64,10 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] The monks rarely leave their monastery.
 - [x] The Technique says all three starting kiho must come from the same element. *(Reworded from "makes … come from" to the book's "must".)*
 
-## 9. Temple of Osano-Wo: Core Rulebook p.233 (PDF 236)
+## 9. Temple of Osano-Wo: Core Rulebook p.233 (PDF 236) · **passed** (owner, 29 November 2026)
 
-- [ ] It is described as the most militant sect of the Brotherhood.
-- [ ] Its Devotion is Fortunist.
+- [x] It is described as perhaps the most militant sect of the Brotherhood. *(Reworded to keep the book's "perhaps".)*
+- [x] Its Devotion is Fortunist.
 
 ## 10. Chuda Shugenja (Snake Clan): Core Rulebook p.224 (PDF 227)
 
