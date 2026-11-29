@@ -18,7 +18,7 @@
 - **Device round:** the checklist is a private artifact, [B18 Device Checks](https://claude.ai/artifact/PaVBJfu4N4j5KKKEMkgdfJ): 24 cards, one change per card, Pass / Fail / Not run on the iPhone and on the laptop, a note; Accept / Revise / Remove for each unit. Answers save on the page (collection `answers`). Mirrored in [DEVICE-CHECKS.md](DEVICE-CHECKS.md), with the owner's results verbatim.
 - **Device round answered (27 November 2026, 20:36–20:58 UTC):** all 24 cards Pass on the iPhone and on the laptop; B18, B18.1 and B18.2 **Accept**. Two notes, verbatim: “I have noticed when picking unlucky the rank is not the same picker as any other rank picker” and “I think we can remove the "i" tool tip from lucky as I don't think there is any extra information that it provides”. The answers as saved: `qa/answers-device/answers/`.
 - **Round 3 mock-ups (27 November):** https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards: Luck’s i goes; Unlucky’s rank window looks like the other rank windows (Wealthy’s and Perceived Honor’s number box, since Unlucky has no top Rank); Elemental Imbalance’s Rank step the same; the empty bar goes from the other Disadvantage windows. See [MOCKUP.md](MOCKUP.md#round-3-the-device-round-notes-27-november-2026). **Answered 29 November (16:09–16:11 UTC): all four approved, no notes** (`qa/answers-round3/answers/`). Built as B18.3 and B18.4 the same day.
-- **Round-3 device checks:** a private artifact (link below, when published): 4 cards and Accept / Revise / Remove for B18.3 and B18.4. Mirrored in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md).
+- **Round-3 device checks:** a private artifact, [B18 Round 3 Device Checks](https://claude.ai/artifact/F8ahMj1HNrU6cHxhpJMsEi): 4 cards and Accept / Revise / Remove for B18.3 and B18.4. Answers save on the page (collection `answers`; empty when published). Mirrored in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md).
 
 | Site | What it has |
 |---|---|
@@ -67,6 +67,7 @@ Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover an
 - **Older harnesses changed:** two, for B18.3 (it takes away Luck's i): B18's `BN-I-WINDOW-HEADING-PHONE` and `BN-INFO-PHONE`, and B18.2's moved-i list and `IE-STILL-OPENS-PHONE`. Same ids and counts; 35/35 and 11/11 with B18.3 and without it. None for B18.4.
 - **Removal proofs:** B18.3 10/10 (rebuilds the checked tip `56b280e2…aab1` exactly), B18.4 10/10 (rebuilds `676f65bd…3ad6` exactly). Dependencies exit 0 for both; no older remover names either.
 - **The live suite on the new tip:** **213/213 harnesses, 7,562/7,562 checks**, four at a time with the suite's preloads, the live-site leaves included (B18.4's `qa/light/full-tip/`).
+- **The preview** on its deployed files (`qa/verify-preview.py`, 29 November): the page, service worker, manifest and icons match the tip's build byte for byte (deployed page `9d4e2f91…`, 17,829,229 bytes; application `92dbe653…3e82`), and the five units' harnesses and the 15 older harnesses they touch pass on the downloaded page: **908/908** (`qa/hosted-preview/claude-release-15b-b18-4/`, `qa/preview-tip-r3.log`).
 - **Measured look:** Unlucky's label and box have the same computed styles as Perceived Honor's on a phone and a laptop (B18.4's `RW-SAME-AS-PERCEIVED-HONOR-*`).
 
 ## Next

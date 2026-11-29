@@ -2,7 +2,7 @@
 
 Written by Claude on 29 November 2026. **Nothing is live.**
 
-- **The owner’s checklist** is a private artifact (link in [HANDOVER.md](HANDOVER.md)): one card per change; Pass / Fail / Not run on the iPhone and on the laptop, a note; Accept / Revise / Remove for each unit. Answers save on the page (collection `answers`).
+- **The owner’s checklist** is a private artifact, [B18 Round 3 Device Checks](https://claude.ai/artifact/F8ahMj1HNrU6cHxhpJMsEi): one card per change; Pass / Fail / Not run on the iPhone and on the laptop, a note; Accept / Revise / Remove for each unit. Answers save on the page (collection `answers`).
 - **This file** mirrors its checks. The owner’s results are recorded here, verbatim, when they come.
 
 | Site | What it has |
