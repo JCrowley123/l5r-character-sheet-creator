@@ -1,0 +1,18 @@
+{
+ "unit": "Release 15b B18.3 (PART H PHASE 15.2.10.3)",
+ "pinned": "29 November 2026, before the first run",
+ "checks": [
+  "LI-SEAM-PHONE",
+  "LI-NO-I-PLAY-PHONE",
+  "LI-NO-I-MANAGE-PHONE",
+  "LI-OTHER-I-STAY-PHONE",
+  "LI-ONLY-LUCK-MARKED-PHONE",
+  "LI-RESET-KEPT-PHONE",
+  "LI-RESET-WORKS-PHONE",
+  "LI-STILL-NO-I-AFTER-CHANGE-PHONE",
+  "LI-NO-ERRORS-PHONE",
+  "LI-NO-I-PLAY-DESKTOP",
+  "LI-NO-I-MANAGE-DESKTOP",
+  "LI-NO-ERRORS-DESKTOP"
+ ]
+}

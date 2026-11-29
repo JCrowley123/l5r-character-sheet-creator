@@ -1052,6 +1052,9 @@
   // PART H PHASE 15.2.10.2 BEGIN info-row-end-seam
   if(typeof IE15 === 'object' && IE15) Object.assign(window.__L5R_TEST__, {IE15, INFO_AT_ROW_END_ENABLED});
   // END IE15 info-row-end-seam
+  // PART H PHASE 15.2.10.3 BEGIN luck-without-i-seam
+  if(typeof LI15 === 'object' && LI15) Object.assign(window.__L5R_TEST__, {LI15, LUCK_WITHOUT_I_ENABLED});
+  // END LI15 luck-without-i-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
