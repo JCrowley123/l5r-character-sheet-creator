@@ -3,7 +3,8 @@
 **Status, 25 November 2026:** design approved by the owner (24–25 November), with every ruling in section 1 applied.
 The scoring is at version 2 and passes 21 automated tests with pass marks (section 9). The rating audit (section 10)
 is **approved and under way**: steps 1 to 3 are done. The book-reading step (25–26 November, on the owner's laptop)
-answered all 183 questions and applied 30 evidence-backed rating changes; 79 judgement calls wait for the owner's group
+answered all 183 questions and applied 32 evidence-backed rating changes (the last two with the owner's cap on the
+scoring, 29 November); 79 judgement calls wait for the owner's group
 (`audit/SHORT-LIST.md`). The owner's spot check passed ten of ten (27–29 November; `audit/SPOT-CHECK.md`), so the
 audited ratings stand. **Nothing is built and no application file is changed.**
 
@@ -62,6 +63,13 @@ every purchase.
 | Early exit | **After question 9** (supersedes ruling 5's "after 8", on version 2's measurements) |
 | Tattooed monks | **Kept in**, with the "tattoos not modelled yet" note |
 | The Part's name | **Part L — New Player Help** |
+
+**29 November 2026**
+
+| Item | Ruling |
+|---|---|
+| Scoring cap | **Cap the evening-out boost at about ×1.4** (`MIN_LABEL_WEIGHT = 3`, section 6) **and apply Tsi Smith's held fix**, accepting a small fall in the "player who wants School X" measures (section 9) |
+| Spot check | **Passed ten of ten** (section 10) |
 
 ## 2. What it is built from
 
@@ -498,7 +506,9 @@ These ratings are a first draft by Claude. Section 10 is how they get checked.
 1. Each answer lists weights, for example "front line +3". A School gains the weight ×2 for a *main* label and ×1
    for an *also* label, plus the weight once for a matching Home.
 2. **Evening out (new):** those label and Home points are multiplied by √(6 ÷ the School's label weight), where
-   label weight = 2 × main labels + also labels + Homes. A School rated with many labels therefore gains no more in
+   label weight = 2 × main labels + also labels + Homes. **Capped** (the owner, 29 November 2026): label weight counts
+   as at least 3, so no School is boosted more than about ×1.4 (`MIN_LABEL_WEIGHT`). Without the cap a School rated with
+   a single label would be boosted ×1.7 and crowd others out of results. A School rated with many labels therefore gains no more in
    total than one rated with few. Without this, the number of labels I happened to give a School decided how often
    it was recommended (rank correlation 0.60; now 0.11).
 3. Type, Honor band (6 or more high, 3.5 or less low), complexity and how unusual add their weight once if they
@@ -599,7 +609,7 @@ These ratings are a first draft by Claude. Section 10 is how they get checked.
 | Usagi Bushi | Hare | Bushi | 4 | fast skirmisher | battlefield, wilds | Straightforward | Uncommon | Core Rulebook p.220 |
 | Fuzake Shugenja | Monkey | Shugenja (Earth) | 5.5 | healer · spirits and the dead | the road | Involved | Uncommon | Secrets of the Empire p.238 |
 | Toku Bushi | Monkey | Bushi | 5.5 | front line | the road | Straightforward | Uncommon | Core Rulebook p.221 |
-| Tsi Smith [Artisan] | Oriole | Artisan | 4.5 | craftsman · duelist | the road | Some extra | Uncommon | Core Rulebook p.222 |
+| Tsi Smith [Artisan] | Oriole | Artisan | 4.5 | craftsman |  | Some extra | Uncommon | Core Rulebook p.222 |
 | Morito Bushi | Ox | Bushi | 3.5 | cavalry, front line · fast skirmisher | plains | Some extra | Uncommon | Core Rulebook p.223 |
 | Chuda Shugenja [Snake] | Snake | Shugenja (Earth) | 4.5 | monster hunter · battle magic | the road | Involved | Unusual | Core Rulebook p.224 |
 | Suzume Bushi | Sparrow | Bushi | 6.5 | duelist · artist | the road | Straightforward | Uncommon | Core Rulebook p.225 |
@@ -782,7 +792,7 @@ answer 20%.
 | Magic "Yes": every listed School is a Shugenja School | 100% | **100%** | rule: 100% |
 | Player who wants School X finds it in the top six | 82% | **81.3%** | floor 81%, **target 90%** |
 | … gets it as a best match | 63% | **62.3%** | floor 61.9% (was 62%; see below) |
-| … stopping after question 9 | – | **78.0%** | floor 77.6% (was 77.9%; see below) |
+| … stopping after question 9 | – | **78.0%** | floor 77.4% (was 77.9%; see below) |
 | Schools such a player finds less than a quarter of the time | 13 | **5** | floor 5, target 0 |
 | "Classic samurai": best matches that are not Unusual | 98.5% | **98.1%** | floor 98% |
 | "Keep it simple" (no magic asked): best matches that are not Involved | 84% | **89.2%** | floor 89% |
@@ -812,6 +822,7 @@ floor only when the change is evidence-backed and better for players. Rules neve
 | 25 Nov 2026 | Stopping after question 9 | 77.9% | 77.7% | Bayushi Bushi lost "duelist" (no duelling Technique, Core Rulebook p.126). Over five seeds the measure fell 0.24 points, almost all of it Bayushi Bushi itself (now one main and one also label). Players asking for a duellist are no longer steered to a School with no duelling Technique. The book's Initiative Technique may support "fast skirmisher" as a replacement; that is a judgement call for the owner's group, not applied. |
 | 25 Nov 2026 | Stopping after question 9 | 77.7% | 77.6% | Unicorn changes (Shinjo Bushi duelist to archer, Moto Vindicator front line). On the test's fixed seed the measure fell 0.05 points, but over five seeds it rose (78.34% to 78.45%): noise at one seed, not harm. These floors are measured on one seed and move by about 0.3 points with any rating change; averaging several seeds would make them steadier (for the owner to decide). |
 | 26 Nov 2026 | Gets it as a best match | 62.0% | 61.9% | Minor Clan changes (Badger and Boar lose the Wall, bodyguard labels without evidence removed, Morito skirmisher, Snake Chuda battle magic). Over eight seeds best match fell 0.16 points while top six rose 0.15; against the original draft the audit so far leaves best match flat (63.92% to 63.89%) and top six up (81.51% to 81.80%). A "front line, the Wall" player now gets Hida ahead of the Badger and Boar, the error section 9 describes. |
+| 29 Nov 2026 | Stopping after question 9 | 77.6% | 77.4% | The owner's ruling of 29 November: a cap on the evening-out boost (`MIN_LABEL_WEIGHT = 3`, at most about ×1.4) and Tsi Smith's held fix applied (no duelist, no road home; Core Rulebook p.222). Over eight seeds top six fell 0.33 points and early exit 0.22, almost all of it Tsi Smith itself (a player who wants it finds it 71% of the time, was 96%), now rated only as the craftsman the book describes. Without the cap the same fix also crowded Courtiers out of "Words" results (66.9%); with it, 67.9%. The owner chose this trade knowingly. |
 
 ### What the measurements say about getting to 90%
 
@@ -921,23 +932,22 @@ used from the laptop too: this cloud environment blocks both sites.
 
 **Step 3: done (25–26 November 2026), on the owner's laptop.** All 183 questions across 88 Schools are answered in
 `audit/book-evidence.json`, in our own words with the printed page (`check_evidence.py`: no problems). 104 answers are
-clear, 79 are judgement calls on `audit/SHORT-LIST.md`. 30 clear changes across 24 Schools are applied to
+clear, 79 are judgement calls on `audit/SHORT-LIST.md`. 32 clear changes across 25 Schools are applied to
 `prototype/ratings.py` and listed in `audit/CHANGES.md`, among them the errors this section expected: the Badger's and
-the Boar's "Wall" home, Morito Bushi as a skirmisher, and the Hitomi and Hoshi tattooed orders told apart. Six clear
-changes across four Schools are **held**, listed with the reason in `CHANGES.md`: each strips the only label that tells a
-School from its near-twins, or leaves it so thinly rated that the evening-out step over-promotes it, and measurably made
-results worse for players. They belong with the group's near-twin labels, or with a scoring cap for thinly rated
-Schools (the owner's decision).
+the Boar's "Wall" home, Morito Bushi as a skirmisher, and the Hitomi and Hoshi tattooed orders told apart. Four clear
+changes across three monk orders are **held**, listed with the reason in `CHANGES.md`: each strips the only label that
+tells the order from its near-twins, and measurably made results worse for players. They belong with the group's
+near-twin labels. (Tsi Smith's two were held too until the owner's cap of 29 November, section 6.)
 
-| Measure (fixed seed; eight-seed mean in brackets) | Before the book step | After |
-|---|---|---|
-| Finds it in the top six | 81.3% (81.5%) | 81.6% (81.8%) |
-| Gets it as a best match | 62.3% (63.9%) | 61.9% (63.9%) |
-| Stopping after question 9 | 78.0% (78.2%) | 77.7% (78.1%) |
-| Schools found less than a quarter of the time | 5 | 4 |
+| Measure (fixed seed; eight-seed mean in brackets) | Before the book step | After (26 Nov) | With the cap and Tsi Smith's fix (29 Nov) |
+|---|---|---|---|
+| Finds it in the top six | 81.3% (81.5%) | 81.6% (81.8%) | 81.1% (81.4%) |
+| Gets it as a best match | 62.3% (63.9%) | 61.9% (63.9%) | 62.0% (63.9%) |
+| Stopping after question 9 | 78.0% (78.2%) | 77.7% (78.1%) | 77.5% (77.9%) |
+| Schools found less than a quarter of the time | 5 | 4 | 4 |
 
 The 90% target is not reached by the ratings alone. What remains is mostly near-twins among the monk orders, which only
-the group's judgement calls can separate. Three floors moved slightly on the way, each recorded in section 9.
+the group's judgement calls can separate. Four floor moves were made on the way, each recorded in section 9.
 
 **Step 5: the group's answer codes.** The review page now shows an answer code after the results. Each player answers
 as their own character and sends the code with their character's School; they go in `audit/known-characters.json`,
@@ -985,8 +995,9 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
    Finder/audit/KICKOFF-BOOK-READING.md` and carry out the book-reading step of the rating audit, one Clan at a time."
 2. **The group's answer codes**, one per player with their character's School.
 3. **After the book step:** the owner's spot check passed ten of ten (29 November) and the review page is republished
-   with the audited ratings (version 4). Next: the group's short list (`SHORT-LIST.md`) and the owner's decision on a
-   scoring cap for thinly rated Schools (`audit/CHANGES.md`, held changes); then the guides, Clan by Clan.
+   with the audited ratings (version 4). The owner capped the scoring boost and applied Tsi Smith's fix (29 November).
+   Next: the group's short list (`SHORT-LIST.md`), which also unlocks the four held monk changes; then the guides,
+   Clan by Clan.
 
 ## Files in this folder
 

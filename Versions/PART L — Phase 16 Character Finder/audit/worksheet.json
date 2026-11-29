@@ -5967,28 +5967,11 @@
      "Skills"
     ],
     "verdict": "backed"
-   },
-   {
-    "label": "duelist",
-    "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "suggested": [],
-  "homes": [
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
-  "book": [
-   "Is \"duelist\" right? Excels in one-on-one duels: iaijutsu, Focus and Strike, or a School built around the duel.",
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
-  ],
+  "homes": [],
+  "book": [],
   "complexity": {
    "rated": 2,
    "rubric": 2,

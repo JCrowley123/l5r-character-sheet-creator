@@ -91,7 +91,7 @@ R = {
 "Yoritomo Shugenja": (["nature","sailor"], [], ["sea"], 3, 2, []),
 "Toku Bushi": (["frontline"], [], ["road"], 1, 2, []),
 "Fuzake Shugenja": (["healer"], ["spirits"], ["road"], 3, 2, []),
-"Tsi Smith [Artisan]": (["craft"], ["duelist"], ["road"], 2, 2, []),
+"Tsi Smith [Artisan]": (["craft"], [], [], 2, 2, []),
 "Morito Bushi": (["cavalry","frontline"], ["skirmisher"], ["plains"], 2, 2, []),
 "Chuda Shugenja [Snake]": (["monster-hunter"], ["battle-magic"], ["road"], 3, 3, ["era"]),
 "Suzume Bushi": (["duelist"], ["artist"], ["road"], 1, 2, []),

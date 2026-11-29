@@ -1857,12 +1857,8 @@
    "primary": [
     "craftsman"
    ],
-   "secondary": [
-    "duelist"
-   ],
-   "homes": [
-    "the road"
-   ],
+   "secondary": [],
+   "homes": [],
    "cx": "Some extra",
    "niche": "Uncommon",
    "affinity": "",

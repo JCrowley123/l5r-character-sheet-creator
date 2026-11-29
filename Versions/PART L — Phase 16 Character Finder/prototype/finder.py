@@ -37,6 +37,7 @@ def honor_band(h):
     return 'high' if h >= 6 else ('low' if h <= 3.5 else 'mid')
 
 LABEL_WEIGHT_REFERENCE = 6.0   # a School with 2 main labels, 1 "also" label and 1 home keeps its points unchanged
+MIN_LABEL_WEIGHT = 3           # the cap (owner, 29 November 2026): no School's label points are boosted more than sqrt(6/3), about x1.4
 DIRECT_QUESTIONS = ('approach', 'fight', 'court', 'magickind')
 DIRECT_WEIGHT = 1.5
 NOT_A_BEST_MATCH_PENALTY = -3     # small enough that a strong fit still shows under "Also worth a look"
@@ -51,7 +52,7 @@ for i, s in enumerate(DATA['rows']):
         band=honor_band(s['honor']), primary=list(p), secondary=list(sec), homes=list(homes), cx=cx, niche=niche,
         flags=set(flags), source=s['source'] or '', affinity=s['affinity'], deficiency=s['deficiency'],
         choose_affinity=(s['shugenja'] and not s['affinity'] and s['name'] == 'Isawa Shugenja'),
-        factor=math.sqrt(LABEL_WEIGHT_REFERENCE / max(lw, 1))))
+        factor=math.sqrt(LABEL_WEIGHT_REFERENCE / max(lw, MIN_LABEL_WEIGHT))))
 assert len(SCHOOLS) == 106 and len(R) == len({s['name'] for s in SCHOOLS}) == 105, (len(SCHOOLS), len(R))
 
 NP = ('No preference', {})

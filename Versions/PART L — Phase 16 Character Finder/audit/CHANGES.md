@@ -35,12 +35,15 @@ evidence for each change, in our own words, is in `book-evidence.json`.
 | Snake | Chuda Shugenja [Snake] | also labels | protective magic | battle magic | Core Rulebook p.224 |
 | Brotherhood | Fukurokujin’s Eyes [Monk] | how unusual | Unusual | Uncommon | Book of Air p.194 |
 | Brotherhood | The Order of Eternity [Monk] | how unusual | Unusual | Uncommon | Book of Void p.193 |
+| Oriole | Tsi Smith [Artisan] | also labels | duelist | (none) | Core Rulebook p.222 (applied 29 November, with the cap) |
+| Oriole | Tsi Smith [Artisan] | Homes | the road | (none) | Core Rulebook p.222 (applied 29 November, with the cap) |
+
+**The cap (the owner, 29 November 2026).** The scoring's evening-out boost is capped at about ×1.4 (`MIN_LABEL_WEIGHT = 3` in `prototype/finder.py`), so Tsi Smith, now rated with one label and no Home, is no longer over-promoted. Measured over eight seeds: top six 81.77% to 81.44% and early exit 78.14% to 77.92%, almost all of it Tsi Smith itself (found 71% of the time, was 96%); "Words" results stay healthy (67.9%). Higher caps were worse (label-count bias returns; with no boost at all 13 Schools become hard to find). The cap does not help the other held changes below.
 
 ## Clear decisions held back (not applied)
 
 | School | Decision | Page | Why held |
 |---|---|---|---|
-| Tsi Smith [Artisan] | Remove duelist; remove the road home | Core Rulebook p.222 | The book is clear (no duelling Technique; the Tsi seldom leave their lands), but it would leave one label and no Home. The scoring's evening-out step then multiplies its few matches so far that it crowds out Courtiers for "Words" players (67.0% floor to 66.9%) and lowers the early-exit result (77.8% to 77.5%). The fix belongs in the scoring (a cap for very thinly rated Schools), which is the owner's decision. |
-| The Temple of Kaimetsu-uo [Monk] | Remove sailor; remove the sea home | Core Rulebook p.232 | Same cause as Tsi Smith: no Home would be left, and its few labels are then over-promoted. |
-| Order of the Wind [Monk] | Remove fast skirmisher | Book of Air p.193 | Together with the two above and Peaceful Repose, these removals take away wrong labels that were nonetheless the only thing telling these monk orders apart (nearly all share "mystic"). Over eight seeds, applying them lowered top six by 0.6 points and early exit by 0.8. They should go in together with the near-twin labels proposed on SHORT-LIST.md, once the group has settled those. |
+| The Temple of Kaimetsu-uo [Monk] | Remove sailor; remove the sea home | Core Rulebook p.232 | Removing them leaves no Home and little to tell it apart from other peace-minded monk orders. The cap of 29 November does not help it (measured). |
+| Order of the Wind [Monk] | Remove fast skirmisher | Book of Air p.193 | Together with the one above and Peaceful Repose, these removals take away wrong labels that were nonetheless the only thing telling these monk orders apart (nearly all share "mystic"). Over eight seeds, applying them lowered top six by 0.6 points and early exit by 0.8. They should go in together with the near-twin labels proposed on SHORT-LIST.md, once the group has settled those. |
 | Order of Peaceful Repose [Monk] | Remove healer; add mystic | Secrets of the Empire p.242 | As above: swapping its distinctive label for the common "mystic" made it the hardest School to find (0.0). |
