@@ -36,11 +36,11 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Bounty Hunters travel across the Empire hunting fugitives.
 - [x] The text mentions a contract with the Emerald Champion. *(Granted in the Wasp Clan's day; the text says it still exists.)*
 
-## 4. Yoritomo Bushi: Core Rulebook p.120 (PDF 123)
+## 4. Yoritomo Bushi: Core Rulebook p.120 (PDF 123) · **passed** (owner, 29 November 2026)
 
-- [ ] Rank 1: no penalties for rough or uneven ground.
-- [ ] Rank 4: moving at least 5 feet gives a bonus to Armor TN.
-- [ ] The text says the style uses more movement than most Schools.
+- [x] Rank 1: no penalties for rough or uneven ground.
+- [x] Rank 4: moving at least 5 feet gives a bonus to Armor TN. *(+10.)*
+- [x] The text says the style uses more movement than many major Schools. *(Corrected from "most Schools" to the book's own claim; the evidence in `book-evidence.json` is corrected to match.)*
 
 ## 5. Fukurokujin's Eyes: Book of Air p.194 (PDF 195)
 
