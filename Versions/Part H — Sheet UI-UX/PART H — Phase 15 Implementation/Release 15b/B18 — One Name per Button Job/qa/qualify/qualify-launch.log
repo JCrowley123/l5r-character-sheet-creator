@@ -1,0 +1,10 @@
+removal-final passed
+Traceback (most recent call last):
+  File "C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\happy-fermi-d06ead\Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18 — One Name per Button Job\qa\qualify\qualify-before-full.py", line 39, in <module>
+    run('dependencies',[sys.executable,'-B',str(Q/'dependencies.py')],str(P))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\happy-fermi-d06ead\Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18 — One Name per Button Job\qa\qualify\qualify-before-full.py", line 32, in run
+    assert result.returncode==0,label+' failed; later stages were not started'
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: dependencies failed; later stages were not started
+exit 1

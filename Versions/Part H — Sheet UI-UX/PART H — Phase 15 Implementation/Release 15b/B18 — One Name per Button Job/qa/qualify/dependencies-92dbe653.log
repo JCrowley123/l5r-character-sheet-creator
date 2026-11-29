@@ -1,0 +1,98 @@
+== B18 PART H PHASE 15.2.10 exit 1
+0
+surface  : 13 name(s) -- BN15, ONE_NAME_PER_JOB_ENABLED, bn15-i, bn15-on, bn15-plain, bn15Name, bn15Title, bn15WordCancel, bn15WordClose, bn15WordInfo, bn15WordWindow, bn15Words, button-names-seam
+
+src\css\1155-button-names.css
+    own      5  [PART H PHASE 15.2.10 +4]  is set by this unit's script, which also marks each button (.bn15-i) and the page (body.bn15-on)
+    own      9  [PART H PHASE 15.2.10 +8]  html body.bn15-on .bn15-i:not(.bn15-plain) {
+    own     36  [PART H PHASE 15.2.10 +35]  html body.bn15-on .bn15-i:not(.bn15-plain)::after {
+    own     43  [PART H PHASE 15.2.10 +42]  html body.bn15-on .bn15-i:not(.bn15-plain)::before {
+
+src\sheet\210-test-seam-and-init.js
+  >>NOT   1034  [PART H PHASE 15.2.6 +0]  // PART H PHASE 15.2.6 BEGIN check-button-names-seam
+  >>NOT   1036  [PART H PHASE 15.2.6 +2]  // END CN15 check-button-names-seam
+    own   1046  [PART H PHASE 15.2.10 +0]  // PART H PHASE 15.2.10 BEGIN button-names-seam
+    own   1047  [PART H PHASE 15.2.10 +1]  if(typeof BN15 === 'object' && BN15) Object.assign(window.__L5R_TEST__, {BN15, ONE_NAME_PER_JOB_
+    own   1048  [PART H PHASE 15.2.10 +2]  // END BN15 button-names-seam
+
+2 reference(s) NOT owned by PART H PHASE 15.2.10:
+  src\sheet\210-test-seam-and-init.js:1034  (PART H PHASE 15.2.6 +0)
+  src\sheet\210-test-seam-and-init.js:1036  (PART H PHASE 15.2.6 +2)
+
+Each one is either a block that needs this phase's marker added, or a real
+dependency -- declare it in both phases' ROLLBACK.md before shipping.
+
+== B18.1 PART H PHASE 15.2.10.1 exit 0
+209.99999999999999999993-feat-reset-size.js
+marker   : PART H PHASE 15.2.10.1
+surface  : 4 name(s) -- RESET_ONE_SIZE_ENABLED, RS15, reset-size-seam, rs15-on
+
+src\css\1156-reset-size.css
+    own      7  [PART H PHASE 15.2.10.1 +6]  without !important. Waits for body.rs15-on, which this unit's switch sets. Screen only: print is
+    own      9  [PART H PHASE 15.2.10.1 +8]  html body.rs15-on .adv-config-reset-session,
+    own     10  [PART H PHASE 15.2.10.1 +9]  html body.rs15-on .dp4523-session .dp4523-reset,
+    own     11  [PART H PHASE 15.2.10.1 +10]  html body.rs15-on .dp4523-session .dp4523-use,
+    own     12  [PART H PHASE 15.2.10.1 +11]  html body.rs15-on .dsx4532-btn,
+    own     13  [PART H PHASE 15.2.10.1 +12]  html body.rs15-on .unlucky-btn,
+    own     14  [PART H PHASE 15.2.10.1 +13]  html body.rs15-on .anc48-session .anc48-session-reset,
+    own     15  [PART H PHASE 15.2.10.1 +14]  html body.rs15-on .anc48-session .anc48-session-use,
+    own     16  [PART H PHASE 15.2.10.1 +15]  html body.rs15-on .combat-round-box button {
+
+src\sheet\210-test-seam-and-init.js
+    own   1049  [PART H PHASE 15.2.10.1 +0]  // PART H PHASE 15.2.10.1 BEGIN reset-size-seam
+    own   1050  [PART H PHASE 15.2.10.1 +1]  if(typeof RS15 === 'object' && RS15) Object.assign(window.__L5R_TEST__, {RS15, RESET_ONE_SIZE_EN
+    own   1051  [PART H PHASE 15.2.10.1 +2]  // END RS15 reset-size-seam
+
+every reference is inside a block PART H PHASE 15.2.10.1 owns -- surgical removal covers all of them.
+
+== B18.2 PART H PHASE 15.2.10.2 exit 0
+fragment : src/sheet/209.99999999999999999994-feat-info-row-end.js
+marker   : PART H PHASE 15.2.10.2
+surface  : 4 name(s) -- IE15, INFO_AT_ROW_END_ENABLED, ie15-on, info-row-end-seam
+
+src\css\1157-info-row-end.css
+    own      8  [PART H PHASE 15.2.10.2 +7]  body.ie15-on, which this unit's switch sets. Screen only: print is unchanged. */
+    own     10  [PART H PHASE 15.2.10.2 +9]  html body.ie15-on .adv-config-row > .adv-config-resource-controls:has(> .adv-config-info) {
+    own     13  [PART H PHASE 15.2.10.2 +12]  html body.ie15-on .adv-config-resource-controls > .adv-config-info:not(.combat-formula-info) {
+    own     16  [PART H PHASE 15.2.10.2 +15]  html body.ie15-on .adv-config-row > .adv-config-info:not(.combat-formula-info),
+    own     17  [PART H PHASE 15.2.10.2 +16]  html body.ie15-on .adv-config-row > .dp4523-info:not(.combat-formula-info),
+    own     18  [PART H PHASE 15.2.10.2 +17]  html body.ie15-on .adv-config-row > .fortune4511-badge + button:not(.combat-formula-info) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1052  [PART H PHASE 15.2.10.2 +0]  // PART H PHASE 15.2.10.2 BEGIN info-row-end-seam
+    own   1053  [PART H PHASE 15.2.10.2 +1]  if(typeof IE15 === 'object' && IE15) Object.assign(window.__L5R_TEST__, {IE15, INFO_AT_ROW_END_E
+    own   1054  [PART H PHASE 15.2.10.2 +2]  // END IE15 info-row-end-seam
+
+every reference is inside a block PART H PHASE 15.2.10.2 owns -- surgical removal covers all of them.
+
+== B18.3 PART H PHASE 15.2.10.3 exit 0
+fragment : src/sheet/209.99999999999999999995-feat-luck-without-i.js
+marker   : PART H PHASE 15.2.10.3
+surface  : 3 name(s) -- LI15, LUCK_WITHOUT_I_ENABLED, luck-without-i-seam
+
+src\sheet\210-test-seam-and-init.js
+    own   1055  [PART H PHASE 15.2.10.3 +0]  // PART H PHASE 15.2.10.3 BEGIN luck-without-i-seam
+    own   1056  [PART H PHASE 15.2.10.3 +1]  if(typeof LI15 === 'object' && LI15) Object.assign(window.__L5R_TEST__, {LI15, LUCK_WITHOUT_I_EN
+    own   1057  [PART H PHASE 15.2.10.3 +2]  // END LI15 luck-without-i-seam
+
+every reference is inside a block PART H PHASE 15.2.10.3 owns -- surgical removal covers all of them.
+
+== B18.4 PART H PHASE 15.2.10.4 exit 0
+fragment : src/sheet/209.99999999999999999996-feat-rank-windows.js
+marker   : PART H PHASE 15.2.10.4
+surface  : 6 name(s) -- RANK_WINDOWS_ALIKE_ENABLED, RW15, rank-windows-seam, rw15-on, rw15-rank-input, rw15-rank-label
+
+src\css\1158-rank-windows.css
+    own      6  [PART H PHASE 15.2.10.4 +5]  body.rw15-on, which this unit's switch sets. Screen only: the window is never printed. */
+    own      8  [PART H PHASE 15.2.10.4 +7]  html body.rw15-on .rw15-rank-label {
+    own     14  [PART H PHASE 15.2.10.4 +13]  html body.rw15-on .rw15-rank-input {
+    own     18  [PART H PHASE 15.2.10.4 +17]  html body.rw15-on #advConfigModalOverlay.d45-modal #advConfigNote:empty {
+
+src\sheet\210-test-seam-and-init.js
+    own   1058  [PART H PHASE 15.2.10.4 +0]  // PART H PHASE 15.2.10.4 BEGIN rank-windows-seam
+    own   1059  [PART H PHASE 15.2.10.4 +1]  if(typeof RW15 === 'object' && RW15) Object.assign(window.__L5R_TEST__, {RW15, RANK_WINDOWS_ALIK
+    own   1060  [PART H PHASE 15.2.10.4 +2]  // END RW15 rank-windows-seam
+
+every reference is inside a block PART H PHASE 15.2.10.4 owns -- surgical removal covers all of them.
+
+DEPENDENCIES FAILED: 4/5
