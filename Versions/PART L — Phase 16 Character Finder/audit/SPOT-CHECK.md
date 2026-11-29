@@ -25,11 +25,11 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Tea Ceremony is in the School's Skills list.
 - [x] The text says the School concentrates on duelling, and its other skills are secondary.
 
-## 2. Ide Emissary: Core Rulebook p.131 (PDF 134)
+## 2. Ide Emissary: Core Rulebook p.131 (PDF 134) · **passed** (owner, 29 November 2026)
 
-- [ ] The Ide often deal with foreigners, having spent a long time in the Burning Sands.
-- [ ] Rank 1 is about adapting to unfamiliar customs and not giving offence.
-- [ ] Horsemanship is in the School's Skills list.
+- [x] The Ide often deal with foreigners, having spent a long time in the Burning Sands. *(Foreigners: Rank 1; Burning Sands: Rank 2.)*
+- [x] Rank 1 is about adapting to unfamiliar customs and not giving offence.
+- [x] Horsemanship is in the School's Skills list.
 
 ## 3. Tsuruchi Bounty Hunter: The Great Clans p.167 (PDF 168)
 
