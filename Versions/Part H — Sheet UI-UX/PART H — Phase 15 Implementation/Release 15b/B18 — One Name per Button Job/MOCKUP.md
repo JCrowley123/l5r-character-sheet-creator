@@ -6,7 +6,7 @@ Prepared by Claude on **25 November 2026**. Nothing is built; no application fil
 - **Live sheet:** `origin/main` `450362b9`, application `1f002be9…5819`, 17,773,727 bytes (15b groups 1 and 2 live).
 - **The re-check** of the 21 November inventory against that sheet: [RECHECK.md](RECHECK.md).
 - **How it was made:** [REPRODUCTION.md](REPRODUCTION.md), section "Stage 3 mock-ups, round 1".
-- **Round 3 (27 November, after the device round):** a new board, https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards on the owner's two device-round notes. See [Round 3](#round-3-the-device-round-notes-27-november-2026). A copy is [mockups/B18-MOCKUPS-ROUND3.html](mockups/B18-MOCKUPS-ROUND3.html). Not answered yet; nothing built.
+- **Round 3 (27 November, after the device round):** a new board, https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards on the owner's two device-round notes. See [Round 3](#round-3-the-device-round-notes-27-november-2026). A copy is [mockups/B18-MOCKUPS-ROUND3.html](mockups/B18-MOCKUPS-ROUND3.html). **Answered 29 November (16:09–16:11 UTC): all four approved, no notes.**
 - **Round 2 answered (25 November, 20:26 UTC):** both cards approved. Everything on B18 is approved; see [KICKOFF-B18-BUILD.md](KICKOFF-B18-BUILD.md).
 - **Round 2 (25 November, evening):** the same link, **version 3**, two cards on the owner's Reset note. See [Round 2](#round-2-reset-size-and-the-i-25-november-2026). A copy is [mockups/B18-MOCKUPS-ROUND2.html](mockups/B18-MOCKUPS-ROUND2.html); round 1's page stays as [mockups/B18-MOCKUPS.html](mockups/B18-MOCKUPS.html).
 - **Answered (25 November, 19:32 UTC):** 19 approved, Touch of the Void kept, build next; Reset approved as a word with a size and i pass asked for. See [the owner's answers](#round-1-the-owners-answers-25-november-2026-1926-1932-utc).
@@ -245,6 +245,19 @@ The last two are the sheet-wide question (Phase 15: a pattern changed in one pla
 **How the after is drawn:** `qa/mockup/proposals-r3.cjs`. Luck's i is hidden with one style rule (`!important`, because Release 15a A04's info rule sets the i's display at a higher specificity; a build would stop Phase 4.54 adding that i rather than hide it). The two rank windows are redrawn with the elements and classes Wealthy's window uses (`.adv-rank-label`, `.adv-rank-input`), so the sheet's own styles draw them. The empty bar is hidden by one rule while it is empty (`#advConfigNote:empty`), so a message still shows.
 
 **Light checks** (`qa/mockup/round3-board-checks.json`): pass. At 375 × 812 and 1280 × 900, in light and dark: no page errors, no failed loads, no horizontal scroll (375/375, 1280/1280), 17 of 17 pictures loaded, 4 answers. The captures: two page loads of the tip, 0 errors.
+
+### Round 3: the owner's answers (29 November 2026, 16:09–16:11 UTC)
+
+Read from the board's store (collection `answers`, 4 documents) on 29 November; saved as they came in `qa/answers-round3/answers/`. No `NOTE3` was left. The owner's message in the chat: "Answered the board".
+
+| Card | Answer | Time (UTC) | Owner's note, verbatim |
+|---|---|---|---|
+| `lucki` · Luck’s i goes | **Approve** | 16:09 | (none) |
+| `unlucky` · Unlucky’s rank window looks like the other rank windows | **Approve** | 16:10 | (none) |
+| `imbalance` · Elemental Imbalance’s Rank step looks the same | **Approve** | 16:10 | (none) |
+| `emptybar` · The empty bar goes from the other Disadvantage windows | **Approve** | 16:11 | (none) |
+
+All four are built as shown, on the group's tip.
 
 ## Usage
 
