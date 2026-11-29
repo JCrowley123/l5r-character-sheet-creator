@@ -53,3 +53,18 @@ Live: an empty bar → preview: **no bar until there is a message**
 
 - **B18.3 · Luck without its i** (the card “Luck has no i”): Accept / Revise / Remove.
 - **B18.4 · One look for Rank windows** (the last three cards): Accept / Revise / Remove.
+
+## The owner’s results (29 November 2026)
+
+Read from the checklist’s store (collection `answers`, 6 documents) on 29 November 2026; saved as they came in `qa/answers-device-r3/answers/`. Answered 16:57–16:58 UTC. The owner’s message in the chat: "Checks done".
+
+| Card | iPhone | Laptop | Note |
+|---|---|---|---|
+| 1. B18.3 · Luck has no i | **Pass** | **Pass** | (none) |
+| 2. B18.4 · Unlucky’s rank window looks like the other rank windows | **Pass** | **Pass** | (none) |
+| 3. B18.4 · Elemental Imbalance’s Rank step looks the same | **Pass** | **Pass** | (none) |
+| 4. B18.4 · The empty bar is gone from the other Disadvantage windows | **Pass** | **Pass** | (none) |
+
+- **Units:** B18.3 **Accept**, B18.4 **Accept** (no notes). No “anything else” note was left.
+
+**What follows:** every unit of the group (B18, B18.1, B18.2, B18.3, B18.4) has passed its device checks and is accepted. The qualification chain and its full pass wait for the owner’s word.

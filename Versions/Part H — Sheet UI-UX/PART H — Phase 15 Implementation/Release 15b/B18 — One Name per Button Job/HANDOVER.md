@@ -1,6 +1,6 @@
 # Release 15b · B18 group (B18, B18.1, B18.2, B18.3, B18.4) — handover (draft)
 
-26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November. **B18, B18.1 and B18.2 passed the owner's device checks and are accepted (27 November). The owner's two device-round notes were mocked up (round 3), all four cards approved (29 November), and built as B18.3 and B18.4; their device checks are waiting for the owner.** Nothing is on `main`; the qualification chain has not been run.
+26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November. **Every unit has passed the owner's device checks and is accepted: B18, B18.1 and B18.2 on 27 November; B18.3 and B18.4 (the owner's two device-round notes, mocked up as round 3 and approved) on 29 November.** The qualification chain waits for the owner's word. Nothing is on `main`; the qualification chain has not been run.
 
 **What the group is:** B18, one name per button job, as the owner approved it on the mock-up board (https://claude.ai/artifact/CEVcuCGBbiamEg8spLQ3o2), in five units on stacked branches on top of group 2 as live (`450362b9`, application `1f002be9…5819`):
 
@@ -18,7 +18,8 @@
 - **Device round:** the checklist is a private artifact, [B18 Device Checks](https://claude.ai/artifact/PaVBJfu4N4j5KKKEMkgdfJ): 24 cards, one change per card, Pass / Fail / Not run on the iPhone and on the laptop, a note; Accept / Revise / Remove for each unit. Answers save on the page (collection `answers`). Mirrored in [DEVICE-CHECKS.md](DEVICE-CHECKS.md), with the owner's results verbatim.
 - **Device round answered (27 November 2026, 20:36–20:58 UTC):** all 24 cards Pass on the iPhone and on the laptop; B18, B18.1 and B18.2 **Accept**. Two notes, verbatim: “I have noticed when picking unlucky the rank is not the same picker as any other rank picker” and “I think we can remove the "i" tool tip from lucky as I don't think there is any extra information that it provides”. The answers as saved: `qa/answers-device/answers/`.
 - **Round 3 mock-ups (27 November):** https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards: Luck’s i goes; Unlucky’s rank window looks like the other rank windows (Wealthy’s and Perceived Honor’s number box, since Unlucky has no top Rank); Elemental Imbalance’s Rank step the same; the empty bar goes from the other Disadvantage windows. See [MOCKUP.md](MOCKUP.md#round-3-the-device-round-notes-27-november-2026). **Answered 29 November (16:09–16:11 UTC): all four approved, no notes** (`qa/answers-round3/answers/`). Built as B18.3 and B18.4 the same day.
-- **Round-3 device checks:** a private artifact, [B18 Round 3 Device Checks](https://claude.ai/artifact/F8ahMj1HNrU6cHxhpJMsEi): 4 cards and Accept / Revise / Remove for B18.3 and B18.4. Answers save on the page (collection `answers`; empty when published). Mirrored in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md).
+- **Round-3 device checks:** a private artifact, [B18 Round 3 Device Checks](https://claude.ai/artifact/F8ahMj1HNrU6cHxhpJMsEi): 4 cards and Accept / Revise / Remove for B18.3 and B18.4. Answers save on the page (collection `answers`).
+- **Round-3 device checks answered (29 November 2026, 16:57–16:58 UTC):** all 4 cards Pass on the iPhone and on the laptop; B18.3 and B18.4 **Accept**; no notes. Recorded in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md); the answers as saved: `qa/answers-device-r3/answers/`. Mirrored in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md).
 
 | Site | What it has |
 |---|---|
@@ -72,8 +73,8 @@ Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover an
 
 ## Next
 
-1. **The owner's device checks** of B18.3 and B18.4 on the round-3 checklist (4 cards; Accept / Revise / Remove each).
-2. Then, on the owner's word: the qualification chain (group removal, the units each removed alone, the owner's decision 3, dependencies) and one full pass, with the candidate and retained counts pinned beforehand. Candidate = group 2's qualified 7,562 + B18's 35 + B18.1's 11 + B18.2's 11 + B18.3's 12 + B18.4's 13 = **7,644** (213 + 5 = 218 leaves), with the older harnesses keeping their counts.
+1. ~~The owner's device checks of B18.3 and B18.4~~: done, all Pass, both accepted (29 November).
+2. On the owner's word: the qualification chain (group removal, the units each removed alone, the owner's decision 3, dependencies) and one full pass, with the candidate and retained counts pinned beforehand. Candidate = group 2's qualified 7,562 + B18's 35 + B18.1's 11 + B18.2's 11 + B18.3's 12 + B18.4's 13 = **7,644** (213 + 5 = 218 leaves), with the older harnesses keeping their counts.
 3. Records (ledger, roadmap, CLAUDE.md), and the owner's word to go live.
 
 Then Release 15b group 3 (B06, B10, B11, B16), mock-ups first.
