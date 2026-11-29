@@ -31,10 +31,10 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Rank 1 is about adapting to unfamiliar customs and not giving offence.
 - [x] Horsemanship is in the School's Skills list.
 
-## 3. Tsuruchi Bounty Hunter: The Great Clans p.167 (PDF 168)
+## 3. Tsuruchi Bounty Hunter: The Great Clans p.167 (PDF 168) · **passed** (owner, 29 November 2026)
 
-- [ ] Bounty Hunters travel across the Empire hunting fugitives.
-- [ ] The text mentions a contract with the Emerald Champion.
+- [x] Bounty Hunters travel across the Empire hunting fugitives.
+- [x] The text mentions a contract with the Emerald Champion. *(Granted in the Wasp Clan's day; the text says it still exists.)*
 
 ## 4. Yoritomo Bushi: Core Rulebook p.120 (PDF 123)
 
