@@ -1,0 +1,62 @@
+{
+  "started_utc": "2026-11-29T17:37:31.308277+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 7644,
+      "total": 7644,
+      "orchestration": {
+        "expected": 7644,
+        "passed": 7644,
+        "total": 7644,
+        "leafTotal": 7644,
+        "wrapperCount": 122,
+        "leafCount": 218,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 218,
+        "fingerprint": "7366160ab9b5f9b6f79219ae6c5fe91bf57ea390f620c84ed054d01da5b88182",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 34.14
+    },
+    {
+      "label": "04-retained",
+      "passed": 7489,
+      "total": 7489,
+      "orchestration": {
+        "expected": 7489,
+        "passed": 7489,
+        "total": 7489,
+        "leafTotal": 7489,
+        "wrapperCount": 107,
+        "leafCount": 211,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 211,
+        "fingerprint": "af0a20c692f755d0b1317b5c910dba3212ba564735451aff411e40fecf6949e8",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 30.07
+    }
+  ],
+  "source_sha256": "92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82",
+  "source_bytes": 17822452,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B18.4 \u2014 One Look for Rank Windows",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B18.3 \u2014 Luck Without Its i",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B18.2 \u2014 The i at the End of Its Row",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B18.1 \u2014 One Size for Reset",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B18 \u2014 One Name per Button Job"
+  ],
+  "restoration": {
+    "sha256": "1f002be964b12ee91b7ed484b949946a859d84b84a7a7756bf7d9ed1841b5819",
+    "bytes": 17773727,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-11-29T18:42:10.362823+00:00"
+}

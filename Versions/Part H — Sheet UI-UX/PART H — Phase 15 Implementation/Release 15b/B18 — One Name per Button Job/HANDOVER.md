@@ -1,6 +1,6 @@
 # Release 15b · B18 group (B18, B18.1, B18.2, B18.3, B18.4) — handover (draft)
 
-26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November. **Every unit has passed the owner's device checks and is accepted: B18, B18.1 and B18.2 on 27 November; B18.3 and B18.4 (the owner's two device-round notes, mocked up as round 3 and approved) on 29 November.** The qualification chain waits for the owner's word. Nothing is on `main`; the qualification chain has not been run.
+26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November; qualified 29 November. **Every unit has passed the owner's device checks and is accepted: B18, B18.1 and B18.2 on 27 November; B18.3 and B18.4 (the owner's two device-round notes, mocked up as round 3 and approved) on 29 November.** **Qualified on 29 November** (on the owner's word): the chain passed at its second attempt, and the one full pass passed, **7,644/7,644** with the group and **7,489/7,489** without it; see [Qualification](#qualification-29-november-2026). Nothing is on `main`; going live waits for the owner's word.
 
 **What the group is:** B18, one name per button job, as the owner approved it on the mock-up board (https://claude.ai/artifact/CEVcuCGBbiamEg8spLQ3o2), in five units on stacked branches on top of group 2 as live (`450362b9`, application `1f002be9…5819`):
 
@@ -71,10 +71,23 @@ Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover an
 - **The preview** on its deployed files (`qa/verify-preview.py`, 29 November): the page, service worker, manifest and icons match the tip's build byte for byte (deployed page `9d4e2f91…`, 17,829,229 bytes; application `92dbe653…3e82`), and the five units' harnesses and the 15 older harnesses they touch pass on the downloaded page: **908/908** (`qa/hosted-preview/claude-release-15b-b18-4/`, `qa/preview-tip-r3.log`).
 - **Measured look:** Unlucky's label and box have the same computed styles as Perceived Honor's on a phone and a laptop (B18.4's `RW-SAME-AS-PERCEIVED-HONOR-*`).
 
+## Qualification (29 November 2026)
+
+The owner's words: “Yes, run them”, “go ahead with the official chain”, “go ahead with the full pass when it passes”. Screen-only tier (see "The tier question"). Everything is in `qa/qualify/`; the tip application qualified is `92dbe653…3e82` (`qualified-sha256.txt`). Counts pinned before the run: candidate **7,644** (218 leaves), retained **7,489** (211 leaves).
+
+- **Before the chain, a trial run of the group removal proof** (`test-removal-group.py`, not a qualification stage): **38/41** (`pre-run-group-removal.log`). The three misses were B18.1's, B18.2's and B18.3's harnesses on the build without B18: each read a word B18 sets. Fixed in those harnesses with the same ids and counts, declared in their ROLLBACKs; the three then passed without B18 and with it.
+- **Chain attempt 1** (17:17–17:26 UTC): removal-final **41/41**, then dependencies **failed** and later stages did not start (`qualification-92dbe653.json`, `removal-final-92dbe653.log`, `dependencies-92dbe653.log`). Cause: B18 was searched with its seam block's name, `button-names-seam`, which is also part of B01's live block name `check-button-names-seam`, so the checker gave B01's block to B18. A search-term fault, not a code one: B18's block is still found through `BN15` on its own line. `dependencies.py` no longer passes that name for B18 (its comment says why). Attempt 1's records are kept.
+- **Chain attempt 2** (17:27–17:37 UTC): removal-final **41/41**, dependencies **5/5** exit 0; **passed** (`qualification-92dbe653-2.json`, `removal-final-92dbe653-2.log`, `dependencies-92dbe653-2.log`). The 41 checks: the whole group removed through the removal chain rebuilds group 2 as live exactly (`1f002be9…5819`, 17,773,727 bytes) with no marker left; B18, B18.1, B18.2 and B18.3 each removed alone, the others kept, rebuild and the kept units' harnesses run in full (B18.4 alone is its own `test-removal.py`); B09 removed with the group kept; and the owner's decision 3, all 26 Release 15a units removed newest first with the group kept, rebuild and all five harnesses run in full.
+- **The one full pass** (`run-final-once.py`, launched once at 17:37:31 UTC on mains power, finished 18:42:10 UTC; `run-final-once.log`, `full-launched.txt`, `final-run-1/`): **FINAL QA PASSED**.
+  - **01-full, the candidate:** **7,644/7,644**, 218 leaves, 0 failures, none reused, 34 minutes (fingerprint `7366160a…8182`). The scratch build matched the frozen tip.
+  - **02/03, the group taken out** through the removal chain (B18.4, B18.3, B18.2, B18.1, B18, newest first): the rebuild is group 2 as live **exactly**, `1f002be9…5819`, 17,773,727 bytes, BYTE-IDENTICAL.
+  - **04-retained:** **7,489/7,489**, 211 leaves, 0 failures, none reused, 30 minutes (fingerprint `af0a20c6…49e8`).
+  - The per-leaf results (`final-run-1/candidate-leaves/`, `retained-leaves/`, 5 MB) stay on disk in the worktree and are not committed, as group 2 kept only the logs and `summary.json`.
+
 ## Next
 
 1. ~~The owner's device checks of B18.3 and B18.4~~: done, all Pass, both accepted (29 November).
-2. On the owner's word: the qualification chain (group removal, the units each removed alone, the owner's decision 3, dependencies) and one full pass, with the candidate and retained counts pinned beforehand. Candidate = group 2's qualified 7,562 + B18's 35 + B18.1's 11 + B18.2's 11 + B18.3's 12 + B18.4's 13 = **7,644** (213 + 5 = 218 leaves), with the older harnesses keeping their counts.
-3. Records (ledger, roadmap, CLAUDE.md), and the owner's word to go live.
+2. ~~On the owner's word: the qualification chain and one full pass~~: done, passed (29 November; see [Qualification](#qualification-29-november-2026)).
+3. The owner's word to go live; then merge `claude/release-15b-b18-4` to `main` and write the records (ledger, roadmap, CLAUDE.md).
 
 Then Release 15b group 3 (B06, B10, B11, B16), mock-ups first.
