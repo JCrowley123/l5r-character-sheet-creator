@@ -1,0 +1,214 @@
+ok  1 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B03 — Lead an Ally\qa\lead-an-ally-harness.js 15/15 3s
+ok  2 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B05 — You Remain in Control\qa\remain-in-control-harness.js 10/10 7s
+ok  3 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B09 — Skill Picker Traits from the Final List\qa\picker-traits-harness.js 9/9 8s
+ok  5 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B04 — One Armor TN Breakdown\qa\armor-tn-harness.js 12/12 6s
+ok  6 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B14 — Jigoku's Total, Then Its Arithmetic\qa\jigoku-total-harness.js 10/10 7s
+ok  4 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\A14 — One Net Wound Penalty\qa\net-wound-harness.js 17/17 11s
+ok  0 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B01 — Check Buttons Named for What They Do\qa\check-names-harness.js 23/23 17s
+ok  7 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B17 — One Row for Kharmic Tie\qa\kharmic-row-harness.js 13/13 5s
+ok  10 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A19.1 — The Damage Row Fits a Phone\qa\damage-row-harness.js 9/9 3s
+ok  12 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE1 — Sense for the Yogo Wardmaster\qa\yogo-given-spells-harness.js 13/13 4s
+ok  13 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE2 — Given Spells Credited on Opening\qa\given-spells-harness.js 21/21 5s
+ok  9 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A20 — A Trait for One Skill Roll\qa\skill-trait-choice-harness.js 18/18 15s
+ok  14 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE3 — No XP Box or Remove on Automatic Entries\qa\automatic-entry-controls-harness.js 20/20 8s
+ok  15 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A09 — Phone Text Entry and Repeated Taps\qa\phone-text-entry-harness.js 20/20 24s
+ok  16 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A10 — Cross-Page Actions Move Focus\qa\cross-page-focus-harness.js 23/23 16s
+ok  17 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A10.1 — The Page Ring Only for the Keyboard\qa\keyboard-page-ring-harness.js 16/16 5s
+ok  19 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-01 — Starting-Spell Review and Its Actions\qa\spell-review-harness.js 32/32 5s
+ok  11 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A08 — One Undo for Quick Taps\qa\quick-tap-undo-harness.js 21/21 49s
+ok  8 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A19 — Undo the Last Void Spend\qa\void-spend-undo-harness.js 25/25 53s
+ok  18 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A17 — The Splash Fills the Screen\qa\splash-fill-harness.js 25/25 15s
+ok  20 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-02 — Readable Spell Name and School Tag\qa\spell-name-harness.js 28/28 6s
+ok  23 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A06 — Grant Actions and Their State\qa\grant-actions-harness.js 20/20 6s
+ok  24 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A07 — The Moon Row\qa\moon-row-harness.js 26/26 7s
+ok  21 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-03 — Remove Apart from Memorised\qa\spell-remove-harness.js 34/34 10s
+ok  22 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A05 — Missing Limb Picker\qa\limb-picker-harness.js 22/22 9s
+ok  25 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A11 — Explanatory Text Gaps and One Left Edge\qa\text-edges-harness.js 22/22 9s
+ok  26 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A04.1 — One Way to Show Choices in Pickers\qa\inline-rules-harness.js 56/56 10s
+ok  27 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A04 — One Information Pattern\qa\info-pattern-harness.js 35/35 14s
+ok  29 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A16 — No Bottom i in the Seven Pickers\qa\picker-info-harness.js 50/50 12s
+ok  30 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A03.1 — Masteries in the Skill Information\qa\skill-masteries-harness.js 19/19 13s
+ok  28 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A15 — Court Badges\qa\court-badges-harness.js 33/33 26s
+ok  34 Versions\PART K — Phase 11.2.6 Rank Advancement Spell Choices\qa\rank-spell-harness.js 36/36 2s
+ok  35 Versions\BUGFIX — Older School Choices\qa\allocation-boundaries-harness.js 5/5 2s
+ok  36 Versions\BUGFIX — Older School Choices\qa\legacy-grants-harness.js 4/4 1s
+ok  37 Versions\BUGFIX — Older School Choices\qa\older-review-harness.js 20/20 2s
+ok  38 Versions\PART K — Phase 11.2.5 School Choices from the Character Check\qa\review-regression-harness.js 6/6 5s
+ok  39 Versions\PART K — Phase 11.2.5 School Choices from the Character Check\qa\school-choices-harness.js 30/30 7s
+ok  33 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A01 — One Reminder per School Choice\qa\review-reminder-harness.js 31/31 27s
+ok  40 Versions\BUGFIX — Overspend One Line\qa\one-line-harness.js 12/12 4s
+ok  41 Versions\BUGFIX — Free Choice Note Clears\qa\free-choice-harness.js 9/9 4s
+ok  43 Versions\BUGFIX — Undone Change Not Unsaved Work\qa\undone-change-harness.js 6/6 4s
+ok  42 Versions\BUGFIX — Wizard Overspend Warns\qa\overspend-warns-harness.js 17/17 6s
+ok  45 Versions\BUGFIX — Moon Resist Label\qa\moon-label-harness.js 5/5 3s
+ok  44 Versions\BUGFIX — Empty Quiver Cancels\qa\quiver-cancel-harness.js 6/6 4s
+ok  31 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A03 — Top-Aligned Columns and Compact Skill Cards\qa\compact-skills-harness.js 37/37 52s
+ok  48 Versions\BUGFIX — Creation Cap of Four\qa\cap-harness.js 11/11 4s
+ok  46 Versions\BUGFIX — After-Preview Refund\qa\refund-harness.js 9/9 15s
+ok  49 Versions\BUGFIX — Empty Quiver Rolls On\qa\quiver-harness.js 8/8 5s
+ok  50 Versions\BUGFIX — Starting Spells Are Scrolls\qa\scrolls-harness.js 5/5 2s
+ok  47 Versions\BUGFIX — Moon Curse Full Moon\qa\moon-harness.js 17/17 17s
+ok  53 Versions\BUGFIX — Station and Shapeshifter Reference Entries\qa\station-reference-harness.js 10/10 1s
+ok  54 Versions\BUGFIX — Instigator Blackmail Count\qa\instigator-harness.js 14/14 3s
+ok  55 Versions\BUGFIX — School List Gender Tick\qa\list-gender-harness.js 8/8 2s
+ok  52 Versions\BUGFIX — Advantage Set Rules\qa\set-rules-harness.js 50/50 8s
+ok  57 Versions\BUGFIX — Compact Advanced Schools Button\qa\school-button-harness.js 9/9 3s
+ok  51 Versions\Part J — Data Integrity & Validation\PART J — Phase 7.1 Audit Log\qa\audit-harness.js 17/17 14s
+ok  58 Versions\BUGFIX — Void Raise Not on Initiative\qa\void-raise-harness.js 12/12 2s
+ok  59 Versions\BUGFIX — Hotei Where the Sheet Spends Void\qa\hotei-auto-harness.js 16/16 2s
+ok  60 Versions\BUGFIX — Skill List Hides Held Skills\qa\skill-list-harness.js 12/12 2s
+ok  56 Versions\BUGFIX — Gift Cancel Refunds the Spell Slot\qa\gift-refund-harness.js 8/8 9s
+ok  32 Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A02 — Floating Controls Above the Tabs\qa\floating-strip-harness.js 23/23 73s
+ok  61 Versions\BUGFIX — Gender From Identity and the Wizard\qa\gender-harness.js 12/12 2s
+ok  64 Versions\BUGFIX — Jurojin Reminder Steps\qa\jurojin-harness.js 6/6 1s
+ok  63 Versions\BUGFIX — Wizard Skill Remove\qa\wizard-remove-harness.js 5/5 2s
+ok  65 Versions\BUGFIX — Ancestor Gifts Used and Favour\qa\ancestor-gifts-harness.js 12/12 2s
+ok  67 Versions\BUGFIX — Wound Settings Preview\qa\wound-preview-harness.js 18/18 2s
+ok  62 Versions\BUGFIX — Advanced Schools Pointer\qa\school-pointer-harness.js 12/12 5s
+ok  69 Versions\PART I — Phase 4.5 Modal-Configured Advantages-Disadvantages\qa\adv-config-expansion-harness.js 48/48 3s
+ok  68 Versions\PART I — Phase 4.5 Modal-Configured Advantages-Disadvantages\qa\adv-config-harness.js 51/51 5s
+ok  71 Versions\Part G — Combat & Roll Engine\PART G — Phase 1.5 Roll Pipeline Consolidation\qa\roll-pipeline-baseline.js 35/35 2s
+ok  73 Versions\Part G — Combat & Roll Engine\PART G — Phase 4 Explain This Roll\qa\roll-breakdown-harness.js 22/22 3s
+ok  70 Versions\PART I — Phase 4.5.2 Disadvantages\qa\disadv-config-harness.js 163/163 8s
+ok  74 Versions\Part H — Sheet UI-UX\PART H — Phase 1 UI-UX Foundations\qa\ui-foundations-harness.js 9/9 6s
+ok  75 Versions\Part H — Sheet UI-UX\PART H — Phase 1.6 Combat Tab Streamlining\qa\wound-bar-harness.js 23/23 5s
+ok  72 Versions\Part G — Combat & Roll Engine\PART G — Phase 3 Smart Roll Preview\qa\roll-preview-harness.js 50/50 12s
+ok  77 Versions\Part J — Data Integrity & Validation\PART J — Phase 5 Character Creation Linting\qa\character-validator-harness.js 25/25 2s
+ok  76 Versions\Part H — Sheet UI-UX\PART H — Phase 2 Quick-Access Sidebar\qa\quick-access-sidebar-harness.js 19/19 2s
+ok  78 Versions\Part J — Data Integrity & Validation\PART J — Phase 8 Why Cant I Cast This\qa\casting-diagnostics-harness.js 36/36 2s
+ok  80 Versions\BUGFIX — Spell Slots Tab Visibility Race\qa\spell-slots-visibility-harness.js 6/6 4s
+ok  79 Versions\Part H — Sheet UI-UX\PART H — Phase 9 Clan-Themed Look\qa\clan-theming-harness.js 17/17 4s
+ok  81 Versions\PART I — Phase 4.5.3 Configuration Repairs\qa\adv-config-repairs-harness.js 39/39 3s
+ok  66 Versions\BUGFIX — Characteristic Card Editing\qa\card-editing-harness.js 46/46 24s
+ok  82 Versions\PART I — Phase 4.5.4 Configuration UX Pass\qa\adv-config-ux-harness.js 28/28 4s
+ok  83 Versions\PART I — Phase 4.5.5 Eligibility Gates\qa\adv-eligibility-harness.js 41/41 4s
+ok  87 Versions\PART I — Phase 4.5.9 Doubt\qa\disadv-doubt-harness.js 38/38 2s
+ok  85 Versions\PART I — Phase 4.5.7 Unlucky\qa\disadv-unlucky-harness.js 32/32 7s
+ok  84 Versions\PART I — Phase 4.5.6 Rank Entries\qa\adv-rank-entries-harness.js 29/29 9s
+ok  90 Versions\PART I — Phase 4.5.12 Seven Fortunes Curse Bishamon\qa\disadv-bishamon-harness.js 51/51 3s
+ok  89 Versions\PART I — Phase 4.5.11 Seven Fortunes Curse\qa\disadv-fortune-harness.js 74/74 5s
+ok  91 Versions\BUGFIX — Mastery Rank Labelling\qa\mastery-rank-label-harness.js 27/27 2s
+ok  88 Versions\PART I — Phase 4.5.10 Cursed by the Realm\qa\disadv-realm-harness.js 62/62 8s
+ok  92 Versions\BUGFIX — Negative Roll Modifier Display\qa\negative-roll-modifier-harness.js 12/12 2s
+ok  93 Versions\PART I — Phase 4.5.13 Named Advantages\qa\named-advantages-harness.js 136/136 8s
+ok  95 Versions\PART I — Phase 4.5.15 Roll Declaration Registry\qa\roll-declarations-harness.js 53/53 8s
+ok  94 Versions\PART I — Phase 4.5.14 Darling of the Court and Servant\qa\court-servant-harness.js 225/225 10s
+ok  98 Versions\PART I — Phase 4.5.18 Paragon\qa\paragon-harness.js 80/80 8s
+ok  97 Versions\PART I — Phase 4.5.17 Wealthy Koku Grant\qa\wealthy-grant-harness.js 87/87 10s
+ok  96 Versions\PART I — Phase 4.5.16 Heart of Vengeance\qa\heart-vengeance-harness.js 91/91 13s
+ok  86 Versions\PART I — Phase 4.5.8 Dependant and Wrath of the Kami\qa\disadv-dependant-wrath-harness.js 55/55 35s
+ok  99 Versions\PART I — Phase 4.5.19 Soul of Artistry\qa\soul-artistry-harness.js 92/92 10s
+ok  102 Versions\PART I — Phase 4.5.22 Naishou Citizen\qa\naishou-citizen-harness.js 36/36 7s
+ok  100 Versions\PART I — Phase 4.5.20 Void Versatility\qa\void-versatility-harness.js 66/66 20s
+ok  101 Versions\PART I — Phase 4.5.21 Seven Fortunes Blessing\qa\fortune-blessing-harness.js 77/77 21s
+ok  105 Versions\BUGFIX — Spell Slot Accounting\qa\spell-slot-accounting-harness.js 52/52 8s
+ok  103 Versions\PART I — Phase 4.5.23 Dark Paragon\qa\dark-paragon-harness.js 67/67 20s
+ok  104 Versions\PART I — Phase 4.5.24 Touch of the Spirit Realms\qa\spirit-realms-harness.js 50/50 18s
+ok  106 Versions\BUGFIX — Spell Slots Tab on Safari\qa\safari-tab-harness.js 19/19 13s
+ok  109 Versions\PART K — Phase 11.2.1 Wizard Skills and Advantages\qa\wizard2-harness.js 32/32 10s
+ok  108 Versions\PART K — Phase 11.2 Creation Wizard\qa\wizard-harness.js 43/43 13s
+ok  110 Versions\PART K — Phase 11.2.2 Wizard Free Choices Spells and Kiho\qa\wizard3-harness.js 52/52 12s
+ok  112 Versions\BUGFIX — Kitsune Shugenja Listed Under Mantis\qa\kitsune-mantis-harness.js 9/9 6s
+ok  111 Versions\PART K — Phase 11.2.3 Wizard Starting Spells\qa\wizard4-harness.js 25/25 11s
+ok  114 Versions\BUGFIX — Import File Picker Filter\qa\import-filter-harness.js 10/10 6s
+ok  116 Versions\PART K — Phase 12 Play and Management Modes\qa\modes-harness.js 25/25 5s
+ok  117 Versions\PART K — Phase 12.1 Play Mode Clan and School\qa\clan-school-harness.js 14/14 5s
+ok  115 Versions\BUGFIX — Apply School Skill Rows\qa\school-skill-rows-harness.js 37/37 14s
+ok  118 Versions\PART K — Phase 12.2 Play Mode Identity\qa\identity-harness.js 17/17 3s
+ok  119 Versions\PART K — Phase 12.3 Play Mode Rings and Traits\qa\rings-traits-harness.js 16/16 3s
+ok  120 Versions\PART K — Phase 12.4 Play Mode Skills\qa\skills-harness.js 17/17 4s
+ok  121 Versions\PART K — Phase 12.6 Play Mode Techniques\qa\techniques-harness.js 16/16 4s
+ok  122 Versions\PART K — Phase 12.5 Play Mode Advantages and Disadvantages\qa\advantages-harness.js 212/212 13s
+ok  123 Versions\BUGFIX — Dependant Inline Typing\qa\dependant-typing-harness.js 73/73 26s
+ok  113 Versions\PART K — Phase 11.2.4 Wizard Starting Spells for Every School\qa\wizard5-harness.js 71/71 53s
+ok  125 Versions\PART K — Phase 12.8 Play Mode Toolbar\qa\toolbar-harness.js 37/37 11s
+ok  107 Versions\PART K — Phase 11 Characters List and Save Model\qa\characters-harness.js 70/70 85s
+ok  126 Versions\Part J — Data Integrity & Validation\PART J — Phase 7 Save Format and Migration\qa\save-format-harness.js 45/45 19s
+ok  124 Versions\PART K — Phase 12.7 Play Mode Combat\qa\combat-harness.js 55/55 40s
+ok  128 Versions\BUGFIX — Manage Button Clipping\qa\manage-toggle-harness.js 36/36 10s
+ok  129 Versions\BUGFIX — Multiple Schools Keep Earlier Techniques\qa\ms-techniques-harness.js 32/32 7s
+ok  130 Versions\BUGFIX — Ancestor Corrections (Void Offer, Info Button, Clan Picker)\qa\ancfix-harness.js 28/28 7s
+ok  132 Versions\BUGFIX — Technique Name Clashes\qa\technique-names-harness.js 26/26 5s
+ok  133 Versions\Part G — Combat & Roll Engine\PART G — Phase 6 School Technique Text\qa\technique-text-harness.js 21/21 7s
+ok  135 Versions\BUGFIX — Rank 0 Skill Rolls Explode\qa\rank-zero-harness.js 19/19 2s
+ok  134 Versions\PART I — Phase 4.5.25 Clan and School Prices\qa\clan-prices-harness.js 45/45 13s
+ok  131 Versions\PART I — Phase 4.6 Alternate Paths\qa\alternate-paths-harness.js 175/175 20s
+ok  136 Versions\PART I — Phase 4.5.26 Dice Rolling Entries\qa\dice-entries-harness.js 110/110 9s
+ok  139 Versions\PART I — Phase 4.7.2 Missing Basic Schools\qa\basic-schools-harness.js 38/38 2s
+ok  127 Versions\PART I — Phase 4.8 Ancestors\qa\ancestors-harness.js 349/349 44s
+ok  140 Versions\BUGFIX — Minor Clan Defender Paragon Gate\qa\paragon-gate-harness.js 32/32 4s
+ok  142 Versions\PART I — Phase 4.5.28 Situational Entry Buttons and Gates\qa\situational-buttons-harness.js 71/71 4s
+ok  143 Versions\PART I — Phase 4.5.29 Wound Entries\qa\wound-entries-harness.js 45/45 7s
+ok  141 Versions\PART I — Phase 4.5.27 Situational Roll Entries\qa\situational-entries-harness.js 117/117 13s
+ok  144 Versions\PART I — Phase 4.5.30 Automatic Roll Entries\qa\automatic-entries-harness.js 41/41 2s
+ok  137 Versions\PART I — Phase 4.7 Advanced Schools\qa\advanced-schools-harness.js 196/196 25s
+ok  146 Versions\PART I — Phase 4.5.32 Damage, Sessions and XP\qa\damage-sessions-xp-harness.js 69/69 3s
+ok  145 Versions\PART I — Phase 4.5.31 Checks and Conditions\qa\checks-conditions-harness.js 101/101 5s
+ok  138 Versions\PART I — Phase 4.7.1 Supplemental Advanced Schools\qa\supplemental-harness.js 156/156 25s
+ok  149 Versions\PART I — Phase 4.5.34 Blind Armor TN Note\qa\blind-note-harness.js 11/11 2s
+ok  147 Versions\PART K — Phase 14 Search\qa\search-harness.js 62/62 4s
+ok  150 Versions\BUGFIX — Characters Screen Top Bar\qa\topbar-harness.js 30/30 3s
+ok  152 Versions\PART K — Phase 11.3 App Bar\qa\appbar-harness.js 25/25 4s
+ok  151 Versions\PART I — Phase 4.5.35 Initiative Score\qa\initiative-score-harness.js 20/20 5s
+ok  148 Versions\PART I — Phase 4.5.33 Void and Initiative Entries\qa\void-initiative-harness.js 44/44 10s
+ok  154 Versions\PART K — Phase 14.1 Search Facets\qa\facets-harness.js 44/44 3s
+ok  153 Versions\PART K — Phase 11.3 App Bar\qa\dependency-harness.js 14/14 7s
+ok  156 Versions\BUGFIX — Printed Sheet Ring Layers\qa\print-harness.js 8/8 2s
+ok  157 Versions\PART K — Phase 11.1 Export to PDF\qa\pdf-harness.js 33/33 3s
+ok  158 Versions\BUGFIX — Skill Traits\qa\skill-traits-harness.js 38/38 2s
+ok  160 Versions\PART K — Phase 14.2 Kata and Kiho References\qa\references-harness.js 30/30 2s
+ok  159 Versions\BUGFIX — Skill Traits\qa\dependency-harness.js 8/8 5s
+ok  155 Versions\PART K — Phase 14.1 Search Facets\qa\dependency-harness.js 14/14 8s
+ok  162 Versions\BUGFIX — Search Focus on Close\qa\search-focus-harness.js 12/12 3s
+ok  164 Versions\BUGFIX — Printed Weapon Text\qa\printed-weapons-harness.js 15/15 3s
+ok  166 Versions\PART K — Phase 14.3a Skill, Weapon and Spell References\qa\references-harness.js 32/32 2s
+ok  163 Versions\BUGFIX — Search Focus on Close\qa\dependency-harness.js 15/15 6s
+ok  165 Versions\BUGFIX — Printed Weapon Text\qa\dependency-harness.js 12/12 4s
+ok  161 Versions\PART K — Phase 14.2 Kata and Kiho References\qa\dependency-harness.js 20/20 9s
+ok  169 Versions\BUGFIX — Print Copies Cleanup\qa\print-copies-harness.js 6/6 3s
+ok  168 Versions\BUGFIX — Search Keystroke Speed\qa\speed-harness.js 7/7 3s
+ok  170 Versions\BUGFIX — Screen Focus from the App Bar\qa\screen-focus-harness.js 11/11 3s
+ok  167 Versions\PART K — Phase 14.3a Skill, Weapon and Spell References\qa\dependency-harness.js 23/23 9s
+ok  172 Versions\BUGFIX — Printed Weapon Columns\qa\printed-weapon-columns-harness.js 17/17 9s
+ok  175 Versions\PART K — Phase 14.3b School, Technique, Clan and Family References\qa\references-harness.js 40/40 2s
+ok  174 Versions\BUGFIX — Printed Skills and Equipment Tables\qa\printed-skills-equipment-harness.js 18/18 8s
+ok  177 Versions\Part H — Sheet UI-UX\PART H — Phase 9.1 School Flavour Text\qa\flavour-harness.js 19/19 2s
+ok  171 Versions\BUGFIX — Carousel Settles on Its Destination\qa\carousel-destination-harness.js 9/9 16s
+ok  179 Versions\BUGFIX — Spell Names Match the Books\qa\spell-names-harness.js 16/16 2s
+ok  176 Versions\PART K — Phase 14.3b School, Technique, Clan and Family References\qa\dependency-harness.js 26/26 11s
+ok  180 Versions\BUGFIX — Spell Names Match the Books\qa\dependency-harness.js 12/12 6s
+ok  178 Versions\Part H — Sheet UI-UX\PART H — Phase 9.1 School Flavour Text\qa\dependency-harness.js 23/23 9s
+ok  181 Versions\BUGFIX — Gift of the Lady per School and Imperial Histories Volumes\qa\gift-ih-harness.js 20/20 3s
+ok  183 Versions\PART I — Phase 4.5.36 Weakness and the Curse of Hotei\qa\weakness-hotei-harness.js 45/45 3s
+ok  182 Versions\BUGFIX — Gift of the Lady per School and Imperial Histories Volumes\qa\dependency-harness.js 16/16 9s
+ok  185 Versions\PART K — Phase 13 Library\qa\library-dependency.js 7/7 9s
+ok  173 Versions\BUGFIX — Carousel Keeps Its Page on Rotation\qa\carousel-rotation-harness.js 10/10 48s
+ok  188 Versions\BUGFIX — Printed Emphases Without the Web Fonts\qa\fonts-harness.js 18/18 8s
+ok  189 Versions\PART I — Phase 4.5.37 Supplement Advantages and Disadvantages\qa\supplement-harness.js 26/26 2s
+ok  190 Versions\PART I — Phase 4.5.38 Supplement Price Choices\qa\choices-harness.js 18/18 2s
+ok  186 Versions\BUGFIX — Clan and School Pickers Follow the Character\qa\cfs-sync-harness.js 72/72 39s
+ok  192 Versions\PART I — Phase 4.5.39 Supplement Skill Pickers\qa\skill-pickers-harness.js 24/24 2s
+ok  193 Versions\PART I — Phase 4.5.40 Supplement Identity and Outfit\qa\identity-outfit-harness.js 21/21 2s
+ok  194 Versions\PART I — Phase 4.5.41 A Changing Sworn Enemy\qa\shifting-enemy-harness.js 13/13 1s
+ok  195 Versions\PART I — Phase 4.5.42 Inheritance and the Printed Heirlooms\qa\printed-heirlooms-harness.js 13/13 1s
+ok  196 Versions\BUGFIX — Clan and School Pickers After Cancel\qa\cfs-cancel-harness.js 16/16 8s
+ok  197 Versions\BUGFIX — Yomi Sees the Ancestor\qa\yomi-ancestor-harness.js 12/12 2s
+ok  198 Versions\BUGFIX — Roll Preview Opens at the Top\qa\roll-preview-top-harness.js 10/10 4s
+ok  191 Versions\QA — Cycle 5 Release 5b 2026-10-22\qa\notice-checks.js 12/12 35s
+ok  200 Versions\BUGFIX — Void Card Reasons on a Phone\qa\void-reasons-harness.js 14/14 2s
+ok  199 Versions\BUGFIX — Typed Initiative Is the Dice\qa\typed-initiative-harness.js 11/11 5s
+ok  201 Versions\BUGFIX — Social Rank and Points\qa\social-rank-points-harness.js 30/30 2s
+ok  203 Versions\BUGFIX — Imperial Scion Shared Status\qa\scion-harness.js 12/12 2s
+ok  202 Versions\BUGFIX — Taint Points and Growth\qa\taint-harness.js 26/26 3s
+ok  204 Versions\BUGFIX — Honour Resistance Bonus\qa\honour-harness.js 20/20 2s
+ok  205 Versions\BUGFIX — Template PDF Export\qa\template-pdf-harness.js 22/22 4s
+ok  206 Versions\BUGFIX — Template PDF Export\qa\coverage-harness.js 15/15 3s
+ok  207 Versions\BUGFIX — Template PDF Export\qa\school-choices-harness.js 4/4 1s
+ok  209 Versions\BUGFIX — Compact Characteristic Controls\qa\compact-points-harness.js 33/33 2s
+ok  208 Versions\BUGFIX — Campaign Wound Multipliers\qa\wound-multiplier-harness.js 31/31 3s
+ok  184 Versions\PART K — Phase 13 Library\qa\library-harness.js 187/187 85s
+ok  210 Versions\BUGFIX — PDF Field Fit and Rules\qa\pdf-fit-harness.js 17/17 2s
+ok  211 Versions\BUGFIX — Optional PDF Details Appendix\qa\appendix-harness.js 15/15 3s
+ok  212 Versions\BUGFIX — PDF Save and Print Workflow\qa\save-harness.js 30/30 2s
+ok  187 Versions\QA — Cycle 5 Release 5a 2026-10-21\qa\sw-checks.js 61/61 93s
+DONE 213 leaves 7562/7562 bad 0

@@ -1,0 +1,16 @@
+fragment : src/sheet/209.99999999999999999996-feat-rank-windows.js
+marker   : PART H PHASE 15.2.10.4
+surface  : 5 name(s) -- RANK_WINDOWS_ALIKE_ENABLED, RW15, rw15-on, rw15-rank-input, rw15-rank-label
+
+src\css\1158-rank-windows.css
+    own      6  [PART H PHASE 15.2.10.4 +5]  body.rw15-on, which this unit's switch sets. Screen only: the window is never printed. */
+    own      8  [PART H PHASE 15.2.10.4 +7]  html body.rw15-on .rw15-rank-label {
+    own     14  [PART H PHASE 15.2.10.4 +13]  html body.rw15-on .rw15-rank-input {
+    own     18  [PART H PHASE 15.2.10.4 +17]  html body.rw15-on #advConfigModalOverlay.d45-modal #advConfigNote:empty {
+
+src\sheet\210-test-seam-and-init.js
+    own   1059  [PART H PHASE 15.2.10.4 +1]  if(typeof RW15 === 'object' && RW15) Object.assign(window.__L5R_TEST__, {RW15, RANK_WINDOWS_ALIK
+    own   1060  [PART H PHASE 15.2.10.4 +2]  // END RW15 rank-windows-seam
+
+every reference is inside a block PART H PHASE 15.2.10.4 owns -- surgical removal covers all of them.
+exit 0

@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "676f65bd26971cc54201759b94640aa8c90826ae38df414fb568a6add4d13ad6",
+  "expect_sha256": "92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -202,6 +202,7 @@
     { "file": "src/css/1155-button-names.css", "note": "PART H PHASE 15.2.10 - Release 15b B18, the Combat tab's i's drawn as the sheet's ring i" },
     { "file": "src/css/1156-reset-size.css", "note": "PART H PHASE 15.2.10.1 - Release 15b B18.1, every Reset and the buttons on its row 28 px tall in capitals" },
     { "file": "src/css/1157-info-row-end.css", "note": "PART H PHASE 15.2.10.2 - Release 15b B18.2, the i at the right end of its row on Advantage and Disadvantage cards" },
+    { "file": "src/css/1158-rank-windows.css", "note": "PART H PHASE 15.2.10.4 - Release 15b B18.4, the Rank label and box of a Disadvantage's Rank window; its empty message box hidden" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -563,6 +564,7 @@
     { "file": "src/sheet/209.99999999999999999993-feat-reset-size.js", "note": "PART H PHASE 15.2.10.1 - Release 15b B18.1, one size for Reset: marks the page for its stylesheet" },
     { "file": "src/sheet/209.99999999999999999994-feat-info-row-end.js", "note": "PART H PHASE 15.2.10.2 - Release 15b B18.2, the i at the end of its row: marks the page for its stylesheet" },
     { "file": "src/sheet/209.99999999999999999995-feat-luck-without-i.js", "note": "PART H PHASE 15.2.10.3 - Release 15b B18.3, Luck without its i: Luck's Reset is not given Phase 4.54's i" },
+    { "file": "src/sheet/209.99999999999999999996-feat-rank-windows.js", "note": "PART H PHASE 15.2.10.4 - Release 15b B18.4, one look for Rank windows: a Disadvantage's Rank asked like Wealthy's and Perceived Honor's" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

@@ -382,6 +382,8 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.99999999999999999994-feat-info-row-end.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B18.3 — Luck Without Its i",
             fragment="src/sheet/209.99999999999999999995-feat-luck-without-i.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B18.4 — One Look for Rank Windows",
+            fragment="src/sheet/209.99999999999999999996-feat-rank-windows.js"),
 )
 
 

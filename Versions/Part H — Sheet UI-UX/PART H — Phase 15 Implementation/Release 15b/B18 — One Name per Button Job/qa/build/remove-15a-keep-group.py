@@ -1,4 +1,4 @@
-"""Release 15b B18 group (B18, B18.1, B18.2): the "15a removed, group kept" light check (the owner's decision 3 of 20 November 2026).
+"""Release 15b B18 group (B18, B18.1, B18.2; from 29 November B18.3 and B18.4 too): the "15a removed, group kept" light check (the owner's decision 3 of 20 November 2026).
 Copies the live Phase 0 tree to a scratch folder and removes every Release 15a unit, newest first, each by its own
 remover, keeping the B18 units, group 2 and group 1 (and anything else not in Release 15a). Group 2's script with B18's install calls. Then rebuilds and verifies, and keeps the build.
     python -B remove-15a-keep-group.py <where to keep the build>
@@ -15,7 +15,7 @@ chain = importlib.util.module_from_spec(spec)
 sys.modules['removal_chain'] = chain
 spec.loader.exec_module(chain)
 KEEP = Path(sys.argv[1]).resolve()
-GROUP = ['BN15.install()', 'RS15.install()', 'IE15.install()']
+GROUP = ['BN15.install()', 'RS15.install()', 'IE15.install()', 'LI15.install()', 'RW15.install()']   # round 3 (29 Nov): B18.3, B18.4
 
 with tempfile.TemporaryDirectory(prefix='l5r-15a-off-') as folder:
     tree = Path(folder) / 'phase0'

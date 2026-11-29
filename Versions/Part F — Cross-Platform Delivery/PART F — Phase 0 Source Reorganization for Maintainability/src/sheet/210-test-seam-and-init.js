@@ -1055,6 +1055,9 @@
   // PART H PHASE 15.2.10.3 BEGIN luck-without-i-seam
   if(typeof LI15 === 'object' && LI15) Object.assign(window.__L5R_TEST__, {LI15, LUCK_WITHOUT_I_ENABLED});
   // END LI15 luck-without-i-seam
+  // PART H PHASE 15.2.10.4 BEGIN rank-windows-seam
+  if(typeof RW15 === 'object' && RW15) Object.assign(window.__L5R_TEST__, {RW15, RANK_WINDOWS_ALIKE_ENABLED});
+  // END RW15 rank-windows-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
