@@ -69,18 +69,23 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] It is described as perhaps the most militant sect of the Brotherhood. *(Reworded to keep the book's "perhaps".)*
 - [x] Its Devotion is Fortunist.
 
-## 10. Chuda Shugenja (Snake Clan): Core Rulebook p.224 (PDF 227)
+## 10. Chuda Shugenja (Snake Clan): Core Rulebook p.224 (PDF 227) · **passed** (owner, 29 November 2026)
 
-- [ ] The founder, Isawa Chuda, was an Imperial Magistrate sworn to destroy maho users.
-- [ ] The page does not say outright that the School's members travel.
+- [x] The founder, Isawa Chuda, was an Imperial Magistrate sworn to destroy maho users.
+- [x] The page does not say outright that the School's members travel. *(The Traveling Pack in the Outfit is standard equipment; "hunted down" cults implies travel but does not state it.)*
 
 ---
 
 ## Result
 
-Items that failed (number and which check):
+**All ten items passed** (the owner, 27–29 November 2026). The audit's reading of the books stands, and its ratings can
+be used.
 
--
+Items that failed: none.
+
+Wording corrected along the way (no rating changed): item 4, Yoritomo Bushi ("many major Schools", not "most
+Schools"), and item 6, Doji Courtier (only Rank 1's Free Raises need Honor 6.0), both also corrected in
+`book-evidence.json`; items 8 and 9 reworded to match the book's "must" and "perhaps".
 
 Items 8 and 9 also compare their order with another on a different page (Shinmaki, Emerald Empire p.206; Tengoku's
 Fist, Book of Fire p.191). Checking only the page above is enough.

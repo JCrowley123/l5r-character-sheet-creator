@@ -1,0 +1,422 @@
+{
+ "Hida Bushi": {
+  "tech": "The Way of the Crab",
+  "desc": "Ignore TN penalties for wearing heavy armor (except for Stealth), and gain +1k0 to the total of all damage rolls with a Heavy Weapon."
+ },
+ "Hida Pragmatist [Bushi]": {
+  "tech": "The Eternal Stone Unleashed",
+  "desc": "+1k0 to resist Intimidation/Fear, and +1k0 to unarmed or improvised-weapon attack and damage rolls — but you must always keep high dice on those boosted rolls."
+ },
+ "Hiruma Bushi": {
+  "tech": "Torch’s Flame Flickers",
+  "desc": "+1k0 to attack rolls while in the Attack Stance, and double the duration food/water/jade rations last for a number of people equal to your Hunting Rank."
+ },
+ "Kaiu Engineer [Artisan/Bushi]": {
+  "tech": "The Kaiu Method",
+  "desc": "+1k0 on any School Skill Roll; spending a Void Point on a School Skill Roll grants +2k2 instead of +1k1 (the two bonuses don't stack)."
+ },
+ "Kuni Shugenja": {
+  "tech": "Gaze Into Shadow",
+  "desc": "+1k0 on Spell Casting Rolls against non-human creatures; damage spells deal +1k1 against Tainted targets, and gain a Free Raise on any Jade-keyword spell."
+ },
+ "Kuni Witch-Hunter [Monk]": {
+  "tech": "To See the Darkness",
+  "desc": "Sense Taint in a target via a Contested Roll (Investigation/Awareness vs. Sincerity/Willpower), gaining +1k0 per full Rank of their Taint; also +1k1 to resist Taint and to attacks against Shadowlands creatures or known Tainted foes."
+ },
+ "Toritaka Bushi": {
+  "tech": "The Falcon’s Eyes",
+  "desc": "+1k0 on Perception-based Skill and Trait rolls, and +1k0 to damage against creatures from other Spirit Realms."
+ },
+ "Yasuki Courtier": {
+  "tech": "The Way of the Carp",
+  "desc": "Free Raise on Commerce with no Honor/Glory loss for using it publicly; Contested Roll (Commerce/Perception vs. Etiquette/Awareness) to discern what someone wants."
+ },
+ "Hiruma Scout [Bushi]": {
+  "tech": "Dance the Razor's Edge",
+  "desc": "Unless surprised or otherwise unaware, add Stealth Rank to Initiative. Food, water and jade rations last twice as long for a number of people equal to Hunting Rank. In the Shadowlands, gain +1k0 to Stealth and always know the direction and approximate distance to the Empire. (Imperial Histories 1 p.147 (no outfit specified))"
+ },
+ "Asahina Shugenja": {
+  "tech": "The Soul’s Grace",
+  "desc": "Spend a Void Point to reduce all opponents' damage rolls within 20' by 0k1 for a number of Rounds equal to School Rank (re-triggering resets but doesn't stack the duration); Free Raise on Defense-keyword spells."
+ },
+ "Daidoji Iron Warrior [Bushi]": {
+  "tech": "The Force of Honor",
+  "desc": "Gain bonus Wounds per Wound Rank equal to (Honor Rank rounded down, minus 4, minimum 1); +1k0 to attack rolls in the Attack Stance."
+ },
+ "Daidoji Scout [Bushi]": {
+  "tech": "Surveying the Land",
+  "desc": "+1k0 on Stealth and Hunting rolls; improvised/rural traps deal +1k1 extra damage."
+ },
+ "Doji Courtier": {
+  "tech": "The Soul of Honor",
+  "desc": "Free Raise on Courtier, Sincerity, and Etiquette while Honor is 6.0+; a Contested Roll can learn what favor someone needs."
+ },
+ "Doji Magistrate [Bushi]": {
+  "tech": "Temper Steel With Honor",
+  "desc": "Add your Air Ring to Armor TN (unless helpless/unaware); +1k0 attacking with jitte or sasumata."
+ },
+ "Kakita Bushi": {
+  "tech": "The Way of the Crane",
+  "desc": "Add twice your Iaijutsu Skill to Initiative rolls; while in the Center Stance (and the Round after), gain +1k1 plus your School Rank to attack and Focus rolls."
+ },
+ "Kakita Artisan": {
+  "tech": "Soul of the Artisan",
+  "desc": "Choose a 'chosen art' Skill: +2k0 to its rolls, unlimited Raises; Free Raise when critiquing others' art with Games: Sadane."
+ },
+ "Kitsuki Investigator [Courtier]": {
+  "tech": "Kitsuki’s Method",
+  "desc": "Free Raise on all Investigation rolls; add your Perception to your Armor TN in a skirmish."
+ },
+ "Mirumoto Bushi": {
+  "tech": "Way of the Dragon",
+  "desc": "Wielding katana and wakizashi together (Niten) removes dual-wield penalties and adds your School Rank to Armor TN, stacking with the normal two-weapon bonus; you may also raise or lower the TN of a spell cast at you by 5."
+ },
+ "Mirumoto Taoist Swordsman [Bushi]": {
+  "tech": "Aligned With the Elements",
+  "desc": "Wielding a sword while wearing no armor grants Reduction equal to School Rank + 2 and +1k0 to sword damage."
+ },
+ "Tamori Shugenja": {
+  "tech": "Flesh of the Elements",
+  "desc": "Store a person/creature-targeting spell in a potion by expending a spell slot; anyone can trigger it later by drinking (Simple Action) or throwing it (Complex Action, Athletics/Agility). It still counts against your daily spell slots each day it awaits use, and takes hours equal to the spell's Mastery Level to brew. Also grants a Free Raise on Craft-keyword spells."
+ },
+ "The Togashi Tattooed Order [Monk]": {
+  "tech": "Blood of the Kami",
+  "desc": "Gain two Tattoos at this Rank."
+ },
+ "The Hoshi Tsurui Zumi Order [Monk]": {
+  "tech": "Swift Fist, Subtle Heart",
+  "desc": "Spend a Void Point as a Free Action to gain, for a number of Rounds equal to your School Rank, either +1k1 to unarmed attack rolls or +1k0 to unarmed damage (chosen each Turn). You begin with 1 Tattoo and 2 known Kiho (prerequisites still apply), can buy further Kiho as a Brotherhood of Shinsei monk, and gain an additional Tattoo at School Rank 4."
+ },
+ "The Hitomi Kikage Zumi Order [Monk]": {
+  "tech": "The Gift of the Lady",
+  "desc": "Gain 1 Tattoo; add Reflexes to Armor TN, and may use Reflexes instead of Strength to control a Grapple."
+ },
+ "Akodo Bushi": {
+  "tech": "The Way of the Lion",
+  "desc": "Choose to ignore an opponent's Armor-derived Armor TN, or gain a Free Raise when attacking; also +1k0 on your first melee attack against a foe each skirmish, or against anyone who's Raised on you since your last Turn (capped at +1k0 regardless of how many times)."
+ },
+ "Ikoma Bard [Courtier]": {
+  "tech": "The Herald of Glory",
+  "desc": "Gain the Precise Memory Advantage free; publicly praising someone's heroic deeds via a successful Perform: Storytelling/Awareness roll (TN 20) grants them Glory equal to your School Rank, usable per person per month up to your School Rank times."
+ },
+ "Ikoma Lion’s Shadow [Bushi]": {
+  "tech": "No Boundaries",
+  "desc": "No Honor loss for Low Skills used for the Lion Clan's benefit; as a Free Action, target a number of foes equal to School Rank for +1k0 on attack and Contested Rolls against them, usable School Rank times per day, lasting the rest of the day."
+ },
+ "Kitsu Shugenja": {
+  "tech": "Eyes of the Ancestors",
+  "desc": "Roll a Spell Casting Roll (as a Water spell) vs. the target's Willpower x5 to learn all their Spiritual Advantages/Disadvantages; spend a Void Point to suppress one Spiritual Advantage of theirs for minutes equal to School Rank. Also grants a Free Raise on Battle-keyword spells."
+ },
+ "Lion Elite Spearmen [Bushi]": {
+  "tech": "The Way of Magari-Yarijutsu",
+  "desc": "+1k0 on Spear and Polearm Skill rolls; in Center, Defense, or Full Defense Stance with a spear/polearm, gain Reduction equal to half your Skill Rank."
+ },
+ "Matsu Beastmaster [Bushi]": {
+  "tech": "One with the Pride",
+  "desc": "Gain a bonded lion warcat that follows commands and won't attack you; direct it to Attack (Complex Action) or it defaults to Guard."
+ },
+ "Matsu Berserker [Bushi]": {
+  "tech": "The Lion’s Roar",
+  "desc": "Add your Honor Rank to all damage rolls; Full Attack Stance grants an extra 5' of movement (within your normal max)."
+ },
+ "Agasha Shugenja": {
+  "tech": "Elements of All Things",
+  "desc": "Spend a Void Point to cast a spell using a different Ring than the one it normally requires (still uses a spell slot of the Ring actually used). Also grants a Free Raise on Craft-keyword spells."
+ },
+ "Asako Henshin [Monk]": {
+  "tech": "The Four Mysteries",
+  "desc": "As a Simple Action, raise or lower both Traits tied to one of your Rings by your School Rank (half, rounded down, minimum 1, if targeting someone else — and a Contested Willpower Roll if they're unwilling/unaware). Lasts minutes equal to your Insight Rank, usable up to 5x Insight Rank times per day. Doesn't change the underlying Ring or Wound Ranks."
+ },
+ "Asako Loremaster [Courtier]": {
+  "tech": "Temple of the Soul",
+  "desc": "Free Raise on any Lore Skill Roll; spending a Void Point on Etiquette grants +3k1 instead of the usual +1k1."
+ },
+ "Isawa Shugenja": {
+  "tech": "Isawa’s Gift",
+  "desc": "Free Raise on all Spell Casting Rolls of your Affinity element."
+ },
+ "Shiba Artisan [Courtier]": {
+  "tech": "Soul of Brilliance",
+  "desc": "Choose one Artisan Skill; spending a Void Point on it grants +2k2 instead of the usual +1k1."
+ },
+ "Shiba Bushi": {
+  "tech": "The Way of the Phoenix",
+  "desc": "Spending a Void Point for +1k1 can instead be upgraded to spending 2 Void Points for +2k2; Guard as a Free Action, though the target's Armor TN bonus drops to +5 instead of +10."
+ },
+ "Bayushi Bushi": {
+  "tech": "The Way of the Scorpion",
+  "desc": "+1k1 to Initiative Rolls; +5 Armor TN against any opponent with lower Initiative than you."
+ },
+ "Bayushi Courtier": {
+  "tech": "Weakness is My Strength",
+  "desc": "In a Contested Social Roll, gain a Free Raise for every 3 points of Mental/Social Disadvantages your opponent has (max 5 Free Raises). Also, Free Raise on Courtier when spreading gossip, without needing a Raise to hide that you're the source."
+ },
+ "Shosuro Actor [Ninja]": {
+  "tech": "The First Face",
+  "desc": "Learn one persona; spending a Void Point on Acting or Sincerity (Deceit) grants +3k1 instead of the usual +1k1."
+ },
+ "Shosuro Infiltrator [Ninja]": {
+  "tech": "The Path of Shadows",
+  "desc": "No Honor loss for Low Skills or Ninjutsu weapons used for the Scorpion Clan; +2k0 to all Stealth Skill rolls."
+ },
+ "Soshi Magistrate [Bushi]": {
+  "tech": "The Face of Justice",
+  "desc": "+1k0 to Intimidation (+2k0 vs. someone of lower Status); +1k0 damage on melee attacks."
+ },
+ "Soshi Shugenja": {
+  "tech": "The Kami’s Whisper",
+  "desc": "Sacrifice an extra spell slot of the same Element when casting a non-damaging spell to hide all visible signs it was cast; also grants a Free Raise on Illusion-keyword spells."
+ },
+ "Yogo Wardmaster [Shugenja]": {
+  "tech": "Way of the Wardmaster",
+  "desc": "Cast a Wards-keyword spell with extra Raises (equal to its Mastery Level) to store it latent in a paper ward; activate it later as a Simple Action by placing it on a target (an unwilling target requires a Spellcraft/Agility attack roll). Destroying an active ward ends its effect; the spell slot isn't freed until the ward discharges or is destroyed unused."
+ },
+ "Horiuchi Shugenja": {
+  "tech": "Mysteries of Meishodo",
+  "desc": "Craft magical amulets: roll Craft: Meishodo/Ring for the spell's Ring (TN 15 + 5x Mastery Level, taking hours equal to the Mastery Level) to store one spell in a charm. Casting from it takes one Complex Action with no Spell Casting Roll needed (and no Raise benefits), still using a spell slot. Only spells of Mastery Level up to your School Rank (never 4-6) can be stored this way, and anyone trained in meishodo can use your amulets."
+ },
+ "Ide Emissary [Courtier]": {
+  "tech": "The Heart Speaks",
+  "desc": "Roll Etiquette (Courtesy)/Awareness (TN 20) to avoid inadvertently giving offense; Free Raise on Sincerity (Honesty), but Sincerity (Deceit) rolls get +5 TN instead."
+ },
+ "Iuchi Shugenja": {
+  "tech": "Spirit of the Wind",
+  "desc": "As a Complex Action, sacrifice a spell slot of any element to grant a target an extra Simple Move Action on their next Turn (lost if unused). Also grants a Free Raise on Travel-keyword spells."
+ },
+ "Moto Bushi": {
+  "tech": "The Way of the Unicorn",
+  "desc": "Wield any two-handed weapon (except bows) in one hand; +1k0 damage while mounted, using a scimitar, or using a two-handed melee weapon (these don't stack); scimitars count as having the Samurai keyword for you."
+ },
+ "Moto Death Priest [Shugenja]": {
+  "tech": "Blessings of the Shi-Tien Yen-Wang",
+  "desc": "As a Simple Action, sacrifice a spell slot to target an enemy within School Rank x100 feet with a Contested Willpower Roll; on success they can't benefit from exploding dice or re-roll Advantages for Rounds equal to your School Rank. Also grants a Free Raise on Travel-keyword spells."
+ },
+ "Moto Vindicator [Bushi]": {
+  "tech": "Purity of the Breath",
+  "desc": "Each Round, choose either to reduce Wound Rank TN penalties, or add to your Armor TN, by School Rank + Willpower (doubled against Shadowlands creatures)."
+ },
+ "Shinjo Bushi": {
+  "tech": "The Way of the Ki-Rin",
+  "desc": "When spending a Void Point for +1k1 on a School Skill Roll, also add your Horsemanship Rank to the total (not usable in Center Stance)."
+ },
+ "Utaku Battle Maiden [Bushi]": {
+  "tech": "Riding in Harmony",
+  "desc": "Add your Honor Rank to one attack roll per Round (or a damage roll instead, while mounted); +Honor Rank to all Horsemanship rolls."
+ },
+ "Utaku Mounted Infantry [Bushi]": {
+  "tech": "Choose Your Weapon",
+  "desc": "Choose Kenjutsu, Polearms, or Spears; gain a free Emphasis in it and +1k0 to attack rolls with it. In Defense/Full Defense Stance with that weapon, add full Skill Rank to Armor TN (Spears/Polearms) or half Skill Rank rounded down (Kenjutsu)."
+ },
+ "Chuda Shugenja": {
+  "tech": "Blood Like Water",
+  "desc": "Declare a Raise when casting maho to hide its corrupted nature; a second Raise (or 1 Honor) caps the Taint gained from that spell at 1 point."
+ },
+ "Daigotsu Bushi": {
+  "tech": "The Way of the Spider",
+  "desc": "Each Round, choose to reduce Wound-Rank TN penalties or increase damage rolls by Strength + Taint Rank; detecting your Taint is also harder (TN +10)."
+ },
+ "Daigotsu Courtier": {
+  "tech": "Insidious Whispers",
+  "desc": "Free Raise on Sincerity (Deceit); Taint-detection TN vs. you rises with your School Rank, and your School Rank adds to your effective Honor when others judge it."
+ },
+ "Goju Ninja": {
+  "tech": "The Cloak of Night",
+  "desc": "Simple Action to raise Armor TN by up to School Rank x5, at the cost of the same penalty to most other rolls, for the skirmish."
+ },
+ "Ninube Shugenja": {
+  "tech": "Mask of the Nothing",
+  "desc": "Expend a spell slot to become an invisible-in-darkness shadow with a Stealth bonus, immune to most mundane harm; returning to physical form after lethal damage leaves you Stunned but alive."
+ },
+ "The Order of the Spider Monks [Monk]": {
+  "tech": "The Dark Path",
+  "desc": "+1k0 to unarmed/polearm attack rolls, and add twice your School Rank to Armor TN against melee attacks."
+ },
+ "Miya Herald [Courtier]": {
+  "tech": "Voice of the Emperor",
+  "desc": "Spend a Void Point for the Way of the Land Advantage in your current province until you next sleep; attackers who revere the Emperor lose Honor equal to twice your School Rank."
+ },
+ "Otomo Courtier": {
+  "tech": "The Voice of Heaven",
+  "desc": "No Honor loss for Intimidation (Control); a Contested Roll can provoke an argument between two other people."
+ },
+ "Seppun Guardsman [Bushi]": {
+  "tech": "Never in Darkness",
+  "desc": "Extra unkept dice equal to School Rank resisting Temptation/Intimidation/Courtier meant to pull you from duty; +1k1 to Investigation rolls detecting ambushes."
+ },
+ "Seppun Shugenja": {
+  "tech": "In Defense of the Throne",
+  "desc": "Free Raise on spells protecting the Emperor or Imperial family (when it wouldn't cost Honor), and on spells known only to Imperial families."
+ },
+ "Ichiro Bushi": {
+  "tech": "Transcend the Mountain",
+  "desc": "You may re-roll any Skill or Trait roll that uses Strength, but the second result stands. Moderate terrain costs you nothing on movement or combat, and Difficult terrain only half its usual penalty. (Core Rulebook p.216)"
+ },
+ "Komori Shugenja": {
+  "tech": "The Kami’s Whispers",
+  "desc": "Spend one spell slot to whisper a message to someone you know: up to thirty seconds long per School Rank, carried up to 100 miles per School Rank. (Core Rulebook p.217)"
+ },
+ "Heichi Bushi": {
+  "tech": "The Charge of the Boar",
+  "desc": "While in the Full Attack Stance, readying a Medium weapon or a spear is a Free Action for you, and a spear you fight with gains +0k1 damage. (Core Rulebook p.218)"
+ },
+ "Tonbo Shugenja": {
+  "tech": "Guided by Fate",
+  "desc": "Spend a spell slot for +1k0 on a Social Skill Roll, never more slots on one roll than your School Rank. Free Raise on spells with the Divination keyword. (Core Rulebook p.218)"
+ },
+ "Kitsune Shugenja": {
+  "tech": "Essence of Chikushudo",
+  "desc": "Your Sense, Commune and Summon can reach Chikushudo’s animal spirits, not only the kami (Summon then brings one animal spirit rather than an amount of an element). Free Raise on any spell cast on an animal that does no damage. (Core Rulebook p.220)"
+ },
+ "Usagi Bushi": {
+  "tech": "Speed of the Hare",
+  "desc": "Where there is room to dodge and leap (the GM decides), add your Athletics Rank to your Armor TN, except in the Full Attack or Center Stance. For the distance of Move Actions your Water counts as 1 higher. (Core Rulebook p.221)"
+ },
+ "Mantis Brawler [Bushi]": {
+  "tech": "Way of Drunken Fists",
+  "desc": "Being Prone costs you nothing on Armor TN, or on attacks with Small weapons or unarmed, and against ranged attacks you still get the usual Prone bonus to Armor TN. +1k0 on rolls to take control of a Grapple, and on damage dealt unarmed or with an improvised or Small weapon. (The Great Clans p.166)"
+ },
+ "Moshi Shugenja": {
+  "tech": "Favor of the Sun",
+  "desc": "By day you have a second Affinity, for Fire spells; it lapses at night. Free Raise on spells with the Thunder keyword. (Core Rulebook p.121)"
+ },
+ "Tsuruchi Archer [Bushi]": {
+  "tech": "Always Be Ready",
+  "desc": "+1k0 to the total of your attack rolls with a bow, and +3 to your Initiative Score. (Core Rulebook p.122)"
+ },
+ "Tsuruchi Bounty Hunter [Bushi]": {
+  "tech": "A Hunter’s Sense",
+  "desc": "+1k1 on Intimidation against someone of lower caste you think can lead you to your quarry; with samurai the bonus falls to +1k0 but covers every Social Skill Roll. While hunting a particular target, roll extra unkept dice, as many as your School Rank, on Hunting or Investigation rolls to track it down. (The Great Clans p.168)"
+ },
+ "Yoritomo Bushi": {
+  "tech": "The Way of the Mantis",
+  "desc": "Rough or uneven ground costs you nothing on movement or attacks. Fighting with improvised or Peasant-keyword weapons loses you no Honor or Glory, and a Small or Medium Peasant weapon carries no off-hand penalty. +1k0 to all attack rolls. (Core Rulebook p.120)"
+ },
+ "Yoritomo Courtier": {
+  "tech": "Duty Before Honor",
+  "desc": "Using Commerce in public costs you no Honor or Glory, and Intimidation (Control) costs no Honor. Social Skill Rolls against ronin, bandits, gangsters, mercenaries, pirates and other outlaws gain Free Raises equal to your School Rank. (Core Rulebook p.121)"
+ },
+ "Yoritomo Shugenja": {
+  "tech": "Child of the Sea",
+  "desc": "Spend a spell slot to shift the wind where you are by one degree, or a slot and a Void Point to shift the whole weather by one degree; no more slots and Void Points together each Round than your School Rank. The change reaches miles equal to your School Rank around you. Free Raise on Thunder spells. (The Great Clans p.169)"
+ },
+ "Toku Bushi": {
+  "tech": "Toku’s Lesson",
+  "desc": "+1k0 on any Skill Roll, attacks included, against a TN of 25 or more. Your Wound penalties are reduced by your Willpower plus twice your School Rank. (Core Rulebook p.222)"
+ },
+ "Fuzake Shugenja": {
+  "tech": "The Sideways Path",
+  "desc": "When you cast a healing spell (one that mends Wounds, or cures poison or disease, Path to Inner Peace and Peace of the Kami among them), you may also spend Earth spell slots; each one gives a Free Raise on the Spell Casting Roll. (Secrets of the Empire p.238)"
+ },
+ "Tsi Smith [Artisan]": {
+  "tech": "Tools of the Fortunes",
+  "desc": "Every Craft Skill counts as a School Skill for effects that care. A successful Craft roll against a TN of at least 10 plus 5 per School Rank earns 1 point of Glory, and 1 more for each 5 by which you beat the TN. (Core Rulebook p.223)"
+ },
+ "Morito Bushi": {
+  "tech": "Legacy of the Four Winds",
+  "desc": "While Mounted you gain +1k0 to Initiative at the start of combat and +1k0 to attack rolls. (Core Rulebook p.224)"
+ },
+ "Chuda Shugenja [Snake]": {
+  "tech": "To Punish the Wicked",
+  "desc": "For a Void Point (a Free Action), lower one target’s Reduction by your School Rank. Your spells’ damage rolls gain your School Rank against a target with the Shadowlands Taint. (Core Rulebook p.224)"
+ },
+ "Suzume Bushi": {
+  "tech": "All Things in Time",
+  "desc": "At the start of a Round, before anyone acts, you may lower your Initiative Score by 5 for +1k0 on every attack and damage roll that Round. (Core Rulebook p.225)"
+ },
+ "Kasuga Smuggler [Courtier]": {
+  "tech": "Way of the Tortoise",
+  "desc": "At character creation each purchase of the Languages Advantage also brings one gaijin language free. While serving your clan you lose no Honor for Low Skills and no Glory for using Commerce in public. +2k0 on all Social Skill Rolls with heimin and hinin (peasants, merchants, eta). (Core Rulebook p.227)"
+ },
+ "Yotsu Bushi School (Heroes of Rokugan) [Bushi]": {
+  "tech": "The Tiger's Tread",
+  "desc": "Against enemies of the Empire, halve Honor losses from the Ambush and Shadowing uses of Stealth, rounding down. In urban areas, including ruins, gain +1k0 to Stealth and add Stealth Rank to Armor TN. (Imperial Histories 1 p.276; Tiger Clan in the Heroes of Rokugan alternate timeline)"
+ },
+ "The Four Temples [Monk]": {
+  "tech": "Soul of Civility",
+  "desc": "When you spend a Void Point to augment a High Skill Roll or a Social Skill Roll, you gain +2k2 instead of the normal +1k1."
+ },
+ "The Order of Heroes [Monk]": {
+  "tech": "Destiny’s Hand",
+  "desc": "Spend a Void Point as a Free Action to give one ally who has not yet taken his Turn +1k1 on any one roll this Round. Never a roll that cannot normally benefit from Void Points, such as a damage roll."
+ },
+ "The Shrine of the Seven Thunders [Monk]": {
+  "tech": "Walk with the Prophet",
+  "desc": "All three of your starting Kiho must be chosen from a single Element, and your Insight Rank counts as one higher for meeting the Mastery Level of Kiho from that Element."
+ },
+ "The Temple of Kaimetsu-uo [Monk]": {
+  "tech": "The Path of Purity",
+  "desc": "In a Contested Social Skill Roll your opponent initiated, you may use any Ring in place of the Trait normally used (typically Awareness)."
+ },
+ "The Temple of Osano-Wo [Monk]": {
+  "tech": "The Hand of Thunder",
+  "desc": "Gain +0k1 to all damage rolls from unarmed attacks, cumulative with any other effect that lets you roll or keep extra dice on unarmed damage."
+ },
+ "The Temples of the Thousand Fortunes [Monk]": {
+  "tech": "The Thousand Forms",
+  "desc": "You begin play knowing four Kiho rather than the usual three. These four do not count against the additional Kiho you may purchase with Experience Points."
+ },
+ "Order of the Wind [Monk]": {
+  "tech": "Essence of the Wind",
+  "desc": "Any effect that targets you and tries to influence your behaviour — spell, courtier Technique, Social Skill, Advantage or anything else — costs its user an additional Void Point to take effect, and that extra point may bypass the normal one-per-Round limit on enhancement effects."
+ },
+ "Wind’s Grace Order [Monk]": {
+  "tech": "Pillars of the Mind’s Eye",
+  "desc": "Make an archery attack as a Complex Action, gaining +1k0 for each Kiho you currently have active (only one Martial Kiho counts, and active Kiho may have no other effect that Round). If the attack directly kills an intelligent being you lose 3 points of Honor."
+ },
+ "Fukurokujin’s Eyes [Monk]": {
+  "tech": "Way of the Closed Eye",
+  "desc": "You cannot be surprised by an ambush. Before Initiative is rolled you may spend a Void Point and roll Perception at TN 20 to raise your Initiative Score by 20 — a bonus lost the instant you make any attack."
+ },
+ "The Order of the Nameless Gift [Monk]": {
+  "tech": "Shinsei’s Gift",
+  "desc": "You gain Void Points per day equal to your Earth Ring, spendable only to reduce damage or to raise your Armor TN, never simultaneously with other Void Points or in any other way. This sheet does not track that separate pool for you."
+ },
+ "Temple of Persistence [Monk]": {
+  "tech": "Unyielding Spirit",
+  "desc": "Spend a Void Point as a Free Action to ignore all penalties to the very next roll. If that roll is an Attack Roll, or a Contested Roll you did not initiate, also add +Xk0 where X is your Earth Ring."
+ },
+ "The Order of Rebirth [Monk]": {
+  "tech": "Changing the Way",
+  "desc": "Each time in an encounter that you activate a Kiho of a different Element from every Kiho already used that encounter, you gain +5 on the activation roll."
+ },
+ "Tengoku’s Fist [Monk]": {
+  "tech": "The Hand of the Heavens",
+  "desc": "When attacking unarmed, or with a bisento, a bo staff, or any weapon with the Monk property, gain a Free Raise on the attack roll if your Fire Ring exceeds your opponent’s."
+ },
+ "The Temple of Heavenly Wisdom [Monk]": {
+  "tech": "The Largesse of Fukurokujin",
+  "desc": "On any Social Skill Roll, name one Kiho you know: you may not use it for the rest of the day, but you gain +1k1 on the roll. Each Kiho may be spent this way only once per day."
+ },
+ "The Order of Jurojin’s Blessing [Monk]": {
+  "tech": "Blessings of Longevity",
+  "desc": "+1k1 on Medicine rolls to treat disease or infection and +1k0 to treat Wounds. You may also attempt to treat natural, non-Taint insanity with a Medicine roll, though whether it helps is your GM’s call."
+ },
+ "The Shrine of Heaven’s Mirror [Monk]": {
+  "tech": "Gaze into the Mirror",
+  "desc": "+1k0 on all Divination rolls, or +1k1 when interpreting an omen. Once per day you may spend a Void Point to interpret an omen with absolute accuracy and no roll — though what the omen truly means remains your GM’s call."
+ },
+ "The Order of Eternity [Monk]": {
+  "tech": "The Touch of Eternity",
+  "desc": "Contemplate a non-combat situation for as long as your GM requires, then roll Meditation / Void at TN 25 or higher. On a success gain +1k1 +Void on Skill Rolls made to resolve that specific situation, for no more rolls than your Void Rank before further contemplation is needed."
+ },
+ "Shinmaki Order [Monk]": {
+  "tech": "The Diamond Sutra",
+  "desc": "You start play with the Disturbing Countenance Disadvantage for no points, and gain +1k0 to Meditation rolls, Fear rolls, and all Social Skill Rolls with heimin and hinin. You lose no Honor for touching dead flesh, though Glory and Infamy change as normal."
+ },
+ "First Dawn Scholars [Monk]": {
+  "tech": "Way of the Ancient World",
+  "desc": "You may learn one additional Mystical Kiho, and gain +1k0 on all Etiquette and Lore Skill rolls."
+ },
+ "Order of the Five Rings [Monk]": {
+  "tech": "Cracks within the Elements",
+  "desc": "On any attack roll or Social Skill Roll against a mortal opponent, add twice the difference between that opponent’s highest and lowest Rings to your total."
+ },
+ "Fudoist Order [Monk]": {
+  "tech": "For Each, One Path",
+  "desc": "At character creation choose a low or high starting Honor Rank, and choose to specialise in either opposed Social Skill Rolls or Attack rolls. You gain a bonus to that roll type equal to twice the difference between your Honor Rank and your opponent’s."
+ },
+ "Order of Peaceful Repose [Monk]": {
+  "tech": "Emma-O’s Insight",
+  "desc": "Spend 10 minutes in meditation and roll Meditation / Awareness at TN 25 to detect the presence of ghosts — yorei or goryo, though not gaki. Usable a number of times per day equal to your Void Rank, and Raises on the roll reveal further detail."
+ }
+}

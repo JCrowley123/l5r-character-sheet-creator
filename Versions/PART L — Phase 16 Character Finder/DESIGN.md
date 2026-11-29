@@ -4,8 +4,8 @@
 The scoring is at version 2 and passes 21 automated tests with pass marks (section 9). The rating audit (section 10)
 is **approved and under way**: steps 1 to 3 are done. The book-reading step (25–26 November, on the owner's laptop)
 answered all 183 questions and applied 30 evidence-backed rating changes; 79 judgement calls wait for the owner's group
-(`audit/SHORT-LIST.md`) and ten answers for the owner's spot check (`audit/SPOT-CHECK.md`). **Nothing is built and no
-application file is changed.**
+(`audit/SHORT-LIST.md`). The owner's spot check passed ten of ten (27–29 November; `audit/SPOT-CHECK.md`), so the
+audited ratings stand. **Nothing is built and no application file is changed.**
 
 **Place:** a new Part, as the owner ruled and named: **Part L — New Player Help**, **Phase 16** (the next unused phase
 number; 11.4 was the first draft's number). Part L can later hold tutorials and a glossary. Code marker `PART L PHASE 16`
@@ -984,8 +984,9 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
 1. **The book step**, in a Claude session on the owner's laptop: "Read `Versions/PART L — Phase 16 Character
    Finder/audit/KICKOFF-BOOK-READING.md` and carry out the book-reading step of the rating audit, one Clan at a time."
 2. **The group's answer codes**, one per player with their character's School.
-3. **After the book step:** the owner's spot check (`SPOT-CHECK.md`) and the group's short list (`SHORT-LIST.md`);
-   then the review page is rebuilt and republished, and the guides start, Clan by Clan.
+3. **After the book step:** the owner's spot check passed ten of ten (29 November) and the review page is republished
+   with the audited ratings (version 4). Next: the group's short list (`SHORT-LIST.md`) and the owner's decision on a
+   scoring cap for thinly rated Schools (`audit/CHANGES.md`, held changes); then the guides, Clan by Clan.
 
 ## Files in this folder
 
