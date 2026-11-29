@@ -1,25 +1,29 @@
-# Release 15b · B18 group (B18, B18.1, B18.2) — handover (draft)
+# Release 15b · B18 group (B18, B18.1, B18.2, B18.3, B18.4) — handover (draft)
 
-26 November 2026 (Claude); device round recorded 27 November. **Built and previewed; the owner's device checks all passed and all three units are accepted (27 November); two notes are on a round-3 mock-up board, not answered yet.** Nothing is on `main`; the qualification chain has not been run.
+26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November. **B18, B18.1 and B18.2 passed the owner's device checks and are accepted (27 November). The owner's two device-round notes were mocked up (round 3), all four cards approved (29 November), and built as B18.3 and B18.4; their device checks are waiting for the owner.** Nothing is on `main`; the qualification chain has not been run.
 
-**What the group is:** B18, one name per button job, as the owner approved it on the mock-up board (https://claude.ai/artifact/CEVcuCGBbiamEg8spLQ3o2), in three units on stacked branches on top of group 2 as live (`450362b9`, application `1f002be9…5819`):
+**What the group is:** B18, one name per button job, as the owner approved it on the mock-up board (https://claude.ai/artifact/CEVcuCGBbiamEg8spLQ3o2), in five units on stacked branches on top of group 2 as live (`450362b9`, application `1f002be9…5819`):
 
 - **B18:** the words and spoken names (round 1: 19 cards approved; Touch of the Void kept as "Keep control (TN 30)"; Reset approved as a word).
 - **B18.1:** every Reset one size, 28 px in capitals, with the buttons on its row (round 2, card `size`).
 - **B18.2:** the i at the right end of its row (round 2, card `iright`).
+- **B18.3:** Luck without its i (round 3, card `lucki`; the owner's device-round note).
+- **B18.4:** one look for Rank windows: Unlucky's and Elemental Imbalance's Rank in Wealthy's and Perceived Honor's look, and the Disadvantage window's empty bar gone (round 3, cards `unlucky`, `imbalance`, `emptybar`; the owner's other device-round note).
 
-**Branches and build:** the group tip is `claude/release-15b-b18-2`. It carries B18's revision of 26 November (a word change keeps what is inside the button; see "Found while building"); the lower branches (`-b18`, `-b18-1`) keep the version before it, as group 2's lower branches kept its round 1. Tip application `56b280e2c99ef956195b30b6da259bdb415cf17e08b92e2ca960ef8f6b44aab1`, 17,813,266 bytes.
+**Branches and build:** the group tip is `claude/release-15b-b18-4` (B18.3 on `-b18-3` below it; `-b18-2`, the tip the owner checked on 27 November, below that). `-b18-2` carries B18's revision of 26 November (a word change keeps what is inside the button; see "Found while building"); the lower branches (`-b18`, `-b18-1`) keep the version before it, as group 2's lower branches kept its round 1. Tip application `92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82`, 17,822,452 bytes (B18.3's branch `676f65bd…3ad6`, 17,816,517; the checked tip `56b280e2…aab1`, 17,813,266).
 
 ## Approvals
 
 - **Rulings** (24 November 2026) and **round 1** (25 November, 19:26–19:32 UTC): 19 approved, `touch` kept, `order` "Next, before group 3", `reset` "Change it" (the word approved; a size and i pass asked for). **Round 2** (25 November, 20:25–20:26 UTC): `size` and `iright` approved as shown, no notes. The owner's words, verbatim: [MOCKUP.md](MOCKUP.md).
 - **Device round:** the checklist is a private artifact, [B18 Device Checks](https://claude.ai/artifact/PaVBJfu4N4j5KKKEMkgdfJ): 24 cards, one change per card, Pass / Fail / Not run on the iPhone and on the laptop, a note; Accept / Revise / Remove for each unit. Answers save on the page (collection `answers`). Mirrored in [DEVICE-CHECKS.md](DEVICE-CHECKS.md), with the owner's results verbatim.
 - **Device round answered (27 November 2026, 20:36–20:58 UTC):** all 24 cards Pass on the iPhone and on the laptop; B18, B18.1 and B18.2 **Accept**. Two notes, verbatim: “I have noticed when picking unlucky the rank is not the same picker as any other rank picker” and “I think we can remove the "i" tool tip from lucky as I don't think there is any extra information that it provides”. The answers as saved: `qa/answers-device/answers/`.
-- **Round 3 mock-ups (27 November):** https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards: Luck’s i goes; Unlucky’s rank window looks like the other rank windows (Wealthy’s and Perceived Honor’s number box, since Unlucky has no top Rank); Elemental Imbalance’s Rank step the same; the empty bar goes from the other Disadvantage windows. See [MOCKUP.md](MOCKUP.md#round-3-the-device-round-notes-27-november-2026). Not answered; nothing built.
+- **Round 3 mock-ups (27 November):** https://claude.ai/artifact/33HybUMniMLz5BZDX6Cyf6, four cards: Luck’s i goes; Unlucky’s rank window looks like the other rank windows (Wealthy’s and Perceived Honor’s number box, since Unlucky has no top Rank); Elemental Imbalance’s Rank step the same; the empty bar goes from the other Disadvantage windows. See [MOCKUP.md](MOCKUP.md#round-3-the-device-round-notes-27-november-2026). **Answered 29 November (16:09–16:11 UTC): all four approved, no notes** (`qa/answers-round3/answers/`). Built as B18.3 and B18.4 the same day.
+- **Round-3 device checks:** a private artifact (link below, when published): 4 cards and Accept / Revise / Remove for B18.3 and B18.4. Mirrored in [DEVICE-CHECKS-ROUND3.md](DEVICE-CHECKS-ROUND3.md).
 
 | Site | What it has |
 |---|---|
-| https://claude-release-15b-b18-2.l5r-character-sheet-creator.pages.dev/ | Group 2 as live, plus B18, B18.1 and B18.2 (the tip) |
+| https://claude-release-15b-b18-4.l5r-character-sheet-creator.pages.dev/ | Group 2 as live, plus B18, B18.1, B18.2, B18.3 and B18.4 (the tip) |
+| https://claude-release-15b-b18-2.l5r-character-sheet-creator.pages.dev/ | Group 2 as live, plus B18, B18.1 and B18.2 (what the owner checked on 27 November) |
 | https://l5r-character-sheet-creator.pages.dev/ | Live, to compare with |
 
 ## Units
@@ -28,11 +32,13 @@
 |---|---|---|---:|---|
 | B18 One Name per Button Job | `PART H PHASE 15.2.10` | `BN15` / `ONE_NAME_PER_JOB_ENABLED` | 35 | `claude/release-15b-b18`; its revision on the tip |
 | B18.1 One Size for Reset | `PART H PHASE 15.2.10.1` | `RS15` / `RESET_ONE_SIZE_ENABLED` | 11 | `claude/release-15b-b18-1` |
-| B18.2 The i at the End of Its Row | `PART H PHASE 15.2.10.2` | `IE15` / `INFO_AT_ROW_END_ENABLED` | 11 | `claude/release-15b-b18-2` (the tip) |
+| B18.2 The i at the End of Its Row | `PART H PHASE 15.2.10.2` | `IE15` / `INFO_AT_ROW_END_ENABLED` | 11 | `claude/release-15b-b18-2` |
+| B18.3 Luck Without Its i | `PART H PHASE 15.2.10.3` | `LI15` / `LUCK_WITHOUT_I_ENABLED` | 12 | `claude/release-15b-b18-3` |
+| B18.4 One Look for Rank Windows | `PART H PHASE 15.2.10.4` | `RW15` / `RANK_WINDOWS_ALIKE_ENABLED` | 13 | `claude/release-15b-b18-4` (the tip) |
 
-Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover and removal proof; all three are registered in the removal chain after B09. B18's records (inventory, mock-ups, this handover) share its folder.
+Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover and removal proof; all five are registered in the removal chain after B09. B18's records (inventory, mock-ups, this handover) share its folder.
 
-**How it is built.** B18 changes each word only where today's exact words are found, as the control is drawn: wrappers of the functions that draw each row, window, roll result, menu and wizard step, installed last so they run after every earlier layer; no page-wide observer and no `!important`. The corner ✕'s and the four Honour/Glory/Status/Taint cards' − and + are named through `aria-labelledby`. B18.1 and B18.2 are a switch that marks the page and one stylesheet each, outranking each row's own rule by specificity.
+**How it is built.** B18 changes each word only where today's exact words are found, as the control is drawn: wrappers of the functions that draw each row, window, roll result, menu and wizard step, installed last so they run after every earlier layer; no page-wide observer and no `!important`. The corner ✕'s and the four Honour/Glory/Status/Taint cards' − and + are named through `aria-labelledby`. B18.1 and B18.2 are a switch that marks the page and one stylesheet each, outranking each row's own rule by specificity. B18.3 wraps Phase 4.54's `R454.decorate` (Part I), outermost, so Luck's Reset is marked as considered before an i is drawn. B18.4 wraps Phase 4.5.2's `D45.renderModal` (Part I), outermost, and redraws a Disadvantage's Rank step in the Rank box's look, keeping Phase 4.5.2's own box; its stylesheet restates that look under its own classes and hides the window's empty message box.
 
 **The tier question.** The screen-only tier, as group 2's: every change is set synchronously as a control is drawn or in the same event's handlers (the Emphasis bar's are capture or bubble listeners that run after the bar's own handlers in the same event). Nothing waits on a timer, an animation frame, the network or a chain of awaits, and B18 has no observer of its own (Phase 4.54's existing observer calls the `R454.decorate` it wraps, which is that phase's microtask). So the 4× CPU screen does not apply.
 
@@ -54,10 +60,19 @@ Each unit's folder has its README, ROLLBACK, harness with pinned ids, remover an
 - **The live suite on the tip** (application `56b280e2…aab1`, after B18's revision): **213/213 harnesses, 7,562/7,562 checks**, five at a time with the suite's preloads, the live-site leaves included (`qa/light/full-tip-revised/`). Before the revision, on `c7d7f0a3…1b19`: the same (`../B18.2 …/qa/light/full-tip/`). Every older harness keeps its count.
 - **The preview** on its deployed files (`qa/verify-preview.py`, 27 November): the page, service worker, manifest and icons match the tip's build byte for byte (deployed page `fa0713a3…`, 17,820,043 bytes; application `56b280e2…aab1`), and the three units' harnesses and the 15 older harnesses they touch pass on the downloaded page: **883/883** (`qa/hosted-preview/claude-release-15b-b18-2/`, `qa/preview-tip.log`).
 
+## Light checks, round 3 (29 November 2026)
+
+- **Own harnesses:** B18.3 **12/12**, B18.4 **13/13**, ids pinned before the first run (B18.4's first run 12/13: one recipe miss). On the build without each unit they fail as they should (4/12, 4/13).
+- **The group on the new tip** (`92dbe653…3e82`): B18 35/35, B18.1 11/11, B18.2 11/11, B18.3 12/12, B18.4 13/13; the same with all 26 Release 15a units removed (`af0ef66c…df88`, `qa/build/remove-15a-keep-group.py` now keeps all five units). On B18.3's own build: B18 35/35, B18.1 11/11, B18.2 11/11, B18.3 12/12.
+- **Older harnesses changed:** two, for B18.3 (it takes away Luck's i): B18's `BN-I-WINDOW-HEADING-PHONE` and `BN-INFO-PHONE`, and B18.2's moved-i list and `IE-STILL-OPENS-PHONE`. Same ids and counts; 35/35 and 11/11 with B18.3 and without it. None for B18.4.
+- **Removal proofs:** B18.3 10/10 (rebuilds the checked tip `56b280e2…aab1` exactly), B18.4 10/10 (rebuilds `676f65bd…3ad6` exactly). Dependencies exit 0 for both; no older remover names either.
+- **The live suite on the new tip:** **213/213 harnesses, 7,562/7,562 checks**, four at a time with the suite's preloads, the live-site leaves included (B18.4's `qa/light/full-tip/`).
+- **Measured look:** Unlucky's label and box have the same computed styles as Perceived Honor's on a phone and a laptop (B18.4's `RW-SAME-AS-PERCEIVED-HONOR-*`).
+
 ## Next
 
-1. **The owner's answers on the round-3 board**; then build what is approved on the tip (with its harness changes: B18's Luck i window checks and B18.2's Luck place depend on Luck's i), a light pass and a device check of those cards.
-2. Then, on the owner's word: the qualification chain (group removal, the units each removed alone, the owner's decision 3, dependencies) and one full pass, with the candidate and retained counts pinned beforehand. Candidate = group 2's qualified 7,562 + B18's 35 + B18.1's 11 + B18.2's 11 = **7,619** (213 + 3 = 216 leaves), with the 15 older harnesses keeping their counts.
+1. **The owner's device checks** of B18.3 and B18.4 on the round-3 checklist (4 cards; Accept / Revise / Remove each).
+2. Then, on the owner's word: the qualification chain (group removal, the units each removed alone, the owner's decision 3, dependencies) and one full pass, with the candidate and retained counts pinned beforehand. Candidate = group 2's qualified 7,562 + B18's 35 + B18.1's 11 + B18.2's 11 + B18.3's 12 + B18.4's 13 = **7,644** (213 + 5 = 218 leaves), with the older harnesses keeping their counts.
 3. Records (ledger, roadmap, CLAUDE.md), and the owner's word to go live.
 
 Then Release 15b group 3 (B06, B10, B11, B16), mock-ups first.

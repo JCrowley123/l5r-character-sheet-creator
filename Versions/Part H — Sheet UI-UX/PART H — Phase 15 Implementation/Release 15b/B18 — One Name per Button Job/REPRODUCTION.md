@@ -181,3 +181,33 @@ Without the preloads the splash takes taps for its first seconds, and six older 
 | The owner's checklist | `qa/device/build_checklist.py <preview url> <build sha256>` writes `qa/device/device-checks.html` (published as a private artifact, `db`, collection `answers`) and `DEVICE-CHECKS.md` | — |
 
 **What the light checks do not prove.** They are not the qualification: no qualification chain and no single full pass with its pinned candidate and retained counts were run (they wait for the owner's device checks and word). The suite runs here were five at a time; three timing-sensitive checks (the splash's "fades after ready and 5 s", Search Facets' keystroke budget) failed once under that load and passed alone. VoiceOver itself was not run: spoken names are read from the page's accessible-name attributes, as Playwright and the inventory read them.
+
+## Round 3: the device-round notes (27–29 November 2026)
+
+**What was read first** (read only, scratch probes): every rank window on a phone (Luck, Magic Resistance, Kharmic Tie, Wealthy, Perceived Honor, Unlucky, Elemental Imbalance, Dependant), with each window's heading, line and markup; and every i on the Advantages and Disadvantages page with its window's words. Findings are in [MOCKUP.md](MOCKUP.md#round-3-the-device-round-notes-27-november-2026).
+
+**The board:** `qa/mockup/cards-r3.cjs` opens the group's tip (the sheet the owner checked) on a phone and a laptop, captures each place, then draws the change from `qa/mockup/proposals-r3.cjs` on the same page and captures it again (Luck's i hidden by a style rule; the two Rank windows redrawn with the elements and classes Wealthy's window uses; the empty bar hidden while empty). `qa/mockup/build_round3.py` with `qa/mockup/round3-template.html` (round 2's, with its header, end, title and answer ids changed) writes the board.
+
+```powershell
+$M = "Versions/Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/qa/mockup"
+sh "$M/run.sh" "$M/cards-r3.cjs" out/b18-round3
+python -X utf8 "$M/build_round3.py" out/b18-round3 out/B18-MOCKUPS-ROUND3.html
+$env:FOCUS = "#unlucky"; sh "$M/run.sh" "$M/check-board.cjs" out/B18-MOCKUPS-ROUND3.html out/b18-round3-check
+```
+
+**Kept:** `qa/mockup/cards-r3.json`, `qa/mockup/round3-board-checks.json`, the board copy `mockups/B18-MOCKUPS-ROUND3.html` (17 pictures) and the owner's answers as saved (`qa/answers-round3/answers/`).
+
+**The build** (29 November): two units on stacked branches from the checked tip, `claude/release-15b-b18-3` (B18.3) and `claude/release-15b-b18-4` (B18.4, the new tip). The same environment and preloads as Stage 4. Each unit's README has its light checks; the HANDOVER has the summary.
+
+| Step | Script | Output |
+|---|---|---|
+| Each unit's harness | `../B18.3 …/qa/luck-without-i-harness.js`, `../B18.4 …/qa/rank-windows-harness.js` | each unit's `qa/run-*.log` |
+| Each harness on the build without its unit | the unit's remover on a scratch copy (`--expect-sha` the predecessor), rebuild, then the harness | each unit's `qa/without-unit.log` |
+| Removal proofs | each unit's `qa/test-removal.py` | each unit's `qa/removal.log` |
+| Dependencies | `qa/feature-dependencies.py` (Phase 0) and `qa/build/surface-hits.py` | each unit's `qa/dependencies.log`, `qa/surface-hits.log` |
+| Release 15a removed, the group kept | `qa/build/remove-15a-keep-group.py <build>` (now checking all five units' install calls), then the five harnesses | `../B18.4 …/qa/light/tip-15a-removed/` |
+| The live suite | the 213 leaves of group 2's `qa/candidate-list.json`, four at a time with the preloads, by the scratch runner | `../B18.4 …/qa/light/full-tip/` |
+| The preview | `qa/verify-preview.py --url=https://claude-release-15b-b18-4.l5r-character-sheet-creator.pages.dev/ --ref=claude/release-15b-b18-4` (now with B18.3's and B18.4's harnesses) | `qa/hosted-preview/claude-release-15b-b18-4/`, `qa/preview-tip-r3.log` |
+| The owner's checklist | `qa/device/build_checklist_r3.py <preview url> <build sha256>` writes `qa/device/device-checks-r3.html` (published as a private artifact, `db`, collection `answers`) and `DEVICE-CHECKS-ROUND3.md` | — |
+
+**What these checks do not prove:** the same as Stage 4. No qualification chain and no single pinned full pass were run; they wait for the owner's device checks and word.

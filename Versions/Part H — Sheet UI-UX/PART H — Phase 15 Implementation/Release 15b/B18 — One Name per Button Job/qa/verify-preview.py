@@ -1,4 +1,4 @@
-"""Release 15b B18 group preview checks (B18, B18.1, B18.2, on top of group 2 as live), adapted from group 2's verify-preview.py.
+"""Release 15b B18 group preview checks (B18, B18.1, B18.2, and from 29 November B18.3 and B18.4, on top of group 2 as live), adapted from group 2's verify-preview.py.
     python -B verify-preview.py --url=<preview> --ref=<branch> [--files-only]
 Compares the deployed page, service worker, manifest and icons byte for byte with the branch's committed build, then
 runs, on the downloaded page, the harness of each B18 unit found in it (by its marker) and the older harnesses the units
@@ -24,7 +24,9 @@ NODE = shutil.which('node') or r'C:\Program Files\nodejs\node.exe'
 R15B = QA.parent.parent
 UNITS = [('B18', 'PART H PHASE 15.2.10', QA.parent / 'qa/button-names-harness.js'),
          ('B18.1', 'PART H PHASE 15.2.10.1', R15B / 'B18.1 — One Size for Reset/qa/reset-size-harness.js'),
-         ('B18.2', 'PART H PHASE 15.2.10.2', R15B / 'B18.2 — The i at the End of Its Row/qa/info-row-end-harness.js')]
+         ('B18.2', 'PART H PHASE 15.2.10.2', R15B / 'B18.2 — The i at the End of Its Row/qa/info-row-end-harness.js'),
+         ('B18.3', 'PART H PHASE 15.2.10.3', R15B / 'B18.3 — Luck Without Its i/qa/luck-without-i-harness.js'),
+         ('B18.4', 'PART H PHASE 15.2.10.4', R15B / 'B18.4 — One Look for Rank Windows/qa/rank-windows-harness.js')]
 # Each unit's count is read from its own pinned list (G3's lesson: a revision that changes the pins cannot leave a stale number).
 UNITS = [(u, m, h, len(json.load(open(h.parent / 'expected-checks.json', encoding='utf-8'))['checks'])) for u, m, h in UNITS]
 SPLASH = F / 'PART F — Phase 0.6.2 Splash Screen/qa/splash-harness.js'
