@@ -54,10 +54,10 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Rank 1's Free Raises only apply while your Honor is 6.0 or higher. *(Corrected from "Rank 1 only works while…": the favour-reading roll works at any Honor. The evidence in `book-evidence.json` is corrected to match; the rating does not change.)*
 - [x] Rank 1 includes a Contested Roll (to learn what favours someone needs).
 
-## 7. Matsu Beastmaster: The Great Clans p.137 (PDF 138)
+## 7. Matsu Beastmaster: The Great Clans p.137 (PDF 138) · **passed** (owner, 29 November 2026)
 
-- [ ] Rank 1 gives you a warcat that attacks when you direct it.
-- [ ] A warcat that isn't attacking guards you.
+- [x] Rank 1 gives you a warcat that attacks when you direct it. *(Directing it is a Complex Action.)*
+- [x] A warcat that isn't attacking guards you. *(It uses the Guard Action.)*
 
 ## 8. Shrine of the Seven Thunders: Core Rulebook p.232 (PDF 235)
 
