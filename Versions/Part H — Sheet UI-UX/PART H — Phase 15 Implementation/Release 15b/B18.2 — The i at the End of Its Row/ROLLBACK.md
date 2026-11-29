@@ -41,3 +41,7 @@ It does not depend on B18 or B18.1; it sits on their branch because the owner ap
 ## Harnesses that follow this unit (declared)
 
 None needed changing. See [README.md](README.md), "Light checks".
+
+## This unit's harness follows a later unit (declared, 29 November 2026)
+
+**Release 15b B18.3 (Luck without its i)** takes away Luck's i, one of the i's this unit moves. The harness now reads `window.__L5R_TEST__.LI15` (in `IE-SEAM-PHONE`) and keeps its ids and the count (11): Luck leaves its list of moved i's when it has no i, and `IE-STILL-OPENS-PHONE` opens Dark Paragon's i instead. 11/11 with B18.3 and without it. Reciprocal note in B18.3's ROLLBACK. The stylesheet is unchanged: with no i in Luck's group, its rule for that group simply matches nothing.

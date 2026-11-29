@@ -1,0 +1,10 @@
+fragment : src/sheet/209.99999999999999999995-feat-luck-without-i.js
+marker   : PART H PHASE 15.2.10.3
+surface  : 2 name(s) -- LI15, LUCK_WITHOUT_I_ENABLED
+
+src\sheet\210-test-seam-and-init.js
+    own   1056  [PART H PHASE 15.2.10.3 +1]  if(typeof LI15 === 'object' && LI15) Object.assign(window.__L5R_TEST__, {LI15, LUCK_WITHOUT_I_EN
+    own   1057  [PART H PHASE 15.2.10.3 +2]  // END LI15 luck-without-i-seam
+
+every reference is inside a block PART H PHASE 15.2.10.3 owns -- surgical removal covers all of them.
+exit 0

@@ -34,7 +34,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const MOVED = [['advList', 'Luck'], ['advList', 'Dark Paragon'], ['disadvList', 'Seven Fortunes’ Curse'], ['advList', 'Wealthy'], ['advList', 'Zakyo Toshi Citizen']];
 const MOVED_NO_A04 = [['advList', 'Dark Paragon']];
 let A04 = true;
-const movedList = which => !A04 ? MOVED_NO_A04 : which === 'play' ? MOVED.slice(0, 3) : MOVED;
+// With Release 15b B18.3 (Luck without its i) Luck has no i to move; the other cards still do. Same ids and count.
+let LUCK_I = true;
+const movedList = which => (!A04 ? MOVED_NO_A04 : which === 'play' ? MOVED.slice(0, 3) : MOVED).filter(([, n]) => LUCK_I || n !== 'Luck');
 
 function install() {
   const H = {};
@@ -113,7 +115,8 @@ async function marked(page) {
       await check('IE-SEAM-PHONE', async () => {
         const r = await page.evaluate(() => { const T = window.__L5R_TEST__; return {ie: !!T.IE15 && T.IE15.installed === true, on: T.INFO_AT_ROW_END_ENABLED, body: document.body.classList.contains('ie15-on')}; });
         A04 = await page.evaluate(() => !!(window.__L5R_TEST__.IP15 && window.__L5R_TEST__.ONE_INFO_PATTERN_ENABLED));
-        return [r.ie && r.on === true && r.body, Object.assign(r, {A04})];
+        LUCK_I = await page.evaluate(() => !(window.__L5R_TEST__.LI15 && window.__L5R_TEST__.LI15.installed));
+        return [r.ie && r.on === true && r.body, Object.assign(r, {A04, LUCK_I})];
       });
       await check('IE-RIGHT-END-MANAGE-PHONE', () => rightEnd(page, 'management'));
       await check('IE-THE-UNIT-MOVES-THEM-PHONE', () => marked(page));
@@ -133,14 +136,14 @@ async function marked(page) {
       });
       await check('IE-STILL-OPENS-PHONE', async () => {
         await mode(page, 'play'); await goTo(page, 'Adv & Disadv');
-        // Luck's i (with A04), or Dark Paragon's (without): the first moved i, found on its card.
+        // Luck's i (with A04, without B18.3), or Dark Paragon's (otherwise): the first moved i, found on its card.
         const [list, name] = movedList('play')[0];
         await page.evaluate(([l, n]) => { const b = window.IEH.rowI(window.IEH.entry(l, n)); if (b) b.dataset.ieh = 'press'; }, [list, name]);
         const i = page.locator('[data-ieh="press"]');
         await i.scrollIntoViewIfNeeded(); await i.tap(); await settle(page);
         const r = await page.evaluate(() => ({open: getComputedStyle(document.getElementById('stanceInfoOverlay')).display !== 'none', title: document.getElementById('stanceInfoTitle').textContent, body: document.getElementById('stanceInfoBody').textContent}));
         await page.evaluate(() => document.getElementById('stanceInfoClose').click());
-        return [r.open && (A04 ? /Restore Luck to its per-session maximum/.test(r.body) : /Dark Paragon/.test(r.title + r.body)), r];
+        return [r.open && (A04 && LUCK_I ? /Restore Luck to its per-session maximum/.test(r.body) : /Dark Paragon/.test(r.title + r.body)), r];
       });
       await check('IE-NO-ERRORS-PHONE', async () => [errors.length === 0, errors]);
       await context.close();
