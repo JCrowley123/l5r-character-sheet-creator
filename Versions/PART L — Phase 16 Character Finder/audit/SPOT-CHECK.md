@@ -42,11 +42,11 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] Rank 4: moving at least 5 feet gives a bonus to Armor TN. *(+10.)*
 - [x] The text says the style uses more movement than many major Schools. *(Corrected from "most Schools" to the book's own claim; the evidence in `book-evidence.json` is corrected to match.)*
 
-## 5. Fukurokujin's Eyes: Book of Air p.194 (PDF 195)
+## 5. Fukurokujin's Eyes: Book of Air p.194 (PDF 195) · **passed** (owner, 29 November 2026)
 
-- [ ] The order is hereditary, passed down within a few bloodlines.
-- [ ] It descends from an old tribe that joined the Hida.
-- [ ] Nothing on the page calls it heretical, banned, or tied to one era of history.
+- [x] The order is hereditary, passed down within a few bloodlines.
+- [x] It descends from an old tribe that joined the Hida.
+- [x] Nothing on the page calls it heretical, banned, or tied to one era of history. *(The whole entry was read for such wording; none found.)*
 
 ## 6. Doji Courtier: Core Rulebook p.110 (PDF 113)
 
