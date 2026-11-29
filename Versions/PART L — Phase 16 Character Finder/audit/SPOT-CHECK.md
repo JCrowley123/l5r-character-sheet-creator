@@ -48,11 +48,11 @@ You don't need to judge whether the rating is right. That is the group's short l
 - [x] It descends from an old tribe that joined the Hida.
 - [x] Nothing on the page calls it heretical, banned, or tied to one era of history. *(The whole entry was read for such wording; none found.)*
 
-## 6. Doji Courtier: Core Rulebook p.110 (PDF 113)
+## 6. Doji Courtier: Core Rulebook p.110 (PDF 113) · **passed** (owner, 29 November 2026)
 
-- [ ] The School has no spells, kiho or tattoos.
-- [ ] Rank 1 only works while your Honor is 6.0 or higher.
-- [ ] Rank 1 includes a Contested Roll (to learn what favours someone needs).
+- [x] The School has no spells, kiho or tattoos.
+- [x] Rank 1's Free Raises only apply while your Honor is 6.0 or higher. *(Corrected from "Rank 1 only works while…": the favour-reading roll works at any Honor. The evidence in `book-evidence.json` is corrected to match; the rating does not change.)*
+- [x] Rank 1 includes a Contested Roll (to learn what favours someone needs).
 
 ## 7. Matsu Beastmaster: The Great Clans p.137 (PDF 138)
 
