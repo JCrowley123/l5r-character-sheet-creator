@@ -1,6 +1,6 @@
-# Release 15b · B18 group (B18, B18.1, B18.2, B18.3, B18.4) — handover (draft)
+# Release 15b · B18 group (B18, B18.1, B18.2, B18.3, B18.4) — handover
 
-26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November; qualified 29 November. **Every unit has passed the owner's device checks and is accepted: B18, B18.1 and B18.2 on 27 November; B18.3 and B18.4 (the owner's two device-round notes, mocked up as round 3 and approved) on 29 November.** **Qualified on 29 November** (on the owner's word): the chain passed at its second attempt, and the one full pass passed, **7,644/7,644** with the group and **7,489/7,489** without it; see [Qualification](#qualification-29-november-2026). Nothing is on `main`; going live waits for the owner's word.
+26 November 2026 (Claude); device round recorded 27 November; round 3 built 29 November; qualified and live 29 November. **Accepted, qualified and live.** Every unit passed the owner's device checks and was accepted: B18, B18.1 and B18.2 on 27 November; B18.3 and B18.4 (the owner's two device-round notes, mocked up as round 3 and approved) on 29 November. **Qualified on 29 November** (on the owner's word): the chain passed at its second attempt, and the one full pass passed, **7,644/7,644** with the group and **7,489/7,489** without it; see [Qualification](#qualification-29-november-2026). **Live on 29 November** (on the owner's word): `main` `b5729354`; production **6,378/6,378** in 165 harnesses and smoke 22/22; see [Production](#production).
 
 **What the group is:** B18, one name per button job, as the owner approved it on the mock-up board (https://claude.ai/artifact/CEVcuCGBbiamEg8spLQ3o2), in five units on stacked branches on top of group 2 as live (`450362b9`, application `1f002be9…5819`):
 
@@ -84,10 +84,33 @@ The owner's words: “Yes, run them”, “go ahead with the official chain”, 
   - **04-retained:** **7,489/7,489**, 211 leaves, 0 failures, none reused, 30 minutes (fingerprint `af0a20c6…49e8`).
   - The per-leaf results (`final-run-1/candidate-leaves/`, `retained-leaves/`, 5 MB) stay on disk in the worktree and are not committed, as group 2 kept only the logs and `summary.json`.
 
+## Production
+
+**29 November 2026 · the B18 group live (Claude).** On the owner's word ("Yes, go live", to the question "Shall I put the B18 group live?"), `main` was fast-forwarded from `450362b9` to `b5729354` at 19:15 UTC, with no merge commit and no force (20 commits).
+
+Production checks:
+
+- **Files:** all seven deployed files match the qualified build.
+  - Deployed page `9d4e2f91b3e34b6f5bd6cdfd275dadad7115cba940209dd7a3531ea6f9a905a9`, 17,829,229 bytes.
+  - Application `92dbe653…3e82`.
+  - Service worker build `0d7a6f1ae2cc9c49`.
+- **Harnesses:** 165 application harnesses passed **6,378/6,378** on the downloaded production files (finished 21:42 UTC; it started late because the account reached its five-hour limit after the files-only check).
+  - A03's 23 always run, plus each unit's own harness and the layers it touches, each counted once.
+  - The B18 group adds its five harnesses (35, 11, 11, 12 and 13 checks) and the older harnesses it made follow it (those not already counted: Phase 11.1's 33).
+- **Browser/offline smoke:** **22/22** (21:42 UTC).
+
+**Evidence:**
+- [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log) and [qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json);
+- `qa/verify-live.log`, `qa/browser-smoke.log`, and the files-only check before it.
+
+**How they ran:** on the downloaded production files, with `qa/verify-live.py` (group 2's script with the five units added; group 2's lists read from group 2's folder) and the Older School Choices browser smoke.
+
+The ledger (MD and HTML: header, parts 1, 2, 3, 4 and one entry at the top of part 6), the roadmap and a CLAUDE.md line are updated. The ledger page is not republished; that waits for the owner.
+
 ## Next
 
 1. ~~The owner's device checks of B18.3 and B18.4~~: done, all Pass, both accepted (29 November).
 2. ~~On the owner's word: the qualification chain and one full pass~~: done, passed (29 November; see [Qualification](#qualification-29-november-2026)).
-3. The owner's word to go live; then merge `claude/release-15b-b18-4` to `main` and write the records (ledger, roadmap, CLAUDE.md).
+3. ~~The owner's word to go live, the merge and the records~~: done (29 November; see [Production](#production)).
 
-Then Release 15b group 3 (B06, B10, B11, B16), mock-ups first.
+Next: Release 15b group 3 (B06, B10, B11, B16), mock-ups first. Left for the owner's choice: the creation wizard's − and + keep their names, and an Emphasis's ✕ is heard without the Emphasis's name ("Found while building").

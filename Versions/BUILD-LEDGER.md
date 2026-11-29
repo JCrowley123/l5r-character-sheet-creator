@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **24 November 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
+Updated **29 November 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
 
 **Contents**
 
@@ -22,17 +22,18 @@ Updated **24 November 2026** (Claude). Reorganised on 23 November 2026 at the ow
 
 ## 1. Now
 
-- **Live:** Release 15b groups 1 and 2 (A14, B04, B14, B17; B01, B03, B05, B09), on top of all 26 units of Release 15a. Group 2 went live on 24 November 2026 (`main` `be14d725`, application `1f002be9…5819`). On the live files, 159 harnesses passed 6,263/6,263 checks, and the browser and offline test passed 22/22.
-- **Waiting on you:** your rulings on B18's button inventory (405 controls in 23 groups), on [its ruling page](https://claude.ai/artifact/CfJNQtsc9wsm5vpGP7NW76).
+- **Live:** Release 15b's B18 group (B18, B18.1, B18.2, B18.3 and B18.4: one name per button job), on top of 15b groups 1 and 2 and all 26 units of Release 15a. It went live on 29 November 2026 (`main` `b5729354`, application `92dbe653…3e82`). On the live files, 165 harnesses passed 6,378/6,378 checks, and the browser and offline test passed 22/22.
+- **Waiting on you:** nothing at the moment.
 - **Next:** Release 15b group 3 (B06, B10, B11 and B16), mock-ups first. What is next has the rest of the order.
-- **Cost so far:** Phase 15 has used about 288 weekly points: about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2. The weekly meter read 95% after group 2's go-live, and it resets on 25 November at 01:00 UTC.
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group from its mock-ups to its go-live. Other sessions ran in that window, so B18's own share is lower. The weekly meter read 60% while these records were written, and it resets on 2 December at 01:00 UTC.
 
 ### Phase 15 so far
 
-Phase 15 is the UI consistency pass. Each finding is its own removable unit, and you accept it on your devices before it goes live. Release 15a is complete, and Release 15b's groups 1 and 2 are live. Newest first; each group's name links to its handover.
+Phase 15 is the UI consistency pass. Each finding is its own removable unit, and you accept it on your devices before it goes live. Release 15a is complete, and Release 15b's groups 1 and 2 and the B18 group are live. Newest first; each group's name links to its handover.
 
 | Group | Units | Live | Full pass | Live checks | Points |
 |---|---|---|---|---|---:|
+| [15b B18 group · One name per button job](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/HANDOVER.md>) | B18, B18.1, B18.2, B18.3, B18.4 | 29 Nov | 7,644 / 7,489 | 6,378 + 22 | at most about 54 |
 | [15b group 2 · Action labels and wording](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G2 — Action Labels and Wording/HANDOVER.md>) | B01, B03, B05, B09 | 24 Nov | 7,562 / 7,432 | 6,263 + 22 | about 30 |
 | [15b group 1 · Totals and their breakdowns](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G1 — Totals and Their Breakdowns/HANDOVER.md>) | A14, B04, B14, B17 | 23 Nov | 7,505 / 7,380 | 5,541 + 22 | about 25 |
 | [15a G6 · New functions](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/G6 — New Functions/HANDOVER.md>) | A19 revision 1, A20, A19.1 | 19 Nov | 7,453 / 7,328 ×2 | 4,930 + 22 | 23 |
@@ -47,7 +48,7 @@ Phase 15 is the UI consistency pass. Each finding is its own removable unit, and
 | [15a A01 · One reminder per School choice](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A01 — One Reminder per School Choice/HANDOVER.md>) | A01 | 4 Nov | 6,805 / 6,701 ×2 | 411 + 24 | 8 |
 | **Release 15a in all** | **26 units** | 4–19 Nov |  |  | **229** |
 
-*Full pass:* the checks with the group in place, then with it removed. ×2 means two full passes. Every qualifying pass passed on its first execution; A02, G2 and G5 each had an earlier failure or stop, recorded in their entries in part 6. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. *Points:* the Claude weekly meter; G2's 12 is Claude's build, and Codex qualified it.
+*Full pass:* the checks with the group in place, then with it removed. ×2 means two full passes. Every qualifying pass passed on its first execution; A02, G2 and G5 each had an earlier failure or stop, and the B18 group's chain stopped once at its dependencies stage, recorded in their entries in part 6. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. *Points:* the Claude weekly meter; G2's 12 is Claude's build, and Codex qualified it.
 
 Left out on purpose: A12 was withdrawn into the resistance phase, A18 was closed, and B02 was dropped at group 1's mock-ups.
 
@@ -63,14 +64,14 @@ Release 15b follows the [work order of 19 November 2026](https://claude.ai/artif
 
 | Step | Units | State |
 |---|---|---|
-| **B18 · One name per button job** | every button's label, sheet-wide | Inventory done on 21 November (405 controls in 23 groups); waiting for your rulings, then its own build group |
 | **Group 3** | B06, B10, B11, B16 | Next, mock-ups first |
 | **Group 4** | B07, B08 (behaviour) | Waiting |
 | **Group 5** | B12, B13 | Waiting; takes A03's print note (B12) and the colophon's mon (B13) |
+| B18 group · One name per button job | B18, B18.1, B18.2, B18.3, B18.4 | Live on 29 November; B18.3 and B18.4 came from your device-round notes |
 | Group 2 | B01, B03, B05, B09 | Live on 24 November; B01 and B03 revised in a narrow round 2 |
 | Group 1 | A14, B04, B14, B17 | Live on 23 November; B02 dropped |
 
-15b was re-estimated on 19 November at about 120 weekly points (85–182). Group 1 used about 25 and group 2 about 30.
+15b was re-estimated on 19 November at about 120 weekly points (85–182), before B18 was added. Group 1 used about 25 and group 2 about 30; the B18 group used at most about 54.
 
 ### After Phase 15
 
@@ -91,14 +92,15 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 
 | Work | When | Points |
 |---|---|---:|
+| Release 15b B18 group, mock-ups to go-live | 25–29 Nov 2026 | at most about 54 |
 | Release 15b group 2 | 23–24 Nov 2026 | about 30 |
 | Release 15b group 1 | 20–23 Nov 2026 | about 25 |
 | The review after Release 15a | 19 Nov 2026 | about 4 |
 | Release 15a, 26 units (by group in part 1) | 4–19 Nov 2026 | about 229 |
 | Everything before Phase 15: the phases, then Cycles 1 to 8 | 9 Sep – 4 Nov 2026 | about 830 |
-| **Planned:** the rest of Release 15b | from 25 Nov 2026 | about 65 (30–127) |
+| **Planned:** the rest of Release 15b (groups 3 to 5) | from 30 Nov 2026 | about 65 (30–127) |
 
-15a was planned at 94 (58–150) and cost about 229. 15b is estimated at about 120 (85–182) in all, so the rest of it is that estimate less groups 1 and 2 (about 55).
+15a was planned at 94 (58–150) and cost about 229. 15b is estimated at about 120 (85–182) in all, so the rest of it is that estimate less groups 1 and 2 (about 55). B18 was added to 15b after that estimate, at group 1's mock-ups, and is counted on its own: its inventory (about 12) is inside group 1's figure, and its build to go-live is at most about 54, with other sessions' work in the same window.
 
 Not counted in 15a: A12's resistance mock-ups (about 7) and Claude's share of the resistance rules read (about 13), which moved to the resistance phase. On 13 November the meter fell from about 99% to 58% with no weekly reset, so 15a's figures add the stretches on either side.
 
@@ -350,6 +352,7 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
+- **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · for your choice.*
 - **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · a unit of its own, from B18's inventory.*
 - **Combat: a rules read and audit first.** Before anything in the combat overhaul is built, a complete read of how combat works (initiative, Quick and Leadership among it), then an audit; status conditions such as Dazed tracked and automated by the sheet. *Raised 24 Nov (15b group 2, comments 6, 7 and 9) · before the combat overhaul.*
 - **The Combat page's information buttons.** The formula i's beside Armor & TN and Weapons are a gold ⓘ in a gold ring, and each stance tile has a small grey ⓘ. Neither matches the sheet's standard ink ring. *Raised 23 Nov (15b group 1, P1) · with the Combat tab.*
@@ -358,7 +361,7 @@ Open items from Phase 15 onwards, kept until their turn. Each is written in full
 - **FU-15a-1 · learnt Kiho, Kata and spells offered again.** The wizard's Kiho step and the sheet's Add Technique picker offer a Kiho already learnt, so Air Fist could be taken twice. Learnt entries should leave the lists, as Skills do. *Raised 4 Nov (A01 device round) · unscheduled.*
 - **Key stats always on view.** A stats header, like D&D Beyond's. The floating strip's Rest then needs a new home. *Parked 5 Nov (A02) · with the Combat tab.*
 - **FT-59 · a mon and a colour theme for every Clan.** About 12 themes, with each Minor Clan keeping its own mon. In full in the 6–7 November entry in part 6. *Parked 7 Nov · when you choose.*
-- **A04.2 · one pattern for a configured row.** A filled choice badge, Change in Manage only, then the i. B17 is its first use; Luck, Unlucky and the other "Reset session" rows wait for it. *Parked 9 Nov (G2) · after the rules read pass.*
+- **A04.2 · one pattern for a configured row.** A filled choice badge, Change in Manage only, then the i. B17 is its first use; Unlucky and the other Reset rows wait for it (B18 renamed "Reset session" to "Reset", and B18.3 took away Luck's i). *Parked 9 Nov (G2) · after the rules read pass.*
 - **A "Needs a choice" character check.** List every Advantage or Disadvantage still at Needs a choice, as missing free Skill choices are listed today. *Your idea, 9 Nov · a small later unit.*
 - **A11's later layout notes.** On a laptop, the Rings note sits 12 px right of its label. The Armor & TN information heading in Play has its bonus note 3 px below the field. The Wounds table's first column is 8 px right of its caption. *9 Nov (G2) · later layout work.*
 - **Into Release 15b.** A03's print note (on paper, Advantages start 836 px lower) goes to B12, and the colophon's mon over the tab bar goes to B13. *19 Nov (review after 15a) · 15b group 5.*
@@ -1649,6 +1652,30 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 29 November 2026 — Claude: Release 15b's B18 group (B18, B18.1, B18.2, B18.3, B18.4) qualified and live
+
+**29 November 2026 · Release 15b's B18 group live (Claude).** On the owner's word ("Yes, go live", to the question "Shall I put the B18 group live?"), `main` was fast-forwarded from `450362b9` to `b5729354` at 19:15 UTC without a merge commit or force (20 commits). Production: all seven deployed files match the qualified build (application `92dbe653…3e82`, deployed page `9d4e2f91b3e3…`, service worker build `0d7a6f1ae2cc9c49`); 165 application harnesses passed 6,378/6,378 on the downloaded production files (A03's 23 always run, plus each unit's own harness and the layers it touches, each counted once); the browser/offline smoke passed 22/22. [B18 group handover](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/HANDOVER.md>).
+
+**29 November 2026 · Release 15b's B18 group qualified (Claude).** B18, One Name per Button Job, is five screen-only units on stacked branches, markers `PART H PHASE 15.2.10` to `15.2.10.4`: B18 (one word for each button job across the sheet, with spoken names to match: "Reset session" reads "Reset", "Use it now" "Use", "Got it" "OK", Yes and No "Confirm" and "Cancel", "Re-roll" "Reroll", "Spend Luck" "Reroll with Luck", "+ Emph" "+ Add Emphasis", "+Book" "+ Add Book", "Export to PDF" "Export PDF", and the Combat tab's ⓘ and 👁 the ring i; Touch of the Void keeps "Keep control (TN 30)"), B18.1 (One Size for Reset: every Reset 28 px, in capitals, with the buttons on its row), B18.2 (The i at the End of Its Row), B18.3 (Luck Without Its i) and B18.4 (One Look for Rank Windows: Unlucky's and Elemental Imbalance's Rank in Wealthy's and Perceived Honor's look, and the Disadvantage window's empty bar gone). The owner ruled on the inventory on 24 November and asked for one change per card ("It may be easier to show me 1 button change at a time with the side by side comparison"); round 1 (19 cards approved, Touch of the Void kept) and round 2 (Reset's size and the i) were approved on 25 November. At the device round on 27 November every check passed on the iPhone and the laptop, and B18, B18.1 and B18.2 were accepted. The owner's two notes there (remove Luck's i; Unlucky's rank picker is not like the other rank pickers) became round 3, approved with no notes on 29 November, built the same day as B18.3 and B18.4, and accepted at their device check.
+
+The chain ran twice. Attempt 1 (17:17 to 17:26 UTC) stopped at its dependencies stage: B18 was searched with its seam block's name, `button-names-seam`, which is part of B01's live block name `check-button-names-seam`, so the checker gave B01's block to B18. That was a fault in the search terms, not in the code; the term was dropped and attempt 1's records are kept. Attempt 2 (17:27 to 17:37 UTC): group removal 41/41 (all five removed restores group 2 as live `1f002be9…5819` exactly; B18, B18.1, B18.2 and B18.3 each removed alone and B09 removed with the group kept, with every kept harness run in full; and all 26 Release 15a units removed with the group kept, on which all five harnesses passed) and dependencies 5/5. One full pass followed (17:37 to 18:42 UTC): candidate **7,644/7,644** (218 leaves) and retained **7,489/7,489** (211 leaves), restoring group 2 exactly. No 4× CPU screen: every change is made inside the call that draws the control. Before the chain, a trial run of the group removal found the harnesses of B18.1, B18.2 and B18.3 reading B18's words on the build without B18 (38/41); they were fixed with the same ids and counts. Fifteen older harnesses now follow B18's or B18.1's switch, also with the same ids and counts.
+
+*What was next:*
+
+**29 November 2026 · after the B18 group (Claude).** Next: Release 15b group 3 (B06, B10, B11, B16), mock-ups first.
+
+*Cost:*
+
+**29 November 2026 · the B18 group (Claude).** The inventory on 21 November (about 12 points) is inside group 1's figure, and recording the rulings on 24 November took under one point. The mock-ups, build, device round, round 3, its device check, qualification and go-live ran from 25 to 29 November on a Pro plan, with no weekly reset in between: weekly all models read 6% after the round-1 board on 25 November and 60% while these records were written, so at most about 54 weekly points. Other sessions ran in the same window and are included, so B18's own share is lower; it was not separated. The five-hour limit was reached once, during the go-live.
+
+*Parked or left open:*
+
+**29 November 2026 · left from the B18 group (Claude).** Two, from its handover: the creation wizard's − and + ("Raise Agility") keep their names, since they were not on the approved list and the Creation Cap fix finds them by their spoken name; and an Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. A04.2's "Reset session" rows now read "Reset".
+
+*The summary at the top of the ledger then:*
+
+**29 November 2026 · Now (Claude).** Live: Release 15b's B18 group, on top of groups 1 and 2 and all 26 units of Release 15a (`main` `b5729354`, application `92dbe653…3e82`; 6,378/6,378 in 165 harnesses and 22/22 on the live files). Next: Release 15b group 3, mock-ups first. Phase 15 so far: about 288 weekly points, plus at most about 54 for B18.
 
 ### 24 November 2026 — Claude: Release 15b group 2 (B01, B03, B05, B09) qualified and live
 
