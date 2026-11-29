@@ -8,7 +8,7 @@ import ctypes, datetime, hashlib, json, os, subprocess, sys
 
 Q = Path(__file__).resolve().parent
 prefix = (Q / 'qualified-sha256.txt').read_text().strip()[:8]
-qualified = json.loads((Q / ('qualification-' + prefix + '.json')).read_bytes())
+qualified = json.loads((Q / ('qualification-' + prefix + '-2.json')).read_bytes())   # attempt 2 (attempt 1 failed at dependencies)
 assert qualified.get('passed') is True and all(s['exit'] == 0 for s in qualified['stages'])
 assert [s['label'] for s in qualified['stages']] == ['removal-final', 'dependencies']
 source = next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file()) / 'Part F — Cross-Platform Delivery/PART F — Phase 0 Source Reorganization for Maintainability/l5r-character-sheet.html'

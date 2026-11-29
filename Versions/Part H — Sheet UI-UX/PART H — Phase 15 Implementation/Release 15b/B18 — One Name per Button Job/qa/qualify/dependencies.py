@@ -3,8 +3,11 @@ Each unit must report every reference inside its own marked blocks (exit 0). Gro
 unit is searched with its seam block's name and the names its own dependencies.log searched.
     cd <Phase 0 folder>; python -B <this file> [unit ...]   (no unit: all five)"""
 import subprocess, sys
+# B18 is not searched with its seam block's name: "button-names-seam" is also part of B01's live block name,
+# "check-button-names-seam", so the checker would attribute B01's block to B18 (attempt 1, 29 November 2026). B18's block
+# is still found through BN15, on its own line.
 UNITS = [('B18', 'src/sheet/209.99999999999999999992-feat-button-names.js', 'PART H PHASE 15.2.10',
-          ['button-names-seam', 'bn15-i', 'bn15-on', 'bn15-plain', 'bn15Name', 'bn15Title', 'bn15WordCancel', 'bn15WordClose',
+          ['bn15-i', 'bn15-on', 'bn15-plain', 'bn15Name', 'bn15Title', 'bn15WordCancel', 'bn15WordClose',
            'bn15WordInfo', 'bn15WordWindow', 'bn15Words']),
          ('B18.1', 'src/sheet/209.99999999999999999993-feat-reset-size.js', 'PART H PHASE 15.2.10.1', ['reset-size-seam', 'rs15-on']),
          ('B18.2', 'src/sheet/209.99999999999999999994-feat-info-row-end.js', 'PART H PHASE 15.2.10.2', ['info-row-end-seam', 'ie15-on']),

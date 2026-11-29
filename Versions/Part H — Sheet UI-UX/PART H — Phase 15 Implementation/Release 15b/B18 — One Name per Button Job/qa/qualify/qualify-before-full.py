@@ -11,8 +11,10 @@ Q=Path(__file__).resolve().parent
 V=next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file())
 P=V/'Part F — Cross-Platform Delivery/PART F — Phase 0 Source Reorganization for Maintainability'
 PREFIX=(Q/'qualified-sha256.txt').read_text().strip()[:8]
-# One chain for this candidate; a failed stage is kept and investigated, never re-run.
-ATTEMPT=''
+# One chain for this candidate; a failed stage is kept and investigated, never re-run. Attempt 1 failed at the dependency
+# stage on a search-term clash in dependencies.py (B18's seam-block name is part of B01's); kept as
+# qualification-92dbe653.json. Attempt 2 runs the whole chain again with that list corrected.
+ATTEMPT='-2'
 LOCK='full-launched.txt'
 STATE=Q/('qualification-'+PREFIX+ATTEMPT+'.json')
 assert not (Q/LOCK).exists(), 'The full run is single-use.'
