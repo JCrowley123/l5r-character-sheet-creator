@@ -1,0 +1,158 @@
+{
+ "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\release-15b-g3-f04a51\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+ "pattern": "Clan and School|Phase 9\\.1|Phase 11\\.1 Export|Phase 12\\.1|Phase 12 Play|A04 — One Information|B18 — One Name|B18\\.2|Phase 4\\.8 Ancestors|Phase 11\\.2 Creation Wizard|Older School Choices|Phase 4\\.7",
+ "rows": [
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/qa/button-names-harness.js",
+   "passed": 35,
+   "total": 35,
+   "status": 0,
+   "seconds": 41,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18.2 — The i at the End of Its Row/qa/info-row-end-harness.js",
+   "passed": 11,
+   "total": 11,
+   "status": 0,
+   "seconds": 11,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A04 — One Information Pattern/qa/info-pattern-harness.js",
+   "passed": 35,
+   "total": 35,
+   "status": 0,
+   "seconds": 13,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Older School Choices/qa/allocation-boundaries-harness.js",
+   "passed": 5,
+   "total": 5,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Older School Choices/qa/legacy-grants-harness.js",
+   "passed": 4,
+   "total": 4,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Older School Choices/qa/older-review-harness.js",
+   "passed": 20,
+   "total": 20,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 11.2 Creation Wizard/qa/wizard-harness.js",
+   "passed": 43,
+   "total": 43,
+   "status": 0,
+   "seconds": 15,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 12 Play and Management Modes/qa/modes-harness.js",
+   "passed": 25,
+   "total": 25,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 12.1 Play Mode Clan and School/qa/clan-school-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.8 Ancestors/qa/ancestors-harness.js",
+   "passed": 349,
+   "total": 349,
+   "status": 0,
+   "seconds": 28,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.5.25 Clan and School Prices/qa/clan-prices-harness.js",
+   "passed": 45,
+   "total": 45,
+   "status": 0,
+   "seconds": 9,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.7 Advanced Schools/qa/advanced-schools-harness.js",
+   "passed": 196,
+   "total": 196,
+   "status": 0,
+   "seconds": 22,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.7.1 Supplemental Advanced Schools/qa/supplemental-harness.js",
+   "passed": 156,
+   "total": 156,
+   "status": 0,
+   "seconds": 23,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.7.2 Missing Basic Schools/qa/basic-schools-harness.js",
+   "passed": 38,
+   "total": 38,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 11.1 Export to PDF/qa/pdf-harness.js",
+   "passed": 33,
+   "total": 33,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js",
+   "passed": 19,
+   "total": 19,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/dependency-harness.js",
+   "passed": 23,
+   "total": 23,
+   "status": 0,
+   "seconds": 8,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Clan and School Pickers Follow the Character/qa/cfs-sync-harness.js",
+   "passed": 72,
+   "total": 72,
+   "status": 0,
+   "seconds": 34,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Clan and School Pickers After Cancel/qa/cfs-cancel-harness.js",
+   "passed": 16,
+   "total": 16,
+   "status": 0,
+   "seconds": 7,
+   "ok": true
+  }
+ ]
+}

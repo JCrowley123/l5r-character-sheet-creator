@@ -1,0 +1,29 @@
+/* PART H PHASE 15.2.11 — Release 15b, B06: the School in one line (owner, 30 November 2026, group 3 board, cards
+   "b06hint" and "b06school", approved as shown). On screen, the Clan & School card's own instruction and its School
+   paragraph are hidden; this unit's script draws one instruction line (only while the card's Apply School button is
+   shown, so not in Play) and one School line with the sheet's ring i at its right end. Print and the template PDF
+   export keep the card's own text: every rule here is for the screen, and the unit's own lines carry print-hide.
+   Waits for body.sl15-on, which this unit's switch sets. */
+@media screen {
+  html body.sl15-on #cfsSection > .sl15-own-hint,
+  html body.sl15-on #cfs_schoolInfo {
+    display: none;
+  }
+  html body.sl15-on #cfsSection > .sl15-hint[hidden] {
+    display: none;
+  }
+  html body.sl15-on .sl15-row {
+    display: flex; align-items: center; gap: 10px;
+    min-height: 44px; margin-top: 6px;
+    font-size: .82rem; color: var(--ink-soft);
+  }
+  html body.sl15-on .sl15-row[hidden] {
+    display: none;
+  }
+  html body.sl15-on .sl15-row > .sl15-text {
+    flex: 1 1 auto; min-width: 0;
+  }
+  html body.sl15-on .sl15-row > .adv-config-info {
+    flex: 0 0 auto; margin-left: auto;
+  }
+}

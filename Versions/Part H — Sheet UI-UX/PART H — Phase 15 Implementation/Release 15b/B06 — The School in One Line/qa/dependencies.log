@@ -1,0 +1,20 @@
+fragment : src/sheet/209.99999999999999999997-feat-school-one-line.js
+marker   : PART H PHASE 15.2.11
+surface  : 10 name(s) -- SCHOOL_ONE_LINE_ENABLED, SL15, sl15-hint, sl15-on, sl15-own-hint, sl15-row, sl15-text, sl15Hint, sl15Info, sl15School
+
+src\css\1159-school-one-line.css
+    own      6  [PART H PHASE 15.2.11 +5]  Waits for body.sl15-on, which this unit's switch sets. */
+    own      8  [PART H PHASE 15.2.11 +7]  html body.sl15-on #cfsSection > .sl15-own-hint,
+    own      9  [PART H PHASE 15.2.11 +8]  html body.sl15-on #cfs_schoolInfo {
+    own     12  [PART H PHASE 15.2.11 +11]  html body.sl15-on #cfsSection > .sl15-hint[hidden] {
+    own     15  [PART H PHASE 15.2.11 +14]  html body.sl15-on .sl15-row {
+    own     20  [PART H PHASE 15.2.11 +19]  html body.sl15-on .sl15-row[hidden] {
+    own     23  [PART H PHASE 15.2.11 +22]  html body.sl15-on .sl15-row > .sl15-text {
+    own     26  [PART H PHASE 15.2.11 +25]  html body.sl15-on .sl15-row > .adv-config-info {
+
+src\sheet\210-test-seam-and-init.js
+    own   1062  [PART H PHASE 15.2.11 +1]  if(typeof SL15 === 'object' && SL15) Object.assign(window.__L5R_TEST__, {SL15, SCHOOL_ONE_LINE_E
+    own   1063  [PART H PHASE 15.2.11 +2]  // END SL15 school-one-line-seam
+
+every reference is inside a block PART H PHASE 15.2.11 owns -- surgical removal covers all of them.
+exit 0

@@ -1,0 +1,17 @@
+  detail SL-PRINT-UNCHANGED-PHONE: {"para":false,"hints":[],"extra":[]}
+  detail SL-NOTHING-LOST-MONK-PHONE: {"missing":["Monks who believe enlightenment requires staying engaged with society. With a great monastery in the Imperial capital, they advise lords and help travellers. (Core Rulebook p.231)"],"r":{"name":"The Four Temples [Monk]","lines":["The Four Temples [Monk] — Devotion: Shintao · Benefit +1 Awareness · Honor 6.5 · Skills: Courtier, Etiquette, Jiujutsu, Lore: Theology (Shintao), Meditation, any two Skills","Outfit: Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni","Techniques (names only): Soul of Civility","Monk: Void starts at 3, Glory 1 / Status 0, and Glory gain is halved thereafter. Begins knowing 3 Kiho.","Monks who believe enlightenment requires staying engaged with society. With a great monastery in the Imperial capital, they advise lords and help travellers. (Core Rulebook p.231)"],"blocks":[{"id":"sl15School","text":"The Four Temples [Monk] — Devotion: Shintao · Benefit +1 Awareness · Honor 6.5","buttons":[{"name":"The Four Temples [Monk] information","fromRight":13,"w":28}]}],"opened":true,"w":{"open":true,"title":"The Four Temples [Monk]","sub":"Core Rulebook p.231","body":"Devotion: Shintao\nBenefit: +1 Awareness\nHonor: 6.5\nSkills: Courtier, Etiquette, Jiujutsu, Lore: Theology (Shintao), Meditation, any two Skills\nOutfit: Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni\nTechniques: Soul of Civility\nMonk: Void starts at 3, Glory 1 / Status 0, and Glory gain is halved thereafter. Begins knowing 3 Kiho.\n\nMonks who believe enlightenment requires staying engaged with society. With a great monastery in the Imperial capital, they advise lords and help travellers."}}}
+PASS SL-SEAM-PHONE
+PASS SL-HINT-MANAGE-PHONE
+PASS SL-HINT-PLAY-PHONE
+PASS SL-LINE-MANAGE-PHONE
+PASS SL-LINE-PLAY-PHONE
+PASS SL-WINDOW-PHONE
+PASS SL-NOTHING-SAVED-PHONE
+PASS SL-FOLLOWS-PICKER-PHONE
+FAIL SL-NOTHING-LOST-MONK-PHONE
+PASS SL-AFFINITY-STAYS-PHONE
+FAIL SL-PRINT-UNCHANGED-PHONE
+PASS SL-NO-ERRORS-PHONE
+PASS SL-LINE-DESKTOP
+PASS SL-NO-ERRORS-DESKTOP
+12/14 checks passed

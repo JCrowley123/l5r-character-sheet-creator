@@ -1058,6 +1058,9 @@
   // PART H PHASE 15.2.10.4 BEGIN rank-windows-seam
   if(typeof RW15 === 'object' && RW15) Object.assign(window.__L5R_TEST__, {RW15, RANK_WINDOWS_ALIKE_ENABLED});
   // END RW15 rank-windows-seam
+  // PART H PHASE 15.2.11 BEGIN school-one-line-seam
+  if(typeof SL15 === 'object' && SL15) Object.assign(window.__L5R_TEST__, {SL15, SCHOOL_ONE_LINE_ENABLED});
+  // END SL15 school-one-line-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
