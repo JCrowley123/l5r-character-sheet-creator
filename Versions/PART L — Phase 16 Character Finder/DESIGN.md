@@ -6,7 +6,8 @@ is **approved and under way**: steps 1 to 3 are done. The book-reading step (25�
 answered all 183 questions and applied 32 evidence-backed rating changes (the last two with the owner's cap on the
 scoring, 29 November); 79 judgement calls wait for the owner's group
 (`audit/SHORT-LIST.md`). The owner's spot check passed ten of ten (27–29 November; `audit/SPOT-CHECK.md`), so the
-audited ratings stand. **Nothing is built and no application file is changed.**
+audited ratings stand. On 30 November the owner settled all 79 judgement calls by six rules (`audit/RULES-DRAFT.md`):
+34 more changes, every test passing, top six 81.7%. **Nothing is built and no application file is changed.**
 
 **Place:** a new Part, as the owner ruled and named: **Part L — New Player Help**, **Phase 16** (the next unused phase
 number; 11.4 was the first draft's number). Part L can later hold tutorials and a glossary. Code marker `PART L PHASE 16`
@@ -70,6 +71,13 @@ every purchase.
 |---|---|
 | Scoring cap | **Cap the evening-out boost at about ×1.4** (`MIN_LABEL_WEIGHT = 3`, section 6) **and apply Tsi Smith's held fix**, accepting a small fall in the "player who wants School X" measures (section 9) |
 | Spot check | **Passed ten of ten** (section 10) |
+
+**30 November 2026**
+
+| Item | Ruling |
+|---|---|
+| The 79 judgement calls | **Settled by six rules, not case by case** (`audit/RULES-DRAFT.md`): the owner chose every recommendation. A book-backed change goes in unless it measurably makes results worse; labels need the entry's evidence; a Home must be named (entry, then the two wikis); complexity counts what the player does in play under rules every table uses; Unusual only on the rubric's list; near-twins get a label only if it measurably helps |
+| The group's part | **The answer-code test only** (section 10, step 5): no expert judgement asked of them |
 
 ## 2. What it is built from
 
@@ -537,52 +545,52 @@ These ratings are a first draft by Claude. Section 10 is how they get checked.
 | Hiruma Bushi | Crab | Bushi | 4.5 | monster hunter, fast skirmisher · archer, stealth | the Wall, wilds | Straightforward | Common | Core Rulebook p.108 |
 | Hiruma Scout [Bushi] | Crab | Bushi | 4.5 | fast skirmisher, stealth · monster hunter | the Wall, wilds | Some extra | Unusual | Imperial Histories 1 p.147 |
 | Kaiu Engineer [Artisan/Bushi] | Crab | Artisan/Bushi | 4.5 | craftsman · commander, front line | battlefield, the Wall | Some extra | Uncommon | The Great Clans p.39 |
-| Kuni Shugenja | Crab | Shugenja (Earth) | 2.5 | battle magic, monster hunter · scholar | libraries and temples, the Wall | Involved | Common | Core Rulebook p.107 |
+| Kuni Shugenja | Crab | Shugenja (Earth) | 2.5 | battle magic, monster hunter · scholar | the Wall | Involved | Common | Core Rulebook p.107 |
 | Kuni Witch-Hunter [Monk] | Crab | Monk | 5.5 | investigator, monster hunter · mystic, traveller | the road, the Wall | Some extra | Uncommon | The Great Clans p.40 |
-| Toritaka Bushi | Crab or Falcon | Bushi | 5.5 | monster hunter, spirits and the dead · animal companion | the Wall, wilds | Some extra | Uncommon | Core Rulebook p.219 |
+| Toritaka Bushi | Crab or Falcon | Bushi | 5.5 | monster hunter, spirits and the dead · animal companion | the Wall | Some extra | Uncommon | Core Rulebook p.219 |
 | Yasuki Courtier | Crab | Courtier | 2.5 | merchant · diplomat, schemer | court | Some extra | Common | Core Rulebook p.107 |
 | Asahina Shugenja | Crane | Shugenja (Air) | 6.5 | healer, protective magic · artist, mystic | court, libraries and temples | Involved | Common | Core Rulebook p.110 |
 | Daidoji Iron Warrior [Bushi] | Crane | Bushi | 6.5 | bodyguard, front line · commander | battlefield, court | Straightforward | Common | Core Rulebook p.111 |
 | Daidoji Scout [Bushi] | Crane | Bushi | 3.5 | fast skirmisher, stealth · archer | battlefield, wilds | Some extra | Uncommon | The Great Clans p.70 |
 | Doji Courtier | Crane | Courtier | 6.5 | diplomat · artist | court | Some extra | Common | Core Rulebook p.110 |
-| Doji Magistrate [Bushi] | Crane | Bushi | 5.5 | bodyguard, investigator · unarmed | court, the road | Some extra | Uncommon | Emerald Empire p.170 |
+| Doji Magistrate [Bushi] | Crane | Bushi | 5.5 | bodyguard, investigator · unarmed | court, streets and shadows | Some extra | Uncommon | Emerald Empire p.170 |
 | Kakita Artisan | Crane | Artisan | 5.5 | artist · diplomat | court | Some extra | Uncommon | The Great Clans p.71 |
-| Kakita Bushi | Crane | Bushi | 6.5 | duelist · artist | court | Some extra | Common | Core Rulebook p.109 |
+| Kakita Bushi | Crane | Bushi | 6.5 | duelist · artist, fast skirmisher | court | Some extra | Common | Core Rulebook p.109 |
 | Kitsuki Investigator [Courtier] | Dragon | Courtier | 5.5 | investigator · diplomat, scholar | court, mountains | Some extra | Common | Core Rulebook p.114 |
 | Mirumoto Bushi | Dragon | Bushi | 4.5 | duelist · mystic | mountains | Some extra | Common | Core Rulebook p.112 |
 | Mirumoto Taoist Swordsman [Bushi] | Dragon | Bushi | 5.5 | mystic | mountains | Some extra | Uncommon | Emerald Empire p.221 |
 | Tamori Shugenja | Dragon | Shugenja (Earth) | 4.5 | battle magic, unusual magic · healer | mountains | Involved | Common | Core Rulebook p.113 |
 | The Hitomi Kikage Zumi Order [Monk] | Dragon | Monk | 4.5 | all-out attacker, unarmed · mystic | mountains | Involved | Unusual | Imperial Histories 1 p.215 |
 | The Hoshi Tsurui Zumi Order [Monk] | Dragon | Monk | 4.5 | mystic · unarmed | mountains | Involved | Unusual | Imperial Histories 1 p.214 |
-| The Togashi Tattooed Order [Monk] | Dragon | Monk | 4.5 | mystic, unarmed · traveller | mountains, the road | Involved | Common | Core Rulebook p.114 |
+| The Togashi Tattooed Order [Monk] | Dragon | Monk | 4.5 | mystic, unarmed · traveller | mountains | Involved | Common | Core Rulebook p.114 |
 | Akodo Bushi | Lion | Bushi | 6.5 | commander · front line | battlefield | Some extra | Common | Core Rulebook p.116 |
 | Ikoma Bard [Courtier] | Lion | Courtier | 6.5 | artist, diplomat · scholar | battlefield, court | Some extra | Common | Core Rulebook p.118 |
 | Ikoma Lion’s Shadow [Bushi] | Lion | Bushi | 3.5 | schemer, stealth | battlefield, court | Some extra | Uncommon | Emerald Empire p.109 |
-| Kitsu Shugenja | Lion | Shugenja (Water) | 6.5 | battle magic, spirits and the dead · scholar | battlefield, libraries and temples | Involved | Common | Core Rulebook p.117 |
+| Kitsu Shugenja | Lion | Shugenja (Water) | 6.5 | battle magic, spirits and the dead · scholar | battlefield | Involved | Common | Core Rulebook p.117 |
 | Lion Elite Spearmen [Bushi] | Lion | Bushi | 5.5 | front line · commander | battlefield | Straightforward | Uncommon | Naishou Province p.7 |
-| Matsu Beastmaster [Bushi] | Lion | Bushi | 5.5 | animal companion, front line | battlefield, wilds | Some extra | Uncommon | The Great Clans p.136 |
+| Matsu Beastmaster [Bushi] | Lion | Bushi | 5.5 | animal companion, front line | battlefield | Some extra | Uncommon | The Great Clans p.136 |
 | Matsu Berserker [Bushi] | Lion | Bushi | 6.5 | all-out attacker, front line | battlefield | Straightforward | Common | Core Rulebook p.119 |
-| Agasha Shugenja | Phoenix | Shugenja (Fire) | 4.5 | unusual magic · battle magic, scholar | libraries and temples | Involved | Common | Core Rulebook p.125 |
-| Asako Henshin [Monk] | Phoenix | Monk | 5.5 | mystic · scholar | libraries and temples | Involved | Uncommon | The Great Clans p.199 |
+| Agasha Shugenja | Phoenix | Shugenja (Fire) | 4.5 | unusual magic · scholar | libraries and temples | Involved | Common | Core Rulebook p.125 |
+| Asako Henshin [Monk] | Phoenix | Monk | 5.5 | mystic · scholar, unarmed | libraries and temples | Some extra | Uncommon | The Great Clans p.199 |
 | Asako Loremaster [Courtier] | Phoenix | Courtier | 6.5 | scholar · diplomat | court, libraries and temples | Some extra | Common | Core Rulebook p.124 |
 | Isawa Shugenja | Phoenix | Shugenja (chosen) | 4.5 | battle magic, scholar · mystic | libraries and temples | Involved | Common | Core Rulebook p.124 |
 | Shiba Artisan [Courtier] | Phoenix | Courtier | 4.5 | artist · mystic | libraries and temples | Some extra | Uncommon | Emerald Empire p.122 |
-| Shiba Bushi | Phoenix | Bushi | 5.5 | bodyguard · diplomat, mystic | court, libraries and temples | Some extra | Common | Core Rulebook p.123 |
-| Bayushi Bushi | Scorpion | Bushi | 2.5 | schemer · stealth | court, streets and shadows | Some extra | Common | Core Rulebook p.126 |
+| Shiba Bushi | Phoenix | Bushi | 5.5 | bodyguard · diplomat, mystic | libraries and temples | Some extra | Common | Core Rulebook p.123 |
+| Bayushi Bushi | Scorpion | Bushi | 2.5 | schemer · fast skirmisher, stealth | court | Some extra | Common | Core Rulebook p.126 |
 | Bayushi Courtier | Scorpion | Courtier | 2.5 | schemer · investigator | court | Some extra | Common | Core Rulebook p.127 |
 | Shosuro Actor [Ninja] | Scorpion | Ninja | 1.5 | schemer, stealth · artist | court, streets and shadows | Some extra | Unusual | The Great Clans p.227 |
 | Shosuro Infiltrator [Ninja] | Scorpion | Ninja | 1.5 | stealth · fast skirmisher | streets and shadows | Some extra | Unusual | Core Rulebook p.128 |
 | Soshi Magistrate [Bushi] | Scorpion | Bushi | 2.5 | investigator · schemer, unarmed | court, streets and shadows | Some extra | Uncommon | Emerald Empire p.171 |
 | Soshi Shugenja | Scorpion | Shugenja (Air) | 2.5 | schemer, stealth · unusual magic | court | Involved | Common | Core Rulebook p.127 |
-| Yogo Wardmaster [Shugenja] | Scorpion | Shugenja | 1.5 | protective magic · monster hunter | court | Involved | Uncommon | The Great Clans p.229 |
+| Yogo Wardmaster [Shugenja] | Scorpion | Shugenja | 1.5 | protective magic | court | Involved | Uncommon | The Great Clans p.229 |
 | Horiuchi Shugenja | Unicorn | Shugenja (Earth) | 4.5 | unusual magic · traveller | plains | Involved | Uncommon | The Great Clans p.257 |
 | Ide Emissary [Courtier] | Unicorn | Courtier | 5.5 | diplomat · traveller | court, plains | Some extra | Common | Core Rulebook p.131 |
-| Iuchi Shugenja | Unicorn | Shugenja (Water) | 5.5 | unusual magic, traveller · nature and weather | plains | Involved | Common | Core Rulebook p.130 |
+| Iuchi Shugenja | Unicorn | Shugenja (Water) | 5.5 | unusual magic, traveller · fast skirmisher | plains | Involved | Common | Core Rulebook p.130 |
 | Moto Bushi | Unicorn | Bushi | 3.5 | cavalry, front line · all-out attacker | battlefield, plains | Some extra | Common | Core Rulebook p.130 |
 | Moto Death Priest [Shugenja] | Unicorn | Shugenja (Earth) | 3.5 | spirits and the dead, unusual magic · battle magic | plains | Involved | Unusual | Imperial Histories 1 p.240 |
-| Moto Vindicator [Bushi] | Unicorn | Bushi | 3.5 | cavalry, monster hunter · front line | plains, the road | Some extra | Uncommon | The Great Clans p.258 |
+| Moto Vindicator [Bushi] | Unicorn | Bushi | 3.5 | cavalry, monster hunter · front line | plains, the Wall | Some extra | Uncommon | The Great Clans p.258 |
 | Shinjo Bushi | Unicorn | Bushi | 4.5 | cavalry · archer, traveller | plains | Some extra | Uncommon | Emerald Empire p.31 |
-| Utaku Battle Maiden [Bushi] | Unicorn | Bushi | 6.5 | cavalry · bodyguard | battlefield, plains | Some extra | Common | Core Rulebook p.132 |
+| Utaku Battle Maiden [Bushi] | Unicorn | Bushi | 6.5 | cavalry · bodyguard, fast skirmisher | battlefield, plains | Some extra | Common | Core Rulebook p.132 |
 | Utaku Mounted Infantry [Bushi] | Unicorn | Bushi | 5.5 | front line, traveller · cavalry | battlefield, plains | Straightforward | Unusual | Imperial Histories 2 p.168 |
 | Mantis Brawler [Bushi] | Mantis | Bushi | 3.5 | unarmed · sailor | sea, streets and shadows | Some extra | Uncommon | The Great Clans p.165 |
 | Moshi Shugenja | Mantis | Shugenja (Air) | 4.5 | nature and weather · sailor | sea | Involved | Common | Core Rulebook p.120 |
@@ -596,23 +604,23 @@ These ratings are a first draft by Claude. Section 10 is how they get checked.
 | Daigotsu Courtier | Spider | Courtier | 1 | schemer · forbidden power | court, streets and shadows | Some extra | Unusual | Core Rulebook p.213 |
 | Goju Ninja | Spider | Bushi | 0 | forbidden power, stealth · fast skirmisher | streets and shadows | Some extra | Unusual | The Great Clans p.280 |
 | Ninube Shugenja | Spider | Shugenja (Air) | 0 | forbidden power, stealth | streets and shadows | Involved | Unusual | The Great Clans p.281 |
-| The Order of the Spider Monks [Monk] | Spider | Monk | 1.5 | mystic, unarmed · forbidden power, front line | the road, streets and shadows | Involved | Unusual | Core Rulebook p.215 |
+| The Order of the Spider Monks [Monk] | Spider | Monk | 1.5 | mystic, unarmed · forbidden power, front line | streets and shadows | Some extra | Unusual | Core Rulebook p.215 |
 | Miya Herald [Courtier] | Imperial | Courtier | 6.5 | diplomat, traveller | court, the road | Some extra | Uncommon | Core Rulebook p.230 |
 | Otomo Courtier | Imperial | Courtier | 5.5 | schemer · diplomat | court | Some extra | Uncommon | Core Rulebook p.229 |
-| Seppun Guardsman [Bushi] | Imperial | Bushi | 6.5 | bodyguard · front line | court | Straightforward | Uncommon | Core Rulebook p.228 |
+| Seppun Guardsman [Bushi] | Imperial | Bushi | 6.5 | bodyguard · investigator | court | Straightforward | Uncommon | Core Rulebook p.228 |
 | Seppun Shugenja | Imperial | Shugenja (Fire) | 6.5 | protective magic · battle magic, bodyguard | court | Involved | Uncommon | Core Rulebook p.228 |
 | Ichiro Bushi | Badger | Bushi | 3.5 | front line, unarmed | mountains | Some extra | Uncommon | Core Rulebook p.215 |
-| Komori Shugenja | Bat | Shugenja (Air) | 4.5 | nature and weather, spirits and the dead · traveller | the road | Involved | Uncommon | Core Rulebook p.216 |
+| Komori Shugenja | Bat | Shugenja (Air) | 4.5 | spirits and the dead · nature and weather, traveller |  | Involved | Uncommon | Core Rulebook p.216 |
 | Heichi Bushi | Boar | Bushi | 3 | front line | mountains | Straightforward | Uncommon | Core Rulebook p.217 |
 | Tonbo Shugenja | Dragonfly | Shugenja (Water) | 4.5 | diplomat, spirits and the dead · mystic | court, mountains | Involved | Uncommon | Core Rulebook p.218 |
 | Kitsune Shugenja | Fox | Shugenja (Earth) | 4.5 | animal companion, nature and weather · spirits and the dead | wilds | Involved | Uncommon | Core Rulebook p.219 |
-| Usagi Bushi | Hare | Bushi | 4 | fast skirmisher | battlefield, wilds | Straightforward | Uncommon | Core Rulebook p.220 |
-| Fuzake Shugenja | Monkey | Shugenja (Earth) | 5.5 | healer · spirits and the dead | the road | Involved | Uncommon | Secrets of the Empire p.238 |
-| Toku Bushi | Monkey | Bushi | 5.5 | front line | the road | Straightforward | Uncommon | Core Rulebook p.221 |
+| Usagi Bushi | Hare | Bushi | 4 | fast skirmisher · all-out attacker | battlefield | Straightforward | Uncommon | Core Rulebook p.220 |
+| Fuzake Shugenja | Monkey | Shugenja (Earth) | 5.5 | healer · spirits and the dead |  | Involved | Uncommon | Secrets of the Empire p.238 |
+| Toku Bushi | Monkey | Bushi | 5.5 | front line | the road | Some extra | Uncommon | Core Rulebook p.221 |
 | Tsi Smith [Artisan] | Oriole | Artisan | 4.5 | craftsman |  | Some extra | Uncommon | Core Rulebook p.222 |
 | Morito Bushi | Ox | Bushi | 3.5 | cavalry, front line · fast skirmisher | plains | Some extra | Uncommon | Core Rulebook p.223 |
-| Chuda Shugenja [Snake] | Snake | Shugenja (Earth) | 4.5 | monster hunter · battle magic | the road | Involved | Unusual | Core Rulebook p.224 |
-| Suzume Bushi | Sparrow | Bushi | 6.5 | duelist · artist | the road | Straightforward | Uncommon | Core Rulebook p.225 |
+| Chuda Shugenja [Snake] | Snake | Shugenja (Earth) | 4.5 | monster hunter · battle magic |  | Involved | Unusual | Core Rulebook p.224 |
+| Suzume Bushi | Sparrow | Bushi | 6.5 | duelist · artist |  | Straightforward | Uncommon | Core Rulebook p.225 |
 | Kasuga Smuggler [Courtier] | Tortoise | Courtier | 2 | merchant, schemer · stealth | sea, streets and shadows | Some extra | Uncommon | Core Rulebook p.225 |
 | Yotsu Bushi School (Heroes of Rokugan) [Bushi] | Tiger | Bushi | 5.5 | bodyguard, stealth | streets and shadows | Some extra | Unusual | Imperial Histories 1 p.276 |
 | First Dawn Scholars [Monk] | Brotherhood of Shinsei | Monk | 5.5 | mystic, scholar | libraries and temples | Involved | Unusual | Imperial Histories 2 p.29 |
@@ -622,17 +630,17 @@ These ratings are a first draft by Claude. Section 10 is how they get checked.
 | Order of the Five Rings [Monk] | Brotherhood of Shinsei | Monk | 4 | mystic, schemer | the road | Involved | Unusual | Imperial Histories 2 p.102 |
 | Order of the Wind [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic · fast skirmisher | the road | Involved | Uncommon | Book of Air p.193 |
 | Shinmaki Order [Monk] | Brotherhood of Shinsei | Monk | 6.5 | mystic | mountains | Involved | Unusual | Emerald Empire p.206 |
-| Temple of Persistence [Monk] | Brotherhood of Shinsei | Monk | 3.5 | front line, unarmed · mystic | the road | Involved | Uncommon | Book of Earth p.205 |
+| Temple of Persistence [Monk] | Brotherhood of Shinsei | Monk | 3.5 | front line · mystic, unarmed | the road | Involved | Uncommon | Book of Earth p.205 |
 | Tengoku’s Fist [Monk] | Brotherhood of Shinsei | Monk | 4.5 | unarmed · mystic | the road | Involved | Uncommon | Book of Fire p.191 |
 | The Four Temples [Monk] | Brotherhood of Shinsei | Monk | 6.5 | diplomat, mystic · healer | court, the road | Involved | Uncommon | Core Rulebook p.231 |
 | The Order of Eternity [Monk] | Brotherhood of Shinsei | Monk | – | mystic · scholar | mountains | Involved | Uncommon | Book of Void p.193 |
-| The Order of Heroes [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic · monster hunter | the road | Involved | Uncommon | Core Rulebook p.232 |
+| The Order of Heroes [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic | the road | Involved | Uncommon | Core Rulebook p.232 |
 | The Order of Jurojin’s Blessing [Monk] | Brotherhood of Shinsei | Monk | 5.5 | healer · mystic | the road | Involved | Uncommon | Book of Water p.187 |
 | The Order of Rebirth [Monk] | Brotherhood of Shinsei | Monk | 6.5 | mystic, scholar | the road | Involved | Uncommon | Book of Fire p.190 |
 | The Order of the Nameless Gift [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic · front line | the road | Involved | Uncommon | Book of Earth p.205 |
-| The Shrine of Heaven’s Mirror [Monk] | Brotherhood of Shinsei | Monk | 3.5 | mystic, spirits and the dead | wilds | Involved | Unusual | Book of Water p.187 |
+| The Shrine of Heaven’s Mirror [Monk] | Brotherhood of Shinsei | Monk | 3.5 | mystic, spirits and the dead | wilds | Involved | Uncommon | Book of Water p.187 |
 | The Shrine of the Seven Thunders [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic · scholar | mountains | Involved | Uncommon | Core Rulebook p.232 |
-| The Temple of Heavenly Wisdom [Monk] | Brotherhood of Shinsei | Monk | 6.5 | artist, scholar · mystic | court | Involved | Uncommon | Book of Fire p.191 |
+| The Temple of Heavenly Wisdom [Monk] | Brotherhood of Shinsei | Monk | 6.5 | scholar · artist, mystic | court | Involved | Uncommon | Book of Fire p.191 |
 | The Temple of Kaimetsu-uo [Monk] | Brotherhood of Shinsei | Monk | 4.5 | diplomat, mystic · sailor | sea | Involved | Uncommon | Core Rulebook p.232 |
 | The Temple of Osano-Wo [Monk] | Brotherhood of Shinsei | Monk | 4.5 | front line, unarmed · mystic | the road | Involved | Uncommon | Core Rulebook p.233 |
 | The Temples of the Thousand Fortunes [Monk] | Brotherhood of Shinsei | Monk | 4.5 | mystic, spirits and the dead | the road | Involved | Uncommon | Core Rulebook p.233 |
@@ -996,8 +1004,8 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
 2. **The group's answer codes**, one per player with their character's School.
 3. **After the book step:** the owner's spot check passed ten of ten (29 November) and the review page is republished
    with the audited ratings (version 4). The owner capped the scoring boost and applied Tsi Smith's fix (29 November).
-   Next: the group's short list (`SHORT-LIST.md`), which also unlocks the four held monk changes; then the guides,
-   Clan by Clan.
+   The owner settled the 79 judgement calls by six rules (30 November; `audit/RULES-DRAFT.md`), so the group is not asked
+   to judge ratings. Next: the group's answer codes (step 5), then the guides, Clan by Clan.
 
 ## Files in this folder
 

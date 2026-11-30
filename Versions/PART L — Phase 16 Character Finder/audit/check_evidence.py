@@ -44,7 +44,7 @@ def template():
 def check(book_text):
     work = {w['name']: w['questions'] for w in json.load(open(WORK, encoding='utf-8'))}
     ev = {e['name']: e for e in json.load(open(EVIDENCE, encoding='utf-8'))}
-    problems, short, done = [], [], 0
+    problems, short, done, settled = [], [], 0, 0
     for name, questions in work.items():
         entry = ev.get(name)
         if not entry: problems.append('%s: no entry' % name); continue
@@ -64,11 +64,13 @@ def check(book_text):
             if text and a.get('evidence'):
                 run = shared_run(a['evidence'], text)
                 if run: problems.append('%s: evidence copies the book ("%s ..."): rewrite in our own words' % (name, run))
-            if a['decision'] == 'unsure' or a.get('confidence') == 'judgement':
+            if (a['decision'] == 'unsure' or a.get('confidence') == 'judgement') and not a.get('ruling'):
                 short.append((name, q, a))
+            if a.get('ruling'): settled += 1
             done += 1
     lines = ['# Short list for the group', '',
-             'Judgement calls the evidence could not settle (rating audit, step 5). For each: keep, change or remove, and why.', '']
+             'Judgement calls the evidence could not settle (rating audit, step 5). For each: keep, change or remove, and why.', '',
+             '%d judgement calls are settled by the owner\'s rules (`RULES-DRAFT.md`, `RULES-DETAIL.md`). Open: %d.' % (settled, len(short)), '']
     for name, q, a in short:
         lines.append('- **%s**: %s %s' % (name, q, ('Evidence so far: ' + a['evidence']) if a.get('evidence') else ''))
     open(os.path.join(HERE, 'SHORT-LIST.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')

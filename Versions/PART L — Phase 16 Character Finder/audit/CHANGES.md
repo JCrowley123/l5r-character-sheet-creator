@@ -40,6 +40,47 @@ evidence for each change, in our own words, is in `book-evidence.json`.
 
 **The cap (the owner, 29 November 2026).** The scoring's evening-out boost is capped at about ×1.4 (`MIN_LABEL_WEIGHT = 3` in `prototype/finder.py`), so Tsi Smith, now rated with one label and no Home, is no longer over-promoted. Measured over eight seeds: top six 81.77% to 81.44% and early exit 78.14% to 77.92%, almost all of it Tsi Smith itself (found 71% of the time, was 96%); "Words" results stay healthy (67.9%). Higher caps were worse (label-count bias returns; with no boost at all 13 Schools become hard to find). The cap does not help the other held changes below.
 
+## The owner's six decisions (30 November 2026)
+
+The 79 judgement calls were settled by rules the owner approved, not case by case (`RULES-DRAFT.md`; every question's ruling in `RULES-DETAIL.md` and in `book-evidence.json`). 34 changes applied across 27 Schools; all tests pass with no pass mark moved (top six 81.1% to 81.7%; eight-seed means up on every measure). The 14 Homes no entry names were checked on both wikis: only the Kasuga's "sea" is supported (foreign ports), so it stays and the other 13 go.
+
+| School | Rating | Old | New | Ruling |
+|---|---|---|---|---|
+| Kakita Bushi | also labels |  | + fast skirmisher | Rule A |
+| Agasha Shugenja | labels | battle magic | (removed) | Rule A |
+| Asako Henshin [Monk] | also labels |  | + unarmed | Rule A |
+| Yogo Wardmaster [Shugenja] | labels | monster hunter | (removed) | Rule A |
+| Iuchi Shugenja | labels | nature and weather | (removed) | Rule A |
+| Iuchi Shugenja | also labels |  | + fast skirmisher | Rule A |
+| Utaku Battle Maiden [Bushi] | also labels |  | + fast skirmisher | Rule A |
+| Seppun Guardsman [Bushi] | labels | front line | (removed) | Rule A |
+| Seppun Guardsman [Bushi] | also labels |  | + investigator | Rule A |
+| Komori Shugenja | main to also | nature and weather | also label | Rule A |
+| Usagi Bushi | also labels |  | + all-out attacker | Rule A |
+| The Order of Heroes [Monk] | labels | monster hunter | (removed) | Rule A |
+| Temple of Persistence [Monk] | main to also | unarmed | also label | Rule A |
+| The Temple of Heavenly Wisdom [Monk] | main to also | artist | also label | Rule A |
+| Bayushi Bushi | also labels |  | + fast skirmisher | Rule A |
+| Doji Magistrate [Bushi] | Homes | the road | streets and shadows | Rule B |
+| Moto Vindicator [Bushi] | Homes | the road | the Wall | Rule B |
+| Kuni Shugenja | Homes | libraries and temples | (none) | Rule B, wiki check |
+| Toritaka Bushi | Homes | wilds | (none) | Rule B, wiki check |
+| The Togashi Tattooed Order [Monk] | Homes | the road | (none) | Rule B, wiki check |
+| Kitsu Shugenja | Homes | libraries and temples | (none) | Rule B, wiki check |
+| Matsu Beastmaster [Bushi] | Homes | wilds | (none) | Rule B, wiki check |
+| Shiba Bushi | Homes | court | (none) | Rule B, wiki check |
+| Bayushi Bushi | Homes | streets and shadows | (none) | Rule B, wiki check |
+| The Order of the Spider Monks [Monk] | Homes | the road | (none) | Rule B, wiki check |
+| Komori Shugenja | Homes | the road | (none) | Rule B, wiki check |
+| Usagi Bushi | Homes | wilds | (none) | Rule B, wiki check |
+| Fuzake Shugenja | Homes | the road | (none) | Rule B, wiki check |
+| Chuda Shugenja [Snake] | Homes | the road | (none) | Rule B, wiki check |
+| Suzume Bushi | Homes | the road | (none) | Rule B, wiki check |
+| Asako Henshin [Monk] | complexity |  | Some extra | Rule C |
+| The Order of the Spider Monks [Monk] | complexity |  | Some extra | Rule C |
+| Toku Bushi | complexity |  | Some extra | Rule C |
+| The Shrine of Heaven’s Mirror [Monk] | how unusual | Unusual | Uncommon | Rule D |
+
 ## Clear decisions held back (not applied)
 
 | School | Decision | Page | Why held |
@@ -47,3 +88,13 @@ evidence for each change, in our own words, is in `book-evidence.json`.
 | The Temple of Kaimetsu-uo [Monk] | Remove sailor; remove the sea home | Core Rulebook p.232 | Removing them leaves no Home and little to tell it apart from other peace-minded monk orders. The cap of 29 November does not help it (measured). |
 | Order of the Wind [Monk] | Remove fast skirmisher | Book of Air p.193 | Together with the one above and Peaceful Repose, these removals take away wrong labels that were nonetheless the only thing telling these monk orders apart (nearly all share "mystic"). Over eight seeds, applying them lowered top six by 0.6 points and early exit by 0.8. They should go in together with the near-twin labels proposed on SHORT-LIST.md, once the group has settled those. |
 | Order of Peaceful Repose [Monk] | Remove healer; add mystic | Secrets of the Empire p.242 | As above: swapping its distinctive label for the common "mystic" made it the hardest School to find (0.0). |
+| Doji Magistrate [Bushi] | Move to also: "bodyguard" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Ikoma Lion’s Shadow [Bushi] | Move to also: "stealth" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Isawa Shugenja | Remove "battle magic" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Shosuro Infiltrator [Ninja] | Remove "fast skirmisher" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Soshi Shugenja | Remove "unusual magic" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| The Four Temples [Monk] | Remove "healer" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| The Temple of Osano-Wo [Monk] | Move to also: "front line" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Fukurokujin’s Eyes [Monk] | Move to also: "investigator" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| The Order of Rebirth [Monk] | Move to also: "scholar" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |
+| Order of the Five Rings [Monk] | Remove "schemer" | Rule A | Decision 1 (30 November): measured worse for players when applied; see `RULES-DRAFT.md`. |

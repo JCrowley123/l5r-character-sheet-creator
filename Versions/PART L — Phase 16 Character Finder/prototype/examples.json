@@ -56,15 +56,11 @@
     "Crab"
    ],
    [
-    "Toku Bushi",
-    "Monkey"
+    "Daidoji Iron Warrior [Bushi]",
+    "Crane"
    ]
   ],
   "soft": [
-   [
-    "Daidoji Iron Warrior [Bushi]",
-    "Crane"
-   ],
    [
     "Heichi Bushi",
     "Boar"
@@ -72,6 +68,10 @@
    [
     "Matsu Berserker [Bushi]",
     "Lion"
+   ],
+   [
+    "Toku Bushi",
+    "Monkey"
    ],
    [
     "Lion Elite Spearmen [Bushi]",
@@ -133,30 +133,30 @@
   ],
   "hard": [
    [
-    "The Order of Heroes [Monk]",
-    "Brotherhood of Shinsei"
-   ],
-   [
     "Kuni Witch-Hunter [Monk]",
     "Crab"
+   ],
+   [
+    "The Temples of the Thousand Fortunes [Monk]",
+    "Brotherhood of Shinsei"
    ]
   ],
   "soft": [
    [
-    "The Temples of the Thousand Fortunes [Monk]",
-    "Brotherhood of Shinsei"
+    "Toritaka Bushi",
+    "Crab"
    ],
    [
     "Mirumoto Taoist Swordsman [Bushi]",
     "Dragon"
    ],
    [
-    "Toritaka Bushi",
-    "Crab"
+    "The Order of Heroes [Monk]",
+    "Brotherhood of Shinsei"
    ],
    [
-    "Moto Vindicator [Bushi]",
-    "Unicorn"
+    "Asako Henshin [Monk]",
+    "Phoenix"
    ]
   ],
   "wild": [

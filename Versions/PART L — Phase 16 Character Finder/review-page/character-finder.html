@@ -135,13 +135,13 @@ footer { margin-top: 3rem; font-family: var(--f-ui); font-size: .8rem; color: va
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Design · Part L — New Player Help, Phase 16 · updated 29 November 2026</div>
+    <div class="eyebrow">Design · Part L — New Player Help, Phase 16 · updated 30 November 2026</div>
     <h1>Character Finder</h1>
     <p class="lede">An optional questionnaire for players who don't know what to play. Up to twelve multiple-choice questions narrow the app's 105 Basic Schools down to one or two best matches and four more worth a look. Each one opens a guide, and a Build button hands the choice to the creation wizard.</p>
-    <div class="status">Design approved, with all your rulings applied. Scoring is at version 2 and has automated tests with pass marks. The rating audit's book step is done and your spot check passed ten of ten. 32 rating changes are applied, with the scoring cap you chose on 29 November, and this page uses them. The group's short list comes next. Nothing is built yet. The full document is <code>Versions/PART L — Phase 16 Character Finder/DESIGN.md</code> on branch <code>claude/serene-ride-ojsryb</code>.</div>
+    <div class="status">Design approved, with all your rulings applied. Scoring is at version 2 and has automated tests with pass marks. The rating audit is done: the book step, your spot check (ten of ten), the scoring cap, and your six rules for the questions the books left open. This page uses the resulting ratings. Your group's answer codes come next. Nothing is built yet. The full document is <code>Versions/PART L — Phase 16 Character Finder/DESIGN.md</code> on branch <code>claude/serene-ride-ojsryb</code>.</div>
     <div class="facts">
       <div class="fact"><b>105</b><span>Basic Schools rated, every Clan</span></div>
-      <div class="fact"><b>81.1%</b><span>find the School they want in the top six (target 90%)</span></div>
+      <div class="fact"><b>81.7%</b><span>find the School they want in the top six (target 90%)</span></div>
       <div class="fact"><b>0.11</b><span>label-count bias, down from 0.60</span></div>
       <div class="fact"><b>21 / 21</b><span>reliability tests pass</span></div>
     </div>
@@ -220,17 +220,17 @@ footer { margin-top: 3rem; font-family: var(--f-ui); font-size: .8rem; color: va
       </tbody>
     </table></div>
     <p class="smeta">21 tests with pass marks, all passing, and one more waiting for your group (below). The full list is in DESIGN.md section 9.</p>
-    <h3>After the book step and the cap</h3>
+    <h3>After the book step, the cap and your rules</h3>
     <div class="tbl"><table>
-      <thead><tr><th>Test</th><th>Before</th><th>Book step (26 Nov)</th><th>With the cap (29 Nov)</th></tr></thead>
+      <thead><tr><th>Test</th><th>Before</th><th>Book step (26 Nov)</th><th>Cap (29 Nov)</th><th>Your rules (30 Nov)</th></tr></thead>
       <tbody>
-        <tr><td>Player who wants School X finds it in the top six</td><td class="num">81.3%</td><td class="num">81.6%</td><td class="num"><b>81.1%</b></td></tr>
-        <tr><td>… gets it as a best match</td><td class="num">62.3%</td><td class="num">61.9%</td><td class="num"><b>62.0%</b></td></tr>
-        <tr><td>… stopping after question 9</td><td class="num">78.0%</td><td class="num">77.7%</td><td class="num"><b>77.5%</b></td></tr>
-        <tr><td>Schools such a player rarely finds</td><td class="num">5</td><td class="num">4</td><td class="num"><b>4</b></td></tr>
+        <tr><td>Player who wants School X finds it in the top six</td><td class="num">81.3%</td><td class="num">81.6%</td><td class="num">81.1%</td><td class="num"><b>81.7%</b></td></tr>
+        <tr><td>… gets it as a best match</td><td class="num">62.3%</td><td class="num">61.9%</td><td class="num">62.0%</td><td class="num"><b>63.4%</b></td></tr>
+        <tr><td>… stopping after question 9</td><td class="num">78.0%</td><td class="num">77.7%</td><td class="num">77.5%</td><td class="num"><b>78.0%</b></td></tr>
+        <tr><td>Schools such a player rarely finds</td><td class="num">5</td><td class="num">4</td><td class="num">4</td><td class="num"><b>4</b></td></tr>
       </tbody>
     </table></div>
-    <p>All tests still pass. Four pass marks moved down by 0.1 to 0.3 points; each move was checked over eight runs with different random players first and is recorded with its reason in DESIGN.md section 9. <b>The cap</b> (your decision, 29 November): no School's label points are boosted more than about 1.4 times, so a School rated with a single label can't crowd out others. That let Tsi Smith's fix go in; its small cost is mostly Tsi Smith itself, now found 7 times in 10 instead of almost always.</p>
+    <p>All tests still pass. Four pass marks moved down by 0.1 to 0.3 points; each move was checked over eight runs with different random players first and is recorded with its reason in DESIGN.md section 9. <b>The cap</b> (your decision, 29 November): no School's label points are boosted more than about 1.4 times, so a School rated with a single label can't crowd out others. That let Tsi Smith's fix go in; its small cost is mostly Tsi Smith itself, now found 7 times in 10 instead of almost always. <b>Your six rules</b> (30 November) settled the 79 questions the books left open and improved every measure, with no pass mark moved.</p>
     <h3>Why tuning can't reach 90%</h3>
     <p>Trying different settings only moved "finds it in the top six" between 77% and 81%. What's left is in the ratings: near-twin Schools with almost the same labels (Goju Ninja and Shosuro Infiltrator, Agasha and Tamori, many monk orders), and labels that look wrong. For example, a player who answers only "a sword, the front line, the Wall" gets the Boar and Badger Schools ahead of Hida Bushi, because the draft gave them a "Wall" home. The book step fixed that one: Hida Bushi now comes first. Better ratings are the way to 90%, and the rest of the gap is mostly near-twin monk orders that only your group's judgement calls can separate.</p>
     <h3>Early exit after question 9 (your decision)</h3>
@@ -277,13 +277,15 @@ footer { margin-top: 3rem; font-family: var(--f-ui); font-size: .8rem; color: va
       <tbody>
         <tr><td>Questions answered</td><td class="num"><b>183 of 183</b></td></tr>
         <tr><td>Clear answers / judgement calls for your group</td><td class="num">104 / 79</td></tr>
-        <tr><td>Rating changes applied</td><td class="num"><b>32, across 25 Schools</b></td></tr>
-        <tr><td>Clear changes held back</td><td class="num">4, across 3 monk orders</td></tr>
+        <tr><td>Rating changes applied</td><td class="num"><b>32 from the books, 34 from your rules</b></td></tr>
+        <tr><td>Changes held back</td><td class="num">14, across 13 Schools</td></tr>
+        <tr><td>Questions the books left open</td><td class="num"><b>79, all settled by your six rules</b></td></tr>
         <tr><td>Your spot check</td><td class="num"><b>10 of 10 passed</b></td></tr>
       </tbody>
     </table></div>
     <p>Among the changes: the Badger and Boar lose the "Wall" home (the Boar's home is the Twilight Mountains); "duelist" goes from Akodo, Bayushi Bushi, Shinjo and the Taoist Swordsman, none of which has a duelling Technique; Shinjo gains "archer" and Morito "fast skirmisher"; and the Hoshi and Hitomi tattooed orders are told apart as the book tells them apart. The full list, with pages, is <code>audit/CHANGES.md</code>.</p>
-    <p><b>Held back:</b> four changes for Kaimetsu-uo, Order of the Wind and Peaceful Repose. The book says the labels are wrong, but each is the only thing telling that monk order apart from the others, so removing it made results worse. They wait for your group's labels. Tsi Smith's two changes were held too until your scoring cap of 29 November let them go in.</p>
+    <p><b>Held back:</b> 14 changes the books support but that measurably made results worse for players, under your first rule ("the book goes in unless it makes results worse"). Removing a wrong label from a School makes the scoring recommend it more widely, so, for example, taking "battle magic" from Isawa sent Isawa to players asking for healing magic. They stay listed, with reasons, in <code>audit/CHANGES.md</code>.</p>
+    <p><b>The questions the books left open</b> (79) were settled by six rules you approved on 30 November, not case by case, so your group is not asked to judge any rating. See <code>audit/RULES-DRAFT.md</code>.</p>
     <h3>Step 5: your group, for free</h3>
     <p>Ask each player to answer Try it as their own character. After the results, the page shows an answer code. Send me each code with that player's School (no names needed). A test then checks that every player's real School is in their top six.</p>
     <p><b>Your part, as a non-expert:</b> approve the rubric, spot-check about ten Schools by opening the cited page, and pass the short disagreement list to your group. If more than one of the ten is wrong, the audit is redone. Near-twins are handled inside the audit: wherever the evidence separates them, the difference becomes a label.</p>
@@ -291,7 +293,7 @@ footer { margin-top: 3rem; font-family: var(--f-ui); font-size: .8rem; color: va
 
   <section id="schools">
     <h2>All Schools and their ratings</h2>
-    <p>The rating of each School after the book step. Your group's judgement calls may still change some. Main labels count double. Type, Honor, Family, page and Rank 1 Technique come from the app's own data.</p>
+    <p>The rating of each School after the book step and your six rules. Main labels count double. Type, Honor, Family, page and Rank 1 Technique come from the app's own data.</p>
     <div class="filters">
       <input id="f-search" type="search" placeholder="Search a School, Clan or label" aria-label="Search Schools">
       <select id="f-type" aria-label="Type"><option value="">Every type</option></select>
@@ -423,8 +425,7 @@ footer { margin-top: 3rem; font-family: var(--f-ui); font-size: .8rem; color: va
   <section id="open">
     <h2>Next</h2>
     <ol class="asks">
-      <li><b>Your group's short list:</b> 79 judgement calls in <code>audit/SHORT-LIST.md</code>, many with a suggested label. Their answers also unlock the four held monk changes.</li>
-      <li><b>Your group's answer codes:</b> one per player, with their character's School.</li>
+      <li><b>Your group's answer codes:</b> each player answers Try it as their own character and sends the code with their character's School. No expertise needed.</li>
       <li><b>Then the guides,</b> Clan by Clan.</li>
     </ol>
   </section>

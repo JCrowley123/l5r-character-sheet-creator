@@ -82,7 +82,8 @@
     "evidence": "Rank 1 boosts attacks only in the Attack Stance, the ordinary fighting stance, plus a rations perk. Strictly a condition, but nothing to spend or choose.",
     "page": "Core Rulebook p.108",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Hiruma Scout [Bushi]\" (rated 86% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -91,7 +92,8 @@
     "evidence": "The Bushi School is an evasive melee fighter who picks off key foes, with Stealth only as a Skill. The Scout School (Imperial Histories 1 p.147) is built on Stealth: Initiative from it, near-invisibility and striking from hiding. Proposal: Hiruma Bushi main skirmisher and monster-hunter; Hiruma Scout main stealth. The rubric has no scout label.",
     "page": "Core Rulebook p.108",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Already apart: the Scout is Unusual, belongs to one era and leads with stealth. No change. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -114,7 +116,8 @@
     "evidence": "Their study is of Shadowlands creatures for fighting them; the entry names no library, temple or school as their place. Their setting is the Wall.",
     "page": "Core Rulebook p.107",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"libraries and temples\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -142,7 +145,8 @@
     "evidence": "Animal Handling (Falcons) is a School Skill and the Techniques are all named for the falcon, but none involves an animal. A weak also label.",
     "page": "Core Rulebook p.219",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"wilds\" right? Forests and wild places.",
@@ -151,7 +155,8 @@
     "evidence": "Hunting is taught at rank 2, but the text is about fighting spirit-realm creatures and says nothing of forests or wild country.",
     "page": "Core Rulebook p.219",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"wilds\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "How unusual: rated Uncommon, rubric says Common (Core Rulebook, Great Clan).",
@@ -183,7 +188,8 @@
     "evidence": "Yasuki win people by finding and supplying what they want (a Commerce bonus, reading desires, a social bonus after providing it). Yoritomo (Core Rulebook p.121) win by bullying and work with pirates and lawless types. Proposal: Yasuki merchant, also diplomat and schemer; Yoritomo schemer and merchant with the sea home. Dropping the Yasuki sea home separates them.",
     "page": "Core Rulebook p.107",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Already separated: the Yasuki lost the sea Home in the book step (26 November). [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -220,7 +226,8 @@
     "evidence": "Battle is a School Skill, but the text makes them the rank and file of the Crane armies, not their leaders, and no Technique helps troops. A weak also label.",
     "page": "Core Rulebook p.111",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"battlefield\" right? Battlefields, armies and soldiers.",
@@ -247,7 +254,8 @@
     "evidence": "The Daidoji are bodyguards first: three Techniques build on the Guard Maneuver and taking blows for a charge. The Spearmen (Naishou Province p.7) are spear and polearm specialists who also hurl javelins and have no guarding Technique. Proposal: Daidoji main bodyguard and front line; Spearmen front line without bodyguard.",
     "page": "Core Rulebook p.111",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Already separated: the Spearmen lost \"bodyguard\" in the book step (26 November). [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -307,7 +315,8 @@
     "evidence": "Law officers who subdue and disarm rather than kill; students mostly serve as yoriki or patrol guards. No Technique guards another person, though the family's aim is to protect its people.",
     "page": "Emerald Empire p.170",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"bodyguard\" from main to also label (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Should \"unarmed\" be added? Fights without weapons: grappling, wrestling or martial arts.",
@@ -325,7 +334,8 @@
     "evidence": "Students patrol borders and keep order in cities and towns; Horsemanship is taught but nothing speaks of wandering. Keeping order in towns fits city streets better than the road.",
     "page": "Emerald Empire p.170",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" becomes \"streets and shadows\" (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -339,7 +349,8 @@
     "evidence": "Tea Ceremony is a School Skill and the family prizes the arts, but the book stresses that the School teaches the duel almost alone. A weak also label.",
     "page": "Core Rulebook p.109",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Should \"skirmisher\" be added? Fast and mobile: movement, Initiative or hit-and-run Techniques.",
@@ -348,7 +359,8 @@
     "evidence": "Not added. Their Initiative bonus serves to strike first, in the duel and the skirmish; there is no movement or hit-and-run Technique.",
     "page": "Core Rulebook p.109",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"fast skirmisher\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -376,7 +388,8 @@
     "evidence": "Only one free Lore Skill is taught. The School prizes evidence, keen observation and near-perfect memory, which is detective work rather than study.",
     "page": "Core Rulebook p.114",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Should \"schemer\" be added? Gets their way by secrets, leverage, deceit or fear.",
@@ -408,7 +421,8 @@
     "evidence": "Mirumoto Bushi fight with two swords and have a duelling Technique (Rank 2 adds Kenjutsu to iaijutsu rolls in the Center Stance). The Taoist Swordsman (Emerald Empire p.221) fights unarmoured with one sword, gaining Reduction, and has no duelling Technique. Proposal: Mirumoto keep duelist; Taoist Swordsman lose duelist (its own answer) and gain front line for the Reduction.",
     "page": "Core Rulebook p.113",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: The Taoist Swordsman lost \"duelist\" in the book step. Tested adding \"front line\" to it as well: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -468,7 +482,8 @@
     "evidence": "The Core entry does not describe them as wanderers; only one sample tattoo (Centipede) lets them cross great distances in a day.",
     "page": "Core Rulebook p.115",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"road\" right? The road: wanderers, messengers, travelling monks.",
@@ -477,7 +492,8 @@
     "evidence": "Nothing in the Core entry places them on the road; the support for this home is their reputation as roaming monks, not this page.",
     "page": "Core Rulebook p.114",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "How unusual: rated Uncommon, rubric says Common (Core Rulebook, Great Clan).",
@@ -509,7 +525,8 @@
     "evidence": "Both are monks devoted to the spirit, but the Shinmaki (Emerald Empire p.206) are isolated Brotherhood scholars of an obscure sutra with Divination and a gift with commoners; the Tsurui Zumi are Dragon tattooed monks with kiho and unarmed training. Proposal: Shinmaki also spirits (Divination, telling fortunes); Hoshi also unarmed.",
     "page": "Imperial Histories 1 p.214",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"spirits and the dead\" to the Shinmaki: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -546,7 +563,8 @@
     "evidence": "Stealth is a School Skill and the group is described as small and secretive, but no Technique uses Stealth. Arguably an also label rather than a main one.",
     "page": "Emerald Empire p.109",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"stealth\" from main to also label (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is \"schemer\" right? Gets their way by secrets, leverage, deceit or fear.",
@@ -587,7 +605,8 @@
     "evidence": "Their practice is ancient ritual and contact with ancestors, which suits temples, but the entry names no temple or library; their other focus is magic for the battlefield.",
     "page": "Core Rulebook p.117",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"libraries and temples\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -610,7 +629,8 @@
     "evidence": "Battle is a School Skill and they serve as units within the Lion armies, but no Technique leads or aids troops. A weak also label.",
     "page": "Naishou Province p.7",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"court\" right? Courts and castles: a Courtier School, or the description centres on court life.",
@@ -633,7 +653,8 @@
     "evidence": "They live among half-tamed warcats and are known as wild and uncivilised, serving on raids and reconnaissance; but no forest or wild country is named.",
     "page": "The Great Clans p.136",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"wilds\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Complexity: rated Some extra, rubric says Straightforward (Rank 1 is a constant bonus).",
@@ -656,7 +677,8 @@
     "evidence": "The entry is about experiment, alchemy and blending elements, and the Technique lets them swap the Ring used to cast; nothing speaks of destroying foes beyond their Fire affinity.",
     "page": "Core Rulebook p.125",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"battle magic\" (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -670,7 +692,8 @@
     "evidence": "Jiujutsu is a School Skill and Rank 4 raises their unarmed damage, but the School centres on bending Traits and riddling the elements, so at most an also label.",
     "page": "The Great Clans p.199",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"unarmed\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Complexity: rated Involved, rubric says Some extra (Rank 1 has: Contested, Raises?, if, per, unaware).",
@@ -679,7 +702,8 @@
     "evidence": "No spells, kiho or tattoos appear in the entry, so the rubric makes it Some extra; but its Rank 1 power, raising or lowering Traits a set number of times a day, is a lot for a new player to track.",
     "page": "The Great Clans p.199",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: complexity becomes Some extra (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"First Dawn Scholars [Monk]\" (rated 100% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -688,7 +712,8 @@
     "evidence": "The Henshin are a secretive Phoenix sect seeking perfection of the soul by tricking the elements. The First Dawn Scholars (Imperial Histories 2 p.29) are the Owl Clan's order in the Togashi Dynasty, keeping a great library on the ancient pre-human world. Proposal: First Dawn main scholar with the library home and Unusual; Henshin main mystic, also unarmed.",
     "page": "The Great Clans p.199",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Separated by Rule A: the Henshin gain \"unarmed\" (applied). [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -702,7 +727,8 @@
     "evidence": "The book says the School has no particular specialisation and is simply the finest at casting in general, with a chosen Affinity; destruction is not its theme, though nothing stops an Isawa from being a battle mage.",
     "page": "Core Rulebook p.124",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"battle magic\" (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries.",
@@ -748,7 +774,8 @@
     "evidence": "Described as peaceful warrior-scholars who seek any option short of killing, but they learn no social Skill and no Technique persuades anyone. A weak also label.",
     "page": "Core Rulebook p.123",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"court\" right? Courts and castles: a Courtier School, or the description centres on court life.",
@@ -757,7 +784,8 @@
     "evidence": "Their role is yojimbo to the Isawa and warrior-scholar; the entry never mentions court life.",
     "page": "Core Rulebook p.123",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"court\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -789,7 +817,8 @@
     "evidence": "Taught manipulation, stealth and sometimes poison as weapons of discord; no city streets or criminals are named.",
     "page": "Core Rulebook p.126",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"streets and shadows\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -831,7 +860,8 @@
     "evidence": "Their speed comes only from striking out of hiding (Rank 3); there is no movement, Initiative or hit-and-run Technique. Ambush belongs under stealth.",
     "page": "Core Rulebook p.128",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"fast skirmisher\" (held: made results worse) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -863,7 +893,8 @@
     "evidence": "Rank 1 is mostly constant (an Intimidation bonus and melee damage) but the bonus grows against lower Status, a small condition.",
     "page": "Emerald Empire p.171",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -886,7 +917,8 @@
     "evidence": "Silent casting and illusions are not among the rubric's kinds of unusual magic (alchemy, experiment, talismans, foreign or multi-element).",
     "page": "Core Rulebook p.127",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"unusual magic\" (held: made results worse) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -900,7 +932,8 @@
     "evidence": "The School is about paper wards and protective charms. Taint-hunting belongs to the Kuroiban Alternate Path on the next page, not to the School itself.",
     "page": "The Great Clans p.229",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"monster hunter\" (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -914,7 +947,8 @@
     "evidence": "Horiuchi make meishodo amulets, a blend of gaijin and Rokugani magic that stores one spell for quick casting, and the Core Rulebook's family entry (p.129) says they specialise in defensive and protective magic. The Iuchi (Core Rulebook p.130) speed others' movement and favour Travel spells. Proposal: Horiuchi main unusual magic, also protective magic in place of traveller; Iuchi main traveller and unusual magic.",
     "page": "The Great Clans p.257",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"protective magic\" to the Horiuchi: no measurable gain, so not added. (Rule A gives the Iuchi \"fast skirmisher\".) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -942,7 +976,8 @@
     "evidence": "The entry speaks of open-plains teaching, talismans and Travel magic; nothing about weather, animals, forests or the sea.",
     "page": "Core Rulebook p.130",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"nature and weather\" (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Should \"skirmisher\" be added? Fast and mobile: movement, Initiative or hit-and-run Techniques.",
@@ -951,7 +986,8 @@
     "evidence": "Their Technique gives an ally an extra Move Action and they favour Travel spells, which meets the rubric's movement test, though the label fits a caster awkwardly.",
     "page": "Core Rulebook p.131",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"fast skirmisher\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1011,7 +1047,8 @@
     "evidence": "Sworn to destroy the Tainted Moto and trained with the Crab; the entry is about the Shadowlands, not wandering.",
     "page": "The Great Clans p.258",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" becomes \"the Wall\" (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1048,7 +1085,8 @@
     "evidence": "Not added. Rank 2 can add to Initiative and Rank 4 charges, but both serve mounted combat, which the cavalry label already covers.",
     "page": "Core Rulebook p.132",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"fast skirmisher\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"battlefield\" right? Battlefields, armies and soldiers.",
@@ -1080,7 +1118,8 @@
     "evidence": "Rank 1's only choice is a weapon picked once when the character is made; after that it is a steady bonus. Arguably Some extra by the rubric's letter.",
     "page": "Imperial Histories 2 p.169",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1195,7 +1234,8 @@
     "evidence": "The entry mentions spreading their founder's teaching but never wandering or travel.",
     "page": "Core Rulebook p.215",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Complexity: rated Involved, rubric says Some extra (Rank 1 has: against).",
@@ -1204,7 +1244,8 @@
     "evidence": "None of the five Techniques is a kiho, spell or tattoo, so the rubric gives Some extra; whether these monks may also buy kiho under the general monk rules is for the group.",
     "page": "Core Rulebook p.215",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: complexity becomes Some extra (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1218,7 +1259,8 @@
     "evidence": "They wear light armour and their defence is about the charge: spotting threats and, at Rank 5, taking a blow meant for the one they guard. Nothing gives Reduction or endurance.",
     "page": "Core Rulebook p.228",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"front line\" (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Should \"stealth\" be added? Works unseen: Stealth, ambush, disguise, infiltration or scouting.",
@@ -1236,7 +1278,8 @@
     "evidence": "Rank 1 aids Investigation against ambushes and Rank 3 sees through every disguise and illusion, but this serves the guard's watchfulness, not detective work.",
     "page": "Core Rulebook p.228",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"investigator\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1305,7 +1348,8 @@
     "evidence": "Their source is the bat spirits of the animal realm and their gift is carrying messages through the kami; nothing about weather, forests or animals as such.",
     "page": "Core Rulebook p.216",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"nature and weather\" from main to also label (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is \"traveller\" right? Always on the move: wanderers, roads, journeys beyond their Clan's lands.",
@@ -1314,7 +1358,8 @@
     "evidence": "They carry messages quickly by magic rather than travelling; the clan is young and its people are described as eager learners.",
     "page": "Core Rulebook p.217",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"road\" right? The road: wanderers, messengers, travelling monks.",
@@ -1323,7 +1368,8 @@
     "evidence": "Nothing places them on the road; their Technique sends whispered messages over long distances without the caster moving.",
     "page": "Core Rulebook p.217",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1401,7 +1447,8 @@
     "evidence": "They can call and speak with the animal spirits of Chikushudo and gain a Free Raise on non-damaging spells cast on animals, though no single animal companion is described.",
     "page": "Core Rulebook p.220",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1415,7 +1462,8 @@
     "evidence": "Not added. Rank 2 leaps to attack from Full Attack, but Rank 1 excludes Full Attack from its defence and Rank 4 frees the leap from it; the School is about speed, not reckless commitment.",
     "page": "Core Rulebook p.221",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: add \"all-out attacker\" (also label) (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"wilds\" right? Forests and wild places.",
@@ -1424,7 +1472,8 @@
     "evidence": "Hunting is a School Skill, but the entry is about long war against blood sorcerers and the Kolat; no forest or wild country is named.",
     "page": "Core Rulebook p.220",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"wilds\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1438,7 +1487,8 @@
     "evidence": "The Moshi are devoted to the Sun, gain a Fire Affinity by day, favour Thunder spells and call the weather kami, posted on Mantis ships to calm the seas. Yoritomo shugenja (The Great Clans p.168) are bound to the sea itself, change wind and weather by Technique and learn Sailing. Proposal: Yoritomo Shugenja main nature and sailor; Moshi main nature, also mystic for their Sun devotion in place of sailor.",
     "page": "Core Rulebook p.120",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"mystic\" to the Moshi: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1521,7 +1571,8 @@
     "evidence": "Many Toku serve as Imperial Magistrates spreading justice across the land; travel is implied rather than stated.",
     "page": "Core Rulebook p.221",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Complexity: rated Straightforward, rubric says Some extra (Rank 1 has: against).",
@@ -1530,7 +1581,8 @@
     "evidence": "Rank 1 applies automatically to hard rolls (TN 25 or more) and reduces Wound penalties; nothing to choose or spend, though the TN threshold is a small condition.",
     "page": "Core Rulebook p.222",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule C: complexity becomes Some extra (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1544,7 +1596,8 @@
     "evidence": "Born as ronin shugenja in Toturi's Army and devoted to healing and the Fortunes; the entry does not describe them as wanderers.",
     "page": "Secrets of the Empire p.238",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1622,7 +1675,8 @@
     "evidence": "Their founder was an Imperial Magistrate who hunted maho users; travel is implied rather than stated.",
     "page": "Core Rulebook p.224",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1636,7 +1690,8 @@
     "evidence": "The entry gives no setting at all: a small, unwarlike clan of storytellers whose swordsmen fight when called. The road is a guess the book neither supports nor contradicts.",
     "page": "Core Rulebook p.225",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"the road\" removed: neither the entry nor either wiki names it (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1659,7 +1714,8 @@
     "evidence": "They trade widely in foreign lands and are smugglers, which suggests ships and ports, but the entry never names the sea.",
     "page": "Core Rulebook p.225",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: Home \"sea\" kept: the entry never names it, but both wikis say the Tortoise often spend time in foreign ports [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1696,7 +1752,8 @@
     "evidence": "Some travel the road helping the unfortunate, but no Medicine or healing appears in the entry.",
     "page": "Core Rulebook p.231",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"healer\" (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"court\" right? Courts and castles: a Courtier School, or the description centres on court life.",
@@ -1719,7 +1776,8 @@
     "evidence": "They seek out threats to the Empire and find people able to deal with them, helping heroes rise; Shadowlands creatures and the Tainted are not named.",
     "page": "Core Rulebook p.232",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"monster hunter\" (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1733,7 +1791,8 @@
     "evidence": "Lore: Theology and one more Lore are taught, but the order seeks enlightenment by contemplation in the monastery rather than study. A weak also label.",
     "page": "Core Rulebook p.232",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"The Order of Eternity [Monk]\" (rated 100% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1742,7 +1801,8 @@
     "evidence": "The Seven Thunders monks rarely leave their monastery and focus all their first kiho on one element. The Order of Eternity (Book of Void p.193) studies time and the right moment to act, with Divination (Astrology). Proposal: Eternity also spirits (Divination) in place of scholar.",
     "page": "Core Rulebook p.232",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"spirits and the dead\" to the Order of Eternity: it became harder to find, so not added. [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Shinmaki Order [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1751,7 +1811,8 @@
     "evidence": "The Shinmaki (Emerald Empire p.206) study an obscure sutra, tell fortunes and win the trust of commoners; the Seven Thunders keep to their monastery with single-element kiho. Proposal: Shinmaki also spirits (Divination).",
     "page": "Core Rulebook p.232",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"spirits and the dead\" to the Shinmaki: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1788,7 +1849,8 @@
     "evidence": "The most militant sect, devoted to physical prowess, with Battle and Jiujutsu 2; the Book of Earth (p.205) says such brutal sohei rely on endurance rather than defence. No armour or Reduction, so arguable.",
     "page": "Core Rulebook p.233",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"front line\" from main to also label (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Temple of Persistence [Monk]\" (rated 100% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1797,7 +1859,8 @@
     "evidence": "Osano-Wo is the militant, attack-minded order (scarred, Battle, extra unarmed damage); Persistence (Book of Earth p.205) is about refusing to yield. Proposal: Osano-Wo main unarmed, also all-out; Persistence main front line, also unarmed.",
     "page": "Core Rulebook p.233",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"all-out attacker\" to Osano-Wo: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"The Order of the Nameless Gift [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1806,7 +1869,8 @@
     "evidence": "The Nameless Gift (Book of Earth p.205) is about patient endurance, with Void Points only for soaking damage or raising Armor TN; Osano-Wo is about attack. Proposal: Nameless Gift keeps front line as its also label; Osano-Wo also all-out.",
     "page": "Core Rulebook p.233",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"all-out attacker\" to Osano-Wo: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Tengoku’s Fist [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1815,7 +1879,8 @@
     "evidence": "Tengoku's Fist (Book of Fire p.191) are serene Shintao sohei who use violence only when called for; Osano-Wo are Fortunist and openly militant. Proposal: Osano-Wo also all-out to separate them.",
     "page": "Core Rulebook p.233",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"all-out attacker\" to Osano-Wo: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Fudoist Order [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1824,7 +1889,8 @@
     "evidence": "The Fudoists (Imperial Histories 2 p.287) are a heresy whose Technique serves either social contests or attacks according to Honor; Osano-Wo is purely martial. Proposal: Fudoist also diplomat or schemer for the social path.",
     "page": "Core Rulebook p.233",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested \"all-out attacker\" for Osano-Wo and \"diplomat\" for the Fudoists: no measurable gain, so neither added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1852,7 +1918,8 @@
     "evidence": "A hereditary order prized for near-uncanny assessment and prediction; Investigation is a School Skill and the Technique foresees others' actions. Foresight rather than detective work, so arguable.",
     "page": "Book of Air p.194",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"investigator\" from main to also label (held: made results worse) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries.",
@@ -1870,7 +1937,8 @@
     "evidence": "Descended from a tribe that joined the Hida when the Crab settled their lands; the entry does not place them on the Wall itself.",
     "page": "Book of Air p.194",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule B: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "How unusual: rated Unusual, rubric says Uncommon (supplement, Minor Clan, Imperial or Brotherhood).",
@@ -1893,7 +1961,8 @@
     "evidence": "The Nameless Gift gains extra Void only for soaking damage and raising Armor TN; Persistence ignores penalties and adds Earth to attacks and resisted rolls. Proposal: Nameless Gift main mystic, also front line; Persistence main front line, also unarmed.",
     "page": "Book of Earth p.205",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: No label in the books separates them. No change. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1907,7 +1976,8 @@
     "evidence": "Described as largely a martial order and taught Jiujutsu (Martial Arts), though the Technique is not limited to unarmed fighting.",
     "page": "Book of Earth p.205",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"unarmed\" from main to also label (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Tengoku’s Fist [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1916,7 +1986,8 @@
     "evidence": "Persistence is about tenacity and is sent where stubbornness matters; Tengoku's Fist (Book of Fire p.191) gain a Free Raise on unarmed attacks against foes with lower Fire. Proposal: Tengoku main unarmed; Persistence main front line.",
     "page": "Book of Earth p.205",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: No label in the books separates them. No change. [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Near-twin of \"Fudoist Order [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports.",
@@ -1925,7 +1996,8 @@
     "evidence": "The Fudoists (Imperial Histories 2 p.287) pick social or attack bonuses by Honor and learn Courtier and Etiquette; Persistence is a martial order. Proposal: Fudoist also diplomat or schemer.",
     "page": "Book of Earth p.205",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"diplomat\" to the Fudoists: it became harder to find, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1939,7 +2011,8 @@
     "evidence": "Taught Lore: History and Theology and devoted to finding new truths about the self and the universe, though their roots are militant sohei.",
     "page": "Book of Fire p.190",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"scholar\" from main to also label (held: made results worse) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1953,7 +2026,8 @@
     "evidence": "Tengoku's Fist are Shintao sohei with Battle and Jiujutsu 2 and an unarmed attack Technique. The Fudoists (Imperial Histories 2 p.287) are a revived heresy choosing social or attack bonuses by Honor, with Courtier and Etiquette. Proposal: Fudoist also diplomat or schemer; Tengoku keeps unarmed main.",
     "page": "Book of Fire p.191",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested adding \"diplomat\" to the Fudoists: Tengoku's Fist got a little easier to find but the Fudoists got harder, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -1976,7 +2050,8 @@
     "evidence": "Their studies helped Lady Doji spread culture through the Empire, but no art Skill is taught; their Skills are social.",
     "page": "Book of Fire p.191",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: \"artist\" from main to also label (applied) [the owner's six decisions, 30 November 2026]"
    },
    {
     "question": "Is the home \"court\" right? Courts and castles: a Courtier School, or the description centres on court life.",
@@ -1999,7 +2074,8 @@
     "evidence": "They pursue trances by sleeplessness, drink, wild dancing and hallucinogens, whatever society thinks; arguably controversial enough for Unusual.",
     "page": "Book of Water p.187",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule D: how unusual becomes Uncommon (applied) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -2031,7 +2107,8 @@
     "evidence": "Eternity studies time and acts at the right moment, with Divination (Astrology); the Shinmaki (Emerald Empire p.206) study an obscure sutra and are trusted by commoners. Proposal: Eternity also spirits for Divination; Shinmaki also diplomat for its bond with commoners.",
     "page": "Book of Void p.193",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule E: Tested \"spirits and the dead\" for both: no measurable gain, so not added. [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -2045,7 +2122,8 @@
     "evidence": "A short-lived, cult-like heretical order of zealots following a charismatic leader; their Technique exploits imbalances in the elements, not secrets or deceit.",
     "page": "Imperial Histories 2 p.102",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: remove \"schemer\" (held: made results worse) [the owner's six decisions, 30 November 2026]"
    }
   ]
  },
@@ -2059,7 +2137,8 @@
     "evidence": "Jiujutsu is taught and the Technique may be taken for attacks, but equally for social contests. A weak also label.",
     "page": "Imperial Histories 2 p.287",
     "source": "book",
-    "confidence": "judgement"
+    "confidence": "judgement",
+    "ruling": "Rule A: no change, the draft stands [the owner's six decisions, 30 November 2026]"
    }
   ]
  },

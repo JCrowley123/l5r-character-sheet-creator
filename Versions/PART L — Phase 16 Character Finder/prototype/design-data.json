@@ -136,7 +136,6 @@
     "scholar"
    ],
    "homes": [
-    "libraries and temples",
     "the Wall"
    ],
    "cx": "Involved",
@@ -188,8 +187,7 @@
     "animal companion"
    ],
    "homes": [
-    "the Wall",
-    "wilds"
+    "the Wall"
    ],
    "cx": "Some extra",
    "niche": "Uncommon",
@@ -331,7 +329,7 @@
    ],
    "homes": [
     "court",
-    "the road"
+    "streets and shadows"
    ],
    "cx": "Some extra",
    "niche": "Uncommon",
@@ -374,7 +372,8 @@
     "duelist"
    ],
    "secondary": [
-    "artist"
+    "artist",
+    "fast skirmisher"
    ],
    "homes": [
     "court"
@@ -542,8 +541,7 @@
     "traveller"
    ],
    "homes": [
-    "mountains",
-    "the road"
+    "mountains"
    ],
    "cx": "Involved",
    "niche": "Common",
@@ -634,8 +632,7 @@
     "scholar"
    ],
    "homes": [
-    "battlefield",
-    "libraries and temples"
+    "battlefield"
    ],
    "cx": "Involved",
    "niche": "Common",
@@ -680,8 +677,7 @@
    ],
    "secondary": [],
    "homes": [
-    "battlefield",
-    "wilds"
+    "battlefield"
    ],
    "cx": "Some extra",
    "niche": "Uncommon",
@@ -721,7 +717,6 @@
     "unusual magic"
    ],
    "secondary": [
-    "battle magic",
     "scholar"
    ],
    "homes": [
@@ -745,12 +740,13 @@
     "mystic"
    ],
    "secondary": [
-    "scholar"
+    "scholar",
+    "unarmed"
    ],
    "homes": [
     "libraries and temples"
    ],
-   "cx": "Involved",
+   "cx": "Some extra",
    "niche": "Uncommon",
    "affinity": "",
    "ask": [
@@ -841,7 +837,6 @@
     "mystic"
    ],
    "homes": [
-    "court",
     "libraries and temples"
    ],
    "cx": "Some extra",
@@ -860,11 +855,11 @@
     "schemer"
    ],
    "secondary": [
+    "fast skirmisher",
     "stealth"
    ],
    "homes": [
-    "court",
-    "streets and shadows"
+    "court"
    ],
    "cx": "Some extra",
    "niche": "Common",
@@ -1011,9 +1006,7 @@
    "primary": [
     "protective magic"
    ],
-   "secondary": [
-    "monster hunter"
-   ],
+   "secondary": [],
    "homes": [
     "court"
    ],
@@ -1086,7 +1079,7 @@
     "traveller"
    ],
    "secondary": [
-    "nature and weather"
+    "fast skirmisher"
    ],
    "homes": [
     "plains"
@@ -1164,7 +1157,7 @@
    ],
    "homes": [
     "plains",
-    "the road"
+    "the Wall"
    ],
    "cx": "Some extra",
    "niche": "Uncommon",
@@ -1208,7 +1201,8 @@
     "cavalry"
    ],
    "secondary": [
-    "bodyguard"
+    "bodyguard",
+    "fast skirmisher"
    ],
    "homes": [
     "battlefield",
@@ -1553,10 +1547,9 @@
     "front line"
    ],
    "homes": [
-    "the road",
     "streets and shadows"
    ],
-   "cx": "Involved",
+   "cx": "Some extra",
    "niche": "Unusual",
    "affinity": "",
    "ask": [
@@ -1622,7 +1615,7 @@
     "bodyguard"
    ],
    "secondary": [
-    "front line"
+    "investigator"
    ],
    "homes": [
     "court"
@@ -1689,15 +1682,13 @@
    "honor": 4.5,
    "source": "Core Rulebook p.216",
    "primary": [
-    "nature and weather",
     "spirits and the dead"
    ],
    "secondary": [
+    "nature and weather",
     "traveller"
    ],
-   "homes": [
-    "the road"
-   ],
+   "homes": [],
    "cx": "Involved",
    "niche": "Uncommon",
    "affinity": "Air",
@@ -1788,10 +1779,11 @@
    "primary": [
     "fast skirmisher"
    ],
-   "secondary": [],
+   "secondary": [
+    "all-out attacker"
+   ],
    "homes": [
-    "battlefield",
-    "wilds"
+    "battlefield"
    ],
    "cx": "Straightforward",
    "niche": "Uncommon",
@@ -1813,9 +1805,7 @@
    "secondary": [
     "spirits and the dead"
    ],
-   "homes": [
-    "the road"
-   ],
+   "homes": [],
    "cx": "Involved",
    "niche": "Uncommon",
    "affinity": "Earth",
@@ -1840,7 +1830,7 @@
    "homes": [
     "the road"
    ],
-   "cx": "Straightforward",
+   "cx": "Some extra",
    "niche": "Uncommon",
    "affinity": "",
    "ask": [],
@@ -1903,9 +1893,7 @@
    "secondary": [
     "battle magic"
    ],
-   "homes": [
-    "the road"
-   ],
+   "homes": [],
    "cx": "Involved",
    "niche": "Unusual",
    "affinity": "Earth",
@@ -1929,9 +1917,7 @@
    "secondary": [
     "artist"
    ],
-   "homes": [
-    "the road"
-   ],
+   "homes": [],
    "cx": "Straightforward",
    "niche": "Uncommon",
    "affinity": "",
@@ -2176,11 +2162,11 @@
    "honor": 3.5,
    "source": "Book of Earth p.205",
    "primary": [
-    "front line",
-    "unarmed"
+    "front line"
    ],
    "secondary": [
-    "mystic"
+    "mystic",
+    "unarmed"
    ],
    "homes": [
     "the road"
@@ -2279,9 +2265,7 @@
    "primary": [
     "mystic"
    ],
-   "secondary": [
-    "monster hunter"
-   ],
+   "secondary": [],
    "homes": [
     "the road"
    ],
@@ -2382,7 +2366,7 @@
     "wilds"
    ],
    "cx": "Involved",
-   "niche": "Unusual",
+   "niche": "Uncommon",
    "affinity": "",
    "ask": [
     "From Book of Water p.187: check your GM uses this book."
@@ -2421,10 +2405,10 @@
    "honor": 6.5,
    "source": "Book of Fire p.191",
    "primary": [
-    "artist",
     "scholar"
    ],
    "secondary": [
+    "artist",
     "mystic"
    ],
    "homes": [

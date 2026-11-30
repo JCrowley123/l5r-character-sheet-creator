@@ -1,5 +1,7 @@
 # Six decisions for the 79 open questions
 
+**Decided 30 November 2026: the owner chose 1, 1, 1, 1, 1, 1 (every recommendation).** Applied: 34 changes, every test passing; see `CHANGES.md`. The wiki check of Decision 3 kept only the Kasuga's "sea".
+
 Instead of judging 79 cases, you make six decisions. Each one below shows **the rule**, **what it changes**, and **your
 options**, with my recommendation first.
 

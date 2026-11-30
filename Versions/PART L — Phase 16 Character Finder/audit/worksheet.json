@@ -399,17 +399,10 @@
      "description"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "library",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries.",
-   "Is the home \"library\" right? Libraries, temples and places of study."
+   "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries."
   ],
   "complexity": {
    "rated": 3,
@@ -595,17 +588,10 @@
      "Clan"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "wilds",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
    "Is \"beast\" right? Fights or works with an animal companion.",
-   "Is the home \"wilds\" right? Forests and wild places.",
    "How unusual: rated Uncommon, rubric says Common (Core Rulebook, Great Clan)."
   ],
   "complexity": {
@@ -1187,7 +1173,7 @@
     "verdict": "backed"
    },
    {
-    "home": "road",
+    "home": "underworld",
     "score": 0,
     "where": [],
     "verdict": "no evidence"
@@ -1195,7 +1181,7 @@
   ],
   "book": [
    "Is \"bodyguard\" right? Protects others: yojimbo, guarding a charge, defending allies.",
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
+   "Is the home \"underworld\" right? City streets, the underworld, criminals and shadows."
   ],
   "complexity": {
    "rated": 2,
@@ -1247,18 +1233,19 @@
      "Skills"
     ],
     "verdict": "weak"
-   }
-  ],
-  "suggested": [
+   },
    {
     "label": "skirmisher",
+    "main": false,
     "score": 4,
     "where": [
      "Rank 1 Technique",
      "Rank 2 Technique"
-    ]
+    ],
+    "verdict": "backed"
    }
   ],
+  "suggested": [],
   "homes": [
    {
     "home": "court",
@@ -1271,8 +1258,7 @@
    }
   ],
   "book": [
-   "Is \"artist\" right? Creates or performs: art, performance, storytelling, beauty.",
-   "Should \"skirmisher\" be added? Fast and mobile: movement, Initiative or hit-and-run Techniques."
+   "Is \"artist\" right? Creates or performs: art, performance, storytelling, beauty."
   ],
   "complexity": {
    "rated": 2,
@@ -1707,17 +1693,11 @@
      "Clan"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
    "Is \"traveller\" right? Always on the move: wanderers, roads, journeys beyond their Clan's lands.",
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
+   "Near-twin of \"The Hoshi Tsurui Zumi Order [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports."
   ],
   "complexity": {
    "rated": 3,
@@ -1740,7 +1720,13 @@
     118,
     119
    ]
-  }
+  },
+  "twins": [
+   {
+    "with": "The Hoshi Tsurui Zumi Order [Monk]",
+    "similarity": 0.8
+   }
+  ]
  },
  {
   "name": "The Hoshi Tsurui Zumi Order [Monk]",
@@ -2172,17 +2158,10 @@
      "Rank 1 Technique"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "library",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries.",
-   "Is the home \"library\" right? Libraries, temples and places of study."
+   "Is \"scholar\" right? Knows things: several Lore Skills, study, learning or libraries."
   ],
   "complexity": {
    "rated": 3,
@@ -2316,16 +2295,9 @@
      "Clan"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "wilds",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Is the home \"wilds\" right? Forests and wild places.",
    "Complexity: rated Some extra, rubric says Straightforward (Rank 1 is a constant bonus)."
   ],
   "complexity": {
@@ -2439,13 +2411,6 @@
      "description"
     ],
     "verdict": "backed"
-   },
-   {
-    "label": "battle-magic",
-    "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "suggested": [],
@@ -2460,9 +2425,7 @@
     "verdict": "backed"
    }
   ],
-  "book": [
-   "Is \"battle-magic\" right? A spellcaster whose magic destroys enemies."
-  ],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -2513,19 +2476,20 @@
      "Skills (two or more Lores)"
     ],
     "verdict": "backed"
-   }
-  ],
-  "suggested": [
+   },
    {
     "label": "unarmed",
+    "main": false,
     "score": 5,
     "where": [
      "Rank 2 Technique",
      "Rank 4 Technique",
      "Skills"
-    ]
+    ],
+    "verdict": "backed"
    }
   ],
+  "suggested": [],
   "homes": [
    {
     "home": "library",
@@ -2538,15 +2502,13 @@
    }
   ],
   "book": [
-   "Should \"unarmed\" be added? Fights without weapons: grappling, wrestling or martial arts.",
-   "Complexity: rated Involved, rubric says Some extra (Rank 1 has: Contested, Raises?, if, per, unaware).",
-   "Near-twin of \"First Dawn Scholars [Monk]\" (rated 100% alike): what separates them? Propose a label for each that the evidence supports."
+   "Near-twin of \"First Dawn Scholars [Monk]\" (rated 80% alike): what separates them? Propose a label for each that the evidence supports."
   ],
   "complexity": {
-   "rated": 3,
+   "rated": 2,
    "rubric": 2,
    "why": "Rank 1 has: Contested, Raises?, if, per, unaware",
-   "agree": false
+   "agree": true
   },
   "niche": {
    "rated": 2,
@@ -2567,7 +2529,7 @@
   "twins": [
    {
     "with": "First Dawn Scholars [Monk]",
-    "similarity": 1.0
+    "similarity": 0.8
    }
   ]
  },
@@ -2833,17 +2795,10 @@
      "description"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "court",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Is \"diplomat\" right? Wins people over: courtesy, alliances, favours, mediation and calm.",
-   "Is the home \"court\" right? Courts and castles: a Courtier School, or the description centres on court life."
+   "Is \"diplomat\" right? Wins people over: courtesy, alliances, favours, mediation and calm."
   ],
   "complexity": {
    "rated": 2,
@@ -2892,6 +2847,15 @@
      "description"
     ],
     "verdict": "backed"
+   },
+   {
+    "label": "skirmisher",
+    "main": false,
+    "score": 2,
+    "where": [
+     "Rank 1 Technique"
+    ],
+    "verdict": "backed"
    }
   ],
   "suggested": [
@@ -2912,17 +2876,10 @@
      "Clan"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "underworld",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Should \"frontline\" be added? Built to stand in melee and take hits: heavy weapons or armour, Reduction, endurance.",
-   "Is the home \"underworld\" right? City streets, the underworld, criminals and shadows."
+   "Should \"frontline\" be added? Built to stand in melee and take hits: heavy weapons or armour, Reduction, endurance."
   ],
   "complexity": {
    "rated": 2,
@@ -3358,13 +3315,6 @@
      "description"
     ],
     "verdict": "backed"
-   },
-   {
-    "label": "monster-hunter",
-    "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "suggested": [],
@@ -3378,9 +3328,7 @@
     "verdict": "backed"
    }
   ],
-  "book": [
-   "Is \"monster-hunter\" right? Hunts Shadowlands creatures, the Tainted, maho-tsukai or otherworldly beings."
-  ],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -3576,23 +3524,17 @@
     "verdict": "backed"
    },
    {
-    "label": "nature",
-    "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
-  "suggested": [
-   {
     "label": "skirmisher",
+    "main": false,
     "score": 4,
     "where": [
      "Rank 1 Technique",
      "description"
-    ]
+    ],
+    "verdict": "backed"
    }
   ],
+  "suggested": [],
   "homes": [
    {
     "home": "plains",
@@ -3604,10 +3546,7 @@
     "verdict": "backed"
    }
   ],
-  "book": [
-   "Is \"nature\" right? Tied to nature: animals, forests, weather, the sea and storms.",
-   "Should \"skirmisher\" be added? Fast and mobile: movement, Initiative or hit-and-run Techniques."
-  ],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -3837,15 +3776,16 @@
     "verdict": "backed"
    },
    {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
+    "home": "wall",
+    "score": 4,
+    "where": [
+     "description",
+     "Rank 1 Technique"
+    ],
+    "verdict": "backed"
    }
   ],
-  "book": [
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
-  ],
+  "book": [],
   "complexity": {
    "rated": 2,
    "rubric": 2,
@@ -3977,18 +3917,19 @@
      "Rank 4 Technique"
     ],
     "verdict": "backed"
-   }
-  ],
-  "suggested": [
+   },
    {
     "label": "skirmisher",
+    "main": false,
     "score": 4,
     "where": [
      "Rank 2 Technique",
      "Rank 4 Technique"
-    ]
+    ],
+    "verdict": "backed"
    }
   ],
+  "suggested": [],
   "homes": [
    {
     "home": "plains",
@@ -4008,7 +3949,6 @@
    }
   ],
   "book": [
-   "Should \"skirmisher\" be added? Fast and mobile: movement, Initiative or hit-and-run Techniques.",
    "Is the home \"battlefield\" right? Battlefields, armies and soldiers."
   ],
   "complexity": {
@@ -4569,24 +4509,16 @@
      "Clan"
     ],
     "verdict": "backed"
-   },
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "book": [
-   "Should \"monster-hunter\" be added? Hunts Shadowlands creatures, the Tainted, maho-tsukai or otherworldly beings.",
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks.",
-   "Complexity: rated Involved, rubric says Some extra (Rank 1 has: against)."
+   "Should \"monster-hunter\" be added? Hunts Shadowlands creatures, the Tainted, maho-tsukai or otherworldly beings."
   ],
   "complexity": {
-   "rated": 3,
+   "rated": 2,
    "rubric": 2,
    "why": "Rank 1 has: against",
-   "agree": false
+   "agree": true
   },
   "niche": {
    "rated": 3,
@@ -4765,24 +4697,19 @@
     "verdict": "backed"
    },
    {
-    "label": "frontline",
+    "label": "investigator",
     "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
+    "score": 4,
+    "where": [
+     "Rank 1 Technique",
+     "Rank 3 Technique"
+    ],
+    "verdict": "backed"
    }
   ],
   "suggested": [
    {
     "label": "stealth",
-    "score": 4,
-    "where": [
-     "Rank 1 Technique",
-     "Rank 3 Technique"
-    ]
-   },
-   {
-    "label": "investigator",
     "score": 4,
     "where": [
      "Rank 1 Technique",
@@ -4802,9 +4729,7 @@
    }
   ],
   "book": [
-   "Is \"frontline\" right? Built to stand in melee and take hits: heavy weapons or armour, Reduction, endurance.",
-   "Should \"stealth\" be added? Works unseen: Stealth, ambush, disguise, infiltration or scouting.",
-   "Should \"investigator\" be added? Finds the truth: Investigation, evidence, interrogation, magistrates and hunting fugitives."
+   "Should \"stealth\" be added? Works unseen: Stealth, ambush, disguise, infiltration or scouting."
   ],
   "complexity": {
    "rated": 1,
@@ -4991,14 +4916,14 @@
     "verdict": "backed"
    },
    {
-    "label": "nature",
-    "main": true,
+    "label": "traveller",
+    "main": false,
     "score": 0,
     "where": [],
     "verdict": "no evidence"
    },
    {
-    "label": "traveller",
+    "label": "nature",
     "main": false,
     "score": 0,
     "where": [],
@@ -5006,18 +4931,10 @@
    }
   ],
   "suggested": [],
-  "homes": [
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
+  "homes": [],
   "book": [
-   "Is \"nature\" right? Tied to nature: animals, forests, weather, the sea and storms.",
    "Is \"traveller\" right? Always on the move: wanderers, roads, journeys beyond their Clan's lands.",
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
+   "Is \"nature\" right? Tied to nature: animals, forests, weather, the sea and storms."
   ],
   "complexity": {
    "rated": 3,
@@ -5269,26 +5186,21 @@
      "description"
     ],
     "verdict": "backed"
-   }
-  ],
-  "suggested": [
+   },
    {
     "label": "all-out",
+    "main": false,
     "score": 6,
     "where": [
      "Rank 1 Technique",
      "Rank 2 Technique",
      "Rank 4 Technique"
-    ]
+    ],
+    "verdict": "backed"
    }
   ],
+  "suggested": [],
   "homes": [
-   {
-    "home": "wilds",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   },
    {
     "home": "battlefield",
     "score": 2,
@@ -5298,10 +5210,7 @@
     "verdict": "backed"
    }
   ],
-  "book": [
-   "Should \"all-out\" be added? Holds nothing back: Full Attack, fearless or reckless commitment to the attack.",
-   "Is the home \"wilds\" right? Forests and wild places."
-  ],
+  "book": [],
   "complexity": {
    "rated": 1,
    "rubric": 1,
@@ -5860,14 +5769,13 @@
    }
   ],
   "book": [
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks.",
-   "Complexity: rated Straightforward, rubric says Some extra (Rank 1 has: against)."
+   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
   ],
   "complexity": {
-   "rated": 1,
+   "rated": 2,
    "rubric": 2,
    "why": "Rank 1 has: against",
-   "agree": false
+   "agree": true
   },
   "niche": {
    "rated": 2,
@@ -5915,17 +5823,8 @@
    }
   ],
   "suggested": [],
-  "homes": [
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
-  "book": [
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
-  ],
+  "homes": [],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -6103,17 +6002,8 @@
    }
   ],
   "suggested": [],
-  "homes": [
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
-  "book": [
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
-  ],
+  "homes": [],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -6167,17 +6057,8 @@
    }
   ],
   "suggested": [],
-  "homes": [
-   {
-    "home": "road",
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   }
-  ],
-  "book": [
-   "Is the home \"road\" right? The road: wanderers, messengers, travelling monks."
-  ],
+  "homes": [],
+  "book": [],
   "complexity": {
    "rated": 1,
    "rubric": 1,
@@ -6445,13 +6326,6 @@
      "Brotherhood monk"
     ],
     "verdict": "backed"
-   },
-   {
-    "label": "monster-hunter",
-    "main": false,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
    }
   ],
   "suggested": [],
@@ -6466,7 +6340,15 @@
    }
   ],
   "book": [
-   "Is \"monster-hunter\" right? Hunts Shadowlands creatures, the Tainted, maho-tsukai or otherworldly beings."
+   "Near-twin of \"Wind’s Grace Order [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"The Temples of the Thousand Fortunes [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"The Order of the Nameless Gift [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"The Order of Rebirth [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"The Order of Jurojin’s Blessing [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"Tengoku’s Fist [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"Order of the Wind [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"Order of the Five Rings [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports.",
+   "Near-twin of \"Fudoist Order [Monk]\" (rated 75% alike): what separates them? Propose a label for each that the evidence supports."
   ],
   "complexity": {
    "rated": 3,
@@ -6489,7 +6371,45 @@
     236,
     237
    ]
-  }
+  },
+  "twins": [
+   {
+    "with": "Wind’s Grace Order [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "The Temples of the Thousand Fortunes [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "The Order of the Nameless Gift [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "The Order of Rebirth [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "The Order of Jurojin’s Blessing [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "Tengoku’s Fist [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "Order of the Wind [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "Order of the Five Rings [Monk]",
+    "similarity": 0.75
+   },
+   {
+    "with": "Fudoist Order [Monk]",
+    "similarity": 0.75
+   }
+  ]
  },
  {
   "name": "The Shrine of the Seven Thunders [Monk]",
@@ -7088,15 +7008,6 @@
     "verdict": "backed"
    },
    {
-    "label": "unarmed",
-    "main": true,
-    "score": 1,
-    "where": [
-     "Skills"
-    ],
-    "verdict": "weak"
-   },
-   {
     "label": "mystic",
     "main": false,
     "score": 5,
@@ -7106,6 +7017,15 @@
      "Brotherhood monk"
     ],
     "verdict": "backed"
+   },
+   {
+    "label": "unarmed",
+    "main": false,
+    "score": 1,
+    "where": [
+     "Skills"
+    ],
+    "verdict": "weak"
    }
   ],
   "suggested": [],
@@ -7311,13 +7231,6 @@
     "verdict": "weak"
    },
    {
-    "label": "artist",
-    "main": true,
-    "score": 0,
-    "where": [],
-    "verdict": "no evidence"
-   },
-   {
     "label": "mystic",
     "main": false,
     "score": 7,
@@ -7328,6 +7241,13 @@
      "Brotherhood monk"
     ],
     "verdict": "backed"
+   },
+   {
+    "label": "artist",
+    "main": false,
+    "score": 0,
+    "where": [],
+    "verdict": "no evidence"
    }
   ],
   "suggested": [],
@@ -7471,9 +7391,7 @@
     "verdict": "backed"
    }
   ],
-  "book": [
-   "How unusual: rated Unusual, rubric says Uncommon (supplement, Minor Clan, Imperial or Brotherhood)."
-  ],
+  "book": [],
   "complexity": {
    "rated": 3,
    "rubric": 3,
@@ -7481,10 +7399,10 @@
    "agree": true
   },
   "niche": {
-   "rated": 3,
+   "rated": 2,
    "rubric": 2,
    "why": "supplement, Minor Clan, Imperial or Brotherhood",
-   "agree": false
+   "agree": true
   },
   "pages": {
    "book": "Book of Water",
