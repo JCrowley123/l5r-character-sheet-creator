@@ -5,7 +5,7 @@
 - **Board (private artifact):** https://claude.ai/artifact/V2Kf2ryyYF54A85HoWN42j, version 1 (label "Round 1 board"). It declares the `db` capability only; answers save on the board (collection `answers`: `b06hint`, `b06school`, `b10`, `b11`, `b16`, `b06wide`, `b11wide` and `NOTE`). The store was empty after publishing. A copy is [mockups/G3-MOCKUPS.html](mockups/G3-MOCKUPS.html).
 - **Live sheet pictured:** `origin/main` `4dadac7c` (B18 live), application `92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82`, 17,822,452 bytes, opened from the file in the project's test browser. "After" is drawn in that browser only.
 - **How the pictures were made:** [REPRODUCTION.md](REPRODUCTION.md).
-- **Answers:** not yet given. See [The owner's answers](#the-owners-answers).
+- **Answered 30 November 2026 (15:59–16:04 UTC): all seven as recommended, no notes.** B06 (both cards), B10, B11 and B16 approved as shown; the other pages' instructions become a unit of their own after this group; B11.1 approved as its own unit. See [The owner's answers](#the-owners-answers). Nothing is built; where and when is the owner's next call.
 
 ## Where the group comes from
 
@@ -102,7 +102,25 @@ This agrees with ruling R17 (23 October) and BUGFIX BK7. No book text is in the 
 
 ## The owner's answers
 
-Not yet given. To be recorded here verbatim, with the store's documents saved under `qa/answers-round1/`. Approval covers what the board shows; the build is the owner's next call.
+Read from the board's store (collection `answers`, 7 documents, each at version 1) on 30 November 2026 and saved as they came in [qa/answers-round1/answers/](qa/answers-round1/answers/). No `NOTE` document was left. The owner's message in the chat: "Answered the board".
+
+| Card | Answer, verbatim | Time (UTC) | Owner's note, verbatim |
+|---|---|---|---|
+| `b06hint` · The page’s instructions become one line, shown only in Manage | **Approve** | 15:59 | (none) |
+| `b06school` · The School’s details move behind an i at the end of its line | **Approve** | 16:00 | (none) |
+| `b10` · “Formerly …” goes from Search; the old names still find the spell | **Approve** | 16:01 | (none) |
+| `b11` · Search says the Scorpion Instigator needs Blackmail on 4 different people | **Approve** | 16:02 | (none) |
+| `b16` · The whole page range is one link, with the Library badge after it | **Approve** | 16:03 | (none) |
+| `b06wide` · Other pages show their Manage instructions in Play too | **A unit of its own, after this group** | 16:03 | (none) |
+| `b11wide` · Search names what the picker counts for 13 more Advanced Schools and 10 Paths | **Approve, as its own unit (B11.1)** | 16:04 | (none) |
+
+How it is read:
+
+- **B06** is approved as shown on both cards: in Manage the one instruction line "Choose, then Apply each. Apply fills in Traits, Honor, Skills and Outfit, and asks before it replaces anything.", none in Play; the School's line "<School> — Benefit … · Honor …" with the ring i at its right end, opening the sheet's information window with Skills, Outfit, Techniques and the description, in both modes. The alternative (Skills and Outfit kept showing in Manage) was not chosen.
+- **B10, B11 and B16** are approved as shown.
+- **B11.1** joins group 3 as its own unit, built after B11, with the 23 entries' wording in the table above ("B11.1: the 23 entries").
+- **The other pages' instructions** (Skills, Advantages & Disadvantages, Identity, Rings & Traits) become a unit of their own **after** group 3, with its own board. Nothing on those pages changes in group 3.
+- **What the approval covers.** On the board's terms it covers what the board shows. The build (five units: B06, B10, B11, B11.1, B16, markers from `PART H PHASE 15.2.11`), the device round, qualification and go-live each still need the owner's word.
 
 ## Usage
 
