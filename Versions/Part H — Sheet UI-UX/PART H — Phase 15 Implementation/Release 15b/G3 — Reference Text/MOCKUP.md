@@ -108,4 +108,4 @@ Not yet given. To be recorded here verbatim, with the store's documents saved un
 
 - Start of this session (about 15:20 UTC, 30 November): weekly 64%, five-hour 18% (reading taken by the starting session and confirmed at the first reading here). The weekly meter resets at 01:00 UTC on 2 December.
 - After the captures (about 15:40 UTC): weekly 66%, five-hour 35%.
-- End: see the hand-over note.
+- At the board's publish and records (about 15:45 UTC): weekly 69%, five-hour 54%. The board took about 5 points of the group's estimated 20 (range 14–30). The build, if approved, should fit before the 2 December reset only if it starts soon; otherwise it waits for the new week.
