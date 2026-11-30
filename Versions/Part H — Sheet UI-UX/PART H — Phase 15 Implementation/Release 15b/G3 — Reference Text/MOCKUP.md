@@ -122,6 +122,14 @@ How it is read:
 - **The other pages' instructions** (Skills, Advantages & Disadvantages, Identity, Rings & Traits) become a unit of their own **after** group 3, with its own board. Nothing on those pages changes in group 3.
 - **What the approval covers.** On the board's terms it covers what the board shows. The build (five units: B06, B10, B11, B11.1, B16, markers from `PART H PHASE 15.2.11`), the device round, qualification and go-live each still need the owner's word.
 
+### The word to build
+
+30 November 2026, the owner, by the next-step button under the question "Build group 3's five units here?":
+
+> Build here
+
+Read as: build the five approved units (B06, B10, B11, B11.1, B16) in this session, on stacked branches, through the build and preview stage (light checks, one code review, previews, the device-round checklist), and stop for the device round. Markers: B06 `PART H PHASE 15.2.11`, B10 `15.2.12`, B11 `15.2.13`, B11.1 `15.2.13.1`, B16 `15.2.14`.
+
 ## Usage
 
 - Start of this session (about 15:20 UTC, 30 November): weekly 64%, five-hour 18% (reading taken by the starting session and confirmed at the first reading here). The weekly meter resets at 01:00 UTC on 2 December.
