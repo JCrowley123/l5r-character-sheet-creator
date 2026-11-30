@@ -1,0 +1,1289 @@
+{
+ "source_sha256": "92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82",
+ "bytes": 17822452,
+ "captured_utc": "2026-11-30T15:25:03.230Z",
+ "phone": {
+  "management": {
+   "sectionHeight": 878,
+   "pageHeight": 1006,
+   "rows": [
+    {
+     "tag": "div",
+     "id": "cfsSection",
+     "cls": "section",
+     "top": 172,
+     "h": 878,
+     "w": 355,
+     "text": "Clan, Family & School Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text. CLAN Crab Crane Dragon Lion Phoenix Scorpion Spider Unicorn Imperial Ronin Minor Clan Brotherhood of Shinsei FAMILY Hida",
+     "aria": ""
+    },
+    {
+     "tag": "span",
+     "id": "clanMonWatermark",
+     "cls": "clan-mon-watermark print-hide",
+     "top": 521,
+     "h": 180,
+     "w": 180,
+     "text": "",
+     "aria": ""
+    },
+    {
+     "tag": "h2",
+     "id": "",
+     "cls": "",
+     "top": 187,
+     "h": 23,
+     "w": 329,
+     "text": "Clan, Family & School",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint",
+     "top": 224,
+     "h": 66,
+     "w": 329,
+     "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 304,
+     "h": 13,
+     "w": 329,
+     "text": "CLAN",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_clan",
+     "cls": "field",
+     "top": 320,
+     "h": 39,
+     "w": 329,
+     "text": "Crab",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 381,
+     "h": 13,
+     "w": 329,
+     "text": "FAMILY",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_family",
+     "cls": "field",
+     "top": 398,
+     "h": 39,
+     "w": 329,
+     "text": "Kuni (+1 Intelligence)",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_applyFamily",
+     "cls": "ghost print-hide",
+     "top": 455,
+     "h": 35,
+     "w": 329,
+     "text": "APPLY FAMILY (+1 TRAIT)",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 500,
+     "h": 13,
+     "w": 329,
+     "text": "SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_school",
+     "cls": "field",
+     "top": 517,
+     "h": 39,
+     "w": 329,
+     "text": "Kuni Shugenja",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_applySchool",
+     "cls": "ghost print-hide",
+     "top": 574,
+     "h": 35,
+     "w": 329,
+     "text": "APPLY SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_schoolInfo",
+     "cls": "",
+     "top": 615,
+     "h": 184,
+     "w": 329,
+     "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku Techniques (names only): Gaze Into Shadow Thought of as obsessive madmen who delve into forbidden secrets, the Kuni accept that as the price of fighting the Shadowlands",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_appliedAffinity",
+     "cls": "school-affinity-row",
+     "top": 806,
+     "h": 30,
+     "w": 329,
+     "text": "AFFINITY EARTH Ⓘ DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_affinityBadgeBtn",
+     "cls": "school-affinity-badge is-affinity",
+     "top": 806,
+     "h": 30,
+     "w": 141,
+     "text": "AFFINITY EARTH Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_deficiencyBadgeBtn",
+     "cls": "school-affinity-badge is-deficiency",
+     "top": 806,
+     "h": 30,
+     "w": 134,
+     "text": "DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "anc48Section",
+     "cls": "anc48-section",
+     "top": 850,
+     "h": 172,
+     "w": 329,
+     "text": "Ancestor optional A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one. ANCESTOR — No Ancestor — Hida — 14 XP Kuni — 8 XP Hiruma — 11 XP Kaiu — 9 XP Hida Atarasi — 7 XP Kuni Yori — 5 XP Chuda Bikimi — 3 XP Yogo Junzo — 6 XP Doji — 8 XP (Crane) Kakita — 12 XP (Crane) Agas",
+     "aria": ""
+    },
+    {
+     "tag": "h3",
+     "id": "",
+     "cls": "anc48-title",
+     "top": 864,
+     "h": 22,
+     "w": 59,
+     "text": "Ancestor",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "anc48Info",
+     "cls": "anc48-info print-hide",
+     "top": 861,
+     "h": 28,
+     "w": 28,
+     "text": "",
+     "aria": "Ancestors information"
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint anc48-hint",
+     "top": 891,
+     "h": 50,
+     "w": 329,
+     "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 955,
+     "h": 13,
+     "w": 329,
+     "text": "ANCESTOR",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "anc48Pick",
+     "cls": "field anc48-pick",
+     "top": 972,
+     "h": 39,
+     "w": 329,
+     "text": "— No Ancestor —",
+     "aria": ""
+    }
+   ]
+  },
+  "play": {
+   "sectionHeight": 788,
+   "pageHeight": 916,
+   "rows": [
+    {
+     "tag": "div",
+     "id": "cfsSection",
+     "cls": "section",
+     "top": -151,
+     "h": 788,
+     "w": 355,
+     "text": "Clan, Family & School Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text. CLAN Crab Crane Dragon Lion Phoenix Scorpion Spider Unicorn Imperial Ronin Minor Clan Brotherhood of Shinsei FAMILY Hida",
+     "aria": ""
+    },
+    {
+     "tag": "span",
+     "id": "clanMonWatermark",
+     "cls": "clan-mon-watermark print-hide",
+     "top": 153,
+     "h": 180,
+     "w": 180,
+     "text": "",
+     "aria": ""
+    },
+    {
+     "tag": "h2",
+     "id": "",
+     "cls": "",
+     "top": -136,
+     "h": 23,
+     "w": 329,
+     "text": "Clan, Family & School",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint",
+     "top": -99,
+     "h": 66,
+     "w": 329,
+     "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": -19,
+     "h": 13,
+     "w": 329,
+     "text": "CLAN",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_clan",
+     "cls": "field",
+     "top": -3,
+     "h": 37,
+     "w": 329,
+     "text": "Crab",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 56,
+     "h": 13,
+     "w": 329,
+     "text": "FAMILY",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_family",
+     "cls": "field",
+     "top": 73,
+     "h": 37,
+     "w": 329,
+     "text": "Kuni (+1 Intelligence)",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 132,
+     "h": 13,
+     "w": 329,
+     "text": "SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_school",
+     "cls": "field",
+     "top": 149,
+     "h": 37,
+     "w": 329,
+     "text": "Kuni Shugenja",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_schoolInfo",
+     "cls": "",
+     "top": 204,
+     "h": 184,
+     "w": 329,
+     "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku Techniques (names only): Gaze Into Shadow Thought of as obsessive madmen who delve into forbidden secrets, the Kuni accept that as the price of fighting the Shadowlands",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_appliedAffinity",
+     "cls": "school-affinity-row",
+     "top": 395,
+     "h": 30,
+     "w": 329,
+     "text": "AFFINITY EARTH Ⓘ DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_affinityBadgeBtn",
+     "cls": "school-affinity-badge is-affinity",
+     "top": 395,
+     "h": 30,
+     "w": 141,
+     "text": "AFFINITY EARTH Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_deficiencyBadgeBtn",
+     "cls": "school-affinity-badge is-deficiency",
+     "top": 395,
+     "h": 30,
+     "w": 134,
+     "text": "DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "anc48Section",
+     "cls": "anc48-section",
+     "top": 439,
+     "h": 170,
+     "w": 329,
+     "text": "Ancestor optional A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one. ANCESTOR — No Ancestor — Hida — 14 XP Kuni — 8 XP Hiruma — 11 XP Kaiu — 9 XP Hida Atarasi — 7 XP Kuni Yori — 5 XP Chuda Bikimi — 3 XP Yogo Junzo — 6 XP Doji — 8 XP (Crane) Kakita — 12 XP (Crane) Agas",
+     "aria": ""
+    },
+    {
+     "tag": "h3",
+     "id": "",
+     "cls": "anc48-title",
+     "top": 453,
+     "h": 22,
+     "w": 59,
+     "text": "Ancestor",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "anc48Info",
+     "cls": "anc48-info print-hide",
+     "top": 450,
+     "h": 28,
+     "w": 28,
+     "text": "",
+     "aria": "Ancestors information"
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint anc48-hint",
+     "top": 480,
+     "h": 50,
+     "w": 329,
+     "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 544,
+     "h": 13,
+     "w": 329,
+     "text": "ANCESTOR",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "anc48Pick",
+     "cls": "field anc48-pick",
+     "top": 561,
+     "h": 37,
+     "w": 329,
+     "text": "— No Ancestor —",
+     "aria": ""
+    }
+   ]
+  },
+  "fill": {
+   "list": [
+    {
+     "name": "Fill with Emptiness",
+     "meta": "Spell · Void · Mastery 4 · Formerly Fill the Emptiness",
+     "source": "Core Rulebook p.196"
+    }
+   ],
+   "detail": {
+    "meta": "Spell · Void · Mastery 4 · Formerly Fill the Emptiness",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.196, not in your Library\">Core Rulebook p.196<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+    "fields": [
+     [
+      "Element",
+      "Void"
+     ],
+     [
+      "Mastery",
+      "4"
+     ]
+    ],
+    "notes": []
+   }
+  },
+  "enticing": {
+   "list": [
+    {
+     "name": "Enticing Dance of the Flame",
+     "meta": "Spell · Fire · Mastery 2 · Formerly Enticing the Dance of Flame",
+     "source": "Core Rulebook p.182"
+    }
+   ],
+   "detail": {
+    "meta": "Spell · Fire · Mastery 2 · Formerly Enticing the Dance of Flame",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.182, not in your Library\">Core Rulebook p.182<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+    "fields": [
+     [
+      "Element",
+      "Fire"
+     ],
+     [
+      "Mastery",
+      "2"
+     ]
+    ],
+    "notes": []
+   }
+  },
+  "instigator": {
+   "list": [
+    {
+     "name": "Scorpion Instigator",
+     "meta": "Advanced School · Scorpion · Courtier",
+     "source": "Core Rulebook pp.249-250"
+    },
+    {
+     "name": "Pull the String",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 3",
+     "source": "Core Rulebook p.250"
+    },
+    {
+     "name": "Sheath Your Lies in Truth",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 2",
+     "source": "Core Rulebook p.250"
+    },
+    {
+     "name": "The Depths of Dishonor",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 1",
+     "source": "Core Rulebook p.250"
+    }
+   ],
+   "detail": {
+    "meta": "Advanced School · Scorpion · Courtier",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook pp.249, not in your Library\">Core Rulebook pp.249<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>-250",
+    "fields": [
+     [
+      "Clan",
+      "Scorpion"
+     ],
+     [
+      "Type",
+      "Courtier"
+     ],
+     [
+      "Requirements",
+      "Awareness 5; Intelligence 5; Perception 3; Courtier 6; Etiquette 5; Sincerity 5; Stealth 4; Blackmail (Advantage); Dark Secret (Disadvantage)"
+     ],
+     [
+      "Also required",
+      "I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."
+     ]
+    ],
+    "notes": [
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>"
+    ]
+   }
+  },
+  "ranges": {
+   "records": 1559,
+   "count": 46,
+   "byCategory": {
+    "ancestors/record": 3,
+    "paths/record": 25,
+    "advanced/record": 4,
+    "advanced/item": 2,
+    "paths/item": 10,
+    "techniques/record": 2
+   },
+   "sample": [
+    {
+     "id": "ancestors:akodo",
+     "where": "record",
+     "text": "Core Rulebook pp. 242–243"
+    },
+    {
+     "id": "paths:asahina-fire-sculptors-shugenja-artisan",
+     "where": "record",
+     "text": "Book of Fire pp.180-181"
+    },
+    {
+     "id": "advanced:asako-inquisitors",
+     "where": "record",
+     "text": "The Great Clans pp.200–201"
+    },
+    {
+     "id": "advanced:asako-inquisitors",
+     "where": "item",
+     "text": "The Great Clans pp.200–201"
+    },
+    {
+     "id": "ancestors:bayushi",
+     "where": "record",
+     "text": "Core Rulebook pp. 243–244"
+    },
+    {
+     "id": "paths:broken-guard-bushi",
+     "where": "record",
+     "text": "Enemies of the Empire pp.201-202"
+    },
+    {
+     "id": "paths:calm-heart-duelist-bushi",
+     "where": "record",
+     "text": "Strongholds of the Empire pp.60-61"
+    },
+    {
+     "id": "paths:cliffs-edge-student-bushi",
+     "where": "record",
+     "text": "Book of Water pp.176-177"
+    },
+    {
+     "id": "paths:cliffs-edge-student-bushi",
+     "where": "item",
+     "text": "Cliff’s Edge Student, Book of Water pp.176-177"
+    },
+    {
+     "id": "paths:crane-elite-spearman-bushi",
+     "where": "record",
+     "text": "Strongholds of the Empire pp.134-135"
+    },
+    {
+     "id": "paths:daidoji-trading-council-courtier",
+     "where": "record",
+     "text": "Book of Air pp.177-178"
+    },
+    {
+     "id": "paths:daidoji-trading-council-courtier",
+     "where": "item",
+     "text": "Daidoji Trading Council, Book of Air pp.177-178"
+    },
+    {
+     "id": "paths:daigotsu-scout-bushi",
+     "where": "record",
+     "text": "Strongholds of the Empire pp.92-93"
+    },
+    {
+     "id": "paths:elemental-legions-bushi",
+     "where": "record",
+     "text": "The Great Clans pp.201-202"
+    },
+    {
+     "id": "paths:elemental-legions-bushi",
+     "where": "item",
+     "text": "Elemental Legions, The Great Clans pp.201-202"
+    },
+    {
+     "id": "techniques:eye-of-the-inquisitor",
+     "where": "record",
+     "text": "The Great Clans pp.200–201"
+    },
+    {
+     "id": "paths:eyes-of-nanashi-bushi",
+     "where": "record",
+     "text": "Enemies of the Empire pp.200-201"
+    },
+    {
+     "id": "paths:forest-killers-bushi",
+     "where": "record",
+     "text": "Core Rulebook pp.234-235"
+    },
+    {
+     "id": "paths:ikoma-orator-courtier",
+     "where": "record",
+     "text": "Sword and Fan pp.205-206"
+    },
+    {
+     "id": "techniques:inner-fortitude",
+     "where": "record",
+     "text": "The Great Clans pp.102–103"
+    },
+    {
+     "id": "paths:kaze-do-fighter",
+     "where": "record",
+     "text": "Book of Air pp.174-175"
+    },
+    {
+     "id": "paths:kaze-do-fighter",
+     "where": "item",
+     "text": "Kaze-do Fighter, Book of Air pp.174-175"
+    },
+    {
+     "id": "paths:moshi-guardian-of-the-sun-bushi",
+     "where": "record",
+     "text": "The Great Clans pp.169-170"
+    },
+    {
+     "id": "paths:pure-song-monk",
+     "where": "record",
+     "text": "Secrets of the Empire pp.242-243"
+    },
+    {
+     "id": "advanced:scorpion-instigator",
+     "where": "record",
+     "text": "Core Rulebook pp.249-250"
+    },
+    {
+     "id": "paths:scorpion-weaponmaster-bushi",
+     "where": "record",
+     "text": "Strongholds of the Empire pp.152-153"
+    },
+    {
+     "id": "paths:shadow-hunter-shugenja",
+     "where": "record",
+     "text": "Core Rulebook pp.254-255"
+    },
+    {
+     "id": "paths:shadow-hunter-shugenja",
+     "where": "item",
+     "text": "Shadow Hunter, Core Rulebook pp.254-255"
+    },
+    {
+     "id": "paths:shiba-illusionist-artisan-shugenja",
+     "where": "record",
+     "text": "Book of Air pp.181-182"
+    },
+    {
+     "id": "paths:shiba-illusionist-artisan-shugenja",
+     "where": "item",
+     "text": "Shiba Illusionist, Book of Air pp.181-182"
+    },
+    {
+     "id": "advanced:storm-riders",
+     "where": "record",
+     "text": "Core Rulebook pp.248-249"
+    },
+    {
+     "id": "advanced:tamori-master-of-the-mountain",
+     "where": "record",
+     "text": "The Great Clans pp.102–103"
+    },
+    {
+     "id": "advanced:tamori-master-of-the-mountain",
+     "where": "item",
+     "text": "The Great Clans pp.102–103"
+    },
+    {
+     "id": "paths:the-dark-whisper-courtier",
+     "where": "record",
+     "text": "Book of Air pp.178-179"
+    },
+    {
+     "id": "paths:the-dark-whisper-courtier",
+     "where": "item",
+     "text": "The Dark Whisper, Book of Air pp.178-179"
+    },
+    {
+     "id": "paths:the-scorpion-elite-guard-bushi",
+     "where": "record",
+     "text": "Sword and Fan pp.208-209"
+    },
+    {
+     "id": "ancestors:toku",
+     "where": "record",
+     "text": "Secrets of the Empire pp. 244–245"
+    },
+    {
+     "id": "paths:toritaka-exorcist-shugenja",
+     "where": "record",
+     "text": "The Great Clans pp.41-42"
+    },
+    {
+     "id": "paths:tsume-pikemen-bushi",
+     "where": "record",
+     "text": "Imperial Histories pp.275-276"
+    },
+    {
+     "id": "paths:tsume-pikemen-bushi",
+     "where": "item",
+     "text": "Tsume Pikemen, Imperial Histories pp.275-276"
+    }
+   ]
+  },
+  "errors": [],
+  "dialogs": []
+ },
+ "laptop": {
+  "management": {
+   "sectionHeight": 514,
+   "pageHeight": 809,
+   "rows": [
+    {
+     "tag": "div",
+     "id": "cfsSection",
+     "cls": "section",
+     "top": 162,
+     "h": 514,
+     "w": 1180,
+     "text": "Clan, Family & School Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text. CLAN Crab Crane Dragon Lion Phoenix Scorpion Spider Unicorn Imperial Ronin Minor Clan Brotherhood of Shinsei FAMILY Hida",
+     "aria": ""
+    },
+    {
+     "tag": "span",
+     "id": "clanMonWatermark",
+     "cls": "clan-mon-watermark print-hide",
+     "top": 299,
+     "h": 240,
+     "w": 240,
+     "text": "",
+     "aria": ""
+    },
+    {
+     "tag": "h2",
+     "id": "",
+     "cls": "",
+     "top": 183,
+     "h": 26,
+     "w": 1134,
+     "text": "Clan, Family & School",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint",
+     "top": 211,
+     "h": 35,
+     "w": 1134,
+     "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 302,
+     "h": 14,
+     "w": 371,
+     "text": "CLAN",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_clan",
+     "cls": "field",
+     "top": 319,
+     "h": 39,
+     "w": 371,
+     "text": "Crab",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 261,
+     "h": 14,
+     "w": 371,
+     "text": "FAMILY",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_family",
+     "cls": "field",
+     "top": 278,
+     "h": 39,
+     "w": 371,
+     "text": "Kuni (+1 Intelligence)",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_applyFamily",
+     "cls": "ghost print-hide",
+     "top": 335,
+     "h": 35,
+     "w": 371,
+     "text": "APPLY FAMILY (+1 TRAIT)",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 261,
+     "h": 14,
+     "w": 371,
+     "text": "SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_school",
+     "cls": "field",
+     "top": 278,
+     "h": 39,
+     "w": 371,
+     "text": "Kuni Shugenja",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_applySchool",
+     "cls": "ghost print-hide",
+     "top": 335,
+     "h": 35,
+     "w": 371,
+     "text": "APPLY SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_schoolInfo",
+     "cls": "",
+     "top": 376,
+     "h": 74,
+     "w": 1134,
+     "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku Techniques (names only): Gaze Into Shadow Thought of as obsessive madmen who delve into forbidden secrets, the Kuni accept that as the price of fighting the Shadowlands",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_appliedAffinity",
+     "cls": "school-affinity-row",
+     "top": 458,
+     "h": 30,
+     "w": 1134,
+     "text": "AFFINITY EARTH Ⓘ DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_affinityBadgeBtn",
+     "cls": "school-affinity-badge is-affinity",
+     "top": 458,
+     "h": 30,
+     "w": 141,
+     "text": "AFFINITY EARTH Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_deficiencyBadgeBtn",
+     "cls": "school-affinity-badge is-deficiency",
+     "top": 458,
+     "h": 30,
+     "w": 134,
+     "text": "DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "anc48Section",
+     "cls": "anc48-section",
+     "top": 502,
+     "h": 141,
+     "w": 1134,
+     "text": "Ancestor optional A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one. ANCESTOR — No Ancestor — Hida — 14 XP Kuni — 8 XP Hiruma — 11 XP Kaiu — 9 XP Hida Atarasi — 7 XP Kuni Yori — 5 XP Chuda Bikimi — 3 XP Yogo Junzo — 6 XP Doji — 8 XP (Crane) Kakita — 12 XP (Crane) Agas",
+     "aria": ""
+    },
+    {
+     "tag": "h3",
+     "id": "",
+     "cls": "anc48-title",
+     "top": 516,
+     "h": 22,
+     "w": 59,
+     "text": "Ancestor",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "anc48Info",
+     "cls": "anc48-info print-hide",
+     "top": 513,
+     "h": 28,
+     "w": 28,
+     "text": "",
+     "aria": "Ancestors information"
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint anc48-hint",
+     "top": 543,
+     "h": 18,
+     "w": 1134,
+     "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 574,
+     "h": 14,
+     "w": 420,
+     "text": "ANCESTOR",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "anc48Pick",
+     "cls": "field anc48-pick",
+     "top": 592,
+     "h": 39,
+     "w": 420,
+     "text": "— No Ancestor —",
+     "aria": ""
+    }
+   ]
+  },
+  "play": {
+   "sectionHeight": 469,
+   "pageHeight": 809,
+   "rows": [
+    {
+     "tag": "div",
+     "id": "cfsSection",
+     "cls": "section",
+     "top": 162,
+     "h": 469,
+     "w": 1180,
+     "text": "Clan, Family & School Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text. CLAN Crab Crane Dragon Lion Phoenix Scorpion Spider Unicorn Imperial Ronin Minor Clan Brotherhood of Shinsei FAMILY Hida",
+     "aria": ""
+    },
+    {
+     "tag": "span",
+     "id": "clanMonWatermark",
+     "cls": "clan-mon-watermark print-hide",
+     "top": 277,
+     "h": 240,
+     "w": 240,
+     "text": "",
+     "aria": ""
+    },
+    {
+     "tag": "h2",
+     "id": "",
+     "cls": "",
+     "top": 183,
+     "h": 26,
+     "w": 1134,
+     "text": "Clan, Family & School",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint",
+     "top": 211,
+     "h": 35,
+     "w": 1134,
+     "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or sourcebook noted) for the exact rules text.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 261,
+     "h": 14,
+     "w": 371,
+     "text": "CLAN",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_clan",
+     "cls": "field",
+     "top": 278,
+     "h": 37,
+     "w": 371,
+     "text": "Crab",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 261,
+     "h": 14,
+     "w": 371,
+     "text": "FAMILY",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_family",
+     "cls": "field",
+     "top": 278,
+     "h": 37,
+     "w": 371,
+     "text": "Kuni (+1 Intelligence)",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 261,
+     "h": 14,
+     "w": 371,
+     "text": "SCHOOL",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "cfs_school",
+     "cls": "field",
+     "top": 278,
+     "h": 37,
+     "w": 371,
+     "text": "Kuni Shugenja",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_schoolInfo",
+     "cls": "",
+     "top": 333,
+     "h": 74,
+     "w": 1134,
+     "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku Techniques (names only): Gaze Into Shadow Thought of as obsessive madmen who delve into forbidden secrets, the Kuni accept that as the price of fighting the Shadowlands",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "cfs_appliedAffinity",
+     "cls": "school-affinity-row",
+     "top": 415,
+     "h": 30,
+     "w": 1134,
+     "text": "AFFINITY EARTH Ⓘ DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_affinityBadgeBtn",
+     "cls": "school-affinity-badge is-affinity",
+     "top": 415,
+     "h": 30,
+     "w": 141,
+     "text": "AFFINITY EARTH Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "cfs_deficiencyBadgeBtn",
+     "cls": "school-affinity-badge is-deficiency",
+     "top": 415,
+     "h": 30,
+     "w": 134,
+     "text": "DEFICIENCY AIR Ⓘ",
+     "aria": ""
+    },
+    {
+     "tag": "div",
+     "id": "anc48Section",
+     "cls": "anc48-section",
+     "top": 459,
+     "h": 139,
+     "w": 1134,
+     "text": "Ancestor optional A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one. ANCESTOR — No Ancestor — Hida — 14 XP Kuni — 8 XP Hiruma — 11 XP Kaiu — 9 XP Hida Atarasi — 7 XP Kuni Yori — 5 XP Chuda Bikimi — 3 XP Yogo Junzo — 6 XP Doji — 8 XP (Crane) Kakita — 12 XP (Crane) Agas",
+     "aria": ""
+    },
+    {
+     "tag": "h3",
+     "id": "",
+     "cls": "anc48-title",
+     "top": 473,
+     "h": 22,
+     "w": 59,
+     "text": "Ancestor",
+     "aria": ""
+    },
+    {
+     "tag": "button",
+     "id": "anc48Info",
+     "cls": "anc48-info print-hide",
+     "top": 470,
+     "h": 28,
+     "w": 28,
+     "text": "",
+     "aria": "Ancestors information"
+    },
+    {
+     "tag": "div",
+     "id": "",
+     "cls": "hint anc48-hint",
+     "top": 500,
+     "h": 18,
+     "w": 1134,
+     "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one.",
+     "aria": ""
+    },
+    {
+     "tag": "label",
+     "id": "",
+     "cls": "",
+     "top": 531,
+     "h": 14,
+     "w": 420,
+     "text": "ANCESTOR",
+     "aria": ""
+    },
+    {
+     "tag": "select",
+     "id": "anc48Pick",
+     "cls": "field anc48-pick",
+     "top": 549,
+     "h": 37,
+     "w": 420,
+     "text": "— No Ancestor —",
+     "aria": ""
+    }
+   ]
+  },
+  "fill": {
+   "list": [
+    {
+     "name": "Fill with Emptiness",
+     "meta": "Spell · Void · Mastery 4 · Formerly Fill the Emptiness",
+     "source": "Core Rulebook p.196"
+    }
+   ],
+   "detail": {
+    "meta": "Spell · Void · Mastery 4 · Formerly Fill the Emptiness",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.196, not in your Library\">Core Rulebook p.196<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+    "fields": [
+     [
+      "Element",
+      "Void"
+     ],
+     [
+      "Mastery",
+      "4"
+     ]
+    ],
+    "notes": []
+   }
+  },
+  "enticing": {
+   "list": [
+    {
+     "name": "Enticing Dance of the Flame",
+     "meta": "Spell · Fire · Mastery 2 · Formerly Enticing the Dance of Flame",
+     "source": "Core Rulebook p.182"
+    }
+   ],
+   "detail": {
+    "meta": "Spell · Fire · Mastery 2 · Formerly Enticing the Dance of Flame",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.182, not in your Library\">Core Rulebook p.182<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+    "fields": [
+     [
+      "Element",
+      "Fire"
+     ],
+     [
+      "Mastery",
+      "2"
+     ]
+    ],
+    "notes": []
+   }
+  },
+  "instigator": {
+   "list": [
+    {
+     "name": "Scorpion Instigator",
+     "meta": "Advanced School · Scorpion · Courtier",
+     "source": "Core Rulebook pp.249-250"
+    },
+    {
+     "name": "Pull the String",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 3",
+     "source": "Core Rulebook p.250"
+    },
+    {
+     "name": "Sheath Your Lies in Truth",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 2",
+     "source": "Core Rulebook p.250"
+    },
+    {
+     "name": "The Depths of Dishonor",
+     "meta": "Advanced School Technique · Scorpion Instigator, Rank 1",
+     "source": "Core Rulebook p.250"
+    }
+   ],
+   "detail": {
+    "meta": "Advanced School · Scorpion · Courtier",
+    "html": "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook pp.249, not in your Library\">Core Rulebook pp.249<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>-250",
+    "fields": [
+     [
+      "Clan",
+      "Scorpion"
+     ],
+     [
+      "Type",
+      "Courtier"
+     ],
+     [
+      "Requirements",
+      "Awareness 5; Intelligence 5; Perception 3; Courtier 6; Etiquette 5; Sincerity 5; Stealth 4; Blackmail (Advantage); Dark Secret (Disadvantage)"
+     ],
+     [
+      "Also required",
+      "I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."
+     ]
+    ],
+    "notes": [
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>",
+     "<button class=\"l13-nil-cite\" type=\"button\" aria-label=\"Core Rulebook p.250, not in your Library\">Core Rulebook p.250<span class=\"l13-nil\" aria-hidden=\"true\"></span></button>"
+    ]
+   }
+  },
+  "errors": [],
+  "dialogs": []
+ }
+}

@@ -1,0 +1,1020 @@
+{
+ "source_sha256": "92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82",
+ "bytes": 17822452,
+ "captured_utc": "2026-11-30T15:30:44.454Z",
+ "hints": {
+  "management": [
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint",
+    "h": 66,
+    "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or source"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "cfs_schoolInfo",
+    "cls": "",
+    "h": 184,
+    "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling P"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint anc48-hint",
+    "h": 50,
+    "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 87,
+    "text": "Insight = (sum of all five Rings × 10) + total Skill Ranks + Insight Bonus. Insight Rank breakpoints: 0–149 Rank 1, 150–174 Rank 2, 175–199 Rank 3, then +25 per Rank. School Rank tracks Insight Rank automatically (and ne"
+   },
+   {
+    "tab": "Identity",
+    "id": "ap7Pointer",
+    "cls": "hint ap7-pointer print-hide",
+    "h": 33,
+    "text": "Advanced Schools appear on the Techniques page once you meet one’s requirements, with the Multiple Schools Advantage."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 17,
+    "text": "Level 2: Earth vs TN 15, every two weeks. Core p.276."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 70,
+    "text": "Spent XP is calculated automatically from Traits, Void, Skills, Emphases, and Advantages/Disadvantages below. Use the Manual Adjustment for anything the calculator can't model (free starting points from Family/School, GM"
+   },
+   {
+    "tab": "Rings & Traits",
+    "id": "",
+    "cls": "hint",
+    "h": 33,
+    "text": "Ring rank normally equals the lower of its two traits — adjust freely if kata, advantages, or void points change this."
+   },
+   {
+    "tab": "Rings & Traits",
+    "id": "",
+    "cls": "hint wp7-hint",
+    "h": 33,
+    "text": "In Management, choose the wound multiplier here. The thresholds below show the applied setting, including character modifiers."
+   },
+   {
+    "tab": "Rings & Traits",
+    "id": "wm7-summary",
+    "cls": "hint",
+    "h": 17,
+    "text": "Healthy: Earth ×5 · Each later level: Earth ×2"
+   },
+   {
+    "tab": "Skills",
+    "id": "",
+    "cls": "hint",
+    "h": 99,
+    "text": "Roll = Skill Rank + Trait Rank, Keep = Trait Rank (adjust manually for High/Low or trait-only rolls). Pick a skill from the dropdown to add it with its Trait and Mastery notes already filled in, or use \"+ Add Skill\" for "
+   },
+   {
+    "tab": "Skills",
+    "id": "",
+    "cls": "hint",
+    "h": 50,
+    "text": "Mastery notes below a skill show what each Rank unlocks; the ability you've already reached is highlighted. Every skill also grants a Free Raise on its own rolls at Rank 10."
+   },
+   {
+    "tab": "Adv & Disadv",
+    "id": "",
+    "cls": "hint",
+    "h": 83,
+    "text": "Pick from the reference library to add a pre-filled entry (name, base point cost, and a short paraphrase of the effect) — costs shown are the base/example cost, so adjust the Points field for variable-cost, per-rank, or "
+   },
+   {
+    "tab": "Techniques",
+    "id": "kihoGrantNote",
+    "cls": "hint print-hide",
+    "h": 17,
+    "text": "Purchased: 0 of 1 (cap = cumulative Monk/Shugenja School Rank)"
+   },
+   {
+    "tab": "Techniques",
+    "id": "",
+    "cls": "hint print-hide",
+    "h": 45,
+    "text": "Kiho: spend a Void Point (Free Action), or roll Meditation / Void vs. TN 15 (Complex) or TN 30 (Simple).ⓘ"
+   },
+   {
+    "tab": "Spell Slots",
+    "id": "",
+    "cls": "hint",
+    "h": 33,
+    "text": "Maximum slots per element always equal that element's Ring Rank. Click a filled pip to spend it; click (or right-click) a blank pip to get it back."
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint",
+    "h": 66,
+    "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or source"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "cfs_schoolInfo",
+    "cls": "",
+    "h": 184,
+    "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling P"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint anc48-hint",
+    "h": 50,
+    "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one."
+   }
+  ],
+  "play": [
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint",
+    "h": 66,
+    "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or source"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "cfs_schoolInfo",
+    "cls": "",
+    "h": 184,
+    "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling P"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint anc48-hint",
+    "h": 50,
+    "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 87,
+    "text": "Insight = (sum of all five Rings × 10) + total Skill Ranks + Insight Bonus. Insight Rank breakpoints: 0–149 Rank 1, 150–174 Rank 2, 175–199 Rank 3, then +25 per Rank. School Rank tracks Insight Rank automatically (and ne"
+   },
+   {
+    "tab": "Identity",
+    "id": "ap7Pointer",
+    "cls": "hint ap7-pointer print-hide",
+    "h": 33,
+    "text": "Advanced Schools appear on the Techniques page once you meet one’s requirements, with the Multiple Schools Advantage."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 17,
+    "text": "Level 2: Earth vs TN 15, every two weeks. Core p.276."
+   },
+   {
+    "tab": "Identity",
+    "id": "",
+    "cls": "hint",
+    "h": 70,
+    "text": "Spent XP is calculated automatically from Traits, Void, Skills, Emphases, and Advantages/Disadvantages below. Use the Manual Adjustment for anything the calculator can't model (free starting points from Family/School, GM"
+   },
+   {
+    "tab": "Rings & Traits",
+    "id": "",
+    "cls": "hint",
+    "h": 33,
+    "text": "Ring rank normally equals the lower of its two traits — adjust freely if kata, advantages, or void points change this."
+   },
+   {
+    "tab": "Skills",
+    "id": "",
+    "cls": "hint",
+    "h": 99,
+    "text": "Roll = Skill Rank + Trait Rank, Keep = Trait Rank (adjust manually for High/Low or trait-only rolls). Pick a skill from the dropdown to add it with its Trait and Mastery notes already filled in, or use \"+ Add Skill\" for "
+   },
+   {
+    "tab": "Skills",
+    "id": "",
+    "cls": "hint",
+    "h": 50,
+    "text": "Mastery notes below a skill show what each Rank unlocks; the ability you've already reached is highlighted. Every skill also grants a Free Raise on its own rolls at Rank 10."
+   },
+   {
+    "tab": "Adv & Disadv",
+    "id": "",
+    "cls": "hint",
+    "h": 83,
+    "text": "Pick from the reference library to add a pre-filled entry (name, base point cost, and a short paraphrase of the effect) — costs shown are the base/example cost, so adjust the Points field for variable-cost, per-rank, or "
+   },
+   {
+    "tab": "Techniques",
+    "id": "kihoGrantNote",
+    "cls": "hint print-hide",
+    "h": 17,
+    "text": "Purchased: 0 of 1 (cap = cumulative Monk/Shugenja School Rank)"
+   },
+   {
+    "tab": "Techniques",
+    "id": "",
+    "cls": "hint print-hide",
+    "h": 45,
+    "text": "Kiho: spend a Void Point (Free Action), or roll Meditation / Void vs. TN 15 (Complex) or TN 30 (Simple).ⓘ"
+   },
+   {
+    "tab": "Spell Slots",
+    "id": "",
+    "cls": "hint",
+    "h": 33,
+    "text": "Maximum slots per element always equal that element's Ring Rank. Click a filled pip to spend it; click (or right-click) a blank pip to get it back."
+   },
+   {
+    "tab": "Combat",
+    "id": "wm7-live-summary",
+    "cls": "hint",
+    "h": 17,
+    "text": "Healthy: Earth ×5 · Each later level: Earth ×2"
+   },
+   {
+    "tab": "Combat",
+    "id": "wp7-location",
+    "cls": "hint",
+    "h": 33,
+    "text": "Change the multiplier in Management → Rings & Traits → Campaign wounds."
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint",
+    "h": 66,
+    "text": "Pick your Clan, Family, and School, then apply each — it fills in trait bonuses, starting Honor, starting Skills, and starting Outfit for you. Technique names are listed for reference only; check your rulebook (or source"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "cfs_schoolInfo",
+    "cls": "",
+    "h": 184,
+    "text": "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5 · Skills: Calligraphy (Cipher), Defense, Lore: Shadowlands 2, Lore: Theology, Spellcraft, any one Weapon Skill Outfit: Robes, Wakizashi, Knife, Scroll Satchel, Traveling P"
+   },
+   {
+    "tab": "Clan & School",
+    "id": "",
+    "cls": "hint anc48-hint",
+    "h": 50,
+    "text": "A great hero of your Clan who watches over you from Yomi. Bought with Experience Points like an Advantage; it gives you gifts and makes demands of you. Ask your GM before taking one."
+   }
+  ]
+ },
+ "former": {
+  "records": 1559,
+  "hits": [
+   {
+    "id": "spells:enticing-dance-of-the-flame",
+    "tags": [
+     "Fire",
+     "Mastery 2",
+     "Formerly Enticing the Dance of Flame"
+    ]
+   },
+   {
+    "id": "spells:fill-with-emptiness",
+    "tags": [
+     "Void",
+     "Mastery 4",
+     "Formerly Fill the Emptiness"
+    ]
+   },
+   {
+    "id": "kiho:rest-my-brother",
+    "tags": [
+     "Earth",
+     "Martial",
+     "Mastery 5"
+    ]
+   }
+  ]
+ },
+ "aliases": [
+  {
+   "q": "Fill the Emptiness",
+   "results": [
+    "Fill with Emptiness"
+   ]
+  },
+  {
+   "q": "Enticing the Dance of Flame",
+   "results": [
+    "Enticing Dance of the Flame"
+   ]
+  },
+  {
+   "q": "emptiness",
+   "results": [
+    "Fill with Emptiness",
+    "Touch the Emptiness"
+   ]
+  },
+  {
+   "q": "dance of flame",
+   "results": [
+    "Dance of the Flames",
+    "Enticing Dance of the Flame"
+   ]
+  }
+ ],
+ "advanced": [
+  {
+   "name": "Defender of the Wall",
+   "special": [],
+   "unmet": [
+    "Earth 4",
+    "Strength 5",
+    "Defense 4",
+    "Heavy Weapons 4",
+    "Lore: Shadowlands 5"
+   ],
+   "missing": [],
+   "requirements": "Earth 4; Strength 5; Defense 4; Heavy Weapons 4; Lore: Shadowlands 5",
+   "also": ""
+  },
+  {
+   "name": "Kenshinzen",
+   "special": [],
+   "unmet": [
+    "Fire 4",
+    "Void 4",
+    "Iaijutsu 5",
+    "Lore: Bushido 4",
+    "Meditation 5"
+   ],
+   "missing": [],
+   "requirements": "Fire 4; Void 4; Iaijutsu 5; Lore: Bushido 4; Meditation 5",
+   "also": "I fairly defeated a current Kenshinzen in a legal iaijutsu duel. The duel need not have been fatal."
+  },
+  {
+   "name": "Swordmasters",
+   "special": [],
+   "unmet": [
+    "Fire 4",
+    "Void 4",
+    "Iaijutsu 5",
+    "Kenjutsu 5",
+    "Lore: Theology 4"
+   ],
+   "missing": [],
+   "requirements": "Fire 4; Void 4; Iaijutsu 5; Kenjutsu 5; Lore: Theology 4",
+   "also": ""
+  },
+  {
+   "name": "The Lion's Pride",
+   "special": [
+    "weaponSkills"
+   ],
+   "unmet": [
+    "Agility 5",
+    "Strength 5",
+    "Battle 5",
+    "Honor Rank 6",
+    "a member of the Matsu family",
+    "4 different Weapon Skills at Rank 3"
+   ],
+   "missing": [
+    "Honor Rank 6",
+    "a member of the Matsu family",
+    "4 different Weapon Skills at Rank 3"
+   ],
+   "requirements": "Agility 5; Strength 5; Battle 5; Honor 6; Family: Matsu",
+   "also": "My character is female, as required for the Lion's Pride."
+  },
+  {
+   "name": "Storm Riders",
+   "special": [
+    "elementalBlessing",
+    "castingElement"
+   ],
+   "unmet": [
+    "Air 3",
+    "Fire 3",
+    "Water 5",
+    "Lore: the Sea 5",
+    "Sailing 3",
+    "Spellcraft 3",
+    "Lore: Theology 3",
+    "Elemental Blessing (Water)"
+   ],
+   "missing": [
+    "Elemental Blessing (Water)"
+   ],
+   "requirements": "Air 3; Fire 3; Water 5; Lore: the Sea 5; Sailing 3; Spellcraft 3; Lore: Theology 3",
+   "also": ""
+  },
+  {
+   "name": "Elemental Guard",
+   "special": [
+    "chooseElement",
+    "chosenRingMinimum",
+    "chosenElementCastingMastery",
+    "castingElement"
+   ],
+   "unmet": [
+    "Spellcraft 6",
+    "Lore: Theology 6",
+    "choose Air, Earth, Fire or Water"
+   ],
+   "missing": [
+    "choose Air, Earth, Fire or Water"
+   ],
+   "requirements": "Spellcraft 6; Lore: Theology 6",
+   "also": ""
+  },
+  {
+   "name": "Scorpion Instigator",
+   "special": [
+    "blackmailDistinctPeople"
+   ],
+   "unmet": [
+    "Awareness 5",
+    "Intelligence 5",
+    "Perception 3",
+    "Courtier 6",
+    "Etiquette 5",
+    "Sincerity 5",
+    "Stealth 4",
+    "the Dark Secret Disadvantage",
+    "Blackmail on 4 different people (0 recorded)"
+   ],
+   "missing": [
+    "Blackmail on 4 different people (0 recorded)"
+   ],
+   "requirements": "Awareness 5; Intelligence 5; Perception 3; Courtier 6; Etiquette 5; Sincerity 5; Stealth 4; Blackmail (Advantage); Dark Secret (Disadvantage)",
+   "also": "I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."
+  },
+  {
+   "name": "Obsidian Warrior",
+   "special": [],
+   "unmet": [
+    "Earth 4",
+    "Agility 5",
+    "Reflexes 5",
+    "Iaijutsu 5",
+    "Intimidation 5",
+    "Lore: Shourido 4"
+   ],
+   "missing": [],
+   "requirements": "Earth 4; Agility 5; Reflexes 5; Iaijutsu 5; Intimidation 5; Lore: Shourido 4",
+   "also": "I survived a skirmish with an Obsidian Warrior sensei."
+  },
+  {
+   "name": "The White Guard",
+   "special": [
+    "lordsOfDeathFaithWaivedBeforeYear"
+   ],
+   "unmet": [
+    "Earth 5",
+    "Agility 5",
+    "Strength 4",
+    "Horsemanship 5",
+    "Lore: Theology 5"
+   ],
+   "missing": [],
+   "requirements": "Earth 5; Agility 5; Strength 4; Horsemanship 5; Lore: Theology 5",
+   "also": "I am a devout follower of the Lords of Death, or this campaign is set before the year 1160."
+  },
+  {
+   "name": "Minor Clan Defender",
+   "special": [
+    "minorClan",
+    "weaponSkills"
+   ],
+   "unmet": [
+    "Agility 5",
+    "Strength 4",
+    "the Paragon Advantage",
+    "1 different Weapon Skills at Rank 5",
+    "membership in a Minor Clan",
+    "Paragon with a chosen and confirmed Bushido tenet"
+   ],
+   "missing": [
+    "1 different Weapon Skills at Rank 5",
+    "membership in a Minor Clan",
+    "Paragon with a chosen and confirmed Bushido tenet"
+   ],
+   "requirements": "Agility 5; Strength 4; Paragon (Advantage)",
+   "also": ""
+  },
+  {
+   "name": "Imperial Scion",
+   "special": [
+    "imperialFamilies",
+    "statusMinimum"
+   ],
+   "unmet": [
+    "Awareness 5",
+    "Perception 4",
+    "Courtier 6",
+    "Etiquette 4",
+    "membership in an Imperial family",
+    "Status Rank 4"
+   ],
+   "missing": [
+    "membership in an Imperial family",
+    "Status Rank 4"
+   ],
+   "requirements": "Awareness 5; Perception 4; Courtier 6; Etiquette 4",
+   "also": ""
+  },
+  {
+   "name": "Kobune Captain",
+   "special": [
+    "commandAppointment"
+   ],
+   "unmet": [
+    "Water 3",
+    "Commerce 4",
+    "Knives 3",
+    "Sailing 4",
+    "the Leadership Advantage"
+   ],
+   "missing": [],
+   "requirements": "Water 3; Commerce 4; Knives 3; Sailing 4; Leadership (Advantage)",
+   "also": "My character has been appointed to a position of command within the Mantis Clan."
+  },
+  {
+   "name": "The Dark Paragons",
+   "special": [
+    "anyTraitMinimum",
+    "simpleMeleeRequired"
+   ],
+   "unmet": [
+    "Lore: Theology 4",
+    "the Dark Paragon Advantage",
+    "any Trait at 5"
+   ],
+   "missing": [
+    "any Trait at 5"
+   ],
+   "requirements": "Lore: Theology 4; Honor 4; Dark Paragon (Advantage)",
+   "also": "My character can make a melee attack as a Simple Action."
+  },
+  {
+   "name": "Kolat Assassin",
+   "special": [
+    "kolatLotusRecruit",
+    "untainted"
+   ],
+   "unmet": [
+    "Agility 4",
+    "Reflexes 4",
+    "Acting 5",
+    "Knives 5",
+    "Stealth 5"
+   ],
+   "missing": [],
+   "requirements": "Agility 4; Reflexes 4; Acting 5; Knives 5; Stealth 5",
+   "also": "My character is a Kolat member recruited into the Lotus Sect and is not corrupted by the Nothing."
+  },
+  {
+   "name": "Berserkers (Chitatachikkan)",
+   "special": [
+    "weaponOrJiujutsuMinimum"
+   ],
+   "unmet": [
+    "Earth 4",
+    "Agility 4",
+    "Strength 5",
+    "the Fearless Advantage",
+    "Requires Nezumi character creation and School progression, which this sheet does not yet support.",
+    "a Weapon Skill or Jiujutsu at Rank 5"
+   ],
+   "missing": [
+    "a Weapon Skill or Jiujutsu at Rank 5"
+   ],
+   "requirements": "Earth 4; Agility 4; Strength 5; Fearless (Advantage)",
+   "also": ""
+  },
+  {
+   "name": "Legion of Two Thousand",
+   "special": [
+    "roninBand"
+   ],
+   "unmet": [
+    "Fire 3",
+    "Water 3",
+    "Battle 3",
+    "Defense 4",
+    "Kenjutsu 3"
+   ],
+   "missing": [],
+   "requirements": "Fire 3; Water 3; Battle 3; Defense 4; Kenjutsu 3; Honor 5",
+   "also": "My character has been recruited into the Legion of Two Thousand ronin band."
+  },
+  {
+   "name": "Disciples of Sun Tao",
+   "special": [
+    "weaponSkills",
+    "battleEmphasis"
+   ],
+   "unmet": [
+    "Fire 4",
+    "Water 3",
+    "Battle 4",
+    "2 different Weapon Skills at Rank 4",
+    "Battle (Mass Combat / Mass Battle) 4"
+   ],
+   "missing": [
+    "2 different Weapon Skills at Rank 4",
+    "Battle (Mass Combat / Mass Battle) 4"
+   ],
+   "requirements": "Fire 4; Water 3; Battle 4",
+   "also": "My character was born into or recruited into the Disciples of Sun Tao ronin band."
+  },
+  {
+   "name": "Children of Doji",
+   "special": [
+    "skillKinds",
+    "allyDevotion"
+   ],
+   "unmet": [
+    "Void 4",
+    "Awareness 5",
+    "Courtier 6",
+    "Etiquette 6",
+    "Sincerity 5",
+    "the Allies Advantage",
+    "an Artisan or Perform Skill at Rank 4",
+    "four configured Allies, including Devotion 4"
+   ],
+   "missing": [
+    "an Artisan or Perform Skill at Rank 4",
+    "four configured Allies, including Devotion 4"
+   ],
+   "requirements": "Void 4; Awareness 5; Courtier 6; Etiquette 6; Sincerity 5; Honor 5; Allies (Advantage)",
+   "also": "My four or more Allies represent different individuals, including one with Devotion 4."
+  },
+  {
+   "name": "Kakita Master Artisan",
+   "special": [
+    "chosenArtMinimum",
+    "kakitaArtisanOrCraneProdigy"
+   ],
+   "unmet": [
+    "Void 5",
+    "Awareness 5",
+    "Great Potential configured for an art Skill",
+    "a chosen art at Rank 8",
+    "Kakita Artisan training, or Crane membership with Prodigy and Great Potential in the Rank 8 chosen art"
+   ],
+   "missing": [
+    "Great Potential configured for an art Skill",
+    "a chosen art at Rank 8",
+    "Kakita Artisan training, or Crane membership with Prodigy and Great Potential in the Rank 8 chosen art"
+   ],
+   "requirements": "Void 5; Awareness 5",
+   "also": "The qualifying art and Great Potential Skill are among my chosen arts (Acting, Artisan or Perform); for a non-Kakita Artisan, Great Potential names my single chosen art."
+  },
+  {
+   "name": "Mirumoto Master Sensei",
+   "special": [
+    "masterSensei"
+   ],
+   "unmet": [
+    "Air 5",
+    "Earth 4",
+    "Void 5",
+    "Kenjutsu 5",
+    "Meditation 6"
+   ],
+   "missing": [],
+   "requirements": "Air 5; Earth 4; Void 5; Kenjutsu 5; Meditation 6",
+   "also": "My character was chosen and taught by another Master Sensei."
+  },
+  {
+   "name": "Tamori Master of the Mountain",
+   "special": [
+    "ringPattern"
+   ],
+   "unmet": [
+    "Spellcraft 5",
+    "one Ring at 4 and two other Rings at 3"
+   ],
+   "missing": [
+    "one Ring at 4 and two other Rings at 3"
+   ],
+   "requirements": "Spellcraft 5",
+   "also": ""
+  },
+  {
+   "name": "Akodo Tactical Master",
+   "special": [
+    "skillAny",
+    "battleEmphasis"
+   ],
+   "unmet": [
+    "Water 4",
+    "Intelligence 5",
+    "Battle 5",
+    "Games: Shogi or Games: Go at Rank 4",
+    "Battle (Mass Combat / Mass Battle) 5"
+   ],
+   "missing": [
+    "Games: Shogi or Games: Go at Rank 4",
+    "Battle (Mass Combat / Mass Battle) 5"
+   ],
+   "requirements": "Water 4; Intelligence 5; Battle 5",
+   "also": ""
+  },
+  {
+   "name": "Asako Inquisitors",
+   "special": [
+    "ringPattern",
+    "inquisitorEntry",
+    "untainted"
+   ],
+   "unmet": [
+    "Void 4",
+    "Lore: Law 4",
+    "Lore: Shugenja 3",
+    "two non-Void Rings at 3",
+    "ability to cast Mastery Level 4 spells, or possession of the Phoenix Sacred Weapon (Inquisitor’s Strike)"
+   ],
+   "missing": [
+    "two non-Void Rings at 3",
+    "ability to cast Mastery Level 4 spells, or possession of the Phoenix Sacred Weapon (Inquisitor’s Strike)"
+   ],
+   "requirements": "Void 4; Lore: Law 4; Lore: Shugenja 3",
+   "also": "If entering by the Sacred Weapon route, my character can already make melee attacks as Simple Actions. (Spellcasters who qualify to cast Mastery Level 4 spells need no such ability.)"
+  }
+ ],
+ "paths": [
+  {
+   "name": "Asahina Fetishist [Shugenja]",
+   "unmet": [
+    "one Craft or Artisan Skill at Rank 3"
+   ],
+   "missing": [
+    "one Craft or Artisan Skill at Rank 3"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Tamori Warrior Priest [Shugenja]",
+   "unmet": [
+    "one Weapon Skill at Rank 3"
+   ],
+   "missing": [
+    "one Weapon Skill at Rank 3"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Imperial Legionnaire",
+   "unmet": [
+    "Glory Rank 2"
+   ],
+   "missing": [
+    "Glory Rank 2"
+   ],
+   "requirements": "Glory 2",
+   "also": "an appointment to the Imperial Legions"
+  },
+  {
+   "name": "Jade Legionnaire",
+   "unmet": [
+    "Glory Rank 2"
+   ],
+   "missing": [
+    "Glory Rank 2"
+   ],
+   "requirements": "Glory 2",
+   "also": "an appointment to the Jade Legion"
+  },
+  {
+   "name": "Asahina Archer [Bushi]",
+   "unmet": [
+    "Air 3",
+    "Kyujutsu 5",
+    "a member of the Asahina or Daidoji family"
+   ],
+   "missing": [
+    "a member of the Asahina or Daidoji family"
+   ],
+   "requirements": "Air 3; Kyujutsu 5; Family: Asahina or Daidoji",
+   "also": ""
+  },
+  {
+   "name": "Shosuro Defilers [Courtier]",
+   "unmet": [
+    "Sincerity (Deceit) 3",
+    "Glory Rank 3"
+   ],
+   "missing": [
+    "Glory Rank 3"
+   ],
+   "requirements": "Sincerity (Deceit) 3; Glory 3",
+   "also": ""
+  },
+  {
+   "name": "Yoritomo Sculptors [Artisan]",
+   "unmet": [
+    "Artisan: Sculpture or Craft: Sculpture 4"
+   ],
+   "missing": [
+    "Artisan: Sculpture or Craft: Sculpture 4"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Asahina Fire Sculptors [Shugenja/Artisan]",
+   "unmet": [
+    "Fire 3",
+    "Artisan (Sculpture) 2"
+   ],
+   "missing": [
+    "Artisan (Sculpture) 2"
+   ],
+   "requirements": "Fire 3",
+   "also": ""
+  },
+  {
+   "name": "Daidoji Spymaster [Courtier/Ninja]",
+   "unmet": [
+    "a member of the Daidoji family"
+   ],
+   "missing": [
+    "a member of the Daidoji family"
+   ],
+   "requirements": "Family: Daidoji",
+   "also": "the Crafty Advantage, or an Honor Rank of 4.0 or less"
+  },
+  {
+   "name": "Tortoise Guard [Bushi]",
+   "unmet": [
+    "Strength 3",
+    "one Weapon Skill at Rank 4"
+   ],
+   "missing": [
+    "one Weapon Skill at Rank 4"
+   ],
+   "requirements": "Strength 3",
+   "also": ""
+  },
+  {
+   "name": "Order of the Stone Crab [Bushi]",
+   "unmet": [
+    "an Honor Rank below 5.0"
+   ],
+   "missing": [
+    "an Honor Rank below 5.0"
+   ],
+   "requirements": "Honor below 5",
+   "also": ""
+  },
+  {
+   "name": "Second Gozoku Agent",
+   "unmet": [
+    "an Honor Rank of 4.0 or less"
+   ],
+   "missing": [
+    "an Honor Rank of 4.0 or less"
+   ],
+   "requirements": "Honor 4 or less",
+   "also": "an Obligation to the Second Gozoku or its leader"
+  },
+  {
+   "name": "Tortoise Killer [Bushi]",
+   "unmet": [
+    "Agility 3",
+    "Stealth 4",
+    "two Weapon Skills at Rank 4"
+   ],
+   "missing": [
+    "two Weapon Skills at Rank 4"
+   ],
+   "requirements": "Agility 3; Stealth 4",
+   "also": ""
+  },
+  {
+   "name": "Kitsune Artisan",
+   "unmet": [
+    "one Artisan or Craft Skill at Rank 3"
+   ],
+   "missing": [
+    "one Artisan or Craft Skill at Rank 3"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Water Hammer Smith",
+   "unmet": [
+    "one Craft Skill at Rank 3"
+   ],
+   "missing": [
+    "one Craft Skill at Rank 3"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Scorpion Weaponmaster [Bushi]",
+   "unmet": [
+    "three Weapon Skills at Rank 2"
+   ],
+   "missing": [
+    "three Weapon Skills at Rank 2"
+   ],
+   "requirements": "",
+   "also": ""
+  },
+  {
+   "name": "Shiba Advisor [Courtier]",
+   "unmet": [
+    "Lore: History 3",
+    "Lore: War 3",
+    "a member of the Shiba family"
+   ],
+   "missing": [
+    "a member of the Shiba family"
+   ],
+   "requirements": "Lore: History 3; Lore: War 3; Family: Shiba",
+   "also": ""
+  },
+  {
+   "name": "Imperial Observer [Courtier]",
+   "unmet": [
+    "Sincerity 4",
+    "Battle 4 or Lore: War 4"
+   ],
+   "missing": [
+    "Battle 4 or Lore: War 4"
+   ],
+   "requirements": "Sincerity 4",
+   "also": "Status 3.0 or higher"
+  },
+  {
+   "name": "Lion Paragon [Bushi]",
+   "unmet": [
+    "Void 4",
+    "Kenjutsu 5",
+    "Honor Rank 7"
+   ],
+   "missing": [
+    "Honor Rank 7"
+   ],
+   "requirements": "Void 4; Kenjutsu 5; Honor 7",
+   "also": ""
+  },
+  {
+   "name": "Utaku Horse Master",
+   "unmet": [
+    "a member of the Utaku family"
+   ],
+   "missing": [
+    "a member of the Utaku family"
+   ],
+   "requirements": "Family: Utaku",
+   "also": "being a man of the Utaku family"
+  }
+ ],
+ "pathsSummary": {
+  "checked": 175,
+  "withRequirements": 146,
+  "withGaps": 20
+ },
+ "instigatorGate": {
+  "unmet": [
+   "Awareness 5",
+   "Intelligence 5",
+   "Perception 3",
+   "Courtier 6",
+   "Etiquette 5",
+   "Sincerity 5",
+   "Stealth 4",
+   "the Dark Secret Disadvantage",
+   "Blackmail on 4 different people (0 recorded)"
+  ],
+  "narrative": [
+   {
+    "id": "instigator-secret-disclosed",
+    "label": "I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."
+   }
+  ],
+  "special": {
+   "blackmailDistinctPeople": 4
+  },
+  "source": "Core Rulebook pp.249-250"
+ },
+ "errors": []
+}

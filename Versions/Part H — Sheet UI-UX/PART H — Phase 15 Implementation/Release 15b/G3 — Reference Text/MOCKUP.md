@@ -1,0 +1,111 @@
+# Release 15b · G3 Reference text: mock-ups and the owner's answers
+
+30 November 2026 (Claude). The owner said "Yes, start it" on 30 November 2026. Mock-ups only: nothing is built, no application file was edited, and nothing is on `main`.
+
+- **Board (private artifact):** https://claude.ai/artifact/V2Kf2ryyYF54A85HoWN42j, version 1 (label "Round 1 board"). It declares the `db` capability only; answers save on the board (collection `answers`: `b06hint`, `b06school`, `b10`, `b11`, `b16`, `b06wide`, `b11wide` and `NOTE`). The store was empty after publishing. A copy is [mockups/G3-MOCKUPS.html](mockups/G3-MOCKUPS.html).
+- **Live sheet pictured:** `origin/main` `4dadac7c` (B18 live), application `92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82`, 17,822,452 bytes, opened from the file in the project's test browser. "After" is drawn in that browser only.
+- **How the pictures were made:** [REPRODUCTION.md](REPRODUCTION.md).
+- **Answers:** not yet given. See [The owner's answers](#the-owners-answers).
+
+## Where the group comes from
+
+- **Group and order:** the owner's decisions of 20 November ([review note §6](<../../Release 15a/REVIEW-AFTER-15A.md>)): group 3 is B06, B10, B11 and B16, screen-only tier, after B18.
+- **The findings:** the audit's B06, B10, B11 and B16 ([AUDIT.md](<../../../PART H — Phase 15 UI Consistency Audit/AUDIT.md>)) and the kickoff's rows ([KICKOFF-15B.md §4](<../../Release 15a/G6 — New Functions/KICKOFF-15B.md>)).
+- **The board's rules (the owner's):** real pictures of the live build at phone and laptop size; Now beside After; one change per card with one answer and a recommendation (the owner's note on B18's first board, 25 November); the same job looked for sheet-wide (Phase 15 is a consistency pass); play information kept in view, one information control per card; no "Tell the GM" lines; no permanent bars on a phone; A04.2 stays parked.
+
+## Today's build, read first
+
+The audit's pictures are from 31 October. Today's sheet was read before anything was proposed (`qa/mockup/probe.cjs`, `qa/mockup/probe-wide.cjs`; results `probe.json`, `probe-wide.json`):
+
+| Finding | Today (30 November) |
+|---|---|
+| **B06** | Still there. The Clan & School card shows, in Manage and in Play: a two-sentence italic instruction (66 px on a phone), the three pickers (plain text in Play, Phase 12.1), and a School paragraph of 184 px on a phone (Benefit, Honor, Skills, Outfit, "Techniques (names only)", then the School's description and page from Phase 9.1). Since 31 October the Ancestor section (Phase 4.8, with its own i) sits under it. The paragraph previews the School staged in the picker, before Apply. The instruction's second sentence ("Technique names are listed for reference only; check your rulebook …") is out of date: Phase 6 (Part G) gave every School Technique its text (Gaze Into Shadow's is in `TECH_DESCRIPTIONS`, shown on the Techniques page and in Search). No pending-change or School-choice warning sits in this text: Apply's question (BUGFIX CFSSYNC, "Replace your School, …?" with Replace / Cancel) and the status line after Apply are elsewhere and are not touched. There is no Technique link on the page. AE3's "School technique" tags are on the Techniques page and are not affected. |
+| **B10** | As the audit saw it: "Formerly Fill the Emptiness" and "Formerly Enticing the Dance of Flame" on the result row and the entry line. These two are the only Search records that show an old name (1,559 checked). The old names find the spells because the tag is in the record's searchable text. |
+| **B11** | As the audit saw it: Search's Requirements say "Blackmail (Advantage)". The School picker's gate (`AS47.unmet`, as BUGFIX BK7 wraps it) says "Blackmail on 4 different people (n recorded)". |
+| **B16** | As the audit saw it: Phase 13's `LIB13.citations` matches "Core Rulebook pp.249" only, so the link (or the not-in-Library mark) stops at the first page and "-250" follows the badge. It reaches **46** citations in Search, not one: 35 Alternate Paths, 6 Advanced Schools, 3 Ancestors, 2 Techniques (counted on records and technique notes). |
+
+## The cards as proposed
+
+Seven cards, one change each. Approve is recommended on the first five; the last two ask whether the same change should reach other places.
+
+| # | Card (answer id) | Unit | Now → After | Recommendation |
+|---|---|---|---|---|
+| 1 | The page's instructions become one line, shown only in Manage (`b06hint`) | B06 | Two sentences in both modes → in Manage one line, "Choose, then Apply each. Apply fills in Traits, Honor, Skills and Outfit, and asks before it replaces anything."; in Play none. Card height on a phone: Manage 878 → 845 px, Play 788 → 698 px. | Approve |
+| 2 | The School's details move behind an i at the end of its line (`b06school`) | B06 | The 184 px paragraph → one line, "Kuni Shugenja — Benefit +1 Willpower · Honor 2.5", with the sheet's ring i at the right end of the line (B18.2's place), read aloud as "Kuni Shugenja information". The i opens the sheet's information window (the one the Ancestor i and the Combat i's open) titled with the School and its page, holding Benefit, Honor, Skills, Outfit, Techniques and the description, word for word. Paragraph 184 → 44 px; with card 1, the card on a phone: Manage 878 → 705 px, Play 788 → 558 px. Offered alternative: keep Skills and Outfit showing in Manage. | Approve |
+| 3 | "Formerly …" goes from Search; the old names still find the spell (`b10`) | B10 | The tag goes from result and entry; typing either old name still finds the spell. Saves and scrolls unchanged. | Approve |
+| 4 | Search says the Scorpion Instigator needs Blackmail on 4 different people (`b11`) | B11 | "Blackmail (Advantage)" → "Blackmail on 4 different people (Advantage)". Citation, eligibility and the removed tick box unchanged. | Approve |
+| 5 | The whole page range is one link, with the Library badge after it (`b16`) | B16 | "pp.249 [not in Library] -250" → "pp.249-250 [not in Library]"; spoken "Core Rulebook pp.249-250, not in your Library". The tap's question is the same before and after (pictured). Shown also with the book on the shelf (drawn) and on Scorpion Weaponmaster, where today "-153" falls onto a line of its own on a phone. All 46 ranges follow. | Approve |
+| 6 | Other pages show their Manage instructions in Play too (`b06wide`) | B06, sheet-wide | Today only (Skills, Advantages & Disadvantages pictured; Identity and Rings & Traits measured). No change in this group. | A unit of its own after this group, with its own board |
+| 7 | Search names what the picker counts for 13 more Advanced Schools and 10 Paths (`b11wide`) | B11, sheet-wide (B11.1) | The picker's own words added to Search's Requirements for 23 entries (table on the card; The Lion's Pride and Scorpion Weaponmaster pictured). | Approve, as its own unit B11.1, built after B11 |
+
+### How the proposals respect the owner's rules
+
+- **Play information stays in view (card 2).** In Play the page keeps the Clan, Family and School, and the Affinity and Deficiency badges (used when casting). What moves behind the i is creation reference: the starting Skills and Outfit Apply gave (shown on the Skills and Equipment pages), the Technique names (their text is on the Techniques page) and the School's description. Nothing like Masteries or Emphases is hidden.
+- **One information control per card.** The School line gets one i. The Affinity and Deficiency badges keep the windows they open today, and the Ancestor section (its own heading and divider) keeps its i. The i uses the sheet's ring i (`.adv-config-info`, A04's look) and its information window (`populateInfoOverlay`), so no new look or window is added.
+- **The i's place** follows B18.2 (approved 25 November): at the right end of its row.
+- **No "Tell the GM" lines, no bars.** None is added. Card 1 removes "check your rulebook (or sourcebook noted)".
+
+### B11.1: the 23 entries (card 7)
+
+Read on 30 November from the sheet's own checks (`AS47.unmet` and `pathRequirementsUnmet`, on a blank character) against each Search record's Requirements, "Also required" and "On this sheet" (`qa/mockup/probe-wide.json`). Ten more flagged Paths and part of four flagged Schools were wording only (for example "Glory Rank 2" against Search's "Glory 2") and are left out. The words are the checks' own, put plainly where the check's text depends on the character ("(0 recorded)", "1 different Weapon Skills").
+
+| Entry | Search adds |
+|---|---|
+| The Lion's Pride (Core p.248) | 4 different Weapon Skills at Rank 3 |
+| Storm Riders (Core pp.248–249) | Elemental Blessing (Water) (Advantage) |
+| Elemental Guard (Core p.249) | a chosen Element (Air, Earth, Fire or Water) with its Ring at 6, and casting Mastery Level 4 spells of it |
+| Minor Clan Defender (Emerald Empire p.63) | a Weapon Skill at Rank 5; membership in a Minor Clan; Paragon with a chosen and confirmed Bushido tenet |
+| Imperial Scion (Emerald Empire p.79) | membership in an Imperial family; Status Rank 4 |
+| The Dark Paragons (Emerald Empire p.207) | any Trait at 5 |
+| Berserkers (Chitatachikkan) (Enemies of the Empire p.113) | a Weapon Skill or Jiujutsu at Rank 5 |
+| Disciples of Sun Tao (Secrets of the Empire p.234) | 2 different Weapon Skills at Rank 4; Battle (Mass Combat / Mass Battle) 4 |
+| Children of Doji (Sword and Fan p.204) | an Artisan or Perform Skill at Rank 4 |
+| Kakita Master Artisan (The Great Clans p.74) | a chosen art at Rank 8, with Great Potential in it; Kakita Artisan training, or Crane membership with Prodigy |
+| Tamori Master of the Mountain (The Great Clans pp.102–103) | one Ring at 4 and two other Rings at 3 |
+| Akodo Tactical Master (The Great Clans p.139) | Games: Shogi or Games: Go at Rank 4; Battle (Mass Combat / Mass Battle) 5 |
+| Asako Inquisitors (The Great Clans pp.200–201) | two non-Void Rings at 3; casting Mastery Level 4 spells, or the Phoenix Sacred Weapon (Inquisitor's Strike) |
+| Asahina Fetishist [Shugenja] (Core p.252) | one Craft or Artisan Skill at Rank 3 |
+| Tamori Warrior Priest [Shugenja] (Core p.252) | one Weapon Skill at Rank 3 |
+| Yoritomo Sculptors [Artisan] (Book of Earth p.202) | Artisan: Sculpture or Craft: Sculpture 4 |
+| Asahina Fire Sculptors [Shugenja/Artisan] (Book of Fire pp.180–181) | Artisan (Sculpture) 2 |
+| Tortoise Guard [Bushi] (Imperial Histories p.97) | one Weapon Skill at Rank 4 |
+| Tortoise Killer [Bushi] (Secrets of the Empire p.239) | two Weapon Skills at Rank 4 |
+| Kitsune Artisan (Strongholds of the Empire p.25) | one Artisan or Craft Skill at Rank 3 |
+| Water Hammer Smith (Strongholds of the Empire p.108) | one Craft Skill at Rank 3 |
+| Scorpion Weaponmaster [Bushi] (Strongholds of the Empire pp.152–153) | three Weapon Skills at Rank 2 |
+| Imperial Observer [Courtier] (Sword and Fan p.211) | Battle 4 or Lore: War 4 |
+
+The Paths' words are already in their data (`skillOfKind` and `skillsAny` carry a `label`; Search's `requirementText` does not read those keys). The Advanced Schools' come from their `special` keys, so a build would describe each key in Search's own words rather than call the gate, which reads the character.
+
+## Book check (B11)
+
+30 November 2026. Core Rulebook PDF pages 252–253 and 149 (printed pp.249–250 and 146; printed = PDF − 3, per the page map) were extracted with `pdftotext` to a scratch folder and the folder was deleted straight afterwards. Findings in our own words:
+
+- **Core p.249**, the Scorpion Instigator's requirements: Blackmail on at least four different people; and at least one Dark Secret, disclosed to the sensei on joining. The requirements sit on p.249 of the entry's pp.249–250.
+- **Core p.146**, Blackmail: bought for one person, its cost that person's Status Rank.
+
+This agrees with ruling R17 (23 October) and BUGFIX BK7. No book text is in the repository.
+
+## For a build, if the owner approves (not started)
+
+- **Markers** start at `PART H PHASE 15.2.11` (B18 used 15.2.10 to 15.2.10.4). Each unit gets its own folder under `Release 15b/`, switch, harness, remover, `test-removal.py` and a removal-chain entry after B18.4. Check each new body-class tag against all of `src/`.
+- **B06** reads the Clan & School markup (`10-swipe-tab-shell.html`), `renderSchoolInfo` (`080-identity-build-ui.js`, with Phase 9.1's flavour block) and Phase 12's mode. Its i borrows A04's ring look (`.adv-config-info`, `1130-one-info-pattern.css`); with all of 15a removed it falls back to Phase 4.54's small i, which still works. Its window is `populateInfoOverlay` (trunk, `180-feat-stances.js`). Readers of `#cfs_schoolInfo`'s text must be searched first (kickoff lesson: 15b changes text other layers read), including the creation wizard and its harnesses.
+- **B10:** keep each old name in the record's searchable text (an alias the page does not show), not in `tags`. Two Spell Names checks read the tag: `SPN-SEARCH-NEW-NAMES` and `SPN-SEARCH-ROW-SHOWS-FORMER` need expectations that follow B10's switch, with the harness count (16 checks) unchanged; `SPN-SEARCH-FORMER-NAMES` (the alias check) stays as it is. Check the old-name searches still rank the spell first.
+- **B11** wraps Search's advanced-school record (BK7's `special.blackmailDistinctPeople`); the picker, the count and eligibility are untouched.
+- **B16** changes the one shared citation parser (`LIB13.citations` in `209.99999999991-feat-library.js`) or the Search linker, so all 46 ranges follow; the cited page stays the first page.
+- **B11.1**, if approved, is its own unit after B11.
+
+## Recorded, not proposed
+
+- **On a laptop in Manage, the Clan picker sits lower than Family and School** (they share a row; Clan has no Apply button under it; in Play the three line up). Visible in card 2's laptop pictures. For a later layout pass.
+- **The Skills page shows its "Add from skill list" label in Play**, though the picker is hidden. Part of card 6.
+
+## The owner's answers
+
+Not yet given. To be recorded here verbatim, with the store's documents saved under `qa/answers-round1/`. Approval covers what the board shows; the build is the owner's next call.
+
+## Usage
+
+- Start of this session (about 15:20 UTC, 30 November): weekly 64%, five-hour 18% (reading taken by the starting session and confirmed at the first reading here). The weekly meter resets at 01:00 UTC on 2 December.
+- After the captures (about 15:40 UTC): weekly 66%, five-hour 35%.
+- End: see the hand-over note.
