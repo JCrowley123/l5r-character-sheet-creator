@@ -957,7 +957,8 @@ near-twin labels. (Tsi Smith's two were held too until the owner's cap of 29 Nov
 The 90% target is not reached by the ratings alone. What remains is mostly near-twins among the monk orders, which only
 the group's judgement calls can separate. Four floor moves were made on the way, each recorded in section 9.
 
-**Step 5: the group's answer codes.** The review page now shows an answer code after the results. Each player answers
+**Step 5: the group's answer codes.** The players' instructions are a shared doc, "Character Finder: your answer code"
+(<https://claude.ai/artifact/7iRofaUet6JXtrXTWBNyqx>, 30 November 2026). The review page now shows an answer code after the results. Each player answers
 as their own character and sends the code with their character's School; they go in `audit/known-characters.json`,
 and `reliability.py`'s test "each player's real School is in their top six" (a rule) runs on them. A code read back
 gives exactly the results the page showed (checked).
