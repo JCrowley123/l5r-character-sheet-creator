@@ -100,11 +100,18 @@
     "top": 3.0
    },
    {
-    "answer": "The law: they can have you arrested",
+    "answer": "The law: as a magistrate, they can have you arrested",
     "leaders": [
-     "Tsuruchi Bounty Hunter"
+     "Soshi Magistrate"
     ],
-    "top": 6.6
+    "top": 7.0
+   },
+   {
+    "answer": "Friends in high places who owe them favours",
+    "leaders": [
+     "Doji Courtier"
+    ],
+    "top": 6.1
    },
    {
     "answer": "Someone else to do the dirty work",
@@ -130,13 +137,13 @@
    }
   ],
   "single_out": [
+   "Doji Courtier",
    "Ikoma Lion’s Shadow",
-   "Tsuruchi Bounty Hunter",
+   "Soshi Magistrate",
    "Yasuki Courtier"
   ],
   "never_led": [
    "Daigotsu Courtier",
-   "Doji Courtier",
    "Ide Emissary",
    "Ikoma Bard",
    "Kasuga Smuggler",

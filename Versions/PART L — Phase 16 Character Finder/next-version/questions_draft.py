@@ -26,7 +26,8 @@ QDRAFT = {
  # ---- Courtiers, schemers and magistrates
  'words_backup': ('When words are not enough, what do they fall back on?', [
     ('A sword they know how to use', {'roles': {'Bushi': 3}}),
-    ('The law: they can have you arrested', {'tags': {'investigator': 3}}),
+    ("The law: as a magistrate, they can have you arrested", {'tags': {'investigator': 3}, 'homes': {'underworld': 1}}),
+    ('Friends in high places who owe them favours', {'tags': {'diplomat': 2}, 'homes': {'court': 1}}),
     ('Someone else to do the dirty work', {'tags': {'schemer': 2}, 'roles': {'Courtier': 1}}),
     ('Slipping away unseen', {'tags': {'stealth': 3}}),
     ('Money: everyone has a price', {'tags': {'merchant': 3}}),

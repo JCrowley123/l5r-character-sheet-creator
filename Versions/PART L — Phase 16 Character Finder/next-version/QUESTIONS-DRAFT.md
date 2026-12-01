@@ -71,12 +71,13 @@ Every question also has a **No preference** answer, as all questions do now.
 | Answer | Points towards |
 |---|---|
 | A sword they know how to use | Tsuruchi Bounty Hunter, Soshi Magistrate, Ikoma Lion’s Shadow and 2 more |
-| The law: they can have you arrested | Tsuruchi Bounty Hunter |
+| The law: as a magistrate, they can have you arrested | Soshi Magistrate |
+| Friends in high places who owe them favours | Doji Courtier |
 | Someone else to do the dirty work | Otomo Courtier, Bayushi Courtier |
 | Slipping away unseen | Ikoma Lion’s Shadow |
 | Money: everyone has a price | Yasuki Courtier |
 
-Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion's Shadow, Bayushi Bushi) above the Courtier Schools.
+Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion's Shadow, Bayushi Bushi) above the Courtier Schools, or that they have the law behind them, which now points to the Soshi Magistrate. **Strengthened before your review, 1 December:** "The law" first pointed to the Tsuruchi Bounty Hunter, so it now names magistrates; and a "Friends in high places" answer is added for the diplomats (Doji Courtier), who had none. The other courtiers are told apart by the second courtier question and by today's "how do they get their way" question.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
