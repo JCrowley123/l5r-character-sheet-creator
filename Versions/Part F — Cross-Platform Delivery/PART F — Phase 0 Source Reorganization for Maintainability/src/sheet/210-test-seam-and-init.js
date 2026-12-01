@@ -1067,6 +1067,9 @@
   // PART H PHASE 15.2.13 BEGIN blackmail-four-people-seam
   if(typeof IB15 === 'object' && IB15) Object.assign(window.__L5R_TEST__, {IB15, BLACKMAIL_FOUR_PEOPLE_ENABLED});
   // END IB15 blackmail-four-people-seam
+  // PART H PHASE 15.2.13.1 BEGIN counted-requirements-seam
+  if(typeof RQ15 === 'object' && RQ15) Object.assign(window.__L5R_TEST__, {RQ15, COUNTED_REQUIREMENTS_ENABLED});
+  // END RQ15 counted-requirements-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

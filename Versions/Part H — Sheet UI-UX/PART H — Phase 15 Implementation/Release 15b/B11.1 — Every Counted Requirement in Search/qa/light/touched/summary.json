@@ -1,0 +1,110 @@
+{
+ "sheet": "C:\\Users\\jcrow\\AppData\\Local\\Temp\\claude\\ccf921de2f46d636\\10740ccc-0456-40cb-bc08-895dde5e4dd0\\scratchpad\\b11-1.html",
+ "pattern": "PART K — Phase 14 Search/|Phase 14.1 Search Facets/|Instigator Blackmail Count/|Phase 4.6 Alternate Paths/|Phase 4.7 Advanced Schools/|Phase 4.7.1 Supplemental|BUGFIX — Skill Traits/|Printed Heirlooms/|Phase 14.3b |PART K — Phase 13 Library/qa/library-harness",
+ "rows": [
+  {
+   "harness": "BUGFIX — Instigator Blackmail Count/qa/instigator-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.6 Alternate Paths/qa/alternate-paths-harness.js",
+   "passed": 175,
+   "total": 175,
+   "status": 0,
+   "seconds": 15,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.7 Advanced Schools/qa/advanced-schools-harness.js",
+   "passed": 196,
+   "total": 196,
+   "status": 0,
+   "seconds": 11,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.7.1 Supplemental Advanced Schools/qa/supplemental-harness.js",
+   "passed": 156,
+   "total": 156,
+   "status": 0,
+   "seconds": 11,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14 Search/qa/search-harness.js",
+   "passed": 62,
+   "total": 62,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/facets-harness.js",
+   "passed": 44,
+   "total": 44,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/dependency-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 6,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Skill Traits/qa/skill-traits-harness.js",
+   "passed": 38,
+   "total": 38,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Skill Traits/qa/dependency-harness.js",
+   "passed": 8,
+   "total": 8,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js",
+   "passed": 40,
+   "total": 40,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3b School, Technique, Clan and Family References/qa/dependency-harness.js",
+   "passed": 26,
+   "total": 26,
+   "status": 0,
+   "seconds": 7,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 13 Library/qa/library-harness.js",
+   "passed": 187,
+   "total": 187,
+   "status": 0,
+   "seconds": 77,
+   "ok": true
+  },
+  {
+   "harness": "PART I — Phase 4.5.42 Inheritance and the Printed Heirlooms/qa/printed-heirlooms-harness.js",
+   "passed": 13,
+   "total": 13,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  }
+ ]
+}

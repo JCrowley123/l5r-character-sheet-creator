@@ -83,6 +83,9 @@ placeholder.
 - **Depended on by Release 15b B11 — Blackmail on Four Different People (Part H, Phase 15, 1 December 2026):** it
   wraps `SEARCH14.get` and, in the Scorpion Instigator's record only, words the Blackmail requirement as "Blackmail
   on 4 different people (Advantage)"; nothing here calls it. Remove it first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B11.1 — Every Counted Requirement in Search (Part H, Phase 15, 1 December 2026):**
+  it wraps `SEARCH14.get` and adds the School picker's counted requirements to the Requirements of 13 Advanced
+  School and 10 Path records; nothing here calls it. Remove it first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

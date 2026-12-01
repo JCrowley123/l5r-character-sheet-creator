@@ -1,0 +1,10 @@
+fragment : src/sheet/209.999999999999999999991-feat-counted-requirements.js
+marker   : PART H PHASE 15.2.13.1
+surface  : 3 name(s) -- COUNTED_REQUIREMENTS_ENABLED, RQ15, rq15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1071  [PART H PHASE 15.2.13.1 +1]  if(typeof RQ15 === 'object' && RQ15) Object.assign(window.__L5R_TEST__, {RQ15, COUNTED_REQUIREME
+    own   1072  [PART H PHASE 15.2.13.1 +2]  // END RQ15 counted-requirements-seam
+
+every reference is inside a block PART H PHASE 15.2.13.1 owns -- surgical removal covers all of them.
+exit 0

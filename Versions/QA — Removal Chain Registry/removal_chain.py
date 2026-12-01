@@ -391,6 +391,8 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.99999999999999999998-feat-old-spell-names.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B11 — Blackmail on Four Different People",
             fragment="src/sheet/209.99999999999999999999-feat-blackmail-four-people.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B11.1 — Every Counted Requirement in Search",
+            fragment="src/sheet/209.999999999999999999991-feat-counted-requirements.js"),
 )
 
 
