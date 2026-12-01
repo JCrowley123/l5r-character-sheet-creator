@@ -77,6 +77,14 @@ every purchase.
 | The 79 judgement calls | **Settled by six rules, not case by case** (`audit/RULES-DRAFT.md`): the owner chose every recommendation. A book-backed change goes in unless it measurably makes results worse; labels need the entry's evidence; a Home must be named (entry, then the two wikis); complexity counts what the player does in play under rules every table uses; Unusual only on the rubric's list; near-twins get a label only if it measurably helps |
 | The group's part | **The answer-code test only** (section 10, step 5): no expert judgement asked of them |
 
+**1 December 2026** (after the first two group codes)
+
+| Item | Ruling |
+|---|---|
+| Changes while codes are gathered | **None** to ratings or scoring until the owner has gathered more codes |
+| The next version | **Fix the scoring first, then make the finder dynamic** (section 13) |
+| Question pool | **28 questions**: 4 opening questions every player answers first (magic, complexity, how unusual, what they reach for first); the 2 magic follow-ups for casters; today's 9 character questions; 13 new focused questions, about two per family of look-alike Schools. A player answers **13 to 15**, **at most 18**; "See my results now" and "No preference" stay |
+
 ## 2. What it is built from
 
 All of the following already exists in the app:
@@ -1005,6 +1013,21 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
    with the audited ratings (version 4). The owner capped the scoring boost and applied Tsi Smith's fix (29 November).
    The owner settled the 79 judgement calls by six rules (30 November; `audit/RULES-DRAFT.md`), so the group is not asked
    to judge ratings. Next: the group's answer codes (step 5), then the guides, Clan by Clan.
+4. **The next version (agreed 1 December 2026; starts only when the owner has gathered more group codes):**
+   1. Add first-place measures to `reliability.py` ("a player who wants School X gets it first"; how often first place is a
+      near-tie). The first two group codes showed players notice first place, which the tests did not measure.
+   2. Fix the two scoring faults the codes exposed: "what they reach for first" credits only School type (a Soshi Magistrate
+      player answering "Words" lost to Courtier Schools), and the evening-out boost favours thinly rated Schools (Suzume
+      takes first place from Kakita for most Kakita-seekers; option B, measured 1 December, is the book-backed candidate).
+   3. Write the question pool: today's 15 questions plus 13 new focused ones, in plain words, using existing labels where
+      possible (duellists, courtiers and schemers, front-line fighters, scouts and hunters, horsemen, spies and ninja,
+      shugenja beyond their element, monks).
+   4. Make the finder dynamic: after the 4 opening questions, ask whichever unasked question best splits the current
+      front-runners (about the top ten, not the top two, so nobody is narrowed too early); stop when one School is clearly
+      ahead, typically after 13 to 15 answers, at most 18. Answer codes move to version 3; version 2 codes still work.
+   5. Measure against today in the prototype (first place, top six, questions answered), then put it on the review page
+      for the group. Their codes, not the simulation, decide whether it is better: the simulated players are built from
+      the ratings, so a dynamic finder will flatter itself on paper.
 
 ## Files in this folder
 
