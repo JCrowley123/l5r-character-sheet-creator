@@ -654,26 +654,39 @@
   "size": 21,
   "rows": [
    {
-    "answer": "Pillars of tradition and the great temples",
+    "answer": "The most learned of all, masters of every kind of magic",
     "leaders": [
-     "Asahina Shugenja"
+     "Isawa Shugenja"
     ],
-    "top": 3.9
+    "top": 7.0
    },
    {
-    "answer": "Strange experimenters",
-    "leaders": [
-     "Horiuchi Shugenja",
-     "Agasha Shugenja"
-    ],
-    "top": 7.3
-   },
-   {
-    "answer": "Warrior-priests, as much soldier as priest",
+    "answer": "Keepers of ancient rites, who speak with the ancestors",
     "leaders": [
      "Kitsu Shugenja"
     ],
-    "top": 5.0
+    "top": 6.0
+   },
+   {
+    "answer": "Experimenters and alchemists, always studying something new",
+    "leaders": [
+     "Agasha Shugenja"
+    ],
+    "top": 8.6
+   },
+   {
+    "answer": "Warrior-priests: the most militant of all, with spells stored up ready for battle",
+    "leaders": [
+     "Tamori Shugenja"
+    ],
+    "top": 8.0
+   },
+   {
+    "answer": "Peacemakers: they use magic to protect and heal, never to harm",
+    "leaders": [
+     "Asahina Shugenja"
+    ],
+    "top": 6.9
    },
    {
     "answer": "Wanderers who rarely visit a temple",
@@ -691,14 +704,17 @@
    }
   ],
   "single_out": [
+   "Agasha Shugenja",
    "Asahina Shugenja",
    "Chuda Shugenja",
+   "Isawa Shugenja",
    "Iuchi Shugenja",
-   "Kitsu Shugenja"
+   "Kitsu Shugenja",
+   "Tamori Shugenja"
   ],
   "never_led": [
    "Fuzake Shugenja",
-   "Isawa Shugenja",
+   "Horiuchi Shugenja",
    "Kitsune Shugenja",
    "Komori Shugenja",
    "Kuni Shugenja",
@@ -707,7 +723,6 @@
    "Ninube Shugenja",
    "Seppun Shugenja",
    "Soshi Shugenja",
-   "Tamori Shugenja",
    "Tonbo Shugenja",
    "Yogo Wardmaster",
    "Yoritomo Shugenja"

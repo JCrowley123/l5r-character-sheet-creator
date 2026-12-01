@@ -92,9 +92,11 @@ QDRAFT = {
     NP], 'spies and ninja'),
  # ---- Shugenja (beyond their element)
  'priest_reputation': ('How do other priests see them?', [
-    ('Pillars of tradition and the great temples', {'honor': {'high': 2}, 'homes': {'library': 1}, 'niche': {1: 1}}),
-    ('Strange experimenters', {'tags': {'strange-magic': 3}}),
-    ('Warrior-priests, as much soldier as priest', {'tags': {'battle-magic': 2}, 'homes': {'battlefield': 1}}),
+    ('The most learned of all, masters of every kind of magic', {'tags': {'scholar': 3}, 'homes': {'library': 1}}),
+    ('Keepers of ancient rites, who speak with the ancestors', {'tags': {'spirits': 2, 'scholar': 1}, 'honor': {'high': 1}}),
+    ('Experimenters and alchemists, always studying something new', {'tags': {'strange-magic': 3, 'scholar': 1}}),
+    ('Warrior-priests: the most militant of all, with spells stored up ready for battle', {'tags': {'battle-magic': 3, 'strange-magic': 1}}),
+    ('Peacemakers: they use magic to protect and heal, never to harm', {'tags': {'protector-magic': 2, 'healer': 2}}),
     ('Wanderers who rarely visit a temple', {'tags': {'traveller': 3}}),
     ('Dangerous: they walk close to forbidden power', {'tags': {'forbidden': 2}, 'honor': {'low': 2}}),
     NP], 'shugenja'),

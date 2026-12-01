@@ -220,13 +220,15 @@ Separates all six horse Schools. Each answer matches what the book says of its S
 
 | Answer | Points towards |
 |---|---|
-| Pillars of tradition and the great temples | Asahina Shugenja |
-| Strange experimenters | Horiuchi Shugenja, Agasha Shugenja |
-| Warrior-priests, as much soldier as priest | Kitsu Shugenja |
+| The most learned of all, masters of every kind of magic | Isawa Shugenja |
+| Keepers of ancient rites, who speak with the ancestors | Kitsu Shugenja |
+| Experimenters and alchemists, always studying something new | Agasha Shugenja |
+| Warrior-priests: the most militant of all, with spells stored up ready for battle | Tamori Shugenja |
+| Peacemakers: they use magic to protect and heal, never to harm | Asahina Shugenja |
 | Wanderers who rarely visit a temple | Iuchi Shugenja |
 | Dangerous: they walk close to forbidden power | Chuda Shugenja |
 
-Adds tradition and reputation to what today's magic and Element questions already ask.
+Adds reputation to what today's magic and Element questions already ask. **Strengthened before your review, 1 December**, using what the book says of each family: the first version singled out only four of the 21 shugenja Schools, and two answers pointed to the wrong family. "Pillars of tradition" pointed to the Asahina, but the book calls the Kitsu the most traditional shugenja family, keepers of ancient ritual and contact with the ancestors (Core Rulebook pp.117–118). "Warrior-priests" pointed to the Kitsu, but the book calls the Tamori the most militant, with stored spells that make them dangerous in ambushes (p.113). "Strange experimenters" was a tie between Agasha and Horiuchi; the book makes experiment and alchemy the Agasha's theme (p.125). Two answers are new: the Isawa, the most knowledgeable family and the finest casters in general (p.124), and the Asahina, who value preserving life over destruction (p.110). It now singles out seven of the 21.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
