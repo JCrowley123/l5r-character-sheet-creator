@@ -159,11 +159,12 @@
   "size": 17,
   "rows": [
    {
-    "answer": "The Emperor and the Imperial court",
+    "answer": "The Emperor himself",
     "leaders": [
-     "Otomo Courtier"
+     "Otomo Courtier",
+     "Miya Herald"
     ],
-    "top": 4.2
+    "top": 3.0
    },
    {
     "answer": "Their lord, and the glory of their Clan's victories",
@@ -187,14 +188,7 @@
     "top": 6.6
    },
    {
-    "answer": "Peace between the clans, carrying the Emperor's word",
-    "leaders": [
-     "Miya Herald"
-    ],
-    "top": 8.0
-   },
-   {
-    "answer": "Understanding between peoples, even foreigners and strangers",
+    "answer": "Peace: they would rather settle a quarrel than win it",
     "leaders": [
      "Ide Emissary"
     ],
@@ -213,8 +207,6 @@
    "Ide Emissary",
    "Ikoma Bard",
    "Kitsuki Investigator",
-   "Miya Herald",
-   "Otomo Courtier",
    "Yasuki Courtier"
   ],
   "never_led": [

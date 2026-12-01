@@ -91,15 +91,14 @@ Built for your Soshi Magistrate tester. A player who chose "Words" can still say
 
 | Answer | Points towards |
 |---|---|
-| The Emperor and the Imperial court | Otomo Courtier |
+| The Emperor himself | Otomo Courtier, Miya Herald |
 | Their lord, and the glory of their Clan's victories | Ikoma Bard |
 | The truth, however inconvenient, whoever it embarrasses at court | Kitsuki Investigator |
 | Their family's fortune | Yasuki Courtier |
-| Peace between the clans, carrying the Emperor's word | Miya Herald |
-| Understanding between peoples, even foreigners and strangers | Ide Emissary |
+| Peace: they would rather settle a quarrel than win it | Ide Emissary |
 | Only themselves | Bayushi Courtier |
 
-Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable. **Strengthened before your review, 1 December:** "Justice" pointed to the Tsuruchi Bounty Hunter, so it now speaks of the truth at court and points to the Kitsuki; "Peace between the clans" now carries the Emperor's word (the Miya Heralds); a new answer gives the Ide Emissaries their own, dealing with foreigners and strangers; and "the glory of their Clan's victories" now points to the Ikoma Bard instead of a tie. With question 3, the two courtier questions single out ten of the 17 courtier and schemer Schools; most of the rest are told apart by the spies, hunters and Home questions.
+Each answer is someone to serve or a strong idea to serve. **Revised at your review, 1 December:** the Otomo and the Miya both serve the Emperor, so a novice would give the same answer for either; there is now one Imperial answer for both, and today's questions tell them apart by how they work (secrets and leverage for the Otomo, charm and the road for the Miya). The Ide answer is now the strong idea the book gives them, peace, instead of the vague "understanding between peoples". "The truth" points to the Kitsuki and "the glory of their Clan's victories" to the Ikoma Bard. With question 3, the two courtier questions single out eight of the 17 courtier and schemer Schools and the two Imperial ones as a pair; most of the rest are told apart by the spies, hunters and Home questions.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
