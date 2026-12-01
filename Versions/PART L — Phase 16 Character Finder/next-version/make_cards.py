@@ -22,7 +22,7 @@ NOTE = {
  'monk_path': 'Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). Together the two monk questions separate ten of the 28 orders.',
  'monk_world': 'The second monk question: where the order lives and works.',
 }
-APPROVED = {'duel_edge': '1 December 2026', 'duel_stage': '1 December 2026', 'words_backup': '1 December 2026', 'words_master': '1 December 2026', 'front_enemy': '1 December 2026', 'standing': '1 December 2026'}   # questions the owner has approved as worded
+APPROVED = {'duel_edge': '1 December 2026', 'duel_stage': '1 December 2026', 'words_backup': '1 December 2026', 'words_master': '1 December 2026', 'front_enemy': '1 December 2026', 'standing': '1 December 2026', 'hunt_prey': '1 December 2026'}   # questions the owner has approved as worded
 TITLE = {'duel_edge': 'Duellists, 1', 'duel_stage': 'Duellists, 2', 'words_backup': 'Courtiers and schemers, 1', 'words_master': 'Courtiers and schemers, 2',
          'front_enemy': 'Front-line fighters', 'standing': 'Everyone: the kind of clan', 'hunt_prey': 'Scouts and hunters', 'horse_role': 'Horsemen',
          'shadow_how': 'Spies and ninja', 'priest_reputation': 'Shugenja, 1', 'priest_people': 'Shugenja, 2', 'monk_path': 'Monks, 1', 'monk_world': 'Monks, 2'}

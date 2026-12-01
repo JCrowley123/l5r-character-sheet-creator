@@ -165,7 +165,7 @@ Uses the kind of clan each School belongs to, which the app already knows: no ne
 
 Separates seven of the ten hunters. **Strengthened before your review, 1 December:** the last answer first read "Game in the deep forest, with a falcon or a hound" and pointed to the Matsu Beastmaster, but the book gives the Matsu Beastmaster a warcat that fights beside them in battle (your spot check, The Great Clans p.137), not a falcon or a hound for hunting game. A player who wants an animal companion would not have recognised them. The answer now names the warcat and the battlefield. The Hida Pragmatist, Hiruma Scout and Moto Vindicator are told apart by other questions (fighting style, how unusual, horses).
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
