@@ -99,7 +99,7 @@ Built for your Soshi Magistrate tester. A player who chose "Words" can still say
 | Understanding between peoples, even foreigners and strangers | Ide Emissary |
 | Only themselves | Bayushi Courtier |
 
-Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable. **Strengthened before your review, 1 December:** "Justice" pointed to the Tsuruchi Bounty Hunter, so it now speaks of the truth at court and points to the Kitsuki; "Peace between the clans" now carries the Emperor's word (the Miya Heralds); a new answer gives the Ide Emissaries their own, dealing with foreigners and strangers; and "the glory of their Clan's victories" now points to the Ikoma Bard instead of a tie. With question 3, the two courtier questions single out nine of the 17 courtier and schemer Schools; most of the rest are told apart by the spies, hunters and Home questions.
+Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable. **Strengthened before your review, 1 December:** "Justice" pointed to the Tsuruchi Bounty Hunter, so it now speaks of the truth at court and points to the Kitsuki; "Peace between the clans" now carries the Emperor's word (the Miya Heralds); a new answer gives the Ide Emissaries their own, dealing with foreigners and strangers; and "the glory of their Clan's victories" now points to the Ikoma Bard instead of a tie. With question 3, the two courtier questions single out ten of the 17 courtier and schemer Schools; most of the rest are told apart by the spies, hunters and Home questions.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
