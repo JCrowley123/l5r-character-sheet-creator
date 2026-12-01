@@ -12,8 +12,8 @@ NP = ('No preference', {})
 QDRAFT = {
  # ---- Duellists
  'duel_edge': ('What makes them so dangerous with a sword?', [
-    ('Speed: they strike before the other blade is drawn', {'tags': {'skirmisher': 3, 'duelist': 1}}),
-    ('Grace: to them, swordsmanship is an art', {'tags': {'artist': 3}}),
+    ('Speed and elegance: the duel is an art, won before the other blade is drawn', {'tags': {'skirmisher': 3, 'artist': 1, 'duelist': 1}}),
+    ('Patience: they watch, wait, and strike at the one right moment', {'tags': {'duelist': 2}, 'clan': {'minor': 2}, 'honor': {'high': 1}}),
     ('Calm: a still mind, sharpened by meditation', {'tags': {'mystic': 3}}),
     ("Two blades at once, in their family's famous style",{'tags': {'duelist': 2, 'mystic': 1}, 'clan': {'great': 1}}),
     NP], 'duellists'),

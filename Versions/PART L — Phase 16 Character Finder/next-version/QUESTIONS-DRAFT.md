@@ -32,8 +32,8 @@ Every question also has a **No preference** answer, as all questions do now.
 
 | Answer | Points towards |
 |---|---|
-| Speed: they strike before the other blade is drawn | Kakita Bushi |
-| Grace: to them, swordsmanship is an art | Suzume Bushi |
+| Speed and elegance: the duel is an art, won before the other blade is drawn | Kakita Bushi |
+| Patience: they watch, wait, and strike at the one right moment | Suzume Bushi |
 | Calm: a still mind, sharpened by meditation | Mirumoto Taoist Swordsman |
 | Two blades at once, in their family's famous style | Mirumoto Bushi |
 
