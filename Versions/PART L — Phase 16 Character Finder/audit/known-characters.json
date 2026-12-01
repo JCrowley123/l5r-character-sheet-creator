@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "who": "Player 1",
+  "school": "Kakita Bushi",
+  "code": "v2|magic:2|complexity:0|niche:0|approach:0|fight:1|ambition:1|home:1|rules:0|bushido:5|faith:0|companion:3|death:1",
+  "note": "Recorded 1 December 2026. The page showed Suzume Bushi first and Kakita Bushi second (both best matches)."
+ },
+ {
+  "who": "Player 2",
+  "school": "Soshi Magistrate [Bushi]",
+  "code": "v2|magic:2|complexity:2|niche:1|approach:1|court:2|ambition:4|home:8|rules:2|bushido:3|faith:1|companion:5|death:4",
+  "note": "Recorded 1 December 2026. The page showed Bayushi Courtier first; Soshi Magistrate was fifth, under Also worth a look."
+ }
+]

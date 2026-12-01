@@ -1,13 +1,11 @@
 # Character Finder: design
 
-**Status, 25 November 2026:** design approved by the owner (24–25 November), with every ruling in section 1 applied.
-The scoring is at version 2 and passes 21 automated tests with pass marks (section 9). The rating audit (section 10)
-is **approved and under way**: steps 1 to 3 are done. The book-reading step (25–26 November, on the owner's laptop)
-answered all 183 questions and applied 32 evidence-backed rating changes (the last two with the owner's cap on the
-scoring, 29 November); 79 judgement calls wait for the owner's group
-(`audit/SHORT-LIST.md`). The owner's spot check passed ten of ten (27–29 November; `audit/SPOT-CHECK.md`), so the
-audited ratings stand. On 30 November the owner settled all 79 judgement calls by six rules (`audit/RULES-DRAFT.md`):
-34 more changes, every test passing, top six 81.7%. **Nothing is built and no application file is changed.**
+**Status, 1 December 2026:** design approved by the owner (24–25 November), with every ruling in section 1 applied.
+The scoring is at version 2 with a cap on its evening-out boost (29 November) and passes every automated test
+(section 9). The rating audit (section 10) is **complete**: the book step answered all 183 questions (25–26 November),
+the owner's spot check passed ten of ten (27–29 November), and the owner settled the 79 judgement calls by six rules
+(30 November; `audit/RULES-DRAFT.md`), 66 rating changes in all. The group's answer-code test has begun: two codes
+recorded on 1 December, both players' Schools in their top six. **Nothing is built and no application file is changed.**
 
 **Place:** a new Part, as the owner ruled and named: **Part L — New Player Help**, **Phase 16** (the next unused phase
 number; 11.4 was the first draft's number). Part L can later hold tutorials and a glossary. Code marker `PART L PHASE 16`
@@ -813,7 +811,7 @@ answer 20%.
 | Most frequent best match, share of random players | 6.8% | **5.3%** | floor 5.5% |
 | One answer changed: Schools kept in the top six | 4.2 of 6 | **4.25 of 6** | floor 4.2 |
 | Fits a Shugenja School but said "No": still offered it | 0% (filtered out) | **15.7%** | floor 15% |
-| The owner's group: each player's real School is in their top six | – | *none recorded yet* | rule: 100% |
+| The owner's group: each player's real School is in their top six | – | **2 of 2** (1 December; neither came first) | rule: 100% |
 
 Still hard to find in version 2: Goju Ninja, Order of Peaceful Repose, The Order of Heroes, Tengoku's Fist and
 Yasuki Courtier. For information: one changed answer changes the first best match 40% of the time, which is why
