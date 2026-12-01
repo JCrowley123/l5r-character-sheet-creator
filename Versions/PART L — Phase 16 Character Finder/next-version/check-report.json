@@ -860,26 +860,42 @@
     "top": 8.5
    },
    {
+    "answer": "Fury: they find enlightenment in brutal, violent action",
+    "leaders": [
+     "Hitomi Kikage Zumi Order"
+    ],
+    "top": 8.0
+   },
+   {
+    "answer": "The bow: archery as a path to enlightenment",
+    "leaders": [
+     "Wind’s Grace Order"
+    ],
+    "top": 6.6
+   },
+   {
     "answer": "The sacred tattoos of the Dragon",
     "leaders": [
-     "Hoshi Tsurui Zumi Order"
+     "Togashi Tattooed Order"
     ],
-    "top": 4.2
+    "top": 6.0
    }
   ],
   "single_out": [
-   "Hoshi Tsurui Zumi Order",
+   "Hitomi Kikage Zumi Order",
    "Order of Jurojin’s Blessing",
    "Order of Peaceful Repose",
    "Shinmaki Order",
-   "Temple of Osano-Wo"
+   "Temple of Osano-Wo",
+   "Togashi Tattooed Order",
+   "Wind’s Grace Order"
   ],
   "never_led": [
    "Asako Henshin",
    "Four Temples",
    "Fudoist Order",
    "Fukurokujin’s Eyes",
-   "Hitomi Kikage Zumi Order",
+   "Hoshi Tsurui Zumi Order",
    "Kuni Witch-Hunter",
    "Order of Eternity",
    "Order of Heroes",
@@ -892,9 +908,7 @@
    "Temple of Kaimetsu-uo",
    "Temple of Persistence",
    "Temples of the Thousand Fortunes",
-   "Tengoku’s Fist",
-   "Togashi Tattooed Order",
-   "Wind’s Grace Order"
+   "Tengoku’s Fist"
   ]
  },
  "monk_world": {

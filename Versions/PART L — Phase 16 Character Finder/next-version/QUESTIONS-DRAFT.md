@@ -270,9 +270,11 @@ Adds who a priest serves. **Strengthened before your review, 1 December:** the f
 | Service: healing and helping others | Order of Jurojin’s Blessing |
 | The spirits, the ancestors and the Fortunes | Order of Peaceful Repose |
 | Stillness: meditation, far from the world | Shinmaki Order |
-| The sacred tattoos of the Dragon | Hoshi Tsurui Zumi Order |
+| Fury: they find enlightenment in brutal, violent action | Hitomi Kikage Zumi Order |
+| The bow: archery as a path to enlightenment | Wind’s Grace Order |
+| The sacred tattoos of the Dragon | Togashi Tattooed Order |
 
-Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). Together the two monk questions separate ten of the 28 orders.
+Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). **Strengthened before your review, 1 December:** two answers are added for orders the book sets apart: the Hitomi Kikage Zumi, who seek enlightenment through brutal, violent action (Imperial Histories 1 p.215), and the Wind's Grace Order, whose main trait is archery (Book of Air p.194; the book step did not question it). The tattoo answer tied the three tattooed orders almost evenly and leaned to the Hoshi Tsurui Zumi; it now leans to the Togashi Tattooed Order, the main order, printed in the Core Rulebook (p.114). The Hoshi are told apart from the Togashi by today's "how unusual" question. "Study of the sutras" is still a three-way tie (Order of Rebirth, Temple of Heavenly Wisdom, First Dawn Scholars): the books describe all three as scholars, and today's Home question splits them (the road, court, libraries). It now singles out seven of the 28; with the second monk question, 12 of 28.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 

@@ -117,7 +117,9 @@ QDRAFT = {
     ('Service: healing and helping others', {'tags': {'healer': 3, 'diplomat': 1}}),
     ('The spirits, the ancestors and the Fortunes', {'tags': {'spirits': 3}}),
     ('Stillness: meditation, far from the world', {'tags': {'mystic': 2}, 'homes': {'mountains': 2}}),
-    ('The sacred tattoos of the Dragon', {'clan': {'great': 3}, 'homes': {'mountains': 1}}),
+    ('Fury: they find enlightenment in brutal, violent action', {'tags': {'all-out': 3, 'unarmed': 1}}),
+    ('The bow: archery as a path to enlightenment', {'tags': {'archer': 3}}),
+    ('The sacred tattoos of the Dragon', {'clan': {'great': 3}, 'homes': {'mountains': 1}, 'niche': {1: 2}}),
     NP], 'monks'),
  'monk_world': ('How do they live among other people?', [
     ('Wandering the roads, helping as they go', {'homes': {'road': 3}, 'tags': {'traveller': 1}}),
