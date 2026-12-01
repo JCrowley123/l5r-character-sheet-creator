@@ -235,48 +235,69 @@
     "top": 7.0
    },
    {
-    "answer": "Rival clans' armies",
+    "answer": "Rival clans' armies, leading the attack as a general",
     "leaders": [
      "Akodo Bushi"
     ],
-    "top": 4.9
+    "top": 8.6
    },
    {
-    "answer": "Assassins coming for the one they guard",
+    "answer": "Rival clans' armies, holding the line shoulder to shoulder",
     "leaders": [
-     "Seppun Guardsman"
+     "Lion Elite Spearmen"
     ],
     "top": 7.3
    },
    {
-    "answer": "Bandits and outlaws on the roads",
+    "answer": "Anyone who threatens the one they guard",
+    "leaders": [
+     "Daidoji Iron Warrior"
+    ],
+    "top": 8.4
+   },
+   {
+    "answer": "Assassins coming for the Emperor",
+    "leaders": [
+     "Seppun Guardsman"
+    ],
+    "top": 6.9
+   },
+   {
+    "answer": "Bandits and outlaws, outnumbered as always",
     "leaders": [
      "Toku Bushi"
     ],
-    "top": 2.8
+    "top": 4.8
    },
    {
-    "answer": "Anyone at all, in a wild, all-out brawl",
+    "answer": "Raiders on the Empire's wild mountain frontier",
+    "leaders": [
+     "Heichi Bushi"
+    ],
+    "top": 4.8
+   },
+   {
+    "answer": "Anyone at all: they charge with no thought for their own life",
     "leaders": [
      "Matsu Berserker"
     ],
-    "top": 4.4
+    "top": 6.6
    }
   ],
   "single_out": [
    "Akodo Bushi",
+   "Daidoji Iron Warrior",
+   "Heichi Bushi",
    "Hida Bushi",
+   "Lion Elite Spearmen",
    "Matsu Berserker",
    "Seppun Guardsman",
    "Toku Bushi"
   ],
   "never_led": [
-   "Daidoji Iron Warrior",
    "Daigotsu Bushi",
    "Doji Magistrate",
-   "Heichi Bushi",
    "Ichiro Bushi",
-   "Lion Elite Spearmen",
    "Matsu Beastmaster",
    "Morito Bushi",
    "Moto Bushi",

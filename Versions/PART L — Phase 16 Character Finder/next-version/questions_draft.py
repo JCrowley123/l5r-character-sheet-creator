@@ -43,10 +43,13 @@ QDRAFT = {
  # ---- Front-line fighters
  'front_enemy': ('Which enemy have they trained all their life to face?', [
     ('Monsters from the Shadowlands', {'tags': {'monster-hunter': 3}, 'homes': {'wall': 1}}),
-    ("Rival clans' armies", {'homes': {'battlefield': 2}, 'tags': {'commander': 1}}),
-    ('Assassins coming for the one they guard', {'tags': {'bodyguard': 3}}),
-    ('Bandits and outlaws on the roads', {'homes': {'road': 2}, 'tags': {'investigator': 1}}),
-    ('Anyone at all, in a wild, all-out brawl', {'tags': {'all-out': 2, 'unarmed': 1}}),
+    ("Rival clans' armies, leading the attack as a general", {'tags': {'commander': 3}, 'homes': {'battlefield': 1}}),
+    ("Rival clans' armies, holding the line shoulder to shoulder", {'tags': {'frontline': 2}, 'homes': {'battlefield': 2}}),
+    ('Anyone who threatens the one they guard', {'tags': {'bodyguard': 3, 'frontline': 1}, 'clan': {'great': 1}}),
+    ("Assassins coming for the Emperor", {'tags': {'bodyguard': 2}, 'clan': {'imperial': 2}}),
+    ('Bandits and outlaws, outnumbered as always', {'homes': {'road': 2}, 'clan': {'minor': 2}}),
+    ("Raiders on the Empire's wild mountain frontier", {'homes': {'mountains': 2}, 'clan': {'minor': 2}}),
+    ('Anyone at all: they charge with no thought for their own life', {'tags': {'all-out': 3}}),
     NP], 'front-line fighters'),
  # ---- Everyone: the kind of clan (new dimension, from data the app already has)
  'standing': ('Where do they stand in the Empire?', [

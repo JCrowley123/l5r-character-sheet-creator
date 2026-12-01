@@ -100,7 +100,7 @@ Built for your Soshi Magistrate tester. A player who chose "Words" can still say
 
 Each answer is someone to serve or a strong idea to serve. **Revised at your review, 1 December:** the Otomo and the Miya both serve the Emperor, so a novice would give the same answer for either; there is now one Imperial answer for both, and today's questions tell them apart by how they work (secrets and leverage for the Otomo, charm and the road for the Miya). The Ide answer is now the strong idea the book gives them, peace, instead of the vague "understanding between peoples". "The truth" points to the Kitsuki and "the glory of their Clan's victories" to the Ikoma Bard. With question 3, the two courtier questions single out eight of the 17 courtier and schemer Schools and the two Imperial ones as a pair; most of the rest are told apart by the spies, hunters and Home questions.
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
@@ -113,12 +113,15 @@ Each answer is someone to serve or a strong idea to serve. **Revised at your rev
 | Answer | Points towards |
 |---|---|
 | Monsters from the Shadowlands | Hida Bushi |
-| Rival clans' armies | Akodo Bushi |
-| Assassins coming for the one they guard | Seppun Guardsman |
-| Bandits and outlaws on the roads | Toku Bushi |
-| Anyone at all, in a wild, all-out brawl | Matsu Berserker |
+| Rival clans' armies, leading the attack as a general | Akodo Bushi |
+| Rival clans' armies, holding the line shoulder to shoulder | Lion Elite Spearmen |
+| Anyone who threatens the one they guard | Daidoji Iron Warrior |
+| Assassins coming for the Emperor | Seppun Guardsman |
+| Bandits and outlaws, outnumbered as always | Toku Bushi |
+| Raiders on the Empire's wild mountain frontier | Heichi Bushi |
+| Anyone at all: they charge with no thought for their own life | Matsu Berserker |
 
-Separates the front-line Schools by the enemy they train for. Those with no enemy of their own (the Daidoji, the Lion Spearmen, the Badger and the Boar) are separated by "Where do they stand?" and their Home instead.
+Separates the front-line Schools by the enemy they train for. **Strengthened before your review, 1 December:** the first version singled out only five of 17, and its bodyguard answer pointed to the Seppun rather than the Daidoji, the Core Rulebook's best-known bodyguards. Now the Daidoji guard anyone they are charged with and the Seppun guard the Emperor; "rival armies" is split into the general (Akodo) and the soldier in the line (Lion Elite Spearmen); and the Toku (outnumbered against bandits) and the Boar (the wild mountain frontier) have answers of their own. It singles out eight of 17. The horse Schools, the Matsu Beastmaster, Yotsu and Daigotsu are told apart by their own families' questions, and the Badger by today's fighting question (they are wrestlers).
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
