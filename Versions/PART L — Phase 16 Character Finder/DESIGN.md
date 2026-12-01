@@ -1022,6 +1022,9 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
    3. Write the question pool: today's 15 questions plus 13 new focused ones, in plain words, using existing labels where
       possible (duellists, courtiers and schemers, front-line fighters, scouts and hunters, horsemen, spies and ninja,
       shugenja beyond their element, monks).
+      **Drafted 1 December 2026**, for the owner's review: `next-version/QUESTIONS-DRAFT.md` (one question per card),
+      `questions_draft.py` (the finder's own format, plus one new effect, the kind of clan, from data the app already holds),
+      and `check_questions.py` (an on-paper check of which School each answer favours). Not used by anything yet.
    4. Make the finder dynamic: after the 4 opening questions, ask whichever unasked question best splits the current
       front-runners (about the top ten, not the top two, so nobody is narrowed too early); stop when one School is clearly
       ahead, typically after 13 to 15 answers, at most 18. Answer codes move to version 3; version 2 codes still work.

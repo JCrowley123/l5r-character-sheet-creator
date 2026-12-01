@@ -1,0 +1,909 @@
+{
+ "duel_edge": {
+  "question": "What makes them so dangerous with a sword?",
+  "family": "duellists",
+  "size": 4,
+  "rows": [
+   {
+    "answer": "Speed: they strike before the other blade is drawn",
+    "leaders": [
+     "Kakita Bushi"
+    ],
+    "top": 5.5
+   },
+   {
+    "answer": "Grace: to them, swordsmanship is an art",
+    "leaders": [
+     "Suzume Bushi"
+    ],
+    "top": 4.2
+   },
+   {
+    "answer": "Calm: a still mind, sharpened by meditation",
+    "leaders": [
+     "Mirumoto Taoist Swordsman"
+    ],
+    "top": 8.5
+   },
+   {
+    "answer": "Two blades at once, in their family's famous style",
+    "leaders": [
+     "Mirumoto Bushi"
+    ],
+    "top": 7.1
+   }
+  ],
+  "single_out": [
+   "Kakita Bushi",
+   "Mirumoto Bushi",
+   "Mirumoto Taoist Swordsman",
+   "Suzume Bushi"
+  ],
+  "never_led": []
+ },
+ "duel_stage": {
+  "question": "Where do they prove their skill?",
+  "family": "duellists",
+  "size": 4,
+  "rows": [
+   {
+    "answer": "Before the court, in front of the great and powerful",
+    "leaders": [
+     "Kakita Bushi"
+    ],
+    "top": 3.3
+   },
+   {
+    "answer": "In a mountain dojo, among monks and hermits",
+    "leaders": [
+     "Mirumoto Taoist Swordsman"
+    ],
+    "top": 7.1
+   },
+   {
+    "answer": "Around the fire, telling tales of famous duels",
+    "leaders": [
+     "Suzume Bushi"
+    ],
+    "top": 3.8
+   }
+  ],
+  "single_out": [
+   "Kakita Bushi",
+   "Mirumoto Taoist Swordsman",
+   "Suzume Bushi"
+  ],
+  "never_led": [
+   "Mirumoto Bushi"
+  ]
+ },
+ "words_backup": {
+  "question": "When words are not enough, what do they fall back on?",
+  "family": "courtiers and schemers",
+  "size": 17,
+  "rows": [
+   {
+    "answer": "A sword they know how to use",
+    "leaders": [
+     "Tsuruchi Bounty Hunter",
+     "Soshi Magistrate",
+     "Ikoma Lion’s Shadow",
+     "Doji Magistrate",
+     "Bayushi Bushi"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "The law: they can have you arrested",
+    "leaders": [
+     "Tsuruchi Bounty Hunter"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "Someone else to do the dirty work",
+    "leaders": [
+     "Otomo Courtier",
+     "Bayushi Courtier"
+    ],
+    "top": 5.9
+   },
+   {
+    "answer": "Slipping away unseen",
+    "leaders": [
+     "Ikoma Lion’s Shadow"
+    ],
+    "top": 6.0
+   },
+   {
+    "answer": "Money: everyone has a price",
+    "leaders": [
+     "Yasuki Courtier"
+    ],
+    "top": 6.6
+   }
+  ],
+  "single_out": [
+   "Ikoma Lion’s Shadow",
+   "Tsuruchi Bounty Hunter",
+   "Yasuki Courtier"
+  ],
+  "never_led": [
+   "Daigotsu Courtier",
+   "Doji Courtier",
+   "Ide Emissary",
+   "Ikoma Bard",
+   "Kasuga Smuggler",
+   "Kitsuki Investigator",
+   "Miya Herald",
+   "Shosuro Actor",
+   "Yoritomo Courtier"
+  ]
+ },
+ "words_master": {
+  "question": "Whom do they serve, first and last?",
+  "family": "courtiers and schemers",
+  "size": 17,
+  "rows": [
+   {
+    "answer": "The Emperor and the Imperial court",
+    "leaders": [
+     "Otomo Courtier"
+    ],
+    "top": 4.2
+   },
+   {
+    "answer": "Their lord, and the glory of their Clan",
+    "leaders": [
+     "Ikoma Bard",
+     "Doji Courtier"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "Justice, whoever it inconveniences",
+    "leaders": [
+     "Tsuruchi Bounty Hunter"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "Their family's fortune",
+    "leaders": [
+     "Yasuki Courtier"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "Peace between the clans",
+    "leaders": [
+     "Miya Herald"
+    ],
+    "top": 6.0
+   },
+   {
+    "answer": "Only themselves",
+    "leaders": [
+     "Bayushi Courtier"
+    ],
+    "top": 6.9
+   }
+  ],
+  "single_out": [
+   "Bayushi Courtier",
+   "Miya Herald",
+   "Otomo Courtier",
+   "Tsuruchi Bounty Hunter",
+   "Yasuki Courtier"
+  ],
+  "never_led": [
+   "Bayushi Bushi",
+   "Daigotsu Courtier",
+   "Doji Magistrate",
+   "Ide Emissary",
+   "Ikoma Lion’s Shadow",
+   "Kasuga Smuggler",
+   "Kitsuki Investigator",
+   "Shosuro Actor",
+   "Soshi Magistrate",
+   "Yoritomo Courtier"
+  ]
+ },
+ "front_enemy": {
+  "question": "Which enemy have they trained all their life to face?",
+  "family": "front-line fighters",
+  "size": 17,
+  "rows": [
+   {
+    "answer": "Monsters from the Shadowlands",
+    "leaders": [
+     "Hida Bushi"
+    ],
+    "top": 7.0
+   },
+   {
+    "answer": "Rival clans' armies",
+    "leaders": [
+     "Akodo Bushi"
+    ],
+    "top": 4.9
+   },
+   {
+    "answer": "Assassins coming for the one they guard",
+    "leaders": [
+     "Seppun Guardsman"
+    ],
+    "top": 7.3
+   },
+   {
+    "answer": "Bandits and outlaws on the roads",
+    "leaders": [
+     "Toku Bushi"
+    ],
+    "top": 2.8
+   },
+   {
+    "answer": "Anyone at all, in a wild, all-out brawl",
+    "leaders": [
+     "Matsu Berserker"
+    ],
+    "top": 4.4
+   }
+  ],
+  "single_out": [
+   "Akodo Bushi",
+   "Hida Bushi",
+   "Matsu Berserker",
+   "Seppun Guardsman",
+   "Toku Bushi"
+  ],
+  "never_led": [
+   "Daidoji Iron Warrior",
+   "Daigotsu Bushi",
+   "Doji Magistrate",
+   "Heichi Bushi",
+   "Ichiro Bushi",
+   "Lion Elite Spearmen",
+   "Matsu Beastmaster",
+   "Morito Bushi",
+   "Moto Bushi",
+   "Shiba Bushi",
+   "Utaku Mounted Infantry",
+   "Yotsu Bushi"
+  ]
+ },
+ "standing": {
+  "question": "Where do they stand in the Empire?",
+  "family": "any",
+  "size": 105,
+  "rows": [
+   {
+    "answer": "A Great Clan: famous, proud and powerful",
+    "leaders": [
+     "Yoritomo Shugenja",
+     "Yoritomo Courtier",
+     "Yoritomo Bushi",
+     "Yogo Wardmaster",
+     "Yasuki Courtier",
+     "Utaku Mounted Infantry",
+     "Utaku Battle Maiden",
+     "Tsuruchi Bounty Hunter",
+     "Tsuruchi Archer",
+     "Toritaka Bushi",
+     "Togashi Tattooed Order",
+     "Hoshi Tsurui Zumi Order",
+     "Hitomi Kikage Zumi Order",
+     "Tamori Shugenja",
+     "Soshi Shugenja",
+     "Soshi Magistrate",
+     "Shosuro Infiltrator",
+     "Shosuro Actor",
+     "Shinjo Bushi",
+     "Shiba Bushi",
+     "Shiba Artisan",
+     "Moto Vindicator",
+     "Moto Death Priest",
+     "Moto Bushi",
+     "Moshi Shugenja",
+     "Mirumoto Taoist Swordsman",
+     "Mirumoto Bushi",
+     "Matsu Berserker",
+     "Matsu Beastmaster",
+     "Mantis Brawler",
+     "Lion Elite Spearmen",
+     "Kuni Witch-Hunter",
+     "Kuni Shugenja",
+     "Kitsuki Investigator",
+     "Kitsu Shugenja",
+     "Kakita Bushi",
+     "Kakita Artisan",
+     "Kaiu Engineer",
+     "Iuchi Shugenja",
+     "Isawa Shugenja",
+     "Ikoma Lion’s Shadow",
+     "Ikoma Bard",
+     "Ide Emissary",
+     "Horiuchi Shugenja",
+     "Hiruma Scout",
+     "Hiruma Bushi",
+     "Hida Pragmatist",
+     "Hida Bushi",
+     "Doji Magistrate",
+     "Doji Courtier",
+     "Daidoji Scout",
+     "Daidoji Iron Warrior",
+     "Bayushi Courtier",
+     "Bayushi Bushi",
+     "Asako Loremaster",
+     "Asako Henshin",
+     "Asahina Shugenja",
+     "Akodo Bushi",
+     "Agasha Shugenja"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "A small Minor Clan that has to fight for respect",
+    "leaders": [
+     "Yotsu Bushi",
+     "Usagi Bushi",
+     "Tsi Smith",
+     "Tonbo Shugenja",
+     "Toku Bushi",
+     "Suzume Bushi",
+     "Morito Bushi",
+     "Komori Shugenja",
+     "Kitsune Shugenja",
+     "Kasuga Smuggler",
+     "Ichiro Bushi",
+     "Heichi Bushi",
+     "Fuzake Shugenja",
+     "Chuda Shugenja"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "In the service of the Emperor himself",
+    "leaders": [
+     "Seppun Shugenja",
+     "Seppun Guardsman",
+     "Otomo Courtier",
+     "Miya Herald"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "Outside the clans: a monk of the Brotherhood",
+    "leaders": [
+     "Wind’s Grace Order",
+     "Temples of the Thousand Fortunes",
+     "Temple of Osano-Wo",
+     "Temple of Kaimetsu-uo",
+     "Temple of Heavenly Wisdom",
+     "Shrine of the Seven Thunders",
+     "Shrine of Heaven’s Mirror",
+     "Order of the Nameless Gift",
+     "Order of Rebirth",
+     "Order of Jurojin’s Blessing",
+     "Order of Heroes",
+     "Order of Eternity",
+     "Four Temples",
+     "Tengoku’s Fist",
+     "Temple of Persistence",
+     "Shinmaki Order",
+     "Order of the Wind",
+     "Order of the Five Rings",
+     "Order of Peaceful Repose",
+     "Fukurokujin’s Eyes",
+     "Fudoist Order",
+     "First Dawn Scholars"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "Among outcasts the Empire would rather forget",
+    "leaders": [
+     "Order of the Spider Monks",
+     "Ninube Shugenja",
+     "Goju Ninja",
+     "Daigotsu Courtier",
+     "Daigotsu Bushi",
+     "Chuda Shugenja"
+    ],
+    "top": 4.0
+   }
+  ],
+  "single_out": [],
+  "never_led": []
+ },
+ "hunt_prey": {
+  "question": "What do they hunt?",
+  "family": "scouts and hunters",
+  "size": 10,
+  "rows": [
+   {
+    "answer": "Monsters, deep inside the Shadowlands itself",
+    "leaders": [
+     "Hiruma Bushi"
+    ],
+    "top": 5.2
+   },
+   {
+    "answer": "Monsters at the Wall: holding the line against them",
+    "leaders": [
+     "Hida Bushi"
+    ],
+    "top": 9.0
+   },
+   {
+    "answer": "Sorcerers and the Tainted, hiding among ordinary people",
+    "leaders": [
+     "Kuni Witch-Hunter"
+    ],
+    "top": 6.9
+   },
+   {
+    "answer": "Ghosts and spirits that should not be here",
+    "leaders": [
+     "Toritaka Bushi"
+    ],
+    "top": 6.0
+   },
+   {
+    "answer": "Fugitives and criminals",
+    "leaders": [
+     "Tsuruchi Bounty Hunter"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "The enemy army's scouts, officers and supplies",
+    "leaders": [
+     "Daidoji Scout"
+    ],
+    "top": 6.5
+   },
+   {
+    "answer": "Game in the deep forest, with a falcon or a hound",
+    "leaders": [
+     "Matsu Beastmaster"
+    ],
+    "top": 4.4
+   }
+  ],
+  "single_out": [
+   "Daidoji Scout",
+   "Hida Bushi",
+   "Hiruma Bushi",
+   "Kuni Witch-Hunter",
+   "Matsu Beastmaster",
+   "Toritaka Bushi",
+   "Tsuruchi Bounty Hunter"
+  ],
+  "never_led": [
+   "Hida Pragmatist",
+   "Hiruma Scout",
+   "Moto Vindicator"
+  ]
+ },
+ "horse_role": {
+  "question": "What do they do best on horseback?",
+  "family": "horsemen",
+  "size": 6,
+  "rows": [
+   {
+    "answer": "Charge headlong into the enemy",
+    "leaders": [
+     "Moto Bushi"
+    ],
+    "top": 5.6
+   },
+   {
+    "answer": "Hit hard and fast, then wheel away",
+    "leaders": [
+     "Morito Bushi"
+    ],
+    "top": 4.0
+   },
+   {
+    "answer": "Ride down Tainted horrors",
+    "leaders": [
+     "Moto Vindicator"
+    ],
+    "top": 5.6
+   },
+   {
+    "answer": "Shoot from the saddle",
+    "leaders": [
+     "Shinjo Bushi"
+    ],
+    "top": 3.3
+   },
+   {
+    "answer": "Ride to the battle, then fight on foot",
+    "leaders": [
+     "Utaku Mounted Infantry"
+    ],
+    "top": 7.4
+   },
+   {
+    "answer": "Guard their companions, with honour above all",
+    "leaders": [
+     "Utaku Battle Maiden"
+    ],
+    "top": 4.0
+   }
+  ],
+  "single_out": [
+   "Morito Bushi",
+   "Moto Bushi",
+   "Moto Vindicator",
+   "Shinjo Bushi",
+   "Utaku Battle Maiden",
+   "Utaku Mounted Infantry"
+  ],
+  "never_led": []
+ },
+ "shadow_how": {
+  "question": "How do they do their secret work?",
+  "family": "spies and ninja",
+  "size": 10,
+  "rows": [
+   {
+    "answer": "In disguise, as someone else entirely",
+    "leaders": [
+     "Shosuro Actor"
+    ],
+    "top": 3.7
+   },
+   {
+    "answer": "Unseen, in the dark",
+    "leaders": [
+     "Shosuro Infiltrator"
+    ],
+    "top": 7.3
+   },
+   {
+    "answer": "Hidden in plain sight at court",
+    "leaders": [
+     "Bayushi Bushi"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "Scouting ahead of an army",
+    "leaders": [
+     "Daidoji Scout"
+    ],
+    "top": 5.6
+   },
+   {
+    "answer": "Protecting someone from the shadows",
+    "leaders": [
+     "Yotsu Bushi"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "With powers no honest person should have",
+    "leaders": [
+     "Goju Ninja"
+    ],
+    "top": 6.0
+   }
+  ],
+  "single_out": [
+   "Bayushi Bushi",
+   "Daidoji Scout",
+   "Goju Ninja",
+   "Shosuro Actor",
+   "Shosuro Infiltrator",
+   "Yotsu Bushi"
+  ],
+  "never_led": [
+   "Hiruma Bushi",
+   "Hiruma Scout",
+   "Ikoma Lion’s Shadow",
+   "Kasuga Smuggler"
+  ]
+ },
+ "priest_reputation": {
+  "question": "How do other priests see them?",
+  "family": "shugenja",
+  "size": 21,
+  "rows": [
+   {
+    "answer": "Pillars of tradition and the great temples",
+    "leaders": [
+     "Asahina Shugenja"
+    ],
+    "top": 3.9
+   },
+   {
+    "answer": "Strange experimenters",
+    "leaders": [
+     "Horiuchi Shugenja",
+     "Agasha Shugenja"
+    ],
+    "top": 7.3
+   },
+   {
+    "answer": "Warrior-priests, as much soldier as priest",
+    "leaders": [
+     "Kitsu Shugenja"
+    ],
+    "top": 5.0
+   },
+   {
+    "answer": "Wanderers who rarely visit a temple",
+    "leaders": [
+     "Iuchi Shugenja"
+    ],
+    "top": 6.0
+   },
+   {
+    "answer": "Dangerous: they walk close to forbidden power",
+    "leaders": [
+     "Chuda Shugenja"
+    ],
+    "top": 6.9
+   }
+  ],
+  "single_out": [
+   "Asahina Shugenja",
+   "Chuda Shugenja",
+   "Iuchi Shugenja",
+   "Kitsu Shugenja"
+  ],
+  "never_led": [
+   "Fuzake Shugenja",
+   "Isawa Shugenja",
+   "Kitsune Shugenja",
+   "Komori Shugenja",
+   "Kuni Shugenja",
+   "Moshi Shugenja",
+   "Moto Death Priest",
+   "Ninube Shugenja",
+   "Seppun Shugenja",
+   "Soshi Shugenja",
+   "Tamori Shugenja",
+   "Tonbo Shugenja",
+   "Yogo Wardmaster",
+   "Yoritomo Shugenja"
+  ]
+ },
+ "priest_people": {
+  "question": "Who depends on their magic most?",
+  "family": "shugenja",
+  "size": 21,
+  "rows": [
+   {
+    "answer": "A Great Clan's armies and temples",
+    "leaders": [
+     "Tamori Shugenja",
+     "Kuni Shugenja",
+     "Kitsu Shugenja",
+     "Isawa Shugenja"
+    ],
+    "top": 4.0
+   },
+   {
+    "answer": "A small Minor Clan, where every priest counts",
+    "leaders": [
+     "Tonbo Shugenja",
+     "Komori Shugenja",
+     "Kitsune Shugenja",
+     "Fuzake Shugenja",
+     "Chuda Shugenja"
+    ],
+    "top": 3.0
+   },
+   {
+    "answer": "The Emperor's court",
+    "leaders": [
+     "Seppun Shugenja"
+    ],
+    "top": 4.2
+   },
+   {
+    "answer": "A ship and its crew",
+    "leaders": [
+     "Yoritomo Shugenja"
+    ],
+    "top": 7.7
+   },
+   {
+    "answer": "The animals and spirits of the wild",
+    "leaders": [
+     "Kitsune Shugenja"
+    ],
+    "top": 8.0
+   },
+   {
+    "answer": "The sick and the dying",
+    "leaders": [
+     "Fuzake Shugenja"
+    ],
+    "top": 8.5
+   }
+  ],
+  "single_out": [
+   "Fuzake Shugenja",
+   "Kitsune Shugenja",
+   "Seppun Shugenja",
+   "Yoritomo Shugenja"
+  ],
+  "never_led": [
+   "Agasha Shugenja",
+   "Asahina Shugenja",
+   "Horiuchi Shugenja",
+   "Iuchi Shugenja",
+   "Moshi Shugenja",
+   "Moto Death Priest",
+   "Ninube Shugenja",
+   "Soshi Shugenja",
+   "Yogo Wardmaster"
+  ]
+ },
+ "monk_path": {
+  "question": "What is their path to enlightenment?",
+  "family": "monks",
+  "size": 28,
+  "rows": [
+   {
+    "answer": "The body: training, fighting and enduring",
+    "leaders": [
+     "Temple of Osano-Wo"
+    ],
+    "top": 8.0
+   },
+   {
+    "answer": "Study of the sutras and the histories",
+    "leaders": [
+     "Temple of Heavenly Wisdom",
+     "Order of Rebirth",
+     "First Dawn Scholars"
+    ],
+    "top": 6.6
+   },
+   {
+    "answer": "Service: healing and helping others",
+    "leaders": [
+     "Order of Jurojin’s Blessing"
+    ],
+    "top": 7.3
+   },
+   {
+    "answer": "The spirits, the ancestors and the Fortunes",
+    "leaders": [
+     "Order of Peaceful Repose"
+    ],
+    "top": 7.3
+   },
+   {
+    "answer": "Stillness: meditation, far from the world",
+    "leaders": [
+     "Shinmaki Order"
+    ],
+    "top": 8.5
+   },
+   {
+    "answer": "The sacred tattoos of the Dragon",
+    "leaders": [
+     "Hoshi Tsurui Zumi Order"
+    ],
+    "top": 4.2
+   }
+  ],
+  "single_out": [
+   "Hoshi Tsurui Zumi Order",
+   "Order of Jurojin’s Blessing",
+   "Order of Peaceful Repose",
+   "Shinmaki Order",
+   "Temple of Osano-Wo"
+  ],
+  "never_led": [
+   "Asako Henshin",
+   "Four Temples",
+   "Fudoist Order",
+   "Fukurokujin’s Eyes",
+   "Hitomi Kikage Zumi Order",
+   "Kuni Witch-Hunter",
+   "Order of Eternity",
+   "Order of Heroes",
+   "Order of the Five Rings",
+   "Order of the Nameless Gift",
+   "Order of the Spider Monks",
+   "Order of the Wind",
+   "Shrine of Heaven’s Mirror",
+   "Shrine of the Seven Thunders",
+   "Temple of Kaimetsu-uo",
+   "Temple of Persistence",
+   "Temples of the Thousand Fortunes",
+   "Tengoku’s Fist",
+   "Togashi Tattooed Order",
+   "Wind’s Grace Order"
+  ]
+ },
+ "monk_world": {
+  "question": "How do they live among other people?",
+  "family": "monks",
+  "size": 28,
+  "rows": [
+   {
+    "answer": "Wandering the roads, helping as they go",
+    "leaders": [
+     "Order of Heroes"
+    ],
+    "top": 4.2
+   },
+   {
+    "answer": "Advising lords and generals",
+    "leaders": [
+     "Four Temples"
+    ],
+    "top": 4.6
+   },
+   {
+    "answer": "Apart, in a remote monastery",
+    "leaders": [
+     "Shinmaki Order"
+    ],
+    "top": 4.2
+   },
+   {
+    "answer": "Among sailors and fishing villages",
+    "leaders": [
+     "Temple of Kaimetsu-uo"
+    ],
+    "top": 5.0
+   },
+   {
+    "answer": "Fighting beside samurai",
+    "leaders": [
+     "Temple of Persistence"
+    ],
+    "top": 4.4
+   },
+   {
+    "answer": "In secret, for a cause others call heresy",
+    "leaders": [
+     "Order of the Five Rings"
+    ],
+    "top": 5.2
+   }
+  ],
+  "single_out": [
+   "Four Temples",
+   "Order of Heroes",
+   "Order of the Five Rings",
+   "Shinmaki Order",
+   "Temple of Kaimetsu-uo",
+   "Temple of Persistence"
+  ],
+  "never_led": [
+   "Asako Henshin",
+   "First Dawn Scholars",
+   "Fudoist Order",
+   "Fukurokujin’s Eyes",
+   "Hitomi Kikage Zumi Order",
+   "Hoshi Tsurui Zumi Order",
+   "Kuni Witch-Hunter",
+   "Order of Eternity",
+   "Order of Jurojin’s Blessing",
+   "Order of Peaceful Repose",
+   "Order of Rebirth",
+   "Order of the Nameless Gift",
+   "Order of the Spider Monks",
+   "Order of the Wind",
+   "Shrine of Heaven’s Mirror",
+   "Shrine of the Seven Thunders",
+   "Temple of Heavenly Wisdom",
+   "Temple of Osano-Wo",
+   "Temples of the Thousand Fortunes",
+   "Tengoku’s Fist",
+   "Togashi Tattooed Order",
+   "Wind’s Grace Order"
+  ]
+ }
+}

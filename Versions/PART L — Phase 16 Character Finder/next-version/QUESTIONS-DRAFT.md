@@ -1,0 +1,288 @@
+# The 13 new questions (draft, for the owner)
+
+These are the 13 focused questions for the dynamic Character Finder agreed on 1 December 2026. Nothing uses them yet: the live finder, the review page and the ratings are unchanged. They will be refined once more answer codes arrive.
+
+**How to review a card:** read the question and its answers as a new player would. Answer **keep**, **reword** (say how) or **drop**. "Points towards" is the School each answer favours most, among the Schools the question is asked about; it comes from an on-paper check against today's ratings, not from real players.
+
+Every question also has a **No preference** answer, as all questions do now.
+
+| # | Family | Question |
+|---|---|---|
+| 1 | Duellists, 1 | What makes them so dangerous with a sword? |
+| 2 | Duellists, 2 | Where do they prove their skill? |
+| 3 | Courtiers and schemers, 1 | When words are not enough, what do they fall back on? |
+| 4 | Courtiers and schemers, 2 | Whom do they serve, first and last? |
+| 5 | Front-line fighters | Which enemy have they trained all their life to face? |
+| 6 | Everyone: the kind of clan | Where do they stand in the Empire? |
+| 7 | Scouts and hunters | What do they hunt? |
+| 8 | Horsemen | What do they do best on horseback? |
+| 9 | Spies and ninja | How do they do their secret work? |
+| 10 | Shugenja, 1 | How do other priests see them? |
+| 11 | Shugenja, 2 | Who depends on their magic most? |
+| 12 | Monks, 1 | What is their path to enlightenment? |
+| 13 | Monks, 2 | How do they live among other people? |
+
+---
+
+## 1. Duellists, 1
+
+**"What makes them so dangerous with a sword?"**
+
+*Asked when:* several duellists are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Speed: they strike before the other blade is drawn | Kakita Bushi |
+| Grace: to them, swordsmanship is an art | Suzume Bushi |
+| Calm: a still mind, sharpened by meditation | Mirumoto Taoist Swordsman |
+| Two blades at once, in their family's famous style | Mirumoto Bushi |
+
+Separates all four duellists, including Kakita from Suzume (speed against grace). There is no rating for two-sword fighting, so "Two blades" leans on Mirumoto's other traits (a Great Clan, a touch of the mystic).
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 2. Duellists, 2
+
+**"Where do they prove their skill?"**
+
+*Asked when:* several duellists are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Before the court, in front of the great and powerful | Kakita Bushi |
+| In a mountain dojo, among monks and hermits | Mirumoto Taoist Swordsman |
+| Around the fire, telling tales of famous duels | Suzume Bushi |
+
+A second check on the first duellist question. Mirumoto Bushi and the Taoist Swordsman both point to the mountains, so this one cannot tell those two apart.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 3. Courtiers and schemers, 1
+
+**"When words are not enough, what do they fall back on?"**
+
+*Asked when:* several courtiers, schemers or magistrates are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| A sword they know how to use | Tsuruchi Bounty Hunter, Soshi Magistrate, Ikoma Lion’s Shadow and 2 more |
+| The law: they can have you arrested | Tsuruchi Bounty Hunter |
+| Someone else to do the dirty work | Otomo Courtier, Bayushi Courtier |
+| Slipping away unseen | Ikoma Lion’s Shadow |
+| Money: everyone has a price | Yasuki Courtier |
+
+Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion's Shadow, Bayushi Bushi) above the Courtier Schools.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 4. Courtiers and schemers, 2
+
+**"Whom do they serve, first and last?"**
+
+*Asked when:* several courtiers, schemers or magistrates are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| The Emperor and the Imperial court | Otomo Courtier |
+| Their lord, and the glory of their Clan | Ikoma Bard, Doji Courtier |
+| Justice, whoever it inconveniences | Tsuruchi Bounty Hunter |
+| Their family's fortune | Yasuki Courtier |
+| Peace between the clans | Miya Herald |
+| Only themselves | Bayushi Courtier |
+
+Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 5. Front-line fighters
+
+**"Which enemy have they trained all their life to face?"**
+
+*Asked when:* several front-line fighters are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Monsters from the Shadowlands | Hida Bushi |
+| Rival clans' armies | Akodo Bushi |
+| Assassins coming for the one they guard | Seppun Guardsman |
+| Bandits and outlaws on the roads | Toku Bushi |
+| Anyone at all, in a wild, all-out brawl | Matsu Berserker |
+
+Separates the front-line Schools by the enemy they train for. Those with no enemy of their own (the Daidoji, the Lion Spearmen, the Badger and the Boar) are separated by "Where do they stand?" and their Home instead.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 6. Everyone: the kind of clan
+
+**"Where do they stand in the Empire?"**
+
+*Asked when:* the leading Schools come from different kinds of clan.
+
+| Answer | Points towards |
+|---|---|
+| A Great Clan: famous, proud and powerful | the Great Clans' Schools |
+| A small Minor Clan that has to fight for respect | the Minor Clans' Schools |
+| In the service of the Emperor himself | the Imperial families' Schools |
+| Outside the clans: a monk of the Brotherhood | the Brotherhood's monk orders |
+| Among outcasts the Empire would rather forget | the Spider Clan's Schools |
+
+Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 7. Scouts and hunters
+
+**"What do they hunt?"**
+
+*Asked when:* several scouts or hunters are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Monsters, deep inside the Shadowlands itself | Hiruma Bushi |
+| Monsters at the Wall: holding the line against them | Hida Bushi |
+| Sorcerers and the Tainted, hiding among ordinary people | Kuni Witch-Hunter |
+| Ghosts and spirits that should not be here | Toritaka Bushi |
+| Fugitives and criminals | Tsuruchi Bounty Hunter |
+| The enemy army's scouts, officers and supplies | Daidoji Scout |
+| Game in the deep forest, with a falcon or a hound | Matsu Beastmaster |
+
+Separates seven of the ten hunters. The Hida Pragmatist, Hiruma Scout and Moto Vindicator are told apart by other questions (fighting style, how unusual, horses).
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 8. Horsemen
+
+**"What do they do best on horseback?"**
+
+*Asked when:* several horse Schools are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Charge headlong into the enemy | Moto Bushi |
+| Hit hard and fast, then wheel away | Morito Bushi |
+| Ride down Tainted horrors | Moto Vindicator |
+| Shoot from the saddle | Shinjo Bushi |
+| Ride to the battle, then fight on foot | Utaku Mounted Infantry |
+| Guard their companions, with honour above all | Utaku Battle Maiden |
+
+Separates all six horse Schools.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 9. Spies and ninja
+
+**"How do they do their secret work?"**
+
+*Asked when:* several spies or ninja are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| In disguise, as someone else entirely | Shosuro Actor |
+| Unseen, in the dark | Shosuro Infiltrator |
+| Hidden in plain sight at court | Bayushi Bushi |
+| Scouting ahead of an army | Daidoji Scout |
+| Protecting someone from the shadows | Yotsu Bushi |
+| With powers no honest person should have | Goju Ninja |
+
+Separates six of the ten. The Hiruma Bushi and Scout are told apart by the hunting question, and Lion's Shadow comes a close second to Bayushi Bushi on "Hidden in plain sight at court".
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 10. Shugenja, 1
+
+**"How do other priests see them?"**
+
+*Asked when:* several shugenja are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Pillars of tradition and the great temples | Asahina Shugenja |
+| Strange experimenters | Horiuchi Shugenja, Agasha Shugenja |
+| Warrior-priests, as much soldier as priest | Kitsu Shugenja |
+| Wanderers who rarely visit a temple | Iuchi Shugenja |
+| Dangerous: they walk close to forbidden power | Chuda Shugenja |
+
+Adds tradition and reputation to what today's magic and Element questions already ask.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 11. Shugenja, 2
+
+**"Who depends on their magic most?"**
+
+*Asked when:* several shugenja are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| A Great Clan's armies and temples | Tamori Shugenja, Kuni Shugenja, Kitsu Shugenja and 1 more |
+| A small Minor Clan, where every priest counts | Tonbo Shugenja, Komori Shugenja, Kitsune Shugenja and 2 more |
+| The Emperor's court | Seppun Shugenja |
+| A ship and its crew | Yoritomo Shugenja |
+| The animals and spirits of the wild | Kitsune Shugenja |
+| The sick and the dying | Fuzake Shugenja |
+
+Adds which clan and which people a priest serves.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 12. Monks, 1
+
+**"What is their path to enlightenment?"**
+
+*Asked when:* several monk orders are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| The body: training, fighting and enduring | Temple of Osano-Wo |
+| Study of the sutras and the histories | Temple of Heavenly Wisdom, Order of Rebirth, First Dawn Scholars |
+| Service: healing and helping others | Order of Jurojin’s Blessing |
+| The spirits, the ancestors and the Fortunes | Order of Peaceful Repose |
+| Stillness: meditation, far from the world | Shinmaki Order |
+| The sacred tattoos of the Dragon | Hoshi Tsurui Zumi Order |
+
+Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). Together the two monk questions separate ten of the 28 orders.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+
+---
+
+## 13. Monks, 2
+
+**"How do they live among other people?"**
+
+*Asked when:* several monk orders are among the front-runners.
+
+| Answer | Points towards |
+|---|---|
+| Wandering the roads, helping as they go | Order of Heroes |
+| Advising lords and generals | Four Temples |
+| Apart, in a remote monastery | Shinmaki Order |
+| Among sailors and fishing villages | Temple of Kaimetsu-uo |
+| Fighting beside samurai | Temple of Persistence |
+| In secret, for a cause others call heresy | Order of the Five Rings |
+
+The second monk question: where the order lives and works.
+
+**Your answer:** ☐ Keep ☐ Reword ☐ Drop

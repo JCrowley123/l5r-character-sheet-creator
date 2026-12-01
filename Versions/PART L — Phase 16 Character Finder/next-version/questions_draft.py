@@ -1,0 +1,118 @@
+"""DRAFT: the 13 new focused questions for the dynamic Character Finder (owner's plan of 1 December 2026; DESIGN.md
+section 13). Not used by the prototype or the review page. Same format as prototype/finder.py's Q, plus one new effect:
+
+    'clan': {'great': n, 'minor': n, 'imperial': n, 'brotherhood': n, 'spider': n}
+        points by the kind of clan a School belongs to. This is data the app already holds (each School's Clan), so it
+        needs no new rating, only a small addition to the scoring.
+
+Each entry: id -> (question, [(answer, effects)], family the dynamic finder asks it for).
+"""
+NP = ('No preference', {})
+
+QDRAFT = {
+ # ---- Duellists
+ 'duel_edge': ('What makes them so dangerous with a sword?', [
+    ('Speed: they strike before the other blade is drawn', {'tags': {'skirmisher': 3, 'duelist': 1}}),
+    ('Grace: to them, swordsmanship is an art', {'tags': {'artist': 3}}),
+    ('Calm: a still mind, sharpened by meditation', {'tags': {'mystic': 3}}),
+    ("Two blades at once, in their family's famous style",{'tags': {'duelist': 2, 'mystic': 1}, 'clan': {'great': 1}}),
+    NP], 'duellists'),
+ 'duel_stage': ('Where do they prove their skill?', [
+    ('Before the court, in front of the great and powerful', {'homes': {'court': 3}}),
+    ('In a mountain dojo, among monks and hermits', {'homes': {'mountains': 3}, 'tags': {'mystic': 1}}),
+    ('Around the fire, telling tales of famous duels', {'tags': {'artist': 2}, 'clan': {'minor': 1}}),
+    NP], 'duellists'),
+ # ---- Courtiers, schemers and magistrates
+ 'words_backup': ('When words are not enough, what do they fall back on?', [
+    ('A sword they know how to use', {'roles': {'Bushi': 3}}),
+    ('The law: they can have you arrested', {'tags': {'investigator': 3}}),
+    ('Someone else to do the dirty work', {'tags': {'schemer': 2}, 'roles': {'Courtier': 1}}),
+    ('Slipping away unseen', {'tags': {'stealth': 3}}),
+    ('Money: everyone has a price', {'tags': {'merchant': 3}}),
+    NP], 'courtiers and schemers'),
+ 'words_master': ('Whom do they serve, first and last?', [
+    ('The Emperor and the Imperial court', {'clan': {'imperial': 3}, 'homes': {'court': 1}}),
+    ('Their lord, and the glory of their Clan', {'clan': {'great': 2}, 'honor': {'high': 1}}),
+    ('Justice, whoever it inconveniences', {'tags': {'investigator': 3}}),
+    ("Their family's fortune", {'tags': {'merchant': 3}}),
+    ('Peace between the clans', {'tags': {'diplomat': 2, 'traveller': 1}}),
+    ('Only themselves', {'tags': {'schemer': 2}, 'honor': {'low': 2}}),
+    NP], 'courtiers and schemers'),
+ # ---- Front-line fighters
+ 'front_enemy': ('Which enemy have they trained all their life to face?', [
+    ('Monsters from the Shadowlands', {'tags': {'monster-hunter': 3}, 'homes': {'wall': 1}}),
+    ("Rival clans' armies", {'homes': {'battlefield': 2}, 'tags': {'commander': 1}}),
+    ('Assassins coming for the one they guard', {'tags': {'bodyguard': 3}}),
+    ('Bandits and outlaws on the roads', {'homes': {'road': 2}, 'tags': {'investigator': 1}}),
+    ('Anyone at all, in a wild, all-out brawl', {'tags': {'all-out': 2, 'unarmed': 1}}),
+    NP], 'front-line fighters'),
+ # ---- Everyone: the kind of clan (new dimension, from data the app already has)
+ 'standing': ('Where do they stand in the Empire?', [
+    ('A Great Clan: famous, proud and powerful', {'clan': {'great': 3}}),
+    ('A small Minor Clan that has to fight for respect', {'clan': {'minor': 3}}),
+    ('In the service of the Emperor himself', {'clan': {'imperial': 3}}),
+    ('Outside the clans: a monk of the Brotherhood', {'clan': {'brotherhood': 3}}),
+    ('Among outcasts the Empire would rather forget', {'clan': {'spider': 3}, 'honor': {'low': 1}}),
+    NP], 'any'),
+ # ---- Scouts and hunters
+ 'hunt_prey': ('What do they hunt?', [
+    ('Monsters, deep inside the Shadowlands itself', {'tags': {'monster-hunter': 2, 'stealth': 1}, 'homes': {'wilds': 1}}),
+    ('Monsters at the Wall: holding the line against them', {'tags': {'monster-hunter': 2, 'frontline': 2}, 'homes': {'wall': 1}}),
+    ('Sorcerers and the Tainted, hiding among ordinary people', {'tags': {'monster-hunter': 2, 'investigator': 2}}),
+    ('Ghosts and spirits that should not be here', {'tags': {'spirits': 3}}),
+    ('Fugitives and criminals', {'tags': {'investigator': 3}}),
+    ("The enemy army's scouts, officers and supplies", {'tags': {'stealth': 2, 'skirmisher': 1}, 'homes': {'battlefield': 1}}),
+    ('Game in the deep forest, with a falcon or a hound', {'tags': {'beast': 2}, 'homes': {'wilds': 2}}),
+    NP], 'scouts and hunters'),
+ # ---- Horsemen
+ 'horse_role': ('What do they do best on horseback?', [
+    ('Charge headlong into the enemy', {'tags': {'frontline': 2, 'all-out': 2}}),
+    ('Hit hard and fast, then wheel away', {'tags': {'skirmisher': 2, 'frontline': 1}}),
+    ('Ride down Tainted horrors', {'tags': {'monster-hunter': 3}}),
+    ('Shoot from the saddle', {'tags': {'archer': 3}}),
+    ('Ride to the battle, then fight on foot', {'tags': {'frontline': 2, 'traveller': 2}}),
+    ('Guard their companions, with honour above all', {'tags': {'bodyguard': 3}, 'honor': {'high': 1}}),
+    NP], 'horsemen'),
+ # ---- Spies and ninja
+ 'shadow_how': ('How do they do their secret work?', [
+    ('In disguise, as someone else entirely', {'tags': {'artist': 2, 'schemer': 1}}),
+    ('Unseen, in the dark', {'tags': {'stealth': 3}}),
+    ('Hidden in plain sight at court', {'tags': {'schemer': 2}, 'homes': {'court': 2}}),
+    ('Scouting ahead of an army', {'tags': {'skirmisher': 2, 'archer': 1}, 'homes': {'battlefield': 1}}),
+    ('Protecting someone from the shadows', {'tags': {'bodyguard': 3}}),
+    ('With powers no honest person should have', {'tags': {'forbidden': 3}}),
+    NP], 'spies and ninja'),
+ # ---- Shugenja (beyond their element)
+ 'priest_reputation': ('How do other priests see them?', [
+    ('Pillars of tradition and the great temples', {'honor': {'high': 2}, 'homes': {'library': 1}, 'niche': {1: 1}}),
+    ('Strange experimenters', {'tags': {'strange-magic': 3}}),
+    ('Warrior-priests, as much soldier as priest', {'tags': {'battle-magic': 2}, 'homes': {'battlefield': 1}}),
+    ('Wanderers who rarely visit a temple', {'tags': {'traveller': 3}}),
+    ('Dangerous: they walk close to forbidden power', {'tags': {'forbidden': 2}, 'honor': {'low': 2}}),
+    NP], 'shugenja'),
+ 'priest_people': ('Who depends on their magic most?', [
+    ("A Great Clan's armies and temples", {'clan': {'great': 2}, 'tags': {'battle-magic': 1}}),
+    ('A small Minor Clan, where every priest counts', {'clan': {'minor': 3}}),
+    ("The Emperor's court", {'clan': {'imperial': 2}, 'homes': {'court': 2}}),
+    ('A ship and its crew', {'tags': {'sailor': 3}, 'homes': {'sea': 1}}),
+    ('The animals and spirits of the wild', {'tags': {'nature': 2, 'beast': 2}}),
+    ('The sick and the dying', {'tags': {'healer': 3}}),
+    NP], 'shugenja'),
+ # ---- Monks
+ 'monk_path': ('What is their path to enlightenment?', [
+    ('The body: training, fighting and enduring', {'tags': {'unarmed': 2, 'frontline': 2}}),
+    ('Study of the sutras and the histories', {'tags': {'scholar': 3}}),
+    ('Service: healing and helping others', {'tags': {'healer': 3, 'diplomat': 1}}),
+    ('The spirits, the ancestors and the Fortunes', {'tags': {'spirits': 3}}),
+    ('Stillness: meditation, far from the world', {'tags': {'mystic': 2}, 'homes': {'mountains': 2}}),
+    ('The sacred tattoos of the Dragon', {'clan': {'great': 3}, 'homes': {'mountains': 1}}),
+    NP], 'monks'),
+ 'monk_world': ('How do they live among other people?', [
+    ('Wandering the roads, helping as they go', {'homes': {'road': 3}, 'tags': {'traveller': 1}}),
+    ('Advising lords and generals', {'homes': {'court': 3}, 'tags': {'diplomat': 1}}),
+    ('Apart, in a remote monastery', {'homes': {'mountains': 3}}),
+    ('Among sailors and fishing villages', {'homes': {'sea': 3}, 'tags': {'sailor': 2}}),
+    ('Fighting beside samurai', {'tags': {'frontline': 2}, 'homes': {'battlefield': 1}}),
+    ('In secret, for a cause others call heresy', {'niche': {3: 3}, 'tags': {'schemer': 1}}),
+    NP], 'monks'),
+}

@@ -1,0 +1,55 @@
+"""Writes QUESTIONS-DRAFT.md (one question per card) from questions_draft.py and check-report.json. Run check_questions.py first."""
+import os, sys, json
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+from questions_draft import QDRAFT
+rep = json.load(open(os.path.join(HERE, 'check-report.json'), encoding='utf-8'))
+FAM = {'duellists': 'several duellists', 'courtiers and schemers': 'several courtiers, schemers or magistrates',
+       'front-line fighters': 'several front-line fighters', 'any': 'the leading Schools come from different kinds of clan',
+       'scouts and hunters': 'several scouts or hunters', 'horsemen': 'several horse Schools', 'spies and ninja': 'several spies or ninja',
+       'shugenja': 'several shugenja', 'monks': 'several monk orders'}
+NOTE = {
+ 'duel_edge': 'Separates all four duellists, including Kakita from Suzume (speed against grace). There is no rating for two-sword fighting, so "Two blades" leans on Mirumoto\'s other traits (a Great Clan, a touch of the mystic).',
+ 'duel_stage': 'A second check on the first duellist question. Mirumoto Bushi and the Taoist Swordsman both point to the mountains, so this one cannot tell those two apart.',
+ 'words_backup': 'Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion\'s Shadow, Bayushi Bushi) above the Courtier Schools.',
+ 'words_master': 'Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable.',
+ 'front_enemy': 'Separates the front-line Schools by the enemy they train for. Those with no enemy of their own (the Daidoji, the Lion Spearmen, the Badger and the Boar) are separated by "Where do they stand?" and their Home instead.',
+ 'standing': 'Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close.',
+ 'hunt_prey': 'Separates seven of the ten hunters. The Hida Pragmatist, Hiruma Scout and Moto Vindicator are told apart by other questions (fighting style, how unusual, horses).',
+ 'horse_role': 'Separates all six horse Schools.',
+ 'shadow_how': 'Separates six of the ten. The Hiruma Bushi and Scout are told apart by the hunting question, and Lion\'s Shadow comes a close second to Bayushi Bushi on "Hidden in plain sight at court".',
+ 'priest_reputation': 'Adds tradition and reputation to what today\'s magic and Element questions already ask.',
+ 'priest_people': 'Adds which clan and which people a priest serves.',
+ 'monk_path': 'Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). Together the two monk questions separate ten of the 28 orders.',
+ 'monk_world': 'The second monk question: where the order lives and works.',
+}
+TITLE = {'duel_edge': 'Duellists, 1', 'duel_stage': 'Duellists, 2', 'words_backup': 'Courtiers and schemers, 1', 'words_master': 'Courtiers and schemers, 2',
+         'front_enemy': 'Front-line fighters', 'standing': 'Everyone: the kind of clan', 'hunt_prey': 'Scouts and hunters', 'horse_role': 'Horsemen',
+         'shadow_how': 'Spies and ninja', 'priest_reputation': 'Shugenja, 1', 'priest_people': 'Shugenja, 2', 'monk_path': 'Monks, 1', 'monk_world': 'Monks, 2'}
+out = ['# The 13 new questions (draft, for the owner)', '',
+ 'These are the 13 focused questions for the dynamic Character Finder agreed on 1 December 2026. Nothing uses them yet: '
+ 'the live finder, the review page and the ratings are unchanged. They will be refined once more answer codes arrive.', '',
+ '**How to review a card:** read the question and its answers as a new player would. Answer **keep**, **reword** (say how) '
+ 'or **drop**. "Points towards" is the School each answer favours most, among the Schools the question is asked about; it '
+ 'comes from an on-paper check against today\'s ratings, not from real players.', '',
+ 'Every question also has a **No preference** answer, as all questions do now.', '',
+ '| # | Family | Question |', '|---|---|---|']
+for i, (qid, (text, answers, fam)) in enumerate(QDRAFT.items(), 1):
+    out.append('| %d | %s | %s |' % (i, TITLE[qid], text))
+for i, (qid, (text, answers, fam)) in enumerate(QDRAFT.items(), 1):
+    r = rep[qid]
+    out += ['', '---', '', '## %d. %s' % (i, TITLE[qid]), '', '**"%s"**' % text, '',
+            '*Asked when:* %s are among the front-runners.' % FAM[fam] if fam != 'any' else '*Asked when:* %s.' % FAM[fam], '',
+            '| Answer | Points towards |', '|---|---|']
+    rows = {row['answer']: row for row in r['rows']}
+    for label, e in answers:
+        if not e: continue
+        lead = rows[label]['leaders']
+        if fam == 'any':
+            pt = {'great': 'the Great Clans\' Schools', 'minor': 'the Minor Clans\' Schools', 'imperial': 'the Imperial families\' Schools',
+                  'brotherhood': 'the Brotherhood\'s monk orders', 'spider': 'the Spider Clan\'s Schools'}[next(iter(e['clan']))]
+        else:
+            pt = ', '.join(lead[:3]) + (' and %d more' % (len(lead) - 3) if len(lead) > 3 else '') if lead else '*(none in this family)*'
+        out.append('| %s | %s |' % (label, pt))
+    out += ['', NOTE[qid], '', '**Your answer:** ☐ Keep ☐ Reword ☐ Drop']
+open(os.path.join(HERE, 'QUESTIONS-DRAFT.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
+print('written', len(QDRAFT), 'cards')
