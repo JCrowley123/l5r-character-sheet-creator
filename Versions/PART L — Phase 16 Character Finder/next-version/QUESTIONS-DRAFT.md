@@ -203,9 +203,10 @@ Separates all six horse Schools. Each answer matches what the book says of its S
 | Hidden in plain sight at court | Bayushi Bushi |
 | Scouting ahead of an army | Daidoji Scout |
 | Protecting someone from the shadows | Yotsu Bushi |
+| Smuggling: getting forbidden goods past the magistrates | Kasuga Smuggler |
 | With powers no honest person should have | Goju Ninja |
 
-Separates six of the ten. The Hiruma Bushi and Scout are told apart by the hunting question, and Lion's Shadow comes a close second to Bayushi Bushi on "Hidden in plain sight at court".
+Separates seven of the ten. **Strengthened before your review, 1 December:** the Kasuga Smuggler (Tortoise) had no answer here, nor in either courtier question, so none of the new questions could single them out. The book makes them smugglers and thieves who work alongside criminal gangs (Core Rulebook p.225), so a smuggling answer now points to them. The Hiruma Bushi and Scout are told apart by the hunting question and by how unusual they are. Lion's Shadow comes a close second to Bayushi Bushi on "Hidden in plain sight at court", and is singled out by the first courtier question ("Slipping away unseen").
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 

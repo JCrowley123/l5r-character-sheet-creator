@@ -619,6 +619,13 @@
     "top": 6.6
    },
    {
+    "answer": "Smuggling: getting forbidden goods past the magistrates",
+    "leaders": [
+     "Kasuga Smuggler"
+    ],
+    "top": 6.5
+   },
+   {
     "answer": "With powers no honest person should have",
     "leaders": [
      "Goju Ninja"
@@ -630,6 +637,7 @@
    "Bayushi Bushi",
    "Daidoji Scout",
    "Goju Ninja",
+   "Kasuga Smuggler",
    "Shosuro Actor",
    "Shosuro Infiltrator",
    "Yotsu Bushi"
@@ -637,8 +645,7 @@
   "never_led": [
    "Hiruma Bushi",
    "Hiruma Scout",
-   "Ikoma Lion’s Shadow",
-   "Kasuga Smuggler"
+   "Ikoma Lion’s Shadow"
   ]
  },
  "priest_reputation": {

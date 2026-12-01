@@ -87,6 +87,7 @@ QDRAFT = {
     ('Hidden in plain sight at court', {'tags': {'schemer': 2}, 'homes': {'court': 2}}),
     ('Scouting ahead of an army', {'tags': {'skirmisher': 2, 'archer': 1}, 'homes': {'battlefield': 1}}),
     ('Protecting someone from the shadows', {'tags': {'bodyguard': 3}}),
+    ('Smuggling: getting forbidden goods past the magistrates', {'tags': {'merchant': 3}, 'homes': {'underworld': 1}}),
     ('With powers no honest person should have', {'tags': {'forbidden': 3}}),
     NP], 'spies and ninja'),
  # ---- Shugenja (beyond their element)
