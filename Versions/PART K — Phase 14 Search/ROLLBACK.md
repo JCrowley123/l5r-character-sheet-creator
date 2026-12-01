@@ -76,6 +76,10 @@ placeholder.
 - **Depended on by BUGFIX — Spell Names Match the Books (15 October 2026):** it owns a guarded block in this release's
   `build()` (a renamed Spell's "Formerly …" tag and page); the renaming and the scroll check need no Search. Remove it
   first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B10 — Old Spell Names Kept for Search Only (Part H, Phase 15, 1 December 2026):** it
+  wraps `SEARCHPAGE14.render` (outermost) and trims "Formerly …" from the `s14-meta` and `s14-detail-meta` lines
+  it draws; the record and its search words are untouched, and nothing here calls it. Remove it first (its own
+  `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

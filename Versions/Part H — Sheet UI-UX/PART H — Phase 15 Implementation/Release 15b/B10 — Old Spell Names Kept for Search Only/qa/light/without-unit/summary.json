@@ -1,0 +1,14 @@
+{
+ "sheet": "C:\\Users\\jcrow\\AppData\\Local\\Temp\\claude\\ccf921de2f46d636\\10740ccc-0456-40cb-bc08-895dde5e4dd0\\scratchpad\\b06.html",
+ "pattern": "Spell Names Match the Books/qa/spell-names",
+ "rows": [
+  {
+   "harness": "BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js",
+   "passed": 16,
+   "total": 16,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  }
+ ]
+}

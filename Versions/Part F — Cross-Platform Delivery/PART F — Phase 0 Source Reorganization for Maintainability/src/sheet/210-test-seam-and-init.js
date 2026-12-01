@@ -1061,6 +1061,9 @@
   // PART H PHASE 15.2.11 BEGIN school-one-line-seam
   if(typeof SL15 === 'object' && SL15) Object.assign(window.__L5R_TEST__, {SL15, SCHOOL_ONE_LINE_ENABLED});
   // END SL15 school-one-line-seam
+  // PART H PHASE 15.2.12 BEGIN old-spell-names-seam
+  if(typeof FN15 === 'object' && FN15) Object.assign(window.__L5R_TEST__, {FN15, OLD_SPELL_NAMES_HIDDEN_ENABLED});
+  // END FN15 old-spell-names-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

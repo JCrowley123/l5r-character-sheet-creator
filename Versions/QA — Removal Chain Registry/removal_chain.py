@@ -387,6 +387,8 @@ CHAIN: tuple[Release, ...] = (
     # Release 15b, group 3: reference text.
     Release("PART H — Phase 15 Implementation/Release 15b/B06 — The School in One Line",
             fragment="src/sheet/209.99999999999999999997-feat-school-one-line.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B10 — Old Spell Names Kept for Search Only",
+            fragment="src/sheet/209.99999999999999999998-feat-old-spell-names.js"),
 )
 
 

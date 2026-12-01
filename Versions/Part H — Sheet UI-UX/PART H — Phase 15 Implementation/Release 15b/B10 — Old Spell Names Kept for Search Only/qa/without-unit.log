@@ -1,0 +1,18 @@
+  detail FN-SEAM-PHONE: {"seam":false,"on":false}
+  detail FN-OLD-NAME-ROW-FILL-PHONE: [{"name":"Fill with Emptiness","meta":"Spell · Void · Mastery 4 · Formerly Fill the Emptiness"}]
+  detail FN-ENTRY-PHONE: {"clicked":true,"meta":"Spell · Void · Mastery 4 · Formerly Fill the Emptiness"}
+  detail FN-OLD-NAME-ROW-ENTICING-PHONE: [{"name":"Enticing Dance of the Flame","meta":"Spell · Fire · Mastery 2 · Formerly Enticing the Dance of Flame"}]
+  detail FN-CATEGORY-ROW-PHONE: [{"name":"Fill with Emptiness","meta":"Void · Mastery 4 · Formerly Fill the Emptiness"},{"name":"Touch the Emptiness","meta":"Void · Mastery 1"}]
+  detail FN-OLD-NAME-ROW-DESKTOP: [{"name":"Fill with Emptiness","meta":"Spell · Void · Mastery 4 · Formerly Fill the Emptiness"}]
+FAIL FN-SEAM-PHONE
+FAIL FN-OLD-NAME-ROW-FILL-PHONE
+FAIL FN-OLD-NAME-ROW-ENTICING-PHONE
+FAIL FN-ENTRY-PHONE
+FAIL FN-CATEGORY-ROW-PHONE
+PASS FN-ALIAS-KEPT-IN-RECORD-PHONE
+PASS FN-OTHER-SPELL-UNCHANGED-PHONE
+PASS FN-NOTHING-SAVED-PHONE
+PASS FN-NO-ERRORS-PHONE
+FAIL FN-OLD-NAME-ROW-DESKTOP
+PASS FN-NO-ERRORS-DESKTOP
+5/11 checks passed

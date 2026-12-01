@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "96486d743b2688770aa03ddbcda7f81e4e9607d76d1bc709d2a1fd841a9e66f3",
+  "expect_sha256": "bb28614b38a0a43c0be3dd5453110b03a3f8fcf0a41c3f0af466c08838f4342d",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -567,6 +567,7 @@
     { "file": "src/sheet/209.99999999999999999995-feat-luck-without-i.js", "note": "PART H PHASE 15.2.10.3 - Release 15b B18.3, Luck without its i: Luck's Reset is not given Phase 4.54's i" },
     { "file": "src/sheet/209.99999999999999999996-feat-rank-windows.js", "note": "PART H PHASE 15.2.10.4 - Release 15b B18.4, one look for Rank windows: a Disadvantage's Rank asked like Wealthy's and Perceived Honor's" },
     { "file": "src/sheet/209.99999999999999999997-feat-school-one-line.js", "note": "PART H PHASE 15.2.11 - Release 15b B06, the School in one line: one instruction in Manage, the School's line with its i" },
+    { "file": "src/sheet/209.99999999999999999998-feat-old-spell-names.js", "note": "PART H PHASE 15.2.12 - Release 15b B10, old spell names kept for Search only: Search's rows and entries without the Formerly tag" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

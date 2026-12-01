@@ -1,0 +1,3 @@
+('.\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B10 — Old Spell Names Kept for Search Only\\qa\\remove-phase.py', '209.99999999999999999998-feat-old-spell-names.js', ['FN15', 'OLD_SPELL_NAMES_HIDDEN_ENABLED', 'fn15-on'])
+('.\\PART K — Phase 14 Search\\qa\\remove-phase.py', '209.99999999999999999998-feat-old-spell-names.js', ['SEARCHPAGE14', 's14-detail-meta', 's14-meta'])
+(older removers whose SURFACE_RE finds a name in B10's files, other than B10's own: Phase 14 Search's, as declared — B10 wraps SEARCHPAGE14.render and reads its s14-meta and s14-detail-meta lines; Phase 14's remover refuses while B10 is present)

@@ -64,7 +64,9 @@ async function main() {
       await page.evaluate(() => window.__L5R_TEST__.SEARCHPAGE14.open({category:'spells', text:'Fill the Emptiness'}));
       check('SPN-SEARCH-ROW-SHOWS-FORMER', await page.evaluate(() => {
         const row = document.querySelector('.s14-row');
-        return row ? [row.querySelector('.s14-name').textContent, row.querySelector('.s14-meta').textContent.includes('Formerly Fill the Emptiness')] : null;
+        // Release 15b B10 (PART H PHASE 15.2.12), when installed, takes "Formerly …" off Search's rows; the old name still finds the Spell.
+        const fn15 = !!(window.__L5R_TEST__.FN15 && window.__L5R_TEST__.FN15.installed);
+        return row ? [row.querySelector('.s14-name').textContent, row.querySelector('.s14-meta').textContent.includes('Formerly Fill the Emptiness') === !fn15] : null;
       }), ['Fill with Emptiness', true]);
     });
     check('SPN-CHARACTER-UNCHANGED', await page.evaluate(() => JSON.stringify(window.__L5R_TEST__.collectData()) === window.__namesBefore));

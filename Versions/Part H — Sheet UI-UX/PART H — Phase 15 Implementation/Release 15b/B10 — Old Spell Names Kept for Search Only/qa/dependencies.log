@@ -1,0 +1,10 @@
+fragment : src/sheet/209.99999999999999999998-feat-old-spell-names.js
+marker   : PART H PHASE 15.2.12
+surface  : 3 name(s) -- FN15, OLD_SPELL_NAMES_HIDDEN_ENABLED, fn15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1065  [PART H PHASE 15.2.12 +1]  if(typeof FN15 === 'object' && FN15) Object.assign(window.__L5R_TEST__, {FN15, OLD_SPELL_NAMES_H
+    own   1066  [PART H PHASE 15.2.12 +2]  // END FN15 old-spell-names-seam
+
+every reference is inside a block PART H PHASE 15.2.12 owns -- surgical removal covers all of them.
+exit 0
