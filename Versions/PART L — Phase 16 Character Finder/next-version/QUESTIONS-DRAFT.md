@@ -39,7 +39,7 @@ Every question also has a **No preference** answer, as all questions do now.
 
 **Reworded at your review, 1 December.** "Grace" pointed to Suzume, but the book describes the Kakita as the graceful duellists, so a novice would have been misled. Kakita's answer now carries both speed and elegance. Suzume's is patience, which the book gives them: they read the fight, even slowing down to strike harder. "Calm" then sounded too close to patience, and the book calls the Mirumoto calm, so the Taoist Swordsman's answer is now faith: they pursue enlightenment and the sword equally. Each answer is now a different kind of thing (speed, timing, belief, technique). Separates all four duellists. There are no ratings for patience or for two-sword fighting, so those two answers lean on the Schools' other traits (Suzume: a small clan and strict honour; Mirumoto: a Great Clan and a touch of the mystic).
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
