@@ -10,5 +10,23 @@
   "school": "Soshi Magistrate [Bushi]",
   "code": "v2|magic:2|complexity:2|niche:1|approach:1|court:2|ambition:4|home:8|rules:2|bushido:3|faith:1|companion:5|death:4",
   "note": "Recorded 1 December 2026. The page showed Bayushi Courtier first; Soshi Magistrate was fifth, under Also worth a look."
+ },
+ {
+  "who": "Player 3, try 1",
+  "school": "Usagi Bushi",
+  "code": "v2|magic:2|complexity:2|niche:0|approach:0|fight:7|ambition:7|home:7|rules:1|bushido:3|faith:1|companion:3|death:0",
+  "note": "Recorded 1 December 2026 (evening). The page showed Daidoji Iron Warrior first; Usagi Bushi scored 7 points (38th in the prototype)."
+ },
+ {
+  "who": "Player 3, try 2",
+  "school": "Usagi Bushi",
+  "code": "v2|magic:2|complexity:2|niche:1|approach:0|fight:7|ambition:0|home:3|rules:1|bushido:1|faith:1|companion:3|death:2",
+  "note": "Recorded 1 December 2026 (evening). The page showed Toritaka Bushi first; Usagi Bushi scored 10 points (31st in the prototype)."
+ },
+ {
+  "who": "Player 3, try 3",
+  "school": "Usagi Bushi",
+  "code": "v2|magic:2|complexity:2|niche:1|approach:0|fight:6|ambition:0|home:3|rules:1|bushido:4|faith:1|companion:5|death:2",
+  "note": "Recorded 1 December 2026 (evening). The page showed Doji Magistrate first; Usagi Bushi scored 9 points (29th in the prototype)."
  }
 ]
