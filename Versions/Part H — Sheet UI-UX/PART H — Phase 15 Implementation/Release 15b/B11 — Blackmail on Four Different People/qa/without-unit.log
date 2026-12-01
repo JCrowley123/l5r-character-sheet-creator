@@ -1,0 +1,15 @@
+  detail IB-SEAM-PHONE: {"seam":false,"on":false}
+  detail IB-ENTRY-WORDS-PHONE: {"clicked":true,"e":{"name":"Scorpion Instigator","fields":{"Clan":"Scorpion","Type":"Courtier","Requirements":"Awareness 5; Intelligence 5; Perception 3; Courtier 6; Etiquette 5; Sincerity 5; Stealth 4; Blackmail (Advantage); Dark Secret (Disadvantage)","Also required":"I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."},"source":"Core Rulebook pp.249-250"}}
+  detail IB-ONLY-THE-INSTIGATOR-PHONE: []
+  detail IB-ENTRY-WORDS-DESKTOP: {"clicked":true,"e":{"name":"Scorpion Instigator","fields":{"Clan":"Scorpion","Type":"Courtier","Requirements":"Awareness 5; Intelligence 5; Perception 3; Courtier 6; Etiquette 5; Sincerity 5; Stealth 4; Blackmail (Advantage); Dark Secret (Disadvantage)","Also required":"I disclosed at least one of my Dark Secrets to the Instigator sensei on joining."},"source":"Core Rulebook pp.249-250"}}
+FAIL IB-SEAM-PHONE
+FAIL IB-ENTRY-WORDS-PHONE
+PASS IB-ENTRY-CITATION-PHONE
+FAIL IB-ONLY-THE-INSTIGATOR-PHONE
+PASS IB-STILL-FOUND-PHONE
+PASS IB-PICKER-GATE-UNCHANGED-PHONE
+PASS IB-NOTHING-SAVED-PHONE
+PASS IB-NO-ERRORS-PHONE
+FAIL IB-ENTRY-WORDS-DESKTOP
+PASS IB-NO-ERRORS-DESKTOP
+6/10 checks passed

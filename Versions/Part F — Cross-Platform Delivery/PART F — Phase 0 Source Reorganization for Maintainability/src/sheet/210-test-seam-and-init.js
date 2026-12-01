@@ -1064,6 +1064,9 @@
   // PART H PHASE 15.2.12 BEGIN old-spell-names-seam
   if(typeof FN15 === 'object' && FN15) Object.assign(window.__L5R_TEST__, {FN15, OLD_SPELL_NAMES_HIDDEN_ENABLED});
   // END FN15 old-spell-names-seam
+  // PART H PHASE 15.2.13 BEGIN blackmail-four-people-seam
+  if(typeof IB15 === 'object' && IB15) Object.assign(window.__L5R_TEST__, {IB15, BLACKMAIL_FOUR_PEOPLE_ENABLED});
+  // END IB15 blackmail-four-people-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

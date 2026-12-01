@@ -1,0 +1,10 @@
+fragment : src/sheet/209.99999999999999999999-feat-blackmail-four-people.js
+marker   : PART H PHASE 15.2.13
+surface  : 3 name(s) -- BLACKMAIL_FOUR_PEOPLE_ENABLED, IB15, ib15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1068  [PART H PHASE 15.2.13 +1]  if(typeof IB15 === 'object' && IB15) Object.assign(window.__L5R_TEST__, {IB15, BLACKMAIL_FOUR_PE
+    own   1069  [PART H PHASE 15.2.13 +2]  // END IB15 blackmail-four-people-seam
+
+every reference is inside a block PART H PHASE 15.2.13 owns -- surgical removal covers all of them.
+exit 0

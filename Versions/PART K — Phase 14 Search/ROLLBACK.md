@@ -80,6 +80,9 @@ placeholder.
   wraps `SEARCHPAGE14.render` (outermost) and trims "Formerly …" from the `s14-meta` and `s14-detail-meta` lines
   it draws; the record and its search words are untouched, and nothing here calls it. Remove it first (its own
   `ROLLBACK.md`).
+- **Depended on by Release 15b B11 — Blackmail on Four Different People (Part H, Phase 15, 1 December 2026):** it
+  wraps `SEARCH14.get` and, in the Scorpion Instigator's record only, words the Blackmail requirement as "Blackmail
+  on 4 different people (Advantage)"; nothing here calls it. Remove it first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 
