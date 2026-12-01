@@ -13,8 +13,8 @@ QDRAFT = {
  # ---- Duellists
  'duel_edge': ('What makes them so dangerous with a sword?', [
     ('Speed and elegance: the duel is an art, won before the other blade is drawn', {'tags': {'skirmisher': 3, 'artist': 1, 'duelist': 1}}),
-    ('Patience: they watch, wait, and strike at the one right moment', {'tags': {'duelist': 2}, 'clan': {'minor': 2}, 'honor': {'high': 1}}),
-    ('Calm: a still mind, sharpened by meditation', {'tags': {'mystic': 3}}),
+    ('Patience: they read the fight and strike only at the perfect moment', {'tags': {'duelist': 2}, 'clan': {'minor': 2}, 'honor': {'high': 1}}),
+    ('Faith: the sword is their path to enlightenment', {'tags': {'mystic': 3}}),
     ("Two blades at once, in their family's famous style",{'tags': {'duelist': 2, 'mystic': 1}, 'clan': {'great': 1}}),
     NP], 'duellists'),
  'duel_stage': ('Where do they prove their skill?', [
