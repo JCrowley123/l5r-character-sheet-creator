@@ -16,7 +16,7 @@ Every question also has a **No preference** answer, as all questions do now.
 | 6 | Everyone: the kind of clan | Where do they stand in the Empire? |
 | 7 | Scouts and hunters | What do they hunt? |
 | 8 | Horsemen | What do they do best on horseback? |
-| 9 | Spies and ninja | How do they do their secret work? |
+| 9 | Spies, ninja and scouts | How and why do they use stealth? |
 | 10 | Shugenja, 1 | How do other priests see them? |
 | 11 | Shugenja, 2 | Who depends on their magic most? |
 | 12 | Monks, 1 | What is their path to enlightenment? |
@@ -190,25 +190,25 @@ Separates all six horse Schools. Each answer matches what the book says of its S
 
 ---
 
-## 9. Spies and ninja
+## 9. Spies, ninja and scouts
 
-**"How do they do their secret work?"**
+**"How and why do they use stealth?"**
 
-*Asked when:* several spies or ninja are among the front-runners.
+*Asked when:* several Schools that work unseen (spies, ninja or scouts) are among the front-runners.
 
 | Answer | Points towards |
 |---|---|
-| In disguise, as someone else entirely | Shosuro Actor |
-| Unseen, in the dark | Shosuro Infiltrator |
-| Hidden in plain sight at court | Bayushi Bushi |
-| Scouting ahead of an army | Daidoji Scout |
-| Protecting someone from the shadows | Yotsu Bushi |
-| Smuggling: getting forbidden goods past the magistrates | Kasuga Smuggler |
-| With powers no honest person should have | Goju Ninja |
+| To disguise themselves as someone else | Shosuro Actor |
+| To be an unseen shadow, sneaking into places | Shosuro Infiltrator |
+| To hide in plain sight at court | Bayushi Bushi |
+| To scout ahead of an army and ambush its officers and supplies | Daidoji Scout |
+| To protect someone from the shadows | Yotsu Bushi |
+| To smuggle forbidden goods | Kasuga Smuggler |
+| To step from shadow to shadow, with powers no honest person should have | Goju Ninja |
 
-Separates seven of the ten. **Strengthened before your review, 1 December:** the Kasuga Smuggler (Tortoise) had no answer here, nor in either courtier question, so none of the new questions could single them out. The book makes them smugglers and thieves who work alongside criminal gangs (Core Rulebook p.225), so a smuggling answer now points to them. The Hiruma Bushi and Scout are told apart by the hunting question and by how unusual they are. Lion's Shadow comes a close second to Bayushi Bushi on "Hidden in plain sight at court", and is singled out by the first courtier question ("Slipping away unseen").
+**Rewritten at your review, 1 December, in your words** (with four small changes you accepted: "use" for "utilise", answer 3 starts "To", no traps in the Daidoji answer, and the Goju answer names their shadow-stepping, The Great Clans p.281). Naming stealth makes it clear why scouts are asked this too: the Daidoji Scout and the two Hiruma Schools have stealth as a main trait. The rewording changed no points. It singles out seven of the ten, including the three ninja-like Schools: the Shosuro Infiltrator ("an unseen shadow"), the Yotsu ("protect someone") and the Goju ("step from shadow to shadow"). **Also added before your review:** a smuggling answer for the Kasuga Smuggler (Tortoise), whom no other new question could single out; the book makes them smugglers and thieves who work alongside criminal gangs (Core Rulebook p.225). The Hiruma Bushi and Scout are told apart by the hunting question and by how unusual they are. Lion's Shadow comes a close second to Bayushi Bushi on "To hide in plain sight at court", and is singled out by the first courtier question ("Slipping away unseen").
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026, in their own wording)
 
 ---
 

@@ -81,14 +81,14 @@ QDRAFT = {
     ('Guard their companions, with honour above all', {'tags': {'bodyguard': 3}, 'honor': {'high': 1}}),
     NP], 'horsemen'),
  # ---- Spies and ninja
- 'shadow_how': ('How do they do their secret work?', [
-    ('In disguise, as someone else entirely', {'tags': {'artist': 2, 'schemer': 1}}),
-    ('Unseen, in the dark', {'tags': {'stealth': 3}}),
-    ('Hidden in plain sight at court', {'tags': {'schemer': 2}, 'homes': {'court': 2}}),
-    ('Scouting ahead of an army', {'tags': {'skirmisher': 2, 'archer': 1}, 'homes': {'battlefield': 1}}),
-    ('Protecting someone from the shadows', {'tags': {'bodyguard': 3}}),
-    ('Smuggling: getting forbidden goods past the magistrates', {'tags': {'merchant': 3}, 'homes': {'underworld': 1}}),
-    ('With powers no honest person should have', {'tags': {'forbidden': 3}}),
+ 'shadow_how': ('How and why do they use stealth?', [      # the owner's wording, 1 December 2026
+    ('To disguise themselves as someone else', {'tags': {'artist': 2, 'schemer': 1}}),
+    ('To be an unseen shadow, sneaking into places', {'tags': {'stealth': 3}}),
+    ('To hide in plain sight at court', {'tags': {'schemer': 2}, 'homes': {'court': 2}}),
+    ('To scout ahead of an army and ambush its officers and supplies', {'tags': {'skirmisher': 2, 'archer': 1}, 'homes': {'battlefield': 1}}),
+    ('To protect someone from the shadows', {'tags': {'bodyguard': 3}}),
+    ('To smuggle forbidden goods', {'tags': {'merchant': 3}, 'homes': {'underworld': 1}}),
+    ('To step from shadow to shadow, with powers no honest person should have', {'tags': {'forbidden': 3}}),
     NP], 'spies and ninja'),
  # ---- Shugenja (beyond their element)
  'priest_reputation': ('How do other priests see them?', [

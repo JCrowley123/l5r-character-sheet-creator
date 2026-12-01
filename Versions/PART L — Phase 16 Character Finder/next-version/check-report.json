@@ -579,54 +579,54 @@
   "never_led": []
  },
  "shadow_how": {
-  "question": "How do they do their secret work?",
+  "question": "How and why do they use stealth?",
   "family": "spies and ninja",
   "size": 10,
   "rows": [
    {
-    "answer": "In disguise, as someone else entirely",
+    "answer": "To disguise themselves as someone else",
     "leaders": [
      "Shosuro Actor"
     ],
     "top": 3.7
    },
    {
-    "answer": "Unseen, in the dark",
+    "answer": "To be an unseen shadow, sneaking into places",
     "leaders": [
      "Shosuro Infiltrator"
     ],
     "top": 7.3
    },
    {
-    "answer": "Hidden in plain sight at court",
+    "answer": "To hide in plain sight at court",
     "leaders": [
      "Bayushi Bushi"
     ],
     "top": 6.6
    },
    {
-    "answer": "Scouting ahead of an army",
+    "answer": "To scout ahead of an army and ambush its officers and supplies",
     "leaders": [
      "Daidoji Scout"
     ],
     "top": 5.6
    },
    {
-    "answer": "Protecting someone from the shadows",
+    "answer": "To protect someone from the shadows",
     "leaders": [
      "Yotsu Bushi"
     ],
     "top": 6.6
    },
    {
-    "answer": "Smuggling: getting forbidden goods past the magistrates",
+    "answer": "To smuggle forbidden goods",
     "leaders": [
      "Kasuga Smuggler"
     ],
     "top": 6.5
    },
    {
-    "answer": "With powers no honest person should have",
+    "answer": "To step from shadow to shadow, with powers no honest person should have",
     "leaders": [
      "Goju Ninja"
     ],
