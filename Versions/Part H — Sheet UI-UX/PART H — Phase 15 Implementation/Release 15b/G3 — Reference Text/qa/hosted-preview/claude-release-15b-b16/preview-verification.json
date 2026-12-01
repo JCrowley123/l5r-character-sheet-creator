@@ -1,0 +1,385 @@
+{
+  "commit": "72ab88dbd4e24d4ddf2e6bef904e6dfcda946a0b",
+  "ref": "origin/claude/release-15b-b16",
+  "url": "https://claude-release-15b-b16.l5r-character-sheet-creator.pages.dev/",
+  "checked_utc": "2026-12-01T10:18:12.638248+00:00",
+  "source_sha256": "7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56",
+  "page_sha256": "4375a150916c1c48a7f4122dd112af886ef45c8bf1a58af38f0063e9f14a83f6",
+  "page_bytes": 17852180,
+  "service_worker_build": "97b6199789024b10",
+  "units": [
+    "B06",
+    "B10",
+    "B11",
+    "B11.1",
+    "B16"
+  ],
+  "expected": {
+    "harnesses": 45,
+    "checks": 1995
+  },
+  "harnesses": {
+    "B06 \u2014 The School in One Line/school-line-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "B10 \u2014 Old Spell Names Kept for Search Only/old-names-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "B11 \u2014 Blackmail on Four Different People/blackmail-words-harness.js": {
+      "counts": [
+        "10",
+        "10"
+      ],
+      "expected": 10,
+      "passed": true
+    },
+    "B11.1 \u2014 Every Counted Requirement in Search/counted-requirements-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "B16 \u2014 One Link for a Page Range/page-range-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "BUGFIX \u2014 Clan and School Pickers After Cancel/cfs-cancel-harness.js": {
+      "counts": [
+        "16",
+        "16"
+      ],
+      "expected": 16,
+      "passed": true
+    },
+    "BUGFIX \u2014 Clan and School Pickers Follow the Character/cfs-sync-harness.js": {
+      "counts": [
+        "72",
+        "72"
+      ],
+      "expected": 72,
+      "passed": true
+    },
+    "BUGFIX \u2014 Instigator Blackmail Count/instigator-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "BUGFIX \u2014 Older School Choices/allocation-boundaries-harness.js": {
+      "counts": [
+        "5",
+        "5"
+      ],
+      "expected": 5,
+      "passed": true
+    },
+    "BUGFIX \u2014 Older School Choices/legacy-grants-harness.js": {
+      "counts": [
+        "4",
+        "4"
+      ],
+      "expected": 4,
+      "passed": true
+    },
+    "BUGFIX \u2014 Older School Choices/older-review-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "BUGFIX \u2014 Search Focus on Close/dependency-harness.js": {
+      "counts": [
+        "15",
+        "15"
+      ],
+      "expected": 15,
+      "passed": true
+    },
+    "BUGFIX \u2014 Search Focus on Close/search-focus-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "BUGFIX \u2014 Search Keystroke Speed/speed-harness.js": {
+      "counts": [
+        "7",
+        "7"
+      ],
+      "expected": 7,
+      "passed": true
+    },
+    "BUGFIX \u2014 Skill Traits/dependency-harness.js": {
+      "counts": [
+        "8",
+        "8"
+      ],
+      "expected": 8,
+      "passed": true
+    },
+    "BUGFIX \u2014 Skill Traits/skill-traits-harness.js": {
+      "counts": [
+        "38",
+        "38"
+      ],
+      "expected": 38,
+      "passed": true
+    },
+    "BUGFIX \u2014 Spell Names Match the Books/dependency-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "BUGFIX \u2014 Spell Names Match the Books/spell-names-harness.js": {
+      "counts": [
+        "16",
+        "16"
+      ],
+      "expected": 16,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.5.25 Clan and School Prices/clan-prices-harness.js": {
+      "counts": [
+        "45",
+        "45"
+      ],
+      "expected": 45,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.5.42 Inheritance and the Printed Heirlooms/printed-heirlooms-harness.js": {
+      "counts": [
+        "13",
+        "13"
+      ],
+      "expected": 13,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.6 Alternate Paths/alternate-paths-harness.js": {
+      "counts": [
+        "175",
+        "175"
+      ],
+      "expected": 175,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.7 Advanced Schools/advanced-schools-harness.js": {
+      "counts": [
+        "196",
+        "196"
+      ],
+      "expected": 196,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.7.1 Supplemental Advanced Schools/supplemental-harness.js": {
+      "counts": [
+        "156",
+        "156"
+      ],
+      "expected": 156,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.7.2 Missing Basic Schools/basic-schools-harness.js": {
+      "counts": [
+        "38",
+        "38"
+      ],
+      "expected": 38,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.8 Ancestors/ancestors-harness.js": {
+      "counts": [
+        "349",
+        "349"
+      ],
+      "expected": 349,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.1 Export to PDF/pdf-harness.js": {
+      "counts": [
+        "33",
+        "33"
+      ],
+      "expected": 33,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.2 Creation Wizard/wizard-harness.js": {
+      "counts": [
+        "43",
+        "43"
+      ],
+      "expected": 43,
+      "passed": true
+    },
+    "PART K \u2014 Phase 12 Play and Management Modes/modes-harness.js": {
+      "counts": [
+        "25",
+        "25"
+      ],
+      "expected": 25,
+      "passed": true
+    },
+    "PART K \u2014 Phase 12.1 Play Mode Clan and School/clan-school-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "PART K \u2014 Phase 13 Library/library-dependency.js": {
+      "counts": [
+        "7",
+        "7"
+      ],
+      "expected": 7,
+      "passed": true
+    },
+    "PART K \u2014 Phase 13 Library/library-harness.js": {
+      "counts": [
+        "187",
+        "187"
+      ],
+      "expected": 187,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14 Search/search-harness.js": {
+      "counts": [
+        "62",
+        "62"
+      ],
+      "expected": 62,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.1 Search Facets/dependency-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.1 Search Facets/facets-harness.js": {
+      "counts": [
+        "44",
+        "44"
+      ],
+      "expected": 44,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.2 Kata and Kiho References/dependency-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.2 Kata and Kiho References/references-harness.js": {
+      "counts": [
+        "30",
+        "30"
+      ],
+      "expected": 30,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3a Skill, Weapon and Spell References/dependency-harness.js": {
+      "counts": [
+        "23",
+        "23"
+      ],
+      "expected": 23,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3a Skill, Weapon and Spell References/references-harness.js": {
+      "counts": [
+        "32",
+        "32"
+      ],
+      "expected": 32,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3b School, Technique, Clan and Family References/dependency-harness.js": {
+      "counts": [
+        "26",
+        "26"
+      ],
+      "expected": 26,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3b School, Technique, Clan and Family References/references-harness.js": {
+      "counts": [
+        "40",
+        "40"
+      ],
+      "expected": 40,
+      "passed": true
+    },
+    "A04 \u2014 One Information Pattern/info-pattern-harness.js": {
+      "counts": [
+        "35",
+        "35"
+      ],
+      "expected": 35,
+      "passed": true
+    },
+    "B18 \u2014 One Name per Button Job/button-names-harness.js": {
+      "counts": [
+        "35",
+        "35"
+      ],
+      "expected": 35,
+      "passed": true
+    },
+    "B18.2 \u2014 The i at the End of Its Row/info-row-end-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "PART H \u2014 Phase 9.1 School Flavour Text/dependency-harness.js": {
+      "counts": [
+        "23",
+        "23"
+      ],
+      "expected": 23,
+      "passed": true
+    },
+    "PART H \u2014 Phase 9.1 School Flavour Text/flavour-harness.js": {
+      "counts": [
+        "19",
+        "19"
+      ],
+      "expected": 19,
+      "passed": true
+    }
+  },
+  "files_only": false,
+  "passed": true
+}

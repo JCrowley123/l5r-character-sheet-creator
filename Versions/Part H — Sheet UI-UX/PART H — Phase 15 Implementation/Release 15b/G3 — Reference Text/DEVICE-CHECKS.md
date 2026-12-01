@@ -24,8 +24,8 @@ Built on stacked branches from `main` `4dadac7c` (B18 live) after the owner's "B
 
 - **All of 15a removed, group kept** (the owner's decision 3 of 20 November): `qa/remove-15a-keep-group.py` removed all 26 Release 15a units, newest first, each by its own remover; the rebuild verifies and keeps all five units (`409b8bd2…f337`, 17,652,180 bytes; `qa/remove-15a-keep-group.log`). On it the group's five harnesses pass: B06 14/14, B10 11/11, B11 10/10, B11.1 14/14, B16 12/12 (`qa/15a-removed/`).
 - **Code review** (read-only, the group's diff against `4dadac7c`): `qa/code-review.md`. Seven questions checked, six low findings recorded; nothing needed a change.
-- **Previews** (Cloudflare, one per branch): each page, service worker, manifest and icons match the branch's committed build byte for byte (`qa/preview-files.log`). The full check on B16's preview (the group's five harnesses and the 40 touched-layer harnesses, on the deployed files) is recorded in `qa/preview-b16.log` and `qa/hosted-preview/`.
-- **Each unit depends on Search** (Phase 14), and B16 on the Library (Phase 13): those removers refuse while the units are present. Declared in both ROLLBACK files of each pair.
+- **Previews** (Cloudflare, one per branch): each page, service worker, manifest and icons match the branch's committed build byte for byte (`qa/preview-files.log`). On B16's preview, which carries all five units, the group's five harnesses and the 40 touched-layer harnesses passed on the deployed files: **45 harnesses, 1,995/1,995 checks** (`qa/preview-b16.log`, `qa/hosted-preview/claude-release-15b-b16/`).
+- **B10, B11 and B11.1 depend on Search** (Phase 14), and B16 on the Library (Phase 13): those removers refuse while the units are present. Declared in both ROLLBACK files of each pair. B06 names neither.
 
 ## B06 · The School in one line
 
