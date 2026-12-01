@@ -44,6 +44,12 @@ How they are read (Claude), nothing changed yet:
 - **Search navigation:** a new idea, a navigation bar fixed at the top of Search with the search box, Back and a new Home button, so a long list or entry can be left without scrolling back up. The owner's rule "no permanent bars on a phone" (A02, 5 November) is weighed on its board.
 - Each needs a mock-up board first, one change per card, before anything is built.
 
+**The owner's word on the next step** (1 December 2026, by the next-step button under the question "Make the round-2 board for the three comments after the weekly reset?"):
+
+> Yes, after reset
+
+Read as: a round-2 board with three cards (the Clan picker's line-up and the badges' ring i, both B06's revision; Search's navigation bar, a new unit), made after the weekly meter resets at 01:00 UTC on 2 December. Scheduled in this session for 01:12 UTC (session-only: lost if the session closes). Nothing is built before the owner answers the board.
+
 ## The checks
 
 ### B06 · The School in one line
