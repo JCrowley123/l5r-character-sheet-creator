@@ -8,7 +8,7 @@ FAM = {'duellists': 'several duellists', 'courtiers and schemers': 'several cour
        'scouts and hunters': 'several scouts or hunters', 'horsemen': 'several horse Schools', 'spies and ninja': 'several spies or ninja',
        'shugenja': 'several shugenja', 'monks': 'several monk orders'}
 NOTE = {
- 'duel_edge': 'Separates all four duellists, including Kakita from Suzume (speed against grace). There is no rating for two-sword fighting, so "Two blades" leans on Mirumoto\'s other traits (a Great Clan, a touch of the mystic).',
+ 'duel_edge': '**Reworded at your review, 1 December.** "Grace" pointed to Suzume, but the book describes the Kakita as the graceful duellists, so a novice would have been misled. Kakita\'s answer now carries both speed and elegance. Suzume\'s is patience, which the book gives them: they watch and wait, even slowing down to strike harder. Separates all four duellists. There are no ratings for patience or for two-sword fighting, so those two answers lean on the Schools\' other traits (Suzume: a small clan and strict honour; Mirumoto: a Great Clan and a touch of the mystic).',
  'duel_stage': 'A second check on the first duellist question. Mirumoto Bushi and the Taoist Swordsman both point to the mountains, so this one cannot tell those two apart.',
  'words_backup': 'Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion\'s Shadow, Bayushi Bushi) above the Courtier Schools.',
  'words_master': 'Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable.',

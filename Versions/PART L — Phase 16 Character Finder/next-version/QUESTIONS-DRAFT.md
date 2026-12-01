@@ -37,7 +37,7 @@ Every question also has a **No preference** answer, as all questions do now.
 | Calm: a still mind, sharpened by meditation | Mirumoto Taoist Swordsman |
 | Two blades at once, in their family's famous style | Mirumoto Bushi |
 
-Separates all four duellists, including Kakita from Suzume (speed against grace). There is no rating for two-sword fighting, so "Two blades" leans on Mirumoto's other traits (a Great Clan, a touch of the mystic).
+**Reworded at your review, 1 December.** "Grace" pointed to Suzume, but the book describes the Kakita as the graceful duellists, so a novice would have been misled. Kakita's answer now carries both speed and elegance. Suzume's is patience, which the book gives them: they watch and wait, even slowing down to strike harder. Separates all four duellists. There are no ratings for patience or for two-sword fighting, so those two answers lean on the Schools' other traits (Suzume: a small clan and strict honour; Mirumoto: a Great Clan and a touch of the mystic).
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
