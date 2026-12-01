@@ -55,7 +55,7 @@ QDRAFT = {
  'standing': ('Where do they stand in the Empire?', [
     ('A Great Clan: famous, proud and powerful', {'clan': {'great': 3}}),
     ('A small Minor Clan that has to fight for respect', {'clan': {'minor': 3}}),
-    ('In the service of the Emperor himself', {'clan': {'imperial': 3}}),
+    ('One of the Imperial families, serving the Emperor directly', {'clan': {'imperial': 3}}),
     ('Outside the clans: a monk of the Brotherhood', {'clan': {'brotherhood': 3}}),
     ('Among outcasts the Empire would rather forget', {'clan': {'spider': 3}, 'honor': {'low': 1}}),
     NP], 'any'),

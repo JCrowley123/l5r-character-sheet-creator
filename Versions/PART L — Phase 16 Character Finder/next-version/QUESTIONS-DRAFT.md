@@ -137,11 +137,11 @@ Separates the front-line Schools by the enemy they train for. **Strengthened bef
 |---|---|
 | A Great Clan: famous, proud and powerful | the Great Clans' Schools |
 | A small Minor Clan that has to fight for respect | the Minor Clans' Schools |
-| In the service of the Emperor himself | the Imperial families' Schools |
+| One of the Imperial families, serving the Emperor directly | the Imperial families' Schools |
 | Outside the clans: a monk of the Brotherhood | the Brotherhood's monk orders |
 | Among outcasts the Empire would rather forget | the Spider Clan's Schools |
 
-Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close.
+Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close. **Strengthened before your review, 1 December:** the Imperial answer first read "In the service of the Emperor himself", but every samurai serves the Emperor in the end, through their lord, so a novice wanting a loyal Great Clan samurai could have picked it. It now names the Imperial families, as the other answers name their group. It never singles out one School on its own: it is asked only when the front-runners come from different kinds of clan, for example Kakita (a Great Clan) and Suzume (a Minor Clan), or the Togashi Tattooed Order (the Dragon, a Great Clan) and the Brotherhood's orders. Some family questions also give points for the kind of clan, so when the finder is built we will measure that it does not count twice.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
