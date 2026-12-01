@@ -9,7 +9,7 @@ Every question also has a **No preference** answer, as all questions do now.
 | # | Family | Question |
 |---|---|---|
 | 1 | Duellists, 1 | What makes them so dangerous with a sword? |
-| 2 | Duellists, 2 | Where do they prove their skill? |
+| 2 | Duellists, 2 | When they are not duelling, what is their life like? |
 | 3 | Courtiers and schemers, 1 | When words are not enough, what do they fall back on? |
 | 4 | Courtiers and schemers, 2 | Whom do they serve, first and last? |
 | 5 | Front-line fighters | Which enemy have they trained all their life to face? |
@@ -45,17 +45,18 @@ Every question also has a **No preference** answer, as all questions do now.
 
 ## 2. Duellists, 2
 
-**"Where do they prove their skill?"**
+**"When they are not duelling, what is their life like?"**
 
 *Asked when:* several duellists are among the front-runners.
 
 | Answer | Points towards |
 |---|---|
-| Before the court, in front of the great and powerful | Kakita Bushi |
-| In a mountain dojo, among monks and hermits | Mirumoto Taoist Swordsman |
-| Around the fire, telling tales of famous duels | Suzume Bushi |
+| A courtier's life: poetry, tea and politics | Kakita Bushi |
+| A soldier's life in the mountains, serving their clan as their family always has | Mirumoto Bushi |
+| A hermit's life: no armour, no comfort, only the sword and the mountain | Mirumoto Taoist Swordsman |
+| A humble life in a small clan, where every blade matters | Suzume Bushi |
 
-A second check on the first duellist question. Mirumoto Bushi and the Taoist Swordsman both point to the mountains, so this one cannot tell those two apart.
+**Rewritten at your review, 1 December**, to be stronger. Question 1 asks how they fight; this one asks about their life away from the duel, where the book sets the four apart: the Kakita live at court, the Mirumoto rule their clan and fill its armies, the Taoist Swordsmen live as ascetic hermits in the mountains, and the Suzume belong to a small, poor clan. It now separates all four, including Mirumoto Bushi from the Taoist Swordsman, which the first version could not.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 

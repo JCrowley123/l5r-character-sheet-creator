@@ -17,10 +17,11 @@ QDRAFT = {
     ('Faith: the sword is their path to enlightenment', {'tags': {'mystic': 3}}),
     ("Two blades at once, in their family's famous style",{'tags': {'duelist': 2, 'mystic': 1}, 'clan': {'great': 1}}),
     NP], 'duellists'),
- 'duel_stage': ('Where do they prove their skill?', [
-    ('Before the court, in front of the great and powerful', {'homes': {'court': 3}}),
-    ('In a mountain dojo, among monks and hermits', {'homes': {'mountains': 3}, 'tags': {'mystic': 1}}),
-    ('Around the fire, telling tales of famous duels', {'tags': {'artist': 2}, 'clan': {'minor': 1}}),
+ 'duel_stage': ('When they are not duelling, what is their life like?', [
+    ("A courtier's life: poetry, tea and politics", {'homes': {'court': 3}, 'tags': {'artist': 1}}),
+    ("A soldier's life in the mountains, serving their clan as their family always has", {'homes': {'mountains': 2}, 'niche': {1: 2}}),
+    ("A hermit's life: no armour, no comfort, only the sword and the mountain", {'tags': {'mystic': 2}, 'homes': {'mountains': 2}, 'niche': {2: 1}}),
+    ('A humble life in a small clan, where every blade matters', {'clan': {'minor': 3}, 'honor': {'high': 1}}),
     NP], 'duellists'),
  # ---- Courtiers, schemers and magistrates
  'words_backup': ('When words are not enough, what do they fall back on?', [

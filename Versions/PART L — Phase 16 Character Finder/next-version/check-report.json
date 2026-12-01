@@ -42,40 +42,46 @@
   "never_led": []
  },
  "duel_stage": {
-  "question": "Where do they prove their skill?",
+  "question": "When they are not duelling, what is their life like?",
   "family": "duellists",
   "size": 4,
   "rows": [
    {
-    "answer": "Before the court, in front of the great and powerful",
+    "answer": "A courtier's life: poetry, tea and politics",
     "leaders": [
      "Kakita Bushi"
     ],
-    "top": 3.3
+    "top": 4.4
    },
    {
-    "answer": "In a mountain dojo, among monks and hermits",
+    "answer": "A soldier's life in the mountains, serving their clan as their family always has",
+    "leaders": [
+     "Mirumoto Bushi"
+    ],
+    "top": 4.4
+   },
+   {
+    "answer": "A hermit's life: no armour, no comfort, only the sword and the mountain",
     "leaders": [
      "Mirumoto Taoist Swordsman"
     ],
-    "top": 7.1
+    "top": 9.5
    },
    {
-    "answer": "Around the fire, telling tales of famous duels",
+    "answer": "A humble life in a small clan, where every blade matters",
     "leaders": [
      "Suzume Bushi"
     ],
-    "top": 3.8
+    "top": 4.0
    }
   ],
   "single_out": [
    "Kakita Bushi",
+   "Mirumoto Bushi",
    "Mirumoto Taoist Swordsman",
    "Suzume Bushi"
   ],
-  "never_led": [
-   "Mirumoto Bushi"
-  ]
+  "never_led": []
  },
  "words_backup": {
   "question": "When words are not enough, what do they fall back on?",
