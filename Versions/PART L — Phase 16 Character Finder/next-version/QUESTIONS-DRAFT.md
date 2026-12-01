@@ -266,7 +266,7 @@ Adds who a priest serves. **Strengthened before your review, 1 December:** the f
 | Answer | Points towards |
 |---|---|
 | The body: training, fighting and enduring | Temple of Osano-Wo |
-| Study of the sutras and the histories | Temple of Heavenly Wisdom, Order of Rebirth, First Dawn Scholars |
+| Study: seeking new truths about the self and the universe | Order of Rebirth |
 | Service: healing and helping others | Order of Jurojin’s Blessing |
 | The spirits, the ancestors and the Fortunes | Order of Peaceful Repose |
 | Stillness: meditation, far from the world | Shinmaki Order |
@@ -274,7 +274,7 @@ Adds who a priest serves. **Strengthened before your review, 1 December:** the f
 | The bow: archery as a path to enlightenment | Wind’s Grace Order |
 | The sacred tattoos of the Dragon | Togashi Tattooed Order |
 
-Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). **Strengthened before your review, 1 December:** two answers are added for orders the book sets apart: the Hitomi Kikage Zumi, who seek enlightenment through brutal, violent action (Imperial Histories 1 p.215), and the Wind's Grace Order, whose main trait is archery (Book of Air p.194; the book step did not question it). The tattoo answer tied the three tattooed orders almost evenly and leaned to the Hoshi Tsurui Zumi; it now leans to the Togashi Tattooed Order, the main order, printed in the Core Rulebook (p.114). The Hoshi are told apart from the Togashi by today's "how unusual" question. "Study of the sutras" is still a three-way tie (Order of Rebirth, Temple of Heavenly Wisdom, First Dawn Scholars): the books describe all three as scholars, and today's Home question splits them (the road, court, libraries). It now singles out seven of the 28; with the second monk question, 12 of 28.
+Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). **Strengthened before your review, 1 December:** two answers are added for orders the book sets apart: the Hitomi Kikage Zumi, who seek enlightenment through brutal, violent action (Imperial Histories 1 p.215), and the Wind's Grace Order, whose main trait is archery (Book of Air p.194; the book step did not question it). The tattoo answer tied the three tattooed orders almost evenly and leaned to the Hoshi Tsurui Zumi; it now leans to the Togashi Tattooed Order, the main order, printed in the Core Rulebook (p.114). The Hoshi are told apart from the Togashi by today's "how unusual" question. **At your review:** "Study of the sutras and the histories" tied three scholarly orders (Order of Rebirth, Temple of Heavenly Wisdom, First Dawn Scholars). It now names the Order of Rebirth's search for new truths about the self and the universe (Book of Fire p.190), and question 13 gains answers for the other two: the First Dawn Scholars' great library (Imperial Histories 2 p.29) and the Temple of Heavenly Wisdom's influence at court (Book of Fire p.191). It now singles out eight of the 28.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
@@ -290,11 +290,13 @@ Monks are the hardest family: many orders are rated almost alike, because the bo
 |---|---|
 | Wandering the roads, helping as they go | Order of Heroes |
 | Advising lords and generals | Four Temples |
+| In a great library, keeping the knowledge of ages past | First Dawn Scholars |
+| At court, where their learning wins them influence | Temple of Heavenly Wisdom |
 | Apart, in a remote monastery | Shinmaki Order |
 | Among sailors and fishing villages | Temple of Kaimetsu-uo |
 | Fighting beside samurai | Temple of Persistence |
 | In secret, for a cause others call heresy | Order of the Five Rings |
 
-The second monk question: where the order lives and works.
+The second monk question: where the order lives and works. **Added at your review of question 12, 1 December:** "In a great library" for the First Dawn Scholars, keepers of a great library of the ancient past (Imperial Histories 2 p.29), and "At court, where their learning wins them influence" for the Temple of Heavenly Wisdom (Book of Fire p.191), so the three scholarly orders that question 12 used to tie are each singled out.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop

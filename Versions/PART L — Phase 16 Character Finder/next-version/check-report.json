@@ -830,13 +830,11 @@
     "top": 8.0
    },
    {
-    "answer": "Study of the sutras and the histories",
+    "answer": "Study: seeking new truths about the self and the universe",
     "leaders": [
-     "Temple of Heavenly Wisdom",
-     "Order of Rebirth",
-     "First Dawn Scholars"
+     "Order of Rebirth"
     ],
-    "top": 6.6
+    "top": 9.8
    },
    {
     "answer": "Service: healing and helping others",
@@ -885,6 +883,7 @@
    "Hitomi Kikage Zumi Order",
    "Order of Jurojin’s Blessing",
    "Order of Peaceful Repose",
+   "Order of Rebirth",
    "Shinmaki Order",
    "Temple of Osano-Wo",
    "Togashi Tattooed Order",
@@ -892,6 +891,7 @@
   ],
   "never_led": [
    "Asako Henshin",
+   "First Dawn Scholars",
    "Four Temples",
    "Fudoist Order",
    "Fukurokujin’s Eyes",
@@ -905,6 +905,7 @@
    "Order of the Wind",
    "Shrine of Heaven’s Mirror",
    "Shrine of the Seven Thunders",
+   "Temple of Heavenly Wisdom",
    "Temple of Kaimetsu-uo",
    "Temple of Persistence",
    "Temples of the Thousand Fortunes",
@@ -929,6 +930,20 @@
      "Four Temples"
     ],
     "top": 4.6
+   },
+   {
+    "answer": "In a great library, keeping the knowledge of ages past",
+    "leaders": [
+     "First Dawn Scholars"
+    ],
+    "top": 5.5
+   },
+   {
+    "answer": "At court, where their learning wins them influence",
+    "leaders": [
+     "Temple of Heavenly Wisdom"
+    ],
+    "top": 6.6
    },
    {
     "answer": "Apart, in a remote monastery",
@@ -960,16 +975,17 @@
    }
   ],
   "single_out": [
+   "First Dawn Scholars",
    "Four Temples",
    "Order of Heroes",
    "Order of the Five Rings",
    "Shinmaki Order",
+   "Temple of Heavenly Wisdom",
    "Temple of Kaimetsu-uo",
    "Temple of Persistence"
   ],
   "never_led": [
    "Asako Henshin",
-   "First Dawn Scholars",
    "Fudoist Order",
    "Fukurokujin’s Eyes",
    "Hitomi Kikage Zumi Order",
@@ -984,7 +1000,6 @@
    "Order of the Wind",
    "Shrine of Heaven’s Mirror",
    "Shrine of the Seven Thunders",
-   "Temple of Heavenly Wisdom",
    "Temple of Osano-Wo",
    "Temples of the Thousand Fortunes",
    "Tengoku’s Fist",

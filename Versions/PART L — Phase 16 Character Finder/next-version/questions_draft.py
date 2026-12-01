@@ -113,7 +113,7 @@ QDRAFT = {
  # ---- Monks
  'monk_path': ('What is their path to enlightenment?', [
     ('The body: training, fighting and enduring', {'tags': {'unarmed': 2, 'frontline': 2}}),
-    ('Study of the sutras and the histories', {'tags': {'scholar': 3}}),
+    ('Study: seeking new truths about the self and the universe', {'tags': {'scholar': 2, 'mystic': 2}, 'honor': {'high': 1}}),
     ('Service: healing and helping others', {'tags': {'healer': 3, 'diplomat': 1}}),
     ('The spirits, the ancestors and the Fortunes', {'tags': {'spirits': 3}}),
     ('Stillness: meditation, far from the world', {'tags': {'mystic': 2}, 'homes': {'mountains': 2}}),
@@ -124,6 +124,8 @@ QDRAFT = {
  'monk_world': ('How do they live among other people?', [
     ('Wandering the roads, helping as they go', {'homes': {'road': 3}, 'tags': {'traveller': 1}}),
     ('Advising lords and generals', {'homes': {'court': 3}, 'tags': {'diplomat': 1}}),
+    ('In a great library, keeping the knowledge of ages past', {'homes': {'library': 3}, 'tags': {'scholar': 1}}),
+    ('At court, where their learning wins them influence', {'homes': {'court': 2}, 'tags': {'scholar': 2}}),
     ('Apart, in a remote monastery', {'homes': {'mountains': 3}}),
     ('Among sailors and fishing villages', {'homes': {'sea': 3}, 'tags': {'sailor': 2}}),
     ('Fighting beside samurai', {'tags': {'frontline': 2}, 'homes': {'battlefield': 1}}),
