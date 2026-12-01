@@ -122,7 +122,7 @@ QDRAFT = {
     ('The sacred tattoos of the Dragon', {'clan': {'great': 3}, 'homes': {'mountains': 1}, 'niche': {1: 2}}),
     NP], 'monks'),
  'monk_world': ('How do they live among other people?', [
-    ('Wandering the roads, seeking out dangers to the Empire and the heroes to face them', {'homes': {'road': 3}, 'tags': {'traveller': 1}}),
+    ('Wandering the roads, seeking out dangers to the Empire and helping heroes rise to face them',{'homes': {'road': 3}, 'tags': {'traveller': 1}}),
     ('Advising lords and generals', {'homes': {'court': 3}, 'tags': {'diplomat': 1}}),
     ('In a great library, keeping the knowledge of ages past', {'homes': {'library': 3}, 'tags': {'scholar': 1}}),
     ('At court, where their learning wins them influence', {'homes': {'court': 2}, 'tags': {'scholar': 2}}),
