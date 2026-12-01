@@ -103,7 +103,7 @@ QDRAFT = {
  'priest_people': ('Who depends on their magic most?', [
     ('The soldiers on the Wall, fighting the Shadowlands', {'tags': {'monster-hunter': 2, 'battle-magic': 1}, 'homes': {'wall': 3}}),
     ('Their clan\'s spies, who need magic no one can see', {'tags': {'schemer': 2, 'stealth': 2}}),
-    ('Their clan, as its go-betweens with the rest of the Empire', {'tags': {'diplomat': 3}}),
+    ("Their clan's diplomacy: their magic helps them win people over at court", {'tags': {'diplomat': 3}}),
     ('The Emperor and his family, whom they guard', {'tags': {'bodyguard': 2, 'protector-magic': 1}, 'clan': {'imperial': 2}}),
     ('Anyone who needs the protection of written wards and charms', {'tags': {'protector-magic': 3}}),
     ('A ship and its crew', {'tags': {'sailor': 3}, 'homes': {'sea': 1}}),
