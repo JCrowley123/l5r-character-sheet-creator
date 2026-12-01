@@ -5,7 +5,8 @@ The scoring is at version 2 with a cap on its evening-out boost (29 November) an
 (section 9). The rating audit (section 10) is **complete**: the book step answered all 183 questions (25–26 November),
 the owner's spot check passed ten of ten (27–29 November), and the owner settled the 79 judgement calls by six rules
 (30 November; `audit/RULES-DRAFT.md`), 66 rating changes in all. The group's answer-code test has begun: two codes
-recorded on 1 December, both players' Schools in their top six. **Nothing is built and no application file is changed.**
+recorded on 1 December, both players' Schools in their top six. The next version's 13 new questions are drafted and
+all approved by the owner (1 December; section 13). **Nothing is built and no application file is changed.**
 
 **Place:** a new Part, as the owner ruled and named: **Part L — New Player Help**, **Phase 16** (the next unused phase
 number; 11.4 was the first draft's number). Part L can later hold tutorials and a glossary. Code marker `PART L PHASE 16`
@@ -1027,6 +1028,12 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
       **Drafted 1 December 2026**, for the owner's review: `next-version/QUESTIONS-DRAFT.md` (one question per card),
       `questions_draft.py` (the finder's own format, plus one new effect, the kind of clan, from data the app already holds),
       and `check_questions.py` (an on-paper check of which School each answer favours). Not used by anything yet.
+      **All 13 approved by the owner, card by card, 1 December 2026.** Most were strengthened from the book before or
+      at review (answers that pointed to the wrong School, ties, and one answer resting on a rating the book step found
+      wrong); question 9 is in the owner's own words. On paper the family questions now single out: duellists 4 of 4,
+      courtiers and schemers 8 of 17, front-line fighters 8 of 17, scouts and hunters 7 of 10, horsemen 6 of 6, spies,
+      ninja and scouts 7 of 10, shugenja 15 of 21, monks 15 of 28. When ronin Schools are added, the kind-of-clan
+      question gains a ronin answer (section 2). The ratings stay frozen until more group codes arrive.
    4. Make the finder dynamic: after the 4 opening questions, ask whichever unasked question best splits the current
       front-runners (about the top ten, not the top two, so nobody is narrowed too early); stop when one School is clearly
       ahead, typically after 13 to 15 answers, at most 18. Answer codes move to version 3; version 2 codes still work.
