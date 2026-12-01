@@ -28,7 +28,13 @@ FAMILY = {
  'monks': lambda s: 'Monk' in s['roles'],
  'any': lambda s: True,
 }
-short = lambda n: n.split(' [')[0].replace('The ', '').replace(' School (Heroes of Rokugan)', '')
+_bare = lambda n: n.split(' [')[0].replace('The ', '').replace(' School (Heroes of Rokugan)', '')
+_count = {}
+for _s in U.values(): _count[_bare(_s['name'])] = _count.get(_bare(_s['name']), 0) + 1
+def short(n):
+    """Display name; two Schools sharing one (the Spider's and the Snake's Chuda Shugenja) also show their Clan."""
+    b = _bare(n)
+    return '%s (%s)' % (b, U[n]['clan']) if _count[b] > 1 else b
 report = {}
 for qid, (text, answers, fam) in QDRAFT.items():
     members = [s for s in U.values() if FAMILY[fam](s)]

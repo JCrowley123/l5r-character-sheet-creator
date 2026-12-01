@@ -392,7 +392,7 @@
      "Ichiro Bushi",
      "Heichi Bushi",
      "Fuzake Shugenja",
-     "Chuda Shugenja"
+     "Chuda Shugenja (Snake)"
     ],
     "top": 3.0
    },
@@ -442,7 +442,7 @@
      "Goju Ninja",
      "Daigotsu Courtier",
      "Daigotsu Bushi",
-     "Chuda Shugenja"
+     "Chuda Shugenja (Spider)"
     ],
     "top": 4.0
    }
@@ -698,7 +698,7 @@
    {
     "answer": "Dangerous: they walk close to forbidden power",
     "leaders": [
-     "Chuda Shugenja"
+     "Chuda Shugenja (Spider)"
     ],
     "top": 6.9
    }
@@ -706,13 +706,14 @@
   "single_out": [
    "Agasha Shugenja",
    "Asahina Shugenja",
-   "Chuda Shugenja",
+   "Chuda Shugenja (Spider)",
    "Isawa Shugenja",
    "Iuchi Shugenja",
    "Kitsu Shugenja",
    "Tamori Shugenja"
   ],
   "never_led": [
+   "Chuda Shugenja (Snake)",
    "Fuzake Shugenja",
    "Horiuchi Shugenja",
    "Kitsune Shugenja",
@@ -750,7 +751,7 @@
      "Komori Shugenja",
      "Kitsune Shugenja",
      "Fuzake Shugenja",
-     "Chuda Shugenja"
+     "Chuda Shugenja (Snake)"
     ],
     "top": 3.0
    },
@@ -792,6 +793,7 @@
   "never_led": [
    "Agasha Shugenja",
    "Asahina Shugenja",
+   "Chuda Shugenja (Spider)",
    "Horiuchi Shugenja",
    "Iuchi Shugenja",
    "Moshi Shugenja",
