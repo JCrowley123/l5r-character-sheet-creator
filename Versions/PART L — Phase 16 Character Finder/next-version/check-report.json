@@ -166,19 +166,18 @@
     "top": 4.2
    },
    {
-    "answer": "Their lord, and the glory of their Clan",
+    "answer": "Their lord, and the glory of their Clan's victories",
     "leaders": [
-     "Ikoma Bard",
-     "Doji Courtier"
+     "Ikoma Bard"
     ],
-    "top": 3.0
+    "top": 3.9
    },
    {
-    "answer": "Justice, whoever it inconveniences",
+    "answer": "The truth, however inconvenient, whoever it embarrasses at court",
     "leaders": [
-     "Tsuruchi Bounty Hunter"
+     "Kitsuki Investigator"
     ],
-    "top": 6.6
+    "top": 7.0
    },
    {
     "answer": "Their family's fortune",
@@ -188,11 +187,18 @@
     "top": 6.6
    },
    {
-    "answer": "Peace between the clans",
+    "answer": "Peace between the clans, carrying the Emperor's word",
     "leaders": [
      "Miya Herald"
     ],
-    "top": 6.0
+    "top": 8.0
+   },
+   {
+    "answer": "Understanding between peoples, even foreigners and strangers",
+    "leaders": [
+     "Ide Emissary"
+    ],
+    "top": 7.7
    },
    {
     "answer": "Only themselves",
@@ -204,21 +210,23 @@
   ],
   "single_out": [
    "Bayushi Courtier",
+   "Ide Emissary",
+   "Ikoma Bard",
+   "Kitsuki Investigator",
    "Miya Herald",
    "Otomo Courtier",
-   "Tsuruchi Bounty Hunter",
    "Yasuki Courtier"
   ],
   "never_led": [
    "Bayushi Bushi",
    "Daigotsu Courtier",
+   "Doji Courtier",
    "Doji Magistrate",
-   "Ide Emissary",
    "Ikoma Lion’s Shadow",
    "Kasuga Smuggler",
-   "Kitsuki Investigator",
    "Shosuro Actor",
    "Soshi Magistrate",
+   "Tsuruchi Bounty Hunter",
    "Yoritomo Courtier"
   ]
  },

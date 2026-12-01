@@ -34,10 +34,11 @@ QDRAFT = {
     NP], 'courtiers and schemers'),
  'words_master': ('Whom do they serve, first and last?', [
     ('The Emperor and the Imperial court', {'clan': {'imperial': 3}, 'homes': {'court': 1}}),
-    ('Their lord, and the glory of their Clan', {'clan': {'great': 2}, 'honor': {'high': 1}}),
-    ('Justice, whoever it inconveniences', {'tags': {'investigator': 3}}),
+    ("Their lord, and the glory of their Clan's victories", {'clan': {'great': 2}, 'honor': {'high': 1}, 'homes': {'battlefield': 1}}),
+    ('The truth, however inconvenient, whoever it embarrasses at court', {'tags': {'investigator': 3}, 'roles': {'Courtier': 1}}),
     ("Their family's fortune", {'tags': {'merchant': 3}}),
-    ('Peace between the clans', {'tags': {'diplomat': 2, 'traveller': 1}}),
+    ("Peace between the clans, carrying the Emperor's word", {'tags': {'diplomat': 2, 'traveller': 1}, 'clan': {'imperial': 2}}),
+    ('Understanding between peoples, even foreigners and strangers', {'tags': {'diplomat': 2, 'traveller': 1}, 'homes': {'plains': 2}}),
     ('Only themselves', {'tags': {'schemer': 2}, 'honor': {'low': 2}}),
     NP], 'courtiers and schemers'),
  # ---- Front-line fighters

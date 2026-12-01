@@ -79,7 +79,7 @@ Every question also has a **No preference** answer, as all questions do now.
 
 Built for your Soshi Magistrate tester. A player who chose "Words" can still say their character carries a sword, which lifts the Bushi Schools that work through words (the Soshi and Doji Magistrates, Lion's Shadow, Bayushi Bushi) above the Courtier Schools, or that they have the law behind them, which now points to the Soshi Magistrate. **Strengthened before your review, 1 December:** "The law" first pointed to the Tsuruchi Bounty Hunter, so it now names magistrates; and a "Friends in high places" answer is added for the diplomats (Doji Courtier), who had none. The other courtiers are told apart by the second courtier question and by today's "how do they get their way" question.
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
@@ -92,13 +92,14 @@ Built for your Soshi Magistrate tester. A player who chose "Words" can still say
 | Answer | Points towards |
 |---|---|
 | The Emperor and the Imperial court | Otomo Courtier |
-| Their lord, and the glory of their Clan | Ikoma Bard, Doji Courtier |
-| Justice, whoever it inconveniences | Tsuruchi Bounty Hunter |
+| Their lord, and the glory of their Clan's victories | Ikoma Bard |
+| The truth, however inconvenient, whoever it embarrasses at court | Kitsuki Investigator |
 | Their family's fortune | Yasuki Courtier |
-| Peace between the clans | Miya Herald |
+| Peace between the clans, carrying the Emperor's word | Miya Herald |
+| Understanding between peoples, even foreigners and strangers | Ide Emissary |
 | Only themselves | Bayushi Courtier |
 
-Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable.
+Separates the Imperial courtiers (Otomo, Miya) from clan courtiers, and the self-serving from the honourable. **Strengthened before your review, 1 December:** "Justice" pointed to the Tsuruchi Bounty Hunter, so it now speaks of the truth at court and points to the Kitsuki; "Peace between the clans" now carries the Emperor's word (the Miya Heralds); a new answer gives the Ide Emissaries their own, dealing with foreigners and strangers; and "the glory of their Clan's victories" now points to the Ikoma Bard instead of a tie. With question 3, the two courtier questions single out nine of the 17 courtier and schemer Schools; most of the rest are told apart by the spies, hunters and Home questions.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
