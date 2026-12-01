@@ -735,32 +735,39 @@
   "size": 21,
   "rows": [
    {
-    "answer": "A Great Clan's armies and temples",
+    "answer": "The soldiers on the Wall, fighting the Shadowlands",
     "leaders": [
-     "Tamori Shugenja",
-     "Kuni Shugenja",
-     "Kitsu Shugenja",
-     "Isawa Shugenja"
+     "Kuni Shugenja"
     ],
-    "top": 4.0
+    "top": 9.0
    },
    {
-    "answer": "A small Minor Clan, where every priest counts",
+    "answer": "Their clan's spies, who need magic no one can see",
     "leaders": [
-     "Tonbo Shugenja",
-     "Komori Shugenja",
-     "Kitsune Shugenja",
-     "Fuzake Shugenja",
-     "Chuda Shugenja (Snake)"
+     "Soshi Shugenja"
     ],
-    "top": 3.0
+    "top": 8.0
    },
    {
-    "answer": "The Emperor's court",
+    "answer": "Their clan, as its go-betweens with the rest of the Empire",
+    "leaders": [
+     "Tonbo Shugenja"
+    ],
+    "top": 5.6
+   },
+   {
+    "answer": "The Emperor and his family, whom they guard",
     "leaders": [
      "Seppun Shugenja"
     ],
-    "top": 4.2
+    "top": 6.4
+   },
+   {
+    "answer": "Anyone who needs the protection of written wards and charms",
+    "leaders": [
+     "Yogo Wardmaster"
+    ],
+    "top": 8.5
    },
    {
     "answer": "A ship and its crew",
@@ -787,20 +794,27 @@
   "single_out": [
    "Fuzake Shugenja",
    "Kitsune Shugenja",
+   "Kuni Shugenja",
    "Seppun Shugenja",
+   "Soshi Shugenja",
+   "Tonbo Shugenja",
+   "Yogo Wardmaster",
    "Yoritomo Shugenja"
   ],
   "never_led": [
    "Agasha Shugenja",
    "Asahina Shugenja",
+   "Chuda Shugenja (Snake)",
    "Chuda Shugenja (Spider)",
    "Horiuchi Shugenja",
+   "Isawa Shugenja",
    "Iuchi Shugenja",
+   "Kitsu Shugenja",
+   "Komori Shugenja",
    "Moshi Shugenja",
    "Moto Death Priest",
    "Ninube Shugenja",
-   "Soshi Shugenja",
-   "Yogo Wardmaster"
+   "Tamori Shugenja"
   ]
  },
  "monk_path": {

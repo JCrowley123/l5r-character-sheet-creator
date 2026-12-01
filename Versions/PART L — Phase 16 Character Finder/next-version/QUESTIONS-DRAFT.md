@@ -242,14 +242,16 @@ Adds reputation to what today's magic and Element questions already ask. **Stren
 
 | Answer | Points towards |
 |---|---|
-| A Great Clan's armies and temples | Tamori Shugenja, Kuni Shugenja, Kitsu Shugenja and 1 more |
-| A small Minor Clan, where every priest counts | Tonbo Shugenja, Komori Shugenja, Kitsune Shugenja and 2 more |
-| The Emperor's court | Seppun Shugenja |
+| The soldiers on the Wall, fighting the Shadowlands | Kuni Shugenja |
+| Their clan's spies, who need magic no one can see | Soshi Shugenja |
+| Their clan, as its go-betweens with the rest of the Empire | Tonbo Shugenja |
+| The Emperor and his family, whom they guard | Seppun Shugenja |
+| Anyone who needs the protection of written wards and charms | Yogo Wardmaster |
 | A ship and its crew | Yoritomo Shugenja |
 | The animals and spirits of the wild | Kitsune Shugenja |
 | The sick and the dying | Fuzake Shugenja |
 
-Adds which clan and which people a priest serves.
+Adds who a priest serves. **Strengthened before your review, 1 December:** the first version had "A Great Clan's armies and temples" and "A small Minor Clan, where every priest counts", which tied four and five Schools and singled out no one, and repeated what question 6 (the kind of clan) now asks. They are replaced by five answers from the book: the Kuni, who study the Shadowlands to fight them from the Wall (Core Rulebook p.107); the Soshi, who bend the kami to stealth and deception (p.127); the Tonbo, the Dragon's go-betweens with the rest of the Empire (p.218); the Seppun, the Hidden Guard who defend the Emperor and his family (p.228, which replaces "The Emperor's court"); and the Yogo Wardmasters, makers of paper wards and protective charms (The Great Clans p.229). It now singles out eight of the 21, and with question 10, 15 of 21. Of the six left, two pairs are told apart by today's Element question: the Moshi (Air) and the Yoritomo (Water), and the Horiuchi (Earth) and the Iuchi (Water).
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 
