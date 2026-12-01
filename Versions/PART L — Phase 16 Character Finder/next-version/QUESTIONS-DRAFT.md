@@ -178,13 +178,13 @@ Separates seven of the ten hunters. **Strengthened before your review, 1 Decembe
 | Answer | Points towards |
 |---|---|
 | Charge headlong into the enemy | Moto Bushi |
-| Hit hard and fast, then wheel away | Morito Bushi |
+| Hit hard and fast, then wheel round to strike again | Morito Bushi |
 | Ride down Tainted horrors | Moto Vindicator |
 | Shoot from the saddle | Shinjo Bushi |
 | Ride to the battle, then fight on foot | Utaku Mounted Infantry |
 | Guard their companions, with honour above all | Utaku Battle Maiden |
 
-Separates all six horse Schools.
+Separates all six horse Schools. Each answer matches what the book says of its School: the Moto's untamed charge, the Vindicators sworn to destroy the Tainted, the Shinjo's mounted archery (Rank 3), the Mounted Infantry who ride to battle and then dismount to hold the line, and the Battle Maidens' honour. **Strengthened before your review, 1 December:** the Ox's answer first ended "then wheel away", which sounds like light raiders who strike and retreat; the book describes the Morito as heavy cavalry meant to smash the centre of an army, quick to manoeuvre (Core Rulebook pp.223–224). It now reads "then wheel round to strike again".
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 

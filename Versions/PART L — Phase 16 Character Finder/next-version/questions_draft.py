@@ -74,7 +74,7 @@ QDRAFT = {
  # ---- Horsemen
  'horse_role': ('What do they do best on horseback?', [
     ('Charge headlong into the enemy', {'tags': {'frontline': 2, 'all-out': 2}}),
-    ('Hit hard and fast, then wheel away', {'tags': {'skirmisher': 2, 'frontline': 1}}),
+    ('Hit hard and fast, then wheel round to strike again',{'tags': {'skirmisher': 2, 'frontline': 1}}),
     ('Ride down Tainted horrors', {'tags': {'monster-hunter': 3}}),
     ('Shoot from the saddle', {'tags': {'archer': 3}}),
     ('Ride to the battle, then fight on foot', {'tags': {'frontline': 2, 'traveller': 2}}),
