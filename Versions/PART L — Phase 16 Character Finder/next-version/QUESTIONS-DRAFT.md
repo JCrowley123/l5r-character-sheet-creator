@@ -276,7 +276,7 @@ Adds who a priest serves. **Strengthened before your review, 1 December:** the f
 
 Monks are the hardest family: many orders are rated almost alike, because the books describe them alike (your Decision 6). **Strengthened before your review, 1 December:** two answers are added for orders the book sets apart: the Hitomi Kikage Zumi, who seek enlightenment through brutal, violent action (Imperial Histories 1 p.215), and the Wind's Grace Order, whose main trait is archery (Book of Air p.194; the book step did not question it). The tattoo answer tied the three tattooed orders almost evenly and leaned to the Hoshi Tsurui Zumi; it now leans to the Togashi Tattooed Order, the main order, printed in the Core Rulebook (p.114). The Hoshi are told apart from the Togashi by today's "how unusual" question. **At your review:** "Study of the sutras and the histories" tied three scholarly orders (Order of Rebirth, Temple of Heavenly Wisdom, First Dawn Scholars). It now names the Order of Rebirth's search for new truths about the self and the universe (Book of Fire p.190), and question 13 gains answers for the other two: the First Dawn Scholars' great library (Imperial Histories 2 p.29) and the Temple of Heavenly Wisdom's influence at court (Book of Fire p.191). It now singles out eight of the 28.
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
@@ -288,15 +288,15 @@ Monks are the hardest family: many orders are rated almost alike, because the bo
 
 | Answer | Points towards |
 |---|---|
-| Wandering the roads, helping as they go | Order of Heroes |
+| Wandering the roads, seeking out dangers to the Empire and the heroes to face them | Order of Heroes |
 | Advising lords and generals | Four Temples |
 | In a great library, keeping the knowledge of ages past | First Dawn Scholars |
 | At court, where their learning wins them influence | Temple of Heavenly Wisdom |
 | Apart, in a remote monastery | Shinmaki Order |
-| Among sailors and fishing villages | Temple of Kaimetsu-uo |
+| Settling quarrels and making peace between people | Temple of Kaimetsu-uo |
 | Fighting beside samurai | Temple of Persistence |
 | In secret, for a cause others call heresy | Order of the Five Rings |
 
-The second monk question: where the order lives and works. **Added at your review of question 12, 1 December:** "In a great library" for the First Dawn Scholars, keepers of a great library of the ancient past (Imperial Histories 2 p.29), and "At court, where their learning wins them influence" for the Temple of Heavenly Wisdom (Book of Fire p.191), so the three scholarly orders that question 12 used to tie are each singled out.
+The second monk question: where the order lives and works. **Added at your review of question 12, 1 December:** "In a great library" for the First Dawn Scholars, keepers of a great library of the ancient past (Imperial Histories 2 p.29), and "At court, where their learning wins them influence" for the Temple of Heavenly Wisdom (Book of Fire p.191), so the three scholarly orders that question 12 used to tie are each singled out. **Strengthened before your review:** "Among sailors and fishing villages" pointed to the Temple of Kaimetsu-uo, but the book step found that their entry never mentions ships or the sea: the temple honours the Mantis founder as a peacemaker and seeks enlightenment through conciliation (Core Rulebook p.232). Their sea rating is one of the held changes, so the answer would have sent sailors to them for a wrong reason; it is now "Settling quarrels and making peace between people", which the book supports (it leads the Four Temples narrowly, 6.0 to 5.6, and the Four Temples have their own answer). "Wandering the roads, helping as they go" pointed to the Order of Heroes only because theirs is the thinnest rating (the evening-out boost), not because it described them; it now says what the book says they do: seek out threats to the Empire and the people able to face them (p.232). **One thing to know:** "In secret, for a cause others call heresy" points to the Order of the Five Rings, a short-lived heretical cult (Imperial Histories 2 p.102), partly through a "schemer" label the book step said should go (held). The Fudoist Order is also a heresy (Imperial Histories 2 p.287), so when the held changes are decided the two will tie on this answer. It singles out eight of the 28; with question 12, 15 of 28.
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop

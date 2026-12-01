@@ -918,7 +918,7 @@
   "size": 28,
   "rows": [
    {
-    "answer": "Wandering the roads, helping as they go",
+    "answer": "Wandering the roads, seeking out dangers to the Empire and the heroes to face them",
     "leaders": [
      "Order of Heroes"
     ],
@@ -953,11 +953,11 @@
     "top": 4.2
    },
    {
-    "answer": "Among sailors and fishing villages",
+    "answer": "Settling quarrels and making peace between people",
     "leaders": [
      "Temple of Kaimetsu-uo"
     ],
-    "top": 5.0
+    "top": 6.0
    },
    {
     "answer": "Fighting beside samurai",
