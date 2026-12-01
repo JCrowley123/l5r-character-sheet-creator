@@ -272,9 +272,9 @@
    {
     "answer": "Raiders on the Empire's wild mountain frontier",
     "leaders": [
-     "Heichi Bushi"
+     "Ichiro Bushi"
     ],
-    "top": 4.8
+    "top": 6.4
    },
    {
     "answer": "Anyone at all: they charge with no thought for their own life",
@@ -287,8 +287,8 @@
   "single_out": [
    "Akodo Bushi",
    "Daidoji Iron Warrior",
-   "Heichi Bushi",
    "Hida Bushi",
+   "Ichiro Bushi",
    "Lion Elite Spearmen",
    "Matsu Berserker",
    "Seppun Guardsman",
@@ -297,7 +297,7 @@
   "never_led": [
    "Daigotsu Bushi",
    "Doji Magistrate",
-   "Ichiro Bushi",
+   "Heichi Bushi",
    "Matsu Beastmaster",
    "Morito Bushi",
    "Moto Bushi",

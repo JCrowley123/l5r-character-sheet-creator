@@ -48,7 +48,7 @@ QDRAFT = {
     ('Anyone who threatens the one they guard', {'tags': {'bodyguard': 3, 'frontline': 1}, 'clan': {'great': 1}}),
     ("Assassins coming for the Emperor", {'tags': {'bodyguard': 2}, 'clan': {'imperial': 2}}),
     ('Bandits and outlaws, outnumbered as always', {'homes': {'road': 2}, 'clan': {'minor': 2}}),
-    ("Raiders on the Empire's wild mountain frontier", {'homes': {'mountains': 2}, 'clan': {'minor': 2}}),
+    ("Raiders on the Empire's wild mountain frontier", {'homes': {'mountains': 2}, 'clan': {'minor': 2}, 'tags': {'unarmed': 1}}),
     ('Anyone at all: they charge with no thought for their own life', {'tags': {'all-out': 3}}),
     NP], 'front-line fighters'),
  # ---- Everyone: the kind of clan (new dimension, from data the app already has)
