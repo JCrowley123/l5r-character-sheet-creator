@@ -141,9 +141,9 @@ Separates the front-line Schools by the enemy they train for. **Strengthened bef
 | Outside the clans: a monk of the Brotherhood | the Brotherhood's monk orders |
 | Among outcasts the Empire would rather forget | the Spider Clan's Schools |
 
-Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close. **Strengthened before your review, 1 December:** the Imperial answer first read "In the service of the Emperor himself", but every samurai serves the Emperor in the end, through their lord, so a novice wanting a loyal Great Clan samurai could have picked it. It now names the Imperial families, as the other answers name their group. It never singles out one School on its own: it is asked only when the front-runners come from different kinds of clan, for example Kakita (a Great Clan) and Suzume (a Minor Clan), or the Togashi Tattooed Order (the Dragon, a Great Clan) and the Brotherhood's orders. Some family questions also give points for the kind of clan, so when the finder is built we will measure that it does not count twice.
+Uses the kind of clan each School belongs to, which the app already knows: no new ratings, only a small addition to the scoring. It splits the 105 Schools into five groups (Great Clans 59, Minor Clans 14, Imperial 4, Brotherhood 22, Spider 6), and it separates pairs like Kakita (Great Clan) and Suzume (Minor Clan). Your design avoided a "pick a Clan" question; this asks only the kind of clan, never which one. Say if it still feels too close. **Strengthened before your review, 1 December:** the Imperial answer first read "In the service of the Emperor himself", but every samurai serves the Emperor in the end, through their lord, so a novice wanting a loyal Great Clan samurai could have picked it. It now names the Imperial families, as the other answers name their group. It never singles out one School on its own: it is asked only when the front-runners come from different kinds of clan, for example Kakita (a Great Clan) and Suzume (a Minor Clan), or the Togashi Tattooed Order (the Dragon, a Great Clan) and the Brotherhood's orders. Some family questions also give points for the kind of clan, so when the finder is built we will measure that it does not count twice. **At your review:** when the ronin Schools are added, ronin get an answer of their own (for example "Masterless: a ronin, with no clan at all") rather than sharing "Among outcasts" with the Spider, who play very differently; and the Brotherhood answer then drops "Outside the clans", since ronin are outside them too.
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
@@ -161,9 +161,9 @@ Uses the kind of clan each School belongs to, which the app already knows: no ne
 | Ghosts and spirits that should not be here | Toritaka Bushi |
 | Fugitives and criminals | Tsuruchi Bounty Hunter |
 | The enemy army's scouts, officers and supplies | Daidoji Scout |
-| Game in the deep forest, with a falcon or a hound | Matsu Beastmaster |
+| Enemy soldiers, with a trained warcat fighting at their side | Matsu Beastmaster |
 
-Separates seven of the ten hunters. The Hida Pragmatist, Hiruma Scout and Moto Vindicator are told apart by other questions (fighting style, how unusual, horses).
+Separates seven of the ten hunters. **Strengthened before your review, 1 December:** the last answer first read "Game in the deep forest, with a falcon or a hound" and pointed to the Matsu Beastmaster, but the book gives the Matsu Beastmaster a warcat that fights beside them in battle (your spot check, The Great Clans p.137), not a falcon or a hound for hunting game. A player who wants an animal companion would not have recognised them. The answer now names the warcat and the battlefield. The Hida Pragmatist, Hiruma Scout and Moto Vindicator are told apart by other questions (fighting style, how unusual, horses).
 
 **Your answer:** ☐ Keep ☐ Reword ☐ Drop
 

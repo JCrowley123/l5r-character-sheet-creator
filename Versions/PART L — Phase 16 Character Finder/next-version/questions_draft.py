@@ -52,6 +52,8 @@ QDRAFT = {
     ('Anyone at all: they charge with no thought for their own life', {'tags': {'all-out': 3}}),
     NP], 'front-line fighters'),
  # ---- Everyone: the kind of clan (new dimension, from data the app already has)
+ # When ronin Schools are added (owner, 1 December 2026): add an answer of their own, such as
+ # "Masterless: a ronin, with no clan at all", and drop "Outside the clans" from the Brotherhood answer.
  'standing': ('Where do they stand in the Empire?', [
     ('A Great Clan: famous, proud and powerful', {'clan': {'great': 3}}),
     ('A small Minor Clan that has to fight for respect', {'clan': {'minor': 3}}),
@@ -67,7 +69,7 @@ QDRAFT = {
     ('Ghosts and spirits that should not be here', {'tags': {'spirits': 3}}),
     ('Fugitives and criminals', {'tags': {'investigator': 3}}),
     ("The enemy army's scouts, officers and supplies", {'tags': {'stealth': 2, 'skirmisher': 1}, 'homes': {'battlefield': 1}}),
-    ('Game in the deep forest, with a falcon or a hound', {'tags': {'beast': 2}, 'homes': {'wilds': 2}}),
+    ('Enemy soldiers, with a trained warcat fighting at their side', {'tags': {'beast': 3}, 'homes': {'battlefield': 1}}),
     NP], 'scouts and hunters'),
  # ---- Horsemen
  'horse_role': ('What do they do best on horseback?', [

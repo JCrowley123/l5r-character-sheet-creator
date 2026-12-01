@@ -102,7 +102,9 @@ All of the following already exists in the app:
 
 **Not included: ronin** (owner's ruling 8). `FAMILY_LIBRARY` lists four ronin families, but no ronin School exists
 yet. When the planned ronin work adds them, each is one new row in the rating table; answers such as "On the road"
-and "No one: they walk alone" will lead to them without changing any question.
+and "No one: they walk alone" will lead to them without changing any question. In the next version (section 13),
+the new "Where do they stand in the Empire?" question gains a ronin answer of its own then, and its Brotherhood
+answer drops "Outside the clans" (owner, 1 December 2026).
 
 **Included, with a note: the tattooed monks.** Ruling 8 covers ronin because the app has no ronin Schools. The
 three tattooed orders (Togashi Tattooed Order, Hoshi Tsurui Zumi, Hitomi Kikage Zumi) are different: their Schools
