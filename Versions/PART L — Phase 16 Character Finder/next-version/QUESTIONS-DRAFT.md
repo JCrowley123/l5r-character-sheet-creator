@@ -58,7 +58,7 @@ Every question also has a **No preference** answer, as all questions do now.
 
 **Rewritten at your review, 1 December**, to be stronger. Question 1 asks how they fight; this one asks about their life away from the duel, where the book sets the four apart: the Kakita live at court, the Mirumoto rule their clan and fill its armies, the Taoist Swordsmen live as ascetic hermits in the mountains, and the Suzume belong to a small, poor clan. It now separates all four, including Mirumoto Bushi from the Taoist Swordsman, which the first version could not.
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
