@@ -10,17 +10,39 @@
 
 **The owner's checklist** is the Claude Doc [15b Group 3 Device Round Checklist](https://claude.ai/artifact/GvHwVzz5k7EQg9FsmBd2Db). It has Pass/Fail for iPhone Safari and Laptop Edge on each check, and Accept / Revise / Remove per unit. This file mirrors its results as plain text, verbatim, when they come.
 
-**Results:** not yet.
+**Results** (read from the doc on 1 December 2026, rev 70):
+- Checks: 25 rows × 2 devices = **50/50 Pass**, filled in by the owner, optional rows included.
+- Decisions, marked in the doc by the owner: B06 **Revise**; B10, B11, B11.1 and B16 **Accept**.
+- The doc's Comments section was left empty; the owner's comments came in the chat (below).
 
 | Unit | Preview | Compared with | Checks | iPhone Safari | Laptop Edge | Decision |
 |---|---|---|---|---|---|---|
-| B06 The School in one line | [claude-release-15b-b06](https://claude-release-15b-b06.l5r-character-sheet-creator.pages.dev/) | live app (B18) | 1–9 | | | |
-| B10 Old spell names kept for Search only | [claude-release-15b-b10](https://claude-release-15b-b10.l5r-character-sheet-creator.pages.dev/) | B06 preview | 10–13 | | | |
-| B11 Blackmail on four different people | [claude-release-15b-b11](https://claude-release-15b-b11.l5r-character-sheet-creator.pages.dev/) | B10 preview | 14–16 | | | |
-| B11.1 Every counted requirement in Search | [claude-release-15b-b11-1](https://claude-release-15b-b11-1.l5r-character-sheet-creator.pages.dev/) | B11 preview | 17–20 | | | |
-| B16 One link for a page range | [claude-release-15b-b16](https://claude-release-15b-b16.l5r-character-sheet-creator.pages.dev/) | B11.1 preview | 21–25 | | | |
+| B06 The School in one line | [claude-release-15b-b06](https://claude-release-15b-b06.l5r-character-sheet-creator.pages.dev/) | live app (B18) | 1–9 | 9 Pass | 9 Pass | Revise |
+| B10 Old spell names kept for Search only | [claude-release-15b-b10](https://claude-release-15b-b10.l5r-character-sheet-creator.pages.dev/) | B06 preview | 10–13 | 4 Pass | 4 Pass | Accept |
+| B11 Blackmail on four different people | [claude-release-15b-b11](https://claude-release-15b-b11.l5r-character-sheet-creator.pages.dev/) | B10 preview | 14–16 | 3 Pass | 3 Pass | Accept |
+| B11.1 Every counted requirement in Search | [claude-release-15b-b11-1](https://claude-release-15b-b11-1.l5r-character-sheet-creator.pages.dev/) | B11 preview | 17–20 | 4 Pass | 4 Pass | Accept |
+| B16 One link for a page range | [claude-release-15b-b16](https://claude-release-15b-b16.l5r-character-sheet-creator.pages.dev/) | B11.1 preview | 21–25 | 5 Pass | 5 Pass | Accept |
 
 Each preview also contains every unit before it, so the last one shows the whole group. Rows marked (optional) can be left blank.
+
+## The owner's comments (1 December 2026, verbatim)
+
+> I have ran the checks all pass but I do have comments.
+>
+> I have noticed that when in management mode the clan picker is centered so it sits along the middle when compared to family and school.  I think the clan picker should be moved up so that it is in line with the other pickers.
+>
+> When in play the pickers are all in line
+>
+> I have also noticed that when looking at shugenja affinities they use the old capital I tool tip icon rather than the agreed lower case i.
+>
+> I have also thought that when in search navigating needs to be updated.  I was thinking of maybe having a static navigation bar at the top, where the search, back and an added home button sit.  The reason I was thinking of adding these was because if you are in the school section and have kept scrolling but want to go back there is no easy way to navigate out, you need to scroll all the way back to the top.
+
+How they are read (Claude), nothing changed yet:
+
+- **The Clan picker in Manage** sits lower than Family and School, which have an Apply button under them; in Play the three line up. Recorded on the board on 30 November as "Recorded, not proposed" (MOCKUP.md), for a later layout pass. The owner now asks for it, with B06 marked Revise.
+- **The Affinity and Deficiency badges' i** is Phase 4.54's small i (Part I), added because each badge carries `title="Tap for details"` (`050-kiho-rules.js`); it is not A04's ring i. The owner asks for the agreed ring i.
+- **Search navigation:** a new idea, a navigation bar fixed at the top of Search with the search box, Back and a new Home button, so a long list or entry can be left without scrolling back up. The owner's rule "no permanent bars on a phone" (A02, 5 November) is weighed on its board.
+- Each needs a mock-up board first, one change per card, before anything is built.
 
 ## The checks
 
