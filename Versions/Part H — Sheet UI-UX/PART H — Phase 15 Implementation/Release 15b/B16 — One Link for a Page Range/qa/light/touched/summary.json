@@ -1,0 +1,118 @@
+{
+ "sheet": "C:\\Users\\jcrow\\AppData\\Local\\Temp\\claude\\ccf921de2f46d636\\10740ccc-0456-40cb-bc08-895dde5e4dd0\\scratchpad\\b16.html",
+ "pattern": "PART K — Phase 13 Library/|PART K — Phase 14 Search/|Phase 14.1 Search Facets/|Search Focus on Close/|Phase 14.2 Kata|Phase 14.3a |Phase 14.3b |B18 — One Name per Button Job/",
+ "rows": [
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/qa/button-names-harness.js",
+   "passed": 35,
+   "total": 35,
+   "status": 0,
+   "seconds": 41,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14 Search/qa/search-harness.js",
+   "passed": 62,
+   "total": 62,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/facets-harness.js",
+   "passed": 44,
+   "total": 44,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/dependency-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 6,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js",
+   "passed": 30,
+   "total": 30,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.2 Kata and Kiho References/qa/dependency-harness.js",
+   "passed": 20,
+   "total": 20,
+   "status": 0,
+   "seconds": 7,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Search Focus on Close/qa/search-focus-harness.js",
+   "passed": 12,
+   "total": 12,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Search Focus on Close/qa/dependency-harness.js",
+   "passed": 15,
+   "total": 15,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js",
+   "passed": 32,
+   "total": 32,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3a Skill, Weapon and Spell References/qa/dependency-harness.js",
+   "passed": 23,
+   "total": 23,
+   "status": 0,
+   "seconds": 7,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js",
+   "passed": 40,
+   "total": 40,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3b School, Technique, Clan and Family References/qa/dependency-harness.js",
+   "passed": 26,
+   "total": 26,
+   "status": 0,
+   "seconds": 7,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 13 Library/qa/library-harness.js",
+   "passed": 187,
+   "total": 187,
+   "status": 0,
+   "seconds": 77,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 13 Library/qa/library-dependency.js",
+   "passed": 7,
+   "total": 7,
+   "status": 0,
+   "seconds": 9,
+   "ok": true
+  }
+ ]
+}

@@ -43,3 +43,7 @@ the site's data in the browser removes it.
 ## Release 15b B18 — one name per button job (26 November 2026)
 
 **A later unit now reads this release.** Release 15b B18 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/`) wraps `LIBPAGE13.mount` and renames the shelf's "+Book" to "+ Add Book", heard "Add Book" (the words are set as the button's text, as the board showed them). Its words and spoken names are the ones the owner approved on B18's board (25 November 2026); what this release does is unchanged. This release's remover finds `LIBPAGE13` in B18's script, so it refuses while B18 is present: **remove B18 first**; the removal chain does this in order.
+
+## Release 15b B16 — one link for a page range (1 December 2026)
+
+**A later unit now reads this release.** Release 15b B16 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B16 — One Link for a Page Range/`) wraps `LIB13.citations`, this release's citation parser, so that a "pp." citation followed by a page range ("-250", "–243") is one citation to the range's end: Search's whole range becomes one link, with the "not in Library" mark after it. The cited page (the first), the book and what a tap offers are unchanged (the owner approved it on group 3's board, 30 November 2026). This release's remover finds `LIB13` in B16's script, so it refuses while B16 is present: **remove B16 first**; the removal chain does this in order.

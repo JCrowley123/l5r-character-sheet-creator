@@ -1070,6 +1070,9 @@
   // PART H PHASE 15.2.13.1 BEGIN counted-requirements-seam
   if(typeof RQ15 === 'object' && RQ15) Object.assign(window.__L5R_TEST__, {RQ15, COUNTED_REQUIREMENTS_ENABLED});
   // END RQ15 counted-requirements-seam
+  // PART H PHASE 15.2.14 BEGIN page-range-link-seam
+  if(typeof PR15 === 'object' && PR15) Object.assign(window.__L5R_TEST__, {PR15, PAGE_RANGE_LINK_ENABLED});
+  // END PR15 page-range-link-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

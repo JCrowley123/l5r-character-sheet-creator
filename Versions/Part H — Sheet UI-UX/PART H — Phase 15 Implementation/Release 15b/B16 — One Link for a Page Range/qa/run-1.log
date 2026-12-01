@@ -1,0 +1,15 @@
+  detail PR-PARSER-RANGES-PHONE: {"got":[[{"text":"Core Rulebook pp.249-250","page":249,"start":0,"end":24,"bookId":"core"}],[{"text":"Core Rulebook pp. 242–243","page":242,"start":0,"end":25,"bookId":"core"}],[{"text":"Book of Water pp.176-177","page":176,"start":22,"end":46,"bookId":"water"}]],"want":[[{"text":"Core Rulebook pp.249-250","page":249,"start":0,"end":24,"bookId":"core"}],[{"text":"Core Rulebook pp. 242–243","page":242,"start":0,"end":25,"bookId":"core"}],[{"text":"Book of Water pp.176-177","page":176,"start":21,"end":45,"bookId":"water"}]]}
+  detail PR-ROW-LINK-PHONE: {"text":"Strongholds of the Empire pp.152-153","linked":false,"links":[],"after":""}
+PASS PR-SEAM-PHONE
+FAIL PR-PARSER-RANGES-PHONE
+PASS PR-NOT-RANGES-PHONE
+PASS PR-ALL-46-FOLLOW-PHONE
+PASS PR-ENTRY-LINK-PHONE
+FAIL PR-ROW-LINK-PHONE
+PASS PR-TAP-ASKS-THE-SAME-PHONE
+PASS PR-SHELVED-OPENS-FIRST-PAGE-PHONE
+PASS PR-NOTHING-SAVED-PHONE
+PASS PR-NO-ERRORS-PHONE
+PASS PR-ENTRY-LINK-DESKTOP
+PASS PR-NO-ERRORS-DESKTOP
+10/12 checks passed

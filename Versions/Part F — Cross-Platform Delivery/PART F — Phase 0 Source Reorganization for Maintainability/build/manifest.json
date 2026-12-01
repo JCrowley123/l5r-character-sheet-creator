@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "7443b16328a5b62ba0b460997176435129732b99ecd90cddb76fbc50e3d28242",
+  "expect_sha256": "7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -570,6 +570,7 @@
     { "file": "src/sheet/209.99999999999999999998-feat-old-spell-names.js", "note": "PART H PHASE 15.2.12 - Release 15b B10, old spell names kept for Search only: Search's rows and entries without the Formerly tag" },
     { "file": "src/sheet/209.99999999999999999999-feat-blackmail-four-people.js", "note": "PART H PHASE 15.2.13 - Release 15b B11, Search's Scorpion Instigator entry says Blackmail on 4 different people" },
     { "file": "src/sheet/209.999999999999999999991-feat-counted-requirements.js", "note": "PART H PHASE 15.2.13.1 - Release 15b B11.1, Search names what the picker counts for 13 Advanced Schools and 10 Paths" },
+    { "file": "src/sheet/209.999999999999999999992-feat-page-range-link.js", "note": "PART H PHASE 15.2.14 - Release 15b B16, a citation's whole page range is one link, with the Library's mark after it" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

@@ -1,0 +1,20 @@
+  detail PR-SEAM-PHONE: {"seam":false,"on":false}
+  detail PR-PARSER-RANGES-PHONE: {"got":[[{"text":"Core Rulebook pp.249","page":249,"start":0,"end":20,"bookId":"core"}],[{"text":"Core Rulebook pp. 242","page":242,"start":0,"end":21,"bookId":"core"}],[{"text":"Book of Water pp.176","page":176,"start":22,"end":42,"bookId":"water"}]],"want":[[{"text":"Core Rulebook pp.249-250","page":249,"start":0,"end":24,"bookId":"core"}],[{"text":"Core Rulebook pp. 242–243","page":242,"start":0,"end":25,"bookId":"core"}],[{"text":"Book of Water pp.176-177","page":176,"start":22,"end":46,"bookId":"water"}]]}
+  detail PR-ALL-46-FOLLOW-PHONE: {"ranges":46,"split":44,"whole":0,"splits":["Core Rulebook pp. 242–243","Book of Fire pp.180-181","The Great Clans pp.200–201","The Great Clans pp.200–201","Core Rulebook pp. 243–244","Enemies of the Empire pp.201-202","Strongholds of the Empire pp.60-61","Book of Water pp.176-177"]}
+  detail PR-ENTRY-LINK-PHONE: {"clicked":true,"s":{"text":"Core Rulebook pp.249-250","linked":true,"links":[{"cls":"l13-nil-cite","text":"Core Rulebook pp.249","label":"Core Rulebook pp.249, not in your Library"}],"after":"-250"}}
+  detail PR-SHELVED-OPENS-FIRST-PAGE-PHONE: {"drawn":{"text":"Core Rulebook pp.249-250","linked":true,"links":[{"cls":"l13-cite","text":"Core Rulebook pp.249","label":null}],"after":"-250"},"got":{"text":"Core Rulebook pp.249","page":249,"bookId":"core"},"core":"core"}
+  detail PR-ROW-LINK-PHONE: {"clicked":true,"s":{"text":"Strongholds of the Empire pp.152-153","linked":true,"links":[{"cls":"l13-nil-cite","text":"Strongholds of the Empire pp.152","label":"Strongholds of the Empire pp.152, not in your Library"}],"after":"-153"}}
+  detail PR-ENTRY-LINK-DESKTOP: {"clicked":true,"s":{"text":"Core Rulebook pp.249-250","linked":true,"links":[{"cls":"l13-nil-cite","text":"Core Rulebook pp.249","label":"Core Rulebook pp.249, not in your Library"}],"after":"-250"}}
+FAIL PR-SEAM-PHONE
+FAIL PR-PARSER-RANGES-PHONE
+PASS PR-NOT-RANGES-PHONE
+FAIL PR-ALL-46-FOLLOW-PHONE
+FAIL PR-ENTRY-LINK-PHONE
+FAIL PR-ROW-LINK-PHONE
+PASS PR-TAP-ASKS-THE-SAME-PHONE
+FAIL PR-SHELVED-OPENS-FIRST-PAGE-PHONE
+PASS PR-NOTHING-SAVED-PHONE
+PASS PR-NO-ERRORS-PHONE
+FAIL PR-ENTRY-LINK-DESKTOP
+PASS PR-NO-ERRORS-DESKTOP
+5/12 checks passed

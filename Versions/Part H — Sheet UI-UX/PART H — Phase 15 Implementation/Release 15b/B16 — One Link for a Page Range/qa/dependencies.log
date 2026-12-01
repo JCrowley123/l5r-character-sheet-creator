@@ -1,0 +1,10 @@
+fragment : src/sheet/209.999999999999999999992-feat-page-range-link.js
+marker   : PART H PHASE 15.2.14
+surface  : 3 name(s) -- PAGE_RANGE_LINK_ENABLED, PR15, pr15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1074  [PART H PHASE 15.2.14 +1]  if(typeof PR15 === 'object' && PR15) Object.assign(window.__L5R_TEST__, {PR15, PAGE_RANGE_LINK_E
+    own   1075  [PART H PHASE 15.2.14 +2]  // END PR15 page-range-link-seam
+
+every reference is inside a block PART H PHASE 15.2.14 owns -- surgical removal covers all of them.
+exit 0
