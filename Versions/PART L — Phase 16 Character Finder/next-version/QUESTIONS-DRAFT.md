@@ -123,7 +123,7 @@ Each answer is someone to serve or a strong idea to serve. **Revised at your rev
 
 Separates the front-line Schools by the enemy they train for. **Strengthened before your review, 1 December:** the first version singled out only five of 17, and its bodyguard answer pointed to the Seppun rather than the Daidoji, the Core Rulebook's best-known bodyguards. Now the Daidoji guard anyone they are charged with and the Seppun guard the Emperor; "rival armies" is split into the general (Akodo) and the soldier in the line (Lion Elite Spearmen); and the Toku (outnumbered against bandits) and the Badger (raiders on the mountain frontier) have answers of their own. **At your review:** the frontier answer's words describe the Badger, who guard the Great Wall of the North against invasion, but it first scored for the Boar; a small lean on the Badger's wrestling style now makes it theirs. It singles out eight of 17. The horse Schools, the Matsu Beastmaster, Yotsu and Daigotsu are told apart by their own families' questions, and the Boar by today's complexity question (they are Straightforward).
 
-**Your answer:** ☐ Keep ☐ Reword ☐ Drop
+**Your answer:** ☑ Keep (approved by the owner, 1 December 2026)
 
 ---
 
