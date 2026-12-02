@@ -135,3 +135,46 @@ Read as: build the five approved units (B06, B10, B11, B11.1, B16) in this sessi
 - Start of this session (about 15:20 UTC, 30 November): weekly 64%, five-hour 18% (reading taken by the starting session and confirmed at the first reading here). The weekly meter resets at 01:00 UTC on 2 December.
 - After the captures (about 15:40 UTC): weekly 66%, five-hour 35%.
 - At the board's publish and records (about 15:45 UTC): weekly 69%, five-hour 54%. The board took about 5 points of the group's estimated 20 (range 14–30). The build, if approved, should fit before the 2 December reset only if it starts soon; otherwise it waits for the new week.
+
+## Round 2 (2 December 2026): the owner's device-round comments
+
+The owner's device round (1 December, [DEVICE-CHECKS.md](DEVICE-CHECKS.md)): 50/50 Pass; B06 **Revise**; B10, B11, B11.1 and B16 **Accept**; three comments, recorded there word for word. To "Make the round-2 board for the three comments after the weekly reset?" the owner answered:
+
+> Yes, after reset
+
+- **Board (private artifact):** https://claude.ai/artifact/XzDX3uES2cRtsBt71v7W36, version 1 (label "Round 2 board"). It declares the `db` capability only; answers save on the board (collection `answers`: `b06clan`, `b06ring`, `s14nav` and `NOTE`). The store was empty after publishing. A copy is [mockups/G3-ROUND2-MOCKUPS.html](mockups/G3-ROUND2-MOCKUPS.html).
+- **Build pictured:** the build the owner checked, B16's (`7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56`, 17,845,403 bytes: all of group 3 on B18 as live; the same page as the `claude-release-15b-b16` preview), opened from the file in the project's test browser. "After" is drawn in that browser only. Nothing is built.
+
+### Today's build, read first (`qa/mockup-r2/`, scratch evidence in the session notes folder `g3-15b-r2-evidence/`)
+
+| Comment | What the build does today |
+|---|---|
+| **The Clan picker** | The Clan, Family and School pickers share one row that lines its cells up at their bottom edge (`align-items: end`). Family and School each have an Apply button under them and Clan has none, so on a laptop in Manage the Clan picker sits **41 px** lower than the other two. In Play the Apply buttons are hidden and the three line up; on a phone they stack, so nothing is out of line. The only other row on the sheet whose cells start at uneven heights is on Identity (the two-line label "School Rank (auto, from Insight)"), where the bottom alignment keeps the boxes level. |
+| **The badges' i** | Each badge ends in the character `ⓘ` (circled small i), written into the badge in `050-kiho-rules.js` (`<span class="badge-hint">ⓘ</span>`). The badge's text is set in capitals (`text-transform: uppercase`), which draws it as `Ⓘ` (circled capital I), at 10.6 px and 60% opacity. These two badges, on the Clan & School page in Manage and in Play, are the only places the sheet still draws a circled-letter i (every page, both modes, checked on a phone); every `.adv-config-info` is already A04's 28 px ring. **Correction:** the device-round record said this i came from Phase 4.54 (Part I) through the badges' `title`; it does not, and that line is corrected in DEVICE-CHECKS.md. |
+| **Search** | Search scrolls inside the Characters screen's panel (767 px on a phone, under the 45 px app bar). The Schools list is 4,941 px long and Bayushi Courtier's entry 1,793 px; once scrolled, the search box, "‹ All categories" and the entry's "‹ Back" are off the screen, and only the dice and quick-access buttons stay. The Characters and Library panels fit one screen in the test browser (no saved characters or books). |
+
+### The cards as proposed
+
+| # | Card (answer id) | Unit | Now → After | Recommendation |
+|---|---|---|---|---|
+| 1 | In Manage, the Clan picker lines up with Family and School (`b06clan`) | B06 revision | The row lines up at the top (laptop, Manage): Clan 41 px lower → level; Play and phone unchanged. | Approve |
+| 2 | The Affinity and Deficiency badges end in the agreed ring i (`b06ring`) | B06 revision | `Ⓘ` → the ring i (A04's look) in the badge's colour, 18 px so the badge stays 30 px tall; drawn, not written, so the badge is read "Affinity Earth". A tap does what it does now. | Approve |
+| 3 | Search keeps Back, the search box and Home in a bar at the top (`s14nav`) | New unit | A 61 px bar that stays at the top of Search: "‹ Back" (one step up), the search box (shown in an entry too), "Home" (Search's start, the box cleared); the page's "‹ All categories" and the entry's "‹ Back" move into it; on Search's start the bar holds the box alone. On a phone 106 px of 812 stay put while Search scrolls (today 45). Offered alternative: hide the bar while scrolling down. | Approve (always in view in Search, as asked) |
+
+The owner's rule of 5 November (no permanent bars on a phone) is set out on card 3 with the bar's size, beside the alternative.
+
+### Reproduction
+
+| File (`qa/mockup-r2/`) | What it does |
+|---|---|
+| `probe-r2.cjs` → `probe-r2.json` | Read-only: the pickers' positions and the row's alignment (Manage and Play, phone and laptop); every circled-letter i and every non-ring `.adv-config-info` on every page in both modes (phone); Search's lengths and what stays in view when scrolled |
+| `proposals-r2.cjs` | Each "after", drawn in the page: the row aligned at the top; the badge's character replaced by a drawn ring; the bar built from Search's own search box with two buttons |
+| `cards-r2.cjs` → `cards.json` | The board's 21 pictures and every value it quotes, with the grid and panel checks for "the same job elsewhere" |
+| `build_board_r2.py` | The board, from round 1's approved template with round 2's words |
+| `board-checks.json` | Light checks: 3 cards, 21 pictures, at 375 × 812 (touch) and 1280 × 900, light and dark: no page errors, no failed loads, no sideways scroll, every picture loaded |
+
+Same environment as round 1 (REPRODUCTION.md): the project's QA Chromium through `qa/mockup/run.sh`, phone 375 × 812 (touch, scale 2), laptop 1440 × 1000 (scale 2), the dense Kuni Shugenja imported from a file. No page errors in any run.
+
+### The owner's answers (round 2)
+
+Not yet answered.

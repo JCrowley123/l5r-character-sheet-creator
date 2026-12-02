@@ -1,0 +1,369 @@
+{
+ "source_sha256": "7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56",
+ "bytes": 17845403,
+ "captured_utc": "2026-12-02T01:19:44.477Z",
+ "cards": {
+  "b06clan": {
+   "places": [
+    {
+     "name": "Manage, on a laptop",
+     "device": "laptop",
+     "mode": "management",
+     "files": {
+      "now": "clan-laptop-manage-now.png",
+      "after": "clan-laptop-manage-after.png"
+     },
+     "now": {
+      "clan": 302,
+      "family": 261,
+      "school": 261
+     },
+     "after": {
+      "clan": 261,
+      "family": 261,
+      "school": 261
+     }
+    },
+    {
+     "name": "Play, on a laptop (already in line; unchanged)",
+     "device": "laptop",
+     "mode": "play",
+     "files": {
+      "now": "clan-laptop-play.png"
+     },
+     "only": "now",
+     "now": {
+      "clan": 231,
+      "family": 231,
+      "school": 231
+     }
+    },
+    {
+     "name": "Manage, on a phone (one under the other; unchanged)",
+     "device": "phone",
+     "mode": "management",
+     "files": {
+      "now": "clan-phone-manage.png"
+     },
+     "only": "now",
+     "now": {
+      "clan": 287,
+      "family": 365,
+      "school": 484
+     }
+    }
+   ]
+  },
+  "b06ring": {
+   "places": [
+    {
+     "name": "Manage, on a laptop",
+     "device": "laptop",
+     "mode": "management",
+     "files": {
+      "now": "ring-laptop-management-now.png",
+      "after": "ring-laptop-management-after.png"
+     },
+     "now": [
+      {
+       "text": "AFFINITY EARTH Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      }
+     ],
+     "after": [
+      {
+       "text": "AFFINITY EARTH",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR",
+       "height": 30
+      }
+     ]
+    },
+    {
+     "name": "Manage, on a phone",
+     "device": "phone",
+     "mode": "management",
+     "files": {
+      "now": "ring-phone-management-now.png",
+      "after": "ring-phone-management-after.png"
+     },
+     "now": [
+      {
+       "text": "AFFINITY EARTH Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      }
+     ],
+     "after": [
+      {
+       "text": "AFFINITY EARTH",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR",
+       "height": 30
+      }
+     ]
+    },
+    {
+     "name": "The agreed ring i, on the same page (the School line’s, B06)",
+     "device": "phone",
+     "files": {
+      "now": "ring-phone-school-i.png"
+     },
+     "only": "now"
+    },
+    {
+     "name": "Play, on a phone",
+     "device": "phone",
+     "mode": "play",
+     "files": {
+      "now": "ring-phone-play-now.png",
+      "after": "ring-phone-play-after.png"
+     },
+     "now": [
+      {
+       "text": "AFFINITY EARTH Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR Ⓘ",
+       "char": "ⓘ",
+       "transform": "uppercase",
+       "height": 30
+      }
+     ],
+     "after": [
+      {
+       "text": "AFFINITY EARTH",
+       "height": 30
+      },
+      {
+       "text": "DEFICIENCY AIR",
+       "height": 30
+      }
+     ]
+    }
+   ]
+  },
+  "s14nav": {
+   "places": [
+    {
+     "name": "The Schools list, scrolled down, on a laptop",
+     "device": "laptop",
+     "files": {
+      "now": "nav-laptop-list-now.png",
+      "after": "nav-laptop-list-after.png"
+     },
+     "now": {
+      "top": 2400,
+      "height": 4919,
+      "view": 955
+     },
+     "after": {
+      "start": false,
+      "inDetail": false,
+      "barHeight": 61,
+      "barTop": 61,
+      "items": [
+       "‹ Back",
+       "[search box: Search Schools]",
+       "Home"
+      ]
+     }
+    },
+    {
+     "name": "The Schools list, scrolled down, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "nav-phone-list-now.png",
+      "after": "nav-phone-list-after.png"
+     },
+     "now": {
+      "top": 2400,
+      "height": 4941,
+      "view": 767
+     },
+     "after": {
+      "start": false,
+      "inDetail": false,
+      "barHeight": 61,
+      "barTop": 61,
+      "items": [
+       "‹ Back",
+       "[search box: Search Schools]",
+       "Home"
+      ]
+     }
+    },
+    {
+     "name": "A long entry (Bayushi Courtier), read to its end, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "nav-phone-entry-now.png",
+      "after": "nav-phone-entry-after.png"
+     },
+     "now": {
+      "top": 1026,
+      "height": 1793,
+      "view": 767
+     },
+     "after": {
+      "start": false,
+      "inDetail": true,
+      "barHeight": 61,
+      "barTop": 61,
+      "items": [
+       "‹ Back",
+       "[search box: Search Schools]",
+       "Home"
+      ]
+     }
+    },
+    {
+     "name": "The top of the Schools list, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "nav-phone-top-now.png",
+      "after": "nav-phone-top-after.png"
+     },
+     "now": {
+      "top": 0,
+      "height": 4941,
+      "view": 767
+     },
+     "after": {
+      "start": false,
+      "inDetail": false,
+      "barHeight": 61,
+      "barTop": 107,
+      "items": [
+       "‹ Back",
+       "[search box: Search Schools]",
+       "Home"
+      ]
+     }
+    },
+    {
+     "name": "Search’s start, on a phone (nothing to go back to)",
+     "device": "phone",
+     "files": {
+      "now": "nav-phone-start-now.png",
+      "after": "nav-phone-start-after.png"
+     },
+     "now": {
+      "top": 0,
+      "height": 894,
+      "view": 767
+     },
+     "after": {
+      "start": true,
+      "inDetail": false,
+      "barHeight": 61,
+      "barTop": 107,
+      "items": [
+       "[search box: Search everything]"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "errors": [],
+ "wide": {
+  "grids": [
+   {
+    "tab": "Clan & School",
+    "section": "cfsSection",
+    "labels": [
+     "Clan",
+     "Family",
+     "School"
+    ],
+    "tops": [
+     279,
+     238,
+     238
+    ]
+   },
+   {
+    "tab": "Identity",
+    "section": "",
+    "labels": [
+     "School Rank (auto, from Insight)",
+     "Insight Rank (auto)",
+     "Insight Points (auto)",
+     "Insight to Next Rank (auto)",
+     "Other Insight Bonus",
+     "Age"
+    ],
+    "tops": [
+     263,
+     277,
+     277,
+     277,
+     277,
+     277
+    ]
+   },
+   {
+    "tab": "Clan & School",
+    "section": "cfsSection",
+    "labels": [
+     "Clan",
+     "Family",
+     "School"
+    ],
+    "tops": [
+     279,
+     238,
+     238
+    ]
+   }
+  ],
+  "panels": {
+   "panels": [
+    {
+     "tab": "Characters",
+     "height": 767,
+     "view": 767
+    },
+    {
+     "tab": "Library",
+     "height": 767,
+     "view": 767
+    },
+    {
+     "tab": "Search",
+     "height": 911,
+     "view": 767
+    }
+   ],
+   "navTop": 0,
+   "navHeight": 0,
+   "navText": "‹ SheetCharactersLibrarySearch",
+   "appBarTop": 0,
+   "appBarHeight": 45,
+   "screen": 812
+  }
+ }
+}

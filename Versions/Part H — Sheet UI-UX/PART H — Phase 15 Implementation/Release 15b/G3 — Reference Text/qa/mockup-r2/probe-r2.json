@@ -1,0 +1,683 @@
+{
+ "source_sha256": "7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56",
+ "bytes": 17845403,
+ "captured_utc": "2026-12-02T01:16:52.058Z",
+ "errors": [],
+ "pickers": {
+  "laptop-management": {
+   "display": "grid",
+   "alignItems": "end",
+   "gridTemplateColumns": "371.328px 371.328px 371.344px",
+   "clan": {
+    "selectTop": 302,
+    "labelTop": 284,
+    "fieldTop": 284,
+    "fieldHeight": 69,
+    "left": 153,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "family": {
+    "selectTop": 261,
+    "labelTop": 243,
+    "fieldTop": 243,
+    "fieldHeight": 110,
+    "left": 534,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "school": {
+    "selectTop": 261,
+    "labelTop": 243,
+    "fieldTop": 243,
+    "fieldHeight": 110,
+    "left": 916,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "shownInFields": {
+    "clan": [
+     "LABEL",
+     "SELECT#cfs_clan.field"
+    ],
+    "family": [
+     "LABEL",
+     "SELECT#cfs_family.field",
+     "BUTTON#cfs_applyFamily.ghost"
+    ],
+    "school": [
+     "LABEL",
+     "SELECT#cfs_school.field",
+     "BUTTON#cfs_applySchool.ghost"
+    ]
+   }
+  },
+  "laptop-play": {
+   "display": "grid",
+   "alignItems": "end",
+   "gridTemplateColumns": "371.328px 371.328px 371.344px",
+   "clan": {
+    "selectTop": 231,
+    "labelTop": 213,
+    "fieldTop": 213,
+    "fieldHeight": 67,
+    "left": 153,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "family": {
+    "selectTop": 231,
+    "labelTop": 213,
+    "fieldTop": 213,
+    "fieldHeight": 67,
+    "left": 534,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "school": {
+    "selectTop": 231,
+    "labelTop": 213,
+    "fieldTop": 213,
+    "fieldHeight": 67,
+    "left": 916,
+    "width": 371,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "shownInFields": {
+    "clan": [
+     "LABEL",
+     "SELECT#cfs_clan.field"
+    ],
+    "family": [
+     "LABEL",
+     "SELECT#cfs_family.field"
+    ],
+    "school": [
+     "LABEL",
+     "SELECT#cfs_school.field"
+    ]
+   }
+  },
+  "phone-management": {
+   "display": "grid",
+   "alignItems": "end",
+   "gridTemplateColumns": "329px",
+   "clan": {
+    "selectTop": 287,
+    "labelTop": 271,
+    "fieldTop": 271,
+    "fieldHeight": 68,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "family": {
+    "selectTop": 365,
+    "labelTop": 348,
+    "fieldTop": 348,
+    "fieldHeight": 109,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "school": {
+    "selectTop": 484,
+    "labelTop": 467,
+    "fieldTop": 467,
+    "fieldHeight": 109,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "shownInFields": {
+    "clan": [
+     "LABEL",
+     "SELECT#cfs_clan.field"
+    ],
+    "family": [
+     "LABEL",
+     "SELECT#cfs_family.field",
+     "BUTTON#cfs_applyFamily.ghost"
+    ],
+    "school": [
+     "LABEL",
+     "SELECT#cfs_school.field",
+     "BUTTON#cfs_applySchool.ghost"
+    ]
+   }
+  },
+  "phone-play": {
+   "display": "grid",
+   "alignItems": "end",
+   "gridTemplateColumns": "329px",
+   "clan": {
+    "selectTop": 230,
+    "labelTop": 214,
+    "fieldTop": 214,
+    "fieldHeight": 66,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "family": {
+    "selectTop": 306,
+    "labelTop": 289,
+    "fieldTop": 289,
+    "fieldHeight": 66,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "school": {
+    "selectTop": 382,
+    "labelTop": 365,
+    "fieldTop": 365,
+    "fieldHeight": 66,
+    "left": 23,
+    "width": 329,
+    "tag": "SELECT",
+    "shown": true
+   },
+   "shownInFields": {
+    "clan": [
+     "LABEL",
+     "SELECT#cfs_clan.field"
+    ],
+    "family": [
+     "LABEL",
+     "SELECT#cfs_family.field"
+    ],
+    "school": [
+     "LABEL",
+     "SELECT#cfs_school.field"
+    ]
+   }
+  }
+ },
+ "tabs": [
+  "Background",
+  "Clan & School",
+  "Identity",
+  "Rings & Traits",
+  "Skills",
+  "Adv & Disadv",
+  "Techniques",
+  "Spell Slots",
+  "Combat",
+  "Equipment",
+  "Background",
+  "Clan & School"
+ ],
+ "circled": [
+  {
+   "tab": "Clan & School",
+   "mode": "management",
+   "el": "span.badge-hint",
+   "host": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity",
+   "hostText": "AFFINITY EARTH Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "management",
+   "el": "span.badge-hint",
+   "host": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency",
+   "hostText": "DEFICIENCY AIR Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "management",
+   "el": "span.badge-hint",
+   "host": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity",
+   "hostText": "AFFINITY EARTH Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "management",
+   "el": "span.badge-hint",
+   "host": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency",
+   "hostText": "DEFICIENCY AIR Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "play",
+   "el": "span.badge-hint",
+   "host": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity",
+   "hostText": "AFFINITY EARTH Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "play",
+   "el": "span.badge-hint",
+   "host": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency",
+   "hostText": "DEFICIENCY AIR Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "play",
+   "el": "span.badge-hint",
+   "host": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity",
+   "hostText": "AFFINITY EARTH Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  },
+  {
+   "tab": "Clan & School",
+   "mode": "play",
+   "el": "span.badge-hint",
+   "host": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency",
+   "hostText": "DEFICIENCY AIR Ⓘ",
+   "fontSize": "10.56px",
+   "opacity": "0.6"
+  }
+ ],
+ "smallInfo": [],
+ "badges": [
+  {
+   "id": "cfs_affinityBadgeBtn",
+   "text": "AFFINITY EARTH Ⓘ",
+   "title": "Tap for details",
+   "w": 141,
+   "h": 30,
+   "hint": "ⓘ",
+   "hintW": 11,
+   "hintH": 15,
+   "hasAdvInfo": false,
+   "font": "\"Noto Sans JP\", sans-serif"
+  },
+  {
+   "id": "cfs_deficiencyBadgeBtn",
+   "text": "DEFICIENCY AIR Ⓘ",
+   "title": "Tap for details",
+   "w": 134,
+   "h": 30,
+   "hint": "ⓘ",
+   "hintW": 11,
+   "hintH": 15,
+   "hasAdvInfo": false,
+   "font": "\"Noto Sans JP\", sans-serif"
+  },
+  {
+   "id": "",
+   "text": "",
+   "title": "Tap for details",
+   "w": 141,
+   "h": 30,
+   "hint": "ⓘ",
+   "hintW": 11,
+   "hintH": 15,
+   "hasAdvInfo": false,
+   "font": "\"Noto Sans JP\", sans-serif"
+  },
+  {
+   "id": "",
+   "text": "",
+   "title": "Tap for details",
+   "w": 134,
+   "h": 30,
+   "hint": "ⓘ",
+   "hintW": 11,
+   "hintH": 15,
+   "hasAdvInfo": false,
+   "font": "\"Noto Sans JP\", sans-serif"
+  }
+ ],
+ "categories": [
+  {
+   "id": "skills",
+   "label": "Skills",
+   "count": 44
+  },
+  {
+   "id": "advantages",
+   "label": "Advantages",
+   "count": 99
+  },
+  {
+   "id": "disadvantages",
+   "label": "Disadvantages",
+   "count": 79
+  },
+  {
+   "id": "schools",
+   "label": "Schools",
+   "count": 105
+  },
+  {
+   "id": "advanced",
+   "label": "Advanced Schools",
+   "count": 23
+  },
+  {
+   "id": "paths",
+   "label": "Alternate Paths",
+   "count": 214
+  },
+  {
+   "id": "techniques",
+   "label": "School Techniques",
+   "count": 418
+  },
+  {
+   "id": "kata",
+   "label": "Kata",
+   "count": 17
+  },
+  {
+   "id": "kiho",
+   "label": "Kiho",
+   "count": 73
+  },
+  {
+   "id": "spells",
+   "label": "Spells",
+   "count": 260
+  },
+  {
+   "id": "weapons",
+   "label": "Weapons",
+   "count": 53
+  },
+  {
+   "id": "clans",
+   "label": "Clans & Families",
+   "count": 93
+  },
+  {
+   "id": "ancestors",
+   "label": "Ancestors",
+   "count": 55
+  },
+  {
+   "id": "naga-nezumi",
+   "label": "Naga and Nezumi",
+   "count": 23
+  },
+  {
+   "id": "station-shapeshifter",
+   "label": "Stations and Shapeshifters",
+   "count": 3
+  }
+ ],
+ "search": {
+  "home": {
+   "label": "Search home, top",
+   "scroller": "cl11-panel",
+   "scrollTop": 0,
+   "scrollHeight": 894,
+   "clientHeight": 767,
+   "title": {
+    "top": 61,
+    "bottom": 97,
+    "inView": true
+   },
+   "input": {
+    "top": 107,
+    "bottom": 151,
+    "inView": true
+   },
+   "up": null,
+   "back": null,
+   "fixed": [
+    {
+     "el": "button#floatingDiceBtn.floating-dice-btn",
+     "pos": "fixed",
+     "top": 697,
+     "h": 48,
+     "text": "10"
+    },
+    {
+     "el": "button#quickAccessToggleBtn.quick-access-toggle-btn",
+     "pos": "fixed",
+     "top": 699,
+     "h": 44,
+     "text": ""
+    },
+    {
+     "el": "div#cl11View.cl11-view",
+     "pos": "fixed",
+     "top": 45,
+     "h": 767,
+     "text": "Search CHARACTER Skills 44 Advantages 99 Disadvantages 79 SC"
+    }
+   ]
+  },
+  "category": {
+   "id": "schools",
+   "label": "Schools",
+   "count": 105
+  },
+  "listTop": {
+   "label": "Schools list, top",
+   "scroller": "cl11-panel",
+   "scrollTop": 0,
+   "scrollHeight": 4941,
+   "clientHeight": 767,
+   "title": {
+    "top": 61,
+    "bottom": 97,
+    "inView": true
+   },
+   "input": {
+    "top": 107,
+    "bottom": 151,
+    "inView": true
+   },
+   "up": {
+    "top": 161,
+    "bottom": 205,
+    "inView": true
+   },
+   "back": null,
+   "fixed": [
+    {
+     "el": "button#floatingDiceBtn.floating-dice-btn",
+     "pos": "fixed",
+     "top": 697,
+     "h": 48,
+     "text": "10"
+    },
+    {
+     "el": "button#quickAccessToggleBtn.quick-access-toggle-btn",
+     "pos": "fixed",
+     "top": 699,
+     "h": 44,
+     "text": ""
+    },
+    {
+     "el": "div#cl11View.cl11-view",
+     "pos": "fixed",
+     "top": 45,
+     "h": 767,
+     "text": "Search ‹ All categories Schools Clan: any Badger Clan (1) Ba"
+    }
+   ]
+  },
+  "listScrolled": {
+   "label": "Schools list, scrolled 2,400 px",
+   "scroller": "cl11-panel",
+   "scrollTop": 2400,
+   "scrollHeight": 4941,
+   "clientHeight": 767,
+   "title": {
+    "top": -2339,
+    "bottom": -2303,
+    "inView": false
+   },
+   "input": {
+    "top": -2293,
+    "bottom": -2249,
+    "inView": false
+   },
+   "up": {
+    "top": -2239,
+    "bottom": -2195,
+    "inView": false
+   },
+   "back": null,
+   "fixed": [
+    {
+     "el": "button#floatingDiceBtn.floating-dice-btn",
+     "pos": "fixed",
+     "top": 697,
+     "h": 48,
+     "text": "10"
+    },
+    {
+     "el": "button#quickAccessToggleBtn.quick-access-toggle-btn",
+     "pos": "fixed",
+     "top": 699,
+     "h": 44,
+     "text": ""
+    },
+    {
+     "el": "div#cl11View.cl11-view",
+     "pos": "fixed",
+     "top": 45,
+     "h": 767,
+     "text": "Search ‹ All categories Schools Clan: any Badger Clan (1) Ba"
+    }
+   ]
+  },
+  "longest": {
+   "id": "schools:bayushi-courtier",
+   "name": "Bayushi Courtier"
+  },
+  "entryTop": {
+   "label": "Longest School entry, top",
+   "scroller": "cl11-panel",
+   "scrollTop": 0,
+   "scrollHeight": 1793,
+   "clientHeight": 767,
+   "title": {
+    "top": 61,
+    "bottom": 97,
+    "inView": true
+   },
+   "input": null,
+   "up": null,
+   "back": {
+    "top": 107,
+    "bottom": 151,
+    "inView": true
+   },
+   "fixed": [
+    {
+     "el": "button#floatingDiceBtn.floating-dice-btn",
+     "pos": "fixed",
+     "top": 697,
+     "h": 48,
+     "text": "10"
+    },
+    {
+     "el": "button#quickAccessToggleBtn.quick-access-toggle-btn",
+     "pos": "fixed",
+     "top": 699,
+     "h": 44,
+     "text": ""
+    },
+    {
+     "el": "div#cl11View.cl11-view",
+     "pos": "fixed",
+     "top": 45,
+     "h": 767,
+     "text": "Search ‹ Back Bayushi Courtier School · Scorpion Clan CORE R"
+    }
+   ]
+  },
+  "entryBottom": {
+   "label": "Longest School entry, at the end",
+   "scroller": "cl11-panel",
+   "scrollTop": 1026,
+   "scrollHeight": 1793,
+   "clientHeight": 767,
+   "title": {
+    "top": -965,
+    "bottom": -929,
+    "inView": false
+   },
+   "input": null,
+   "up": null,
+   "back": {
+    "top": -919,
+    "bottom": -875,
+    "inView": false
+   },
+   "fixed": [
+    {
+     "el": "button#floatingDiceBtn.floating-dice-btn",
+     "pos": "fixed",
+     "top": 697,
+     "h": 48,
+     "text": "10"
+    },
+    {
+     "el": "button#quickAccessToggleBtn.quick-access-toggle-btn",
+     "pos": "fixed",
+     "top": 699,
+     "h": 44,
+     "text": ""
+    },
+    {
+     "el": "div#cl11View.cl11-view",
+     "pos": "fixed",
+     "top": 45,
+     "h": 767,
+     "text": "Search ‹ Back Bayushi Courtier School · Scorpion Clan CORE R"
+    }
+   ]
+  }
+ },
+ "panels": [
+  {
+   "tab": "‹ Sheet",
+   "text": "‹ Sheet",
+   "panel": null,
+   "scrollHeight": null,
+   "clientHeight": null
+  },
+  {
+   "tab": "Characters",
+   "text": "Characters",
+   "panel": null,
+   "scrollHeight": null,
+   "clientHeight": null
+  },
+  {
+   "tab": "Library",
+   "text": "Library",
+   "panel": null,
+   "scrollHeight": null,
+   "clientHeight": null
+  },
+  {
+   "tab": "Search",
+   "text": "Search",
+   "panel": null,
+   "scrollHeight": null,
+   "clientHeight": null
+  }
+ ]
+}

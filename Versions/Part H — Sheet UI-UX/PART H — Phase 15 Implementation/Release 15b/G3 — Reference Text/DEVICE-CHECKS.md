@@ -40,7 +40,7 @@ Each preview also contains every unit before it, so the last one shows the whole
 How they are read (Claude), nothing changed yet:
 
 - **The Clan picker in Manage** sits lower than Family and School, which have an Apply button under them; in Play the three line up. Recorded on the board on 30 November as "Recorded, not proposed" (MOCKUP.md), for a later layout pass. The owner now asks for it, with B06 marked Revise.
-- **The Affinity and Deficiency badges' i** is Phase 4.54's small i (Part I), added because each badge carries `title="Tap for details"` (`050-kiho-rules.js`); it is not A04's ring i. The owner asks for the agreed ring i.
+- **The Affinity and Deficiency badges' i** is a character written into each badge, `ⓘ` (`050-kiho-rules.js`), drawn as `Ⓘ` because the badge's text is set in capitals; it is not A04's ring i. The owner asks for the agreed ring i. (Corrected 2 December: this line first said it was Phase 4.54's small i, from the badges' `title`. It is not; see MOCKUP.md, round 2.)
 - **Search navigation:** a new idea, a navigation bar fixed at the top of Search with the search box, Back and a new Home button, so a long list or entry can be left without scrolling back up. The owner's rule "no permanent bars on a phone" (A02, 5 November) is weighed on its board.
 - Each needs a mock-up board first, one change per card, before anything is built.
 
