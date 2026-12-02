@@ -1050,7 +1050,7 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
   already make clear what the character is about and why it was recommended; and the need shows up mostly in testing,
   where players aim for a School they already have in mind, while a real player answers honestly without one. If it
   ever returns, a testing aid on the review page is the smaller form.
-- **Reword "Fast and mobile: strike and get away"** (proposed by Claude, 2 December; the owner has not decided): the
+- **Reword "Fast and mobile: strike and get away"** (proposed by Claude, 2 December; **decided by the owner the same day**, see `next-version/WORDING-REVIEW.md`): the
   Usagi tester read "get away" as running from the fight, which did not fit an honourable samurai, so they skipped the
   answer the Usagi rating rests on. Proposed: "Fast and mobile: strike quickly and keep moving". No points change and
   answer codes stay valid; held with the other changes.
