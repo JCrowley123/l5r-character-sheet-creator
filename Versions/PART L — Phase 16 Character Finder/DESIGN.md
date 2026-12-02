@@ -1041,6 +1041,20 @@ After batch 1, guides become searchable in Search and the Library (ruling 3).
       for the group. Their codes, not the simulation, decide whether it is better: the simulated players are built from
       the ratings, so a dynamic finder will flatter itself on paper.
 
+**Parked ideas (not agreed, not planned):**
+
+- **"Why this School?" / "Why not this School?"** (owner, 2 December 2026): on the results, a player could see which of
+  their answers had the most impact on a School, and why. Prompted by the Usagi tester, who knew "Directing the
+  battle" was a miss but could not tell which other answers helped. The owner is not sure it is needed: the guide each
+  recommendation opens (section 3, Guide screen: what the character is, how they play, Skills, roleplaying) should
+  already make clear what the character is about and why it was recommended; and the need shows up mostly in testing,
+  where players aim for a School they already have in mind, while a real player answers honestly without one. If it
+  ever returns, a testing aid on the review page is the smaller form.
+- **Reword "Fast and mobile: strike and get away"** (proposed by Claude, 2 December; the owner has not decided): the
+  Usagi tester read "get away" as running from the fight, which did not fit an honourable samurai, so they skipped the
+  answer the Usagi rating rests on. Proposed: "Fast and mobile: strike quickly and keep moving". No points change and
+  answer codes stay valid; held with the other changes.
+
 ## Files in this folder
 
 | File | What it is |
