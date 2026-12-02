@@ -112,3 +112,33 @@ The 79 judgement calls were settled by rules the owner approved, not case by cas
 | Heichi Bushi | Add "monster hunter" (also) | Core Rulebook p.217: the Boar faced mad spirits and maho users in the Twilight Mountains | Possible missing label, found 1 December (as above); no Lore of maho or the Shadowlands is taught, so weaker. Not applied. |
 | Daigotsu Bushi | Add "commander" (also) | Core Rulebook p.212: a Technique boosts nearby allies' damage (the rubric's "bonuses to allies in a skirmish") | Possible missing label, found 1 December (as above); weaker. Not applied. |
 | Asahina Shugenja | Add "scholar" (also) | Core Rulebook p.110: given to scholarship, meditation and teaching | Possible missing label, found 1 December (as above); only one Lore is taught, so weaker. Not applied. |
+
+## Possible missing labels: measured 2 December 2026 (nothing applied)
+
+Each label was added to a copy of the prototype and the full tests run, plus 8-seed means (20 simulated players per
+School per seed) and the owner's five group codes. "First" is how often a simulated player who wants a School gets it
+first, the measure the group's codes showed players notice. Today: best match 64.33%, top six 81.66%, early exit
+78.12%, first 50.05%; group ranks Kakita 2nd, Soshi Magistrate 5th, Usagi 38th, 31st, 29th.
+
+| Label | Tests | Its own School, first / top six | Verdict |
+|---|---|---|---|
+| Usagi Bushi + monster hunter | all pass | 48→38% / 71→88% | Helps: top six +0.17 overall (the most of any); Usagi tries 2 and 3 move to 8th and 15th |
+| Suzume Bushi + scholar | "Never break the rules" 86.97% on the fixed seed (mark 87.0) | 94→91% / 99→98% | Helps most: Kakita-seekers get Kakita first 17→48%; Player 1's Kakita comes first; first place +0.39 overall. The miss is noise: over 8 seeds today's finder itself ranges 86.5–87.4% on that test (mean 87.08; with this label 87.04), and in the set below it passes |
+| Asahina Shugenja + scholar | all pass | 64→72% / 91→92% | Helps |
+| Daigotsu Bushi + commander | all pass | 8→9% / 71→74% (19% / 75% in the set) | Helps a little |
+| Heichi Bushi + monster hunter | all pass | 76→78% / 97→97% | Neutral to slightly better |
+| Hiruma Scout + archer | all pass | 14→13% / 88→88% | No measurable effect |
+| Mirumoto Taoist Swordsman + front line | all pass | 63→62% / 91→89% | No measurable effect |
+| Moto Vindicator + investigator | all pass | 73→64% / 97→97% | Lowers its own first place |
+| Usagi Bushi + unarmed | all pass | 48→40% / 71→77% | Lowers its own first place (to 25% with monster hunter) |
+| Shiba Bushi + scholar | all pass | 64→57% / 95→94% | Worse |
+| Toku Bushi + investigator | all pass | 56→28% / 96→91% | Worse |
+| Temple of Heavenly Wisdom + diplomat | all pass | 16→17% / 47→40% | Worse (top six) |
+
+**Together.** All twelve, or the strongest seven, trip "alphabetical bias" (0.16 and 0.15 against a mark of 0.15). The
+five that help (Usagi monster hunter, Suzume scholar, Asahina scholar, Daigotsu commander, Heichi monster hunter) pass
+every test together and give the best result measured: best match +0.17, top six +0.05, early exit +0.08, first place
++0.55 points; Kakita first 48%, Mirumoto Bushi first 62→79%; group ranks Kakita 1st, Soshi Magistrate 5th, Usagi 39th,
+9th, 15th (the group rule stays 2 of 5: try 1's answers describe a general and protector, and tries 2 and 3 never chose
+"Fast and mobile"). Suzume + scholar is a better candidate for the Kakita finding than option B (46%, which fails
+max_share). Held until the owner lifts the freeze; scripts in the session scratchpad (labels/).
