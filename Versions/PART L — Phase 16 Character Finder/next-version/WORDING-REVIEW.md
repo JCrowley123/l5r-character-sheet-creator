@@ -19,7 +19,7 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 
 | # | Question | Answer now | Proposed |
 |---|---|---|---|
-| 1 | How do you feel about unusual characters? | A classic samurai most players will recognise | A famous Great Clan School most players will recognise |
+| 1 | How do you feel about unusual characters? | A classic samurai most players will recognise (and answer 2) | **Decided:** see card 1 |
 | 2 | In a fight, where do you want to be? | Fast and mobile: strike and get away | Fast and mobile: strike quickly and keep moving |
 | 3 | Where do they feel most at home? | City streets and shady corners | City streets, from busy markets to back alleys |
 | 4 | Which virtue of Bushido matters most to them? | one word per virtue | each virtue with a few words on what it means |
@@ -37,7 +37,18 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 Rulebook. "A classic samurai" reads as a style: the Usagi tester pictured the Hare as classic, honourable samurai and
 chose it, and the Usagi (a Minor Clan, so Uncommon) lost 3 points to every Great Clan School.
 
-**Your answer:** ☐ Use the proposal ☐ Reword (say how) ☐ Leave as it is
+**Decided by the owner, 2 December 2026**, in their own words (first person, as the question asks about the player,
+like the rules-detail answers); answer 2 reworded too, since "a bit different" did not say how different. Points
+unchanged. To be applied with the other changes when the freeze is lifted.
+
+| # | Answer | Points (unchanged) |
+|---|---|---|
+| 1 | I want to play a character from one of the famous Great Clan Schools, one most players will recognise | Common +3, Uncommon 0, Unusual −6 |
+| 2 | I want to play something less famous, like a character from a Minor Clan, a monk, or one from a Great Clan's lesser-known Schools | Common +1, Uncommon +2, Unusual 0 |
+| 3 | The stranger the better (unchanged) | Common −1, Uncommon +1, Unusual +3 |
+| 4 | No preference (unchanged) | none |
+
+**Your answer:** ☑ Reworded (owner, 2 December 2026)
 
 ## 2. In a fight, where do you want to be?
 
