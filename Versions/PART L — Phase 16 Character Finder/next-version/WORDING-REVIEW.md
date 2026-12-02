@@ -21,7 +21,7 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 |---|---|---|---|
 | 1 | How do you feel about unusual characters? | A classic samurai most players will recognise (and answer 2) | **Decided:** see card 1 |
 | 2 | In a fight, where do you want to be? | Fast and mobile: strike and get away | **Decided:** Fast and mobile: strike quickly and keep moving |
-| 3 | Where do they feel most at home? | City streets and shady corners | City streets, from busy markets to back alleys |
+| 3 | Where do they feel most at home? | City streets and shady corners | **Decided:** City streets, from busy markets to back alleys |
 | 4 | Which virtue of Bushido matters most to them? | one word per virtue | each virtue with a few words on what it means |
 | 5 | Who or what would you like at their side? | A fine blade, their family's pride | A fine duelling blade, their family's pride |
 
@@ -72,7 +72,7 @@ School (Usagi, Hiruma, the Daidoji Scout and others). Same lesson as question 8'
 Yotsu (city guards and magistrates, Honor 5.5). "Shady corners" reads as criminal, so a player picturing an honest
 magistrate may not feel it is their home. The proposal keeps the back alleys for the Scorpion and the Spider.
 
-**Your answer:** ☐ Use the proposal ☐ Reword (say how) ☐ Leave as it is
+**Your answer:** ☑ Use the proposal (owner, 2 December 2026). Points unchanged; to be applied when the freeze is lifted.
 
 ## 4. Which virtue of Bushido matters most to them?
 
