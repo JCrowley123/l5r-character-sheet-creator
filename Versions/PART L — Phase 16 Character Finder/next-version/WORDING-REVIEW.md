@@ -15,7 +15,8 @@ sees 11, with two magic questions instead of "reach for first" and fighting. All
 at, Element, remembered for, breaking the rules, faith, death. ("What they reach for first" has a known *scoring*
 problem, "Words" credits only Courtier Schools, which is already in the plan's scoring fixes; its words are fine.)
 
-**Possible problems (5):**
+**Possible problems (5), all decided by the owner, 2–3 December 2026.** Words only, points unchanged; all wait for the
+freeze to be lifted, then go in together with the other changes.
 
 | # | Question | Answer now | Proposed |
 |---|---|---|---|
@@ -23,7 +24,7 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 | 2 | In a fight, where do you want to be? | Fast and mobile: strike and get away | **Decided:** Fast and mobile: strike quickly and keep moving |
 | 3 | Where do they feel most at home? | City streets and shady corners | **Decided:** City streets, from busy markets to back alleys |
 | 4 | Which virtue of Bushido matters most to them? | one word per virtue | **Decided:** each virtue with a few words on what it means |
-| 5 | Who or what would you like at their side? | A fine blade, their family's pride | A fine duelling blade, their family's pride (and "warcat" spelt as the book does) |
+| 5 | Who or what would you like at their side? | A fine blade, their family's pride | **Decided:** A fine duelling blade, their family's pride (and "warcat" spelt as the book does) |
 
 ---
 
@@ -114,4 +115,5 @@ from the approved hunting question ("a trained warcat") and from the book, which
 Beastmaster's lions (The Great Clans p.137). Proposed: "A hunting falcon or a warcat", one spelling everywhere. Points
 unchanged.
 
-**Your answer:** ☐ Use the proposal ☐ Reword (say how) ☐ Leave as it is
+**Your answer:** ☑ Use the proposal, both changes (owner, 3 December 2026). Points unchanged; to be applied when the
+freeze is lifted.
