@@ -74,7 +74,7 @@ async function main() {
       check('REF-UI-KATA-LIST', await text('.s14-row .s14-source'), 'Core Rulebook p.259');
       await page.locator('.s14-row').first().click();
       check('REF-UI-KATA-DETAIL', await text('.s14-detail .s14-source'), 'Core Rulebook p.259');
-      await page.click('.s14-detail [data-s14="back"]');
+      await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       check('REF-BACK-KEEPS-QUERY', await page.locator('#s14Input').inputValue(),'Striking as Air');
       await page.evaluate(() => window.__L5R_TEST__.SEARCHPAGE14.open({category:'kiho',text:''}));
       await page.selectOption('[data-facet="ring"]','Water');
@@ -85,7 +85,7 @@ async function main() {
       const hasKiho = await page.locator('.s14-row').count() > 0;
       if(hasKiho) await page.locator('.s14-row').first().click();
       check('REF-UI-KIHO-DETAIL', await text('.s14-detail .s14-source'),citation(water.slice().sort((a,b)=>a.name.localeCompare(b.name))[0]));
-      if(hasKiho) await page.click('.s14-detail [data-s14="back"]');
+      if(hasKiho) await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       check('REF-BACK-KEEPS-FILTER', await page.locator('[data-facet="ring"]').inputValue(),'Water');
       for (const width of [320,390]) {
         await page.setViewportSize({width,height:844});

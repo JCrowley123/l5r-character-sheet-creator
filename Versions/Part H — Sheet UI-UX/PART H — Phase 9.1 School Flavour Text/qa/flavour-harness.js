@@ -96,7 +96,7 @@ async function main() {
       await page.locator('.s14-row').first().click();
       check('FLAV91-SEARCH-DETAIL-UI', await page.evaluate(() => [...document.querySelectorAll('.s14-detail .s14-text')].map(p => p.textContent)),
         [shown('Agasha Shugenja')]);
-      await page.click('.s14-detail [data-s14="back"]');
+      await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       for (const width of [320, 390]) {
         await page.setViewportSize({width, height:844});
         await page.evaluate(() => window.__L5R_TEST__.SEARCHPAGE14.open({category:'schools', text:'The Temples of the Thousand Fortunes'}));
@@ -104,7 +104,7 @@ async function main() {
         check('FLAV91-WIDTH-' + width, await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth &&
           document.getElementById('cl11View').scrollWidth <= document.getElementById('cl11View').clientWidth &&
           (document.querySelector('.s14-detail .s14-text') || {}).textContent), shown('The Temples of the Thousand Fortunes [Monk]'));
-        await page.click('.s14-detail [data-s14="back"]');
+        await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       }
     });
     check('FLAV91-CHARACTER-UNCHANGED', await page.evaluate(() => JSON.stringify(window.__L5R_TEST__.collectData()) === window.__loreBefore));

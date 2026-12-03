@@ -31,7 +31,8 @@ async function toSheet(page) { await page.click((await page.$(BAR)) ? BAR + ' [d
 const focusInfo = page => page.evaluate(() => {
   const a = document.activeElement;
   return {row: a && a.classList.contains('s14-row') ? a.dataset.id : null, input: a === document.getElementById('s14Input'),
-    body: a === document.body, up: !!a && a.dataset && a.dataset.s14 === 'up'};
+    // Test-only (Release 15b B19, 3 December 2026): with B19 the "up a level" job is the bar's Back.
+    body: a === document.body, up: !!a && a.dataset && (a.dataset.s14 === 'up' || (a.dataset.sb15 === 'back' && !!a.closest('#sb15Bar')))};
 });
 
 async function main() {
@@ -65,7 +66,7 @@ async function main() {
     const listScroll = await page.evaluate(() => window.__sfScroller().scrollTop);
     await page.evaluate(() => { window.__sfInputFocus = 0; });
     await page.locator('.s14-row').nth(2).click();
-    await page.click('.s14-detail [data-s14="back"]');
+    await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
     await frames(page);
     check('SF-BACK-RETURNS-FOCUS', (await focusInfo(page)).row, opener);
     check('SF-BACK-KEEPS-PLACE', await page.evaluate(() => [document.querySelector('.s14-detail').hidden, document.querySelector('.s14-list').hidden,
@@ -109,7 +110,7 @@ async function main() {
     await page.locator('.s14-row').first().click();
     // While the entry is open, its record leaves the catalogue; Back then lists no results.
     await page.evaluate(() => { window.__L5R_TEST__.SPELL_LIBRARY.pop(); window.__L5R_TEST__.SEARCH14.invalidate(); });
-    await page.click('.s14-detail [data-s14="back"]');
+    await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
     await frames(page);
     const fb = await focusInfo(page);
     check('SF-STALE-OPENER-FALLBACK', [staleRows, await page.locator('.s14-row').count(), fb.up, fb.input, fb.body], [1, 0, true, false, false]);
@@ -121,7 +122,7 @@ async function main() {
     await toSheet(page);
     await openSearch(page);
     await page.waitForFunction(() => !document.querySelector('.s14-detail').hidden);
-    await page.click('.s14-detail [data-s14="back"]');
+    await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
     await frames(page);
     check('SF-REOPENED-ENTRY-RETURNS-FOCUS', (await focusInfo(page)).row, reopened);
 

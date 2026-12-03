@@ -60614,9 +60614,23 @@ return fontkitCache=module.exports;}
     api.hide = function(){ if(bar && !bar.classList.contains('sb15-away')){ bar.classList.add('sb15-away'); api.hidden++; } };
     // One step up: an entry to its list (the entry's own Back, which keeps the list's place), a category to all
     // categories (the page's own "All categories"), a search to Search's start.
+    // Back from an entry pressed in the bar: focus is first put on the entry's heading, as if the entry's own Back had
+    // been pressed, so the page returns focus as it does then (to the entry's result). Where focus would be left on
+    // nothing (no result is left, the case where the page fell back to its own "All categories"), it goes to the
+    // bar's Back, which now does that job. Never the search box: that opens the iPhone keyboard.
     api.back = function(){
       const st = SEARCHPAGE14.state();
-      if(st.detailId){ const b = q('.s14-detail [data-s14="back"]'); if(b){ b.click(); return 'entry'; } }
+      if(st.detailId){
+        const b = q('.s14-detail [data-s14="back"]');
+        if(b){
+          const fromBar = !!bar && bar.contains(document.activeElement), h = q('.s14-detail h3');
+          if(fromBar && h) h.focus({preventScroll: true});
+          b.click();
+          const a = document.activeElement;
+          if(fromBar && back && !back.hidden && (!a || a === document.body || !a.getClientRects().length)) back.focus({preventScroll: true});
+          return 'entry';
+        }
+      }
       if(st.category){ const u = q('[data-s14="up"]'); if(u){ u.click(); return 'category'; } }
       if(st.text) return api.home();
       return null;

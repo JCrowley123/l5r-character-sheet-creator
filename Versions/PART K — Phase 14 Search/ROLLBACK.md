@@ -86,6 +86,11 @@ placeholder.
 - **Depended on by Release 15b B11.1 — Every Counted Requirement in Search (Part H, Phase 15, 1 December 2026):**
   it wraps `SEARCH14.get` and adds the School picker's counted requirements to the Requirements of 13 Advanced
   School and 10 Path records; nothing here calls it. Remove it first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B19 — Search's Bar at the Top (Part H, Phase 15, 3 December 2026):** it wraps
+  `SEARCHPAGE14.render` (outermost), calls `.state` and `.open`, and works with this release's page: it moves
+  `#s14Input` into its bar, and hides on screen `[data-s14="up"]` and the entry's `[data-s14="back"]` (its Back presses
+  them). Eleven of the suite's Search harnesses click the visible Back with or without it (declared in its ROLLBACK).
+  Remove it first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

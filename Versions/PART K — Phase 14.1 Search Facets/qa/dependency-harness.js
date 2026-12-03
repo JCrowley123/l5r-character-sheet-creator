@@ -22,7 +22,8 @@ const AS_PHASE_14 = {page:true, bar:false, aToZ:true, wrapped:false, filtered:nu
 // Where it is present, the facets-off variants switch it off too, so 'wrapped' still observes Phase 14's own function.
 // Test-only (Phase 13 Library, Part K, 17 October 2026): the Library page wraps the same render to link citations.
 // Test-only (Release 15b B10, 1 December 2026): B10 wraps the same render to take "Formerly …" off the rows.
-const LATER_RENDER_WRAPPERS = ['SEARCH_FOCUS_FIX_ENABLED', 'LIBRARY_PAGE_ENABLED', 'OLD_SPELL_NAMES_HIDDEN_ENABLED'];
+// Test-only (Release 15b B19, 3 December 2026): B19 wraps the same render to keep Search's bar in place.
+const LATER_RENDER_WRAPPERS = ['SEARCH_FOCUS_FIX_ENABLED', 'LIBRARY_PAGE_ENABLED', 'OLD_SPELL_NAMES_HIDDEN_ENABLED', 'SEARCH_BAR_ENABLED'];
 const variants = [
   {id:'CONTROL'},
   {id:'FACET-PAGE-OFF', off:'SEARCH_FACET_PAGE_ENABLED', ...AS_PHASE_14},

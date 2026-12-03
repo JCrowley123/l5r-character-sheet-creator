@@ -165,7 +165,7 @@ async function main() {
       await page.evaluate(() => { const p = window.__tb.panel(), top = p.getBoundingClientRect().top;
         [...p.querySelectorAll('.s14-row')].find(b => b.getBoundingClientRect().top > top + 40).click(); });
       const inEntry = await page.evaluate(() => window.__tb.panel().scrollTop);
-      await page.click('.s14-detail [data-s14="back"]');
+      await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       check('TB-SEARCH-BACK-RESTORES', [before > 0, inEntry, await page.evaluate(() => window.__tb.panel().scrollTop)], [true, 0, before]);
       await page.evaluate(async () => { window.__L5R_TEST__.CL11.close(); await window.__L5R_TEST__.SEARCHPAGE14.open(); });
       check('TB-SEARCH-RETURNS', await page.evaluate(() => [window.__tb.panel().dataset.panel, window.__tb.panel().scrollTop]), ['search', before]);
