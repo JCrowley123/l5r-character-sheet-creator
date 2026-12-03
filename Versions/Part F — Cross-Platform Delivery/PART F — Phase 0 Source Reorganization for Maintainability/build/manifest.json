@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "expect_sha256": "4b873b0c57b24b102db4dc97cb5142537cb41688db79e30690b01ebfc27e24b5",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -205,6 +205,7 @@
     { "file": "src/css/1158-rank-windows.css", "note": "PART H PHASE 15.2.10.4 - Release 15b B18.4, the Rank label and box of a Disadvantage's Rank window; its empty message box hidden" },
     { "file": "src/css/1159-school-one-line.css", "note": "PART H PHASE 15.2.11 - Release 15b B06, the Clan & School card's instruction and School paragraph hidden on screen; its one-line School row" },
     { "file": "src/css/1160-clan-line-badge-ring.css", "note": "PART H PHASE 15.2.11.1 - Release 15b B06.1, the Clan & School pickers lined up at the top; the Affinity and Deficiency badges' ring i" },
+    { "file": "src/css/1161-search-bar.css", "note": "PART H PHASE 15.2.15 - Release 15b B19, Search's bar at the top: Back, the search box and Home, flush and hiding while scrolling down" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -573,6 +574,7 @@
     { "file": "src/sheet/209.999999999999999999991-feat-counted-requirements.js", "note": "PART H PHASE 15.2.13.1 - Release 15b B11.1, Search names what the picker counts for 13 Advanced Schools and 10 Paths" },
     { "file": "src/sheet/209.999999999999999999992-feat-page-range-link.js", "note": "PART H PHASE 15.2.14 - Release 15b B16, a citation's whole page range is one link, with the Library's mark after it" },
     { "file": "src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js", "note": "PART H PHASE 15.2.11.1 - Release 15b B06.1, B06's revision: the Clan picker in line, and the badges' ring i" },
+    { "file": "src/sheet/209.999999999999999999994-feat-search-bar.js", "note": "PART H PHASE 15.2.15 - Release 15b B19, Search's bar at the top: Back, the search box and Home" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

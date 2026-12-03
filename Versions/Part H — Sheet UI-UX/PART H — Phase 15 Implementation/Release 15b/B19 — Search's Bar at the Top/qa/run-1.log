@@ -1,0 +1,18 @@
+  detail SB-HOME-FROM-ENTRY-PHONE: {"state":{"category":null,"text":"","detailId":null,"limit":50,"listScroll":74,"detailScroll":0},"scrollTop":74,"scroller":{"top":45,"left":0,"right":375},"bar":{"top":45,"bottom":106,"left":0,"right":375,"away":false},"inBar":["[box]"],"boxInBar":true,"boxShown":true,"backs":0,"allCategories":0,"home":true,"list":false,"detail":false}
+PASS SB-SEAM-PHONE
+PASS SB-START-BOX-ALONE-PHONE
+PASS SB-LIST-BAR-PHONE
+PASS SB-ONE-BACK-PHONE
+PASS SB-HIDES-SCROLLING-DOWN-PHONE
+PASS SB-RETURNS-SCROLLING-UP-PHONE
+PASS SB-FLUSH-PHONE
+PASS SB-FOCUS-SHOWS-PHONE
+PASS SB-BACK-FROM-ENTRY-PHONE
+PASS SB-BOX-IN-ENTRY-PHONE
+FAIL SB-HOME-FROM-ENTRY-PHONE
+PASS SB-BACK-FROM-CATEGORY-PHONE
+PASS SB-NOTHING-SAVED-PHONE
+PASS SB-NO-ERRORS-PHONE
+PASS SB-FLUSH-LAPTOP
+PASS SB-NO-ERRORS-LAPTOP
+15/16 checks passed

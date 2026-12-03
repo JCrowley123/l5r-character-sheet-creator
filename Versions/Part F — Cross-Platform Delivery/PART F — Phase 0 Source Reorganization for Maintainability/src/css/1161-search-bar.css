@@ -1,0 +1,53 @@
+/* PART H PHASE 15.2.15 — Release 15b, B19: Search's bar at the top (owner, group 3 round-3 board, 3 December 2026,
+   card "s14nav2", "Approve"). On screen only. One bar at the top of Search holds Back, the search box and Home; it
+   stays at the top while Search scrolls, reaching past the panel's padding (this unit's script measures it into
+   --sb15-top, --sb15-left and --sb15-right) so nothing shows above or beside it, and slides away while scrolling down
+   (.sb15-away). The page's own "All categories" and the entry's "Back" are hidden on screen (.sb15-moved): the bar
+   does their jobs. Waits for body.sb15-on, which this unit's switch sets. */
+@media screen {
+  html body.sb15-on .s14-page > .sb15-bar {
+    position: sticky;
+    top: calc(-1 * var(--sb15-top, 16px));
+    z-index: 6;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    margin: 0 calc(-1 * var(--sb15-right, 16px)) 0 calc(-1 * var(--sb15-left, 16px));
+    padding: 8px var(--sb15-right, 16px) 8px var(--sb15-left, 16px);
+    background: var(--sb15-bg, var(--paper));
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 6px 8px -8px rgba(0, 0, 0, .25);
+    transition: transform .18s ease;
+  }
+  html body.sb15-on .s14-page > .sb15-bar.sb15-away {
+    transform: translateY(calc(-100% - 2px));
+    box-shadow: none;
+  }
+  html body.sb15-on .s14-page > .sb15-bar > .s14-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+  }
+  html body.sb15-on .s14-page > .sb15-bar > .sb15-btn {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 8px 10px;
+    background: none;
+    border: none;
+    border-radius: 0;
+    color: var(--shu-dark);
+    font-size: .95rem;
+    text-transform: none;
+    letter-spacing: .02em;
+    white-space: nowrap;
+  }
+  html body.sb15-on .s14-page .sb15-moved {
+    display: none !important;
+  }
+}
+@media screen and (prefers-reduced-motion: reduce) {
+  html body.sb15-on .s14-page > .sb15-bar {
+    transition: none;
+  }
+}
