@@ -57,5 +57,6 @@ Round-4 board, card `b06noi`, **Approve: no i on the badges** (16:51 UTC, 3 Dece
 - **Own harness:** 15/15 (`qa/run-r1.log`); 9/15 without the unit (`qa/without-unit-r1.log`). `LR-RING-DRAWN-PHONE`, `LR-RING-PLAY-PHONE` and `LR-RING-AFTER-REDRAW-PHONE` now check that no i shows on either badge (character hidden, nothing drawn, out of the spoken name); the ids are kept.
 - **Removal:** 10/10 (`qa/removal-r1.log`), the predecessor B16 unchanged.
 - **The layers it touches:** 22/22 harnesses, 1,193/1,193 checks (`qa/light/touched-r1/`, `qa/light-touched-r1.out`), the same set as revision 0. None needed changing.
+- **Preview** (`claude-release-15b-b06-1-r1`): all seven files match the branch; on the deployed files **2,010/2,010** (`G3 — Reference Text/qa/preview-b06-1-r1.log`).
 - **Device checklist:** https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc (owner's default style), mirrored in DEVICE-CHECKS.md, "Round 3 device checks".
 - **B19** (paused, `claude/release-15b-b19`) was built on revision 0; when resumed it moves onto this revision, and its remover's and removal test's predecessor hash becomes `598a70f0…a727`.
