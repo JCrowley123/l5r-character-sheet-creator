@@ -23,7 +23,7 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 | 2 | In a fight, where do you want to be? | Fast and mobile: strike and get away | **Decided:** Fast and mobile: strike quickly and keep moving |
 | 3 | Where do they feel most at home? | City streets and shady corners | **Decided:** City streets, from busy markets to back alleys |
 | 4 | Which virtue of Bushido matters most to them? | one word per virtue | **Decided:** each virtue with a few words on what it means |
-| 5 | Who or what would you like at their side? | A fine blade, their family's pride | A fine duelling blade, their family's pride |
+| 5 | Who or what would you like at their side? | A fine blade, their family's pride | A fine duelling blade, their family's pride (and "warcat" spelt as the book does) |
 
 ---
 
@@ -108,5 +108,10 @@ applied when the freeze is lifted.
 
 **Why:** every samurai carries a family sword, but the points go only to the three duelling Schools (Kakita, Mirumoto,
 Suzume). The Usagi tester chose it twice, for a School that does not duel.
+
+**Strengthened before your review, 3 December:** the answer "A hunting falcon or a war-cat" spells the word differently
+from the approved hunting question ("a trained warcat") and from the book, which writes "warcat" for the Matsu
+Beastmaster's lions (The Great Clans p.137). Proposed: "A hunting falcon or a warcat", one spelling everywhere. Points
+unchanged.
 
 **Your answer:** ☐ Use the proposal ☐ Reword (say how) ☐ Leave as it is
