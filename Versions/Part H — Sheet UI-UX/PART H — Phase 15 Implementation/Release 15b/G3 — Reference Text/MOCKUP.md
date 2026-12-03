@@ -230,4 +230,10 @@ From the owner's B06.1 device round (Revise; comment verbatim in DEVICE-CHECKS.m
 
 ### The owner's answers (round 4)
 
-Not yet answered.
+Read from the board's store (collection `answers`, 1 document) on 3 December 2026; no `NOTE` document, and no comment threads on the board. The owner's message in the chat: "I have put a comment on the Group 3 Round 4 Board".
+
+| Card | Answer, verbatim | Time (UTC) | Owner's note |
+|---|---|---|---|
+| `b06noi` · The Affinity and Deficiency badges lose their i; the whole badge still opens its window | **Approve: no i on the badges** | 16:51, 3 December | (none) |
+
+Read as: B06.1's badge change is revised to no i at all (the ring i comes off; the badge is its words, still one button). Building it still needs the owner's word.
