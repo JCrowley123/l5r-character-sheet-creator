@@ -4,8 +4,8 @@
 //   node line-ring-harness.js <sheet.html>
 // Every check id is pinned in expected-checks.json before the first run; a check that never ran is a FAIL.
 // Oracles are independent of the unit: the board's words and measures (the three pickers level in Manage on a laptop;
-// the Apply buttons under Family and School; Play and the phone as they were; each badge ending in a ring with an
-// upright "i", read by its words alone, no taller than today, opening its window when tapped; paper unchanged) and the
+// the Apply buttons under Family and School; Play and the phone as they were; each badge with no i (revision 1), read
+// by its words alone, no taller than today, opening its window when tapped; paper unchanged) and the
 // saved character. The unit's own state is read only to say whether it is there (the seam). The test character is the
 // audit's dense Kuni Shugenja (A03's a03-fixtures.json), imported from a file as a player would.
 const fs = require('fs'), os = require('os'), path = require('path'), {pathToFileURL} = require('url');
@@ -56,10 +56,11 @@ const pickers = page => page.evaluate(() => {
 const badges = page => page.evaluate(() => [...document.querySelectorAll('#cfs_appliedAffinity .school-affinity-badge')].map(b => {
   const h = b.querySelector('.badge-hint'); const hs = h ? getComputedStyle(h) : null; const as = h ? getComputedStyle(h, '::after') : null; const hr = h ? h.getBoundingClientRect() : null;
   return {id: b.id, height: Math.round(b.getBoundingClientRect().height), hintFont: hs && hs.fontSize, ring: hs && {w: Math.round(hr.width), h: Math.round(hr.height), radius: hs.borderTopLeftRadius, border: hs.borderTopWidth, style: hs.borderTopStyle},
-    after: as && {content: as.content, transform: as.textTransform, style: as.fontStyle}, hidden: h && h.getAttribute('aria-hidden')};
+    after: as && {content: as.content, transform: as.textTransform, style: as.fontStyle}, hidden: h && h.getAttribute('aria-hidden'), shown: !!h && h.getClientRects().length > 0};
 }));
-const ringOk = b => b.length === 2 && b.every(x => x.hintFont === '0px' && x.after && x.after.content === '"i"' && x.after.transform === 'none' && x.after.style === 'normal' &&
-  x.ring.w >= 16 && x.ring.w <= 20 && x.ring.w === x.ring.h && x.ring.radius === '50%' && x.ring.border === '1px' && x.ring.style === 'solid');
+// Revision 1 (round-4 board, 3 December 2026, "Approve: no i on the badges"): no i shows on either badge, ring or
+// character (the recipe changed from "a ring with an upright i" to "nothing shown"; the ids are unchanged).
+const ringOk = b => b.length === 2 && b.every(x => x.shown === false && x.hidden === 'true');
 
 (async () => {
   const browser = await chromium.launch();

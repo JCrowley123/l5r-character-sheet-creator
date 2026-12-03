@@ -8300,45 +8300,19 @@ html body.cn15-on #disadvList button.ghost.lm7-roll{min-width:28px; min-height:0
 }
 
 /* PART H PHASE 15.2.11.1 — Release 15b, B06.1: B06's revision (owner, group 3 round-2 board, 3 December 2026, cards
-   "b06clan" and "b06ring", each "Approve"). On screen only; print keeps the card as it was.
+   "b06clan" and "b06ring", each "Approve"), revision 1 (round-4 board, 3 December 2026, card "b06noi", "Approve: no i
+   on the badges"). On screen only; print keeps the card as it was.
    1. The Clan & School card's row of pickers lines up at the top, so in Manage the Clan picker sits level with Family
       and School (the carousel's grid rule lines every grid's cells up at the bottom; this row alone is changed).
-   2. The Affinity and Deficiency badges' circled character gives way to the sheet's ring i (A04's look: a ring in the
-      line's colour with an upright serif i), 18 px, set so the badge keeps its height whatever font it is drawn in. The character is hidden
-      (font-size 0) and the ring drawn round an ::after; this unit's script marks the character (.lr15-ring).
+   2. The Affinity and Deficiency badges' circled character is hidden: each badge is its words alone, and the whole
+      badge is still the button that opens its window. This unit's script marks the character (.lr15-ring).
    Waits for body.lr15-on, which this unit's switch sets. */
 @media screen {
   html body.lr15-on #cfsSection > .grid {
     align-items: start;
   }
-  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge {
-    align-items: center;
-  }
   html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring {
-    display: inline-flex;
-    flex: 0 0 auto;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    width: 18px;
-    height: 18px;
-    margin-left: 4px;
-    margin-block: -2px; /* the ring may reach into the badge's padding, so it never makes the badge taller */
-    border: 1px solid currentColor;
-    border-radius: 50%;
-    font-size: 0;
-    line-height: 1;
-    opacity: 1;
-  }
-  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring::after {
-    content: 'i';
-    font-family: Georgia, serif;
-    font-size: 12px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: 0;
-    text-transform: none;
+    display: none;
   }
 }
 
@@ -60471,9 +60445,10 @@ return fontkitCache=module.exports;}
   //    the bottom (the carousel's rule for every grid), and Family and School each have an Apply button under them, so
   //    the Clan picker sat lower on a laptop. This unit's stylesheet alone does it, for that one row.
   // 2. Each Affinity and Deficiency badge (050's renderAppliedSchoolAffinity) ends in a written circled-letter i, drawn
-  //    as a capital in the badge's capitals. On screen it becomes the agreed ring i, drawn by this unit's stylesheet in
-  //    the badge's colour and sized to the badge; the character stays in the badge, hidden from screen readers here,
-  //    so the badge is read by its words alone ("Affinity Earth"). The badges are drawn again on every recalculation,
+  //    as a capital in the badge's capitals. Revision 1 (round-4 board, 3 December 2026, "Approve: no i on the badges"):
+  //    on screen the character is hidden by this unit's stylesheet, so each badge is its words alone; the character
+  //    stays in the badge, hidden from screen readers here too, so the badge is read "Affinity Earth". The whole badge
+  //    is still the button that opens its window. The badges are drawn again on every recalculation,
   //    so the mark is put back each time (a MutationObserver on the badges' box, child list only: it writes only the
   //    new badges' attributes, so it cannot feed itself). A tap on a badge does what it did. Nothing is saved.
   const CLAN_LINE_BADGE_RING_ENABLED = true;
@@ -60484,7 +60459,7 @@ return fontkitCache=module.exports;}
     api.enabled = function(){
       return CLAN_LINE_BADGE_RING_ENABLED === true && !!document.body && !!$('cfsSection') && !!$('cfs_appliedAffinity');
     };
-    // Marks each badge's circled character for the stylesheet's ring and takes it out of the badge's spoken name.
+    // Marks each badge's circled character for the stylesheet (hidden on screen) and takes it out of the badge's spoken name.
     api.mark = function(){
       let n = 0;
       const box = $('cfs_appliedAffinity');

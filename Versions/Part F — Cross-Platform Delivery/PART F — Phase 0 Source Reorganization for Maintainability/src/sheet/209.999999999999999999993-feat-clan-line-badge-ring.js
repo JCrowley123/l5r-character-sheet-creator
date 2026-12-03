@@ -6,9 +6,10 @@
   //    the bottom (the carousel's rule for every grid), and Family and School each have an Apply button under them, so
   //    the Clan picker sat lower on a laptop. This unit's stylesheet alone does it, for that one row.
   // 2. Each Affinity and Deficiency badge (050's renderAppliedSchoolAffinity) ends in a written circled-letter i, drawn
-  //    as a capital in the badge's capitals. On screen it becomes the agreed ring i, drawn by this unit's stylesheet in
-  //    the badge's colour and sized to the badge; the character stays in the badge, hidden from screen readers here,
-  //    so the badge is read by its words alone ("Affinity Earth"). The badges are drawn again on every recalculation,
+  //    as a capital in the badge's capitals. Revision 1 (round-4 board, 3 December 2026, "Approve: no i on the badges"):
+  //    on screen the character is hidden by this unit's stylesheet, so each badge is its words alone; the character
+  //    stays in the badge, hidden from screen readers here too, so the badge is read "Affinity Earth". The whole badge
+  //    is still the button that opens its window. The badges are drawn again on every recalculation,
   //    so the mark is put back each time (a MutationObserver on the badges' box, child list only: it writes only the
   //    new badges' attributes, so it cannot feed itself). A tap on a badge does what it did. Nothing is saved.
   const CLAN_LINE_BADGE_RING_ENABLED = true;
@@ -19,7 +20,7 @@
     api.enabled = function(){
       return CLAN_LINE_BADGE_RING_ENABLED === true && !!document.body && !!$('cfsSection') && !!$('cfs_appliedAffinity');
     };
-    // Marks each badge's circled character for the stylesheet's ring and takes it out of the badge's spoken name.
+    // Marks each badge's circled character for the stylesheet (hidden on screen) and takes it out of the badge's spoken name.
     api.mark = function(){
       let n = 0;
       const box = $('cfs_appliedAffinity');

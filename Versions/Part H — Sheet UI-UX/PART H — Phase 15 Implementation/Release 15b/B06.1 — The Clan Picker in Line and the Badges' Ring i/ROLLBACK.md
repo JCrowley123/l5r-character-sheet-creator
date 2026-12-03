@@ -11,12 +11,12 @@ B06.1 is one independently removable unit of Release 15b, group 3 (reference tex
 | Kind | Item |
 |---|---|
 | Fragment | `src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js`. Holds `LR15` and the switch. Marks each Affinity and Deficiency badge's circled character (`.badge-hint`) with `.lr15-ring` and `aria-hidden="true"`, and marks them again each time 050's `renderAppliedSchoolAffinity()` draws the badges (a `MutationObserver` on `#cfs_appliedAffinity`, child list only, writing only the new badges' attributes). Marks the page `body.lr15-on`. |
-| Stylesheet | `src/css/1160-clan-line-badge-ring.css`: on screen only, the Clan & School card's row of pickers lined up at the top (`#cfsSection > .grid`); each marked character hidden (font-size 0) and the ring i drawn round an `::after`, 18 px, in the badge's colour, with a −2 px block margin so the badge keeps its height. |
+| Stylesheet | `src/css/1160-clan-line-badge-ring.css`: on screen only, the Clan & School card's row of pickers lined up at the top (`#cfsSection > .grid`); each marked character hidden (`display: none`; revision 1, the owner's round-4 answer: no i on the badges). |
 | Manifest | The two entries naming those files: the stylesheet after B06's (`1159`), the script after B16's. |
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `clan-line-badge-ring-seam` (a guarded `Object.assign`), right after B16's. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`, after B16's. |
 
-It adds no save field and no storage key, and it changes no text: the badges keep their character, hidden on screen only. Its names: `CLAN_LINE_BADGE_RING_ENABLED`, `LR15`, `lr15-on`, `lr15-ring`.
+It adds no save field and no storage key, and it changes no text: the badges keep their character, hidden on screen only (revision 1: nothing drawn in its place). Its names: `CLAN_LINE_BADGE_RING_ENABLED`, `LR15`, `lr15-on`, `lr15-ring`.
 
 ## How to remove it
 

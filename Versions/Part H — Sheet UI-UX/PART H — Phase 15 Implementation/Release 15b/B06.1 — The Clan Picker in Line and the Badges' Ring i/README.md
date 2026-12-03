@@ -42,3 +42,20 @@ Group 3 (reference text): B06's revision. On the device round (1 December 2026) 
 - **Test character for the device round:** `qa/B06.1 Kuni Shugenja.json`, the audit's dense Kuni Shugenja (A03's fixture), importable with Import JSON. The harness imports the same character.
 - **Removal chain registry:** B06.1 registered after B16.
 - **Preview** (`claude-release-15b-b06-1`): page, service worker, manifest and icons match the branch's build byte for byte; on the deployed files the group's six harnesses and the touched layers passed, **2,010/2,010** (`G3 — Reference Text/qa/preview-b06-1.log`).
+
+## Revision 1 (3 December 2026): the badges without their i
+
+On the B06.1 device round the owner marked **Revise** and wrote (verbatim in DEVICE-CHECKS.md, "Round 2 device checks"):
+
+> I wonder if tapping the affinities badge opens up the same info as the "i" tool tip I wonder what is the point in having the separate tool tip "i" icon and I wonder if it should just be removed
+
+Round-4 board, card `b06noi`, **Approve: no i on the badges** (16:51 UTC, 3 December 2026; records in MOCKUP.md, "Round 4"). The owner's word to build: "Yes, after reset".
+
+- **The change:** the stylesheet hides each badge's marked character (`display: none`) instead of drawing the ring; the ring's rules and the badge's centring are gone. The script is unchanged in what it does (it marks the character and takes it out of the spoken name); its comments now say "hidden". The Clan picker's line-up is unchanged.
+- **On screen:** each badge is its words alone ("Affinity Earth", "Deficiency Air"), still one button that opens its window; 30 px tall with the web fonts, 27 px narrower than with the ring.
+- **Build:** `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727`, 17,849,809 bytes, on branch `claude/release-15b-b06-1-r1` (from `claude/release-15b-b06-1`, with the round-2 device answers and the round-4 records carried over). It replaces revision 0's `fb7fdee5…ce24`. B16's build, below it, is unchanged.
+- **Own harness:** 15/15 (`qa/run-r1.log`); 9/15 without the unit (`qa/without-unit-r1.log`). `LR-RING-DRAWN-PHONE`, `LR-RING-PLAY-PHONE` and `LR-RING-AFTER-REDRAW-PHONE` now check that no i shows on either badge (character hidden, nothing drawn, out of the spoken name); the ids are kept.
+- **Removal:** 10/10 (`qa/removal-r1.log`), the predecessor B16 unchanged.
+- **The layers it touches:** 22/22 harnesses, 1,193/1,193 checks (`qa/light/touched-r1/`, `qa/light-touched-r1.out`), the same set as revision 0. None needed changing.
+- **Device checklist:** https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc (owner's default style), mirrored in DEVICE-CHECKS.md, "Round 3 device checks".
+- **B19** (paused, `claude/release-15b-b19`) was built on revision 0; when resumed it moves onto this revision, and its remover's and removal test's predecessor hash becomes `598a70f0…a727`.

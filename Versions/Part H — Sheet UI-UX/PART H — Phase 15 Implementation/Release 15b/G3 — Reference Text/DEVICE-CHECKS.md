@@ -164,3 +164,17 @@ Preview: [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-charact
 | 6 | Tapping a badge opens its window as before (the Affinity's details for Earth); OK closes it |
 | 7 | After switching Manage → Play → Manage, the ring is still there on both badges |
 | 8 | With VoiceOver on, a badge is read "Affinity Earth" (or "Deficiency Air") with nothing after it (optional) |
+
+## Round 3 device checks: B06.1 revision 1 (the badges without their i)
+
+3 December 2026 (Claude), in the owner's default style. **The owner's checklist** is the Claude Doc [15b Group 3 Round 3 Device Checklist](https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc). **Results:** not yet.
+
+Preview: [claude-release-15b-b06-1-r1](https://claude-release-15b-b06-1-r1.l5r-character-sheet-creator.pages.dev/), compared with [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-character-sheet-creator.pages.dev/). Test character: `B06.1 Kuni Shugenja.json`.
+
+| # | Check |
+|---|---|
+| 1 | The Affinity and Deficiency badges show their words only ("Affinity Earth", "Deficiency Air"), with no i, in Manage and in Play |
+| 2 | Tapping a badge opens its window as before (the Affinity's details for Earth); OK closes it |
+| 3 | The badges are no taller than on the B06.1 preview, and a little narrower |
+| 4 | Laptop, Manage: the Clan picker still sits level with Family and School (on the iPhone: Not run) |
+| 5 | With VoiceOver on, a badge is read "Affinity Earth" (or "Deficiency Air") with nothing after it (optional) |
