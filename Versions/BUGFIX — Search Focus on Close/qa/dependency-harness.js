@@ -34,7 +34,7 @@ async function main() {
       if (opened) {
         const id = await page.locator('.s14-row').first().getAttribute('data-id');
         await page.locator('.s14-row').first().click();
-        await page.click('.s14-detail [data-s14="back"]');
+        await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
         await page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))));
         focus = await page.evaluate(id => document.activeElement && document.activeElement.dataset && document.activeElement.dataset.id === id
           ? 'row' : 'lost', id);

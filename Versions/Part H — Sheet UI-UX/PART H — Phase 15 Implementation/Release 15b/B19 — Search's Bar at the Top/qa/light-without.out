@@ -1,0 +1,12 @@
+OK   62/62  PART K — Phase 14 Search/qa/search-harness.js  (5 s)
+OK   30/30  BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js  (3 s)
+OK   44/44  PART K — Phase 14.1 Search Facets/qa/facets-harness.js  (3 s)
+OK   14/14  PART K — Phase 14.1 Search Facets/qa/dependency-harness.js  (7 s)
+OK   30/30  PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js  (2 s)
+OK   12/12  BUGFIX — Search Focus on Close/qa/search-focus-harness.js  (3 s)
+OK   15/15  BUGFIX — Search Focus on Close/qa/dependency-harness.js  (5 s)
+OK   32/32  PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js  (2 s)
+OK   40/40  PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js  (2 s)
+OK   19/19  Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js  (1 s)
+OK   20/20  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js  (2 s)
+LIGHT 11/11 harnesses, 318/318 checks

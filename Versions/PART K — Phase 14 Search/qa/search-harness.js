@@ -289,14 +289,14 @@ async function main() {
         document.querySelector('.s14-row').click(); delete i.blur; return first; }), true);
       const detail = await page.evaluate(id => {
         const r = window.__L5R_TEST__.SEARCH14.get(id), d = document.querySelector('.s14-detail');
-        return {visible:!d.hidden, listHidden:document.querySelector('.s14-list').hidden, inputHidden:document.getElementById('s14Input').hidden,
+        return {visible:!d.hidden, listHidden:document.querySelector('.s14-list').hidden, inputHidden:document.getElementById('s14Input').hidden === !(window.__L5R_TEST__.SB15 && window.__L5R_TEST__.SB15.installed),
           name:d.querySelector('h3').textContent === r.name, focus:document.activeElement === d.querySelector('h3'),
           fields:JSON.stringify([...d.querySelectorAll('dt')].map((dt, i) => ({label:dt.textContent, value:d.querySelectorAll('dd')[i].textContent}))) === JSON.stringify(r.fields),
           text:[...d.querySelectorAll('.s14-text')].map(p => p.textContent).join('|') === r.text.join('|'),
           top:window.__s14Scroller().scrollTop};
       }, target);
       check('S14-DETAIL', detail, {visible:true, listHidden:true, inputHidden:true, name:true, focus:true, fields:true, text:true, top:0});
-      await page.click('.s14-detail [data-s14="back"]');
+      await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       check('S14-BACK-RESTORES', await page.evaluate(() => [document.querySelector('.s14-detail').hidden, document.querySelector('.s14-list').hidden,
         document.getElementById('s14Input').value, window.__s14Scroller().scrollTop]), [true, false, 'fire', listScroll]);
       await page.click('.s14-row');
@@ -327,13 +327,13 @@ async function main() {
       await page.waitForFunction(() => !document.getElementById('cl11View').hidden);
       const entry = await page.evaluate(id => [!document.querySelector('.s14-detail').hidden,
         document.querySelector('.s14-detail h3').textContent === window.__L5R_TEST__.SEARCH14.get(id).name, window.__s14Scroller().scrollTop], entryId);
-      if (entry[0]) await page.click('.s14-detail [data-s14="back"]');
+      if (entry[0]) await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       const back = await page.evaluate(() => [!document.querySelector('.s14-list').hidden, document.querySelector('.s14-crumb-title').textContent,
         document.getElementById('s14Input').value, window.__s14Scroller().scrollTop]);
       check('S14-STATE-KEPT', {list:keptList, entry, back, scrolled:listTop > 0},
         {list:['Spells', 'fire', true], entry:[true, true, entryTop], back:[true, 'Spells', 'fire', listTop], scrolled:true});
       await page.fill('#s14Input', '');
-      await page.click('.s14-up');
+      await page.click('.s14-up:visible, #sb15Bar [data-sb15="back"]:visible');
       check('S14-UP-TO-HOME', await page.evaluate(() => [document.querySelector('.s14-home').hidden, document.querySelector('.s14-crumb').hidden]), [false, true]);
       const ok = await page.evaluate(() => window.__L5R_TEST__.SEARCHPAGE14.open({category:'schools', text:'hida bushi'}));
       await page.click('.s14-row');

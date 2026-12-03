@@ -137,7 +137,7 @@ async function main() {
           return [d.querySelector('h3').textContent, dd ? dd.nextElementSibling.textContent : null, (d.querySelector('.s14-source') || {}).textContent,
             (d.querySelector('.s14-text') || {}).textContent];
         }));
-        await page.click('.s14-detail [data-s14="back"]');
+        await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
         await page.waitForSelector('.s14-row', {state:'visible'});
       }
       check('GIH-UI-OPENS-OWN-SCHOOL', opened, WANT_RECORDS.map((w, i) => [GIFT, w[1], w[2], ownText[i]]));

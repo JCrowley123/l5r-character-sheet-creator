@@ -1,0 +1,51 @@
+OK   70/70  PART K — Phase 11 Characters List and Save Model/qa/characters-harness.js  (85 s)
+FAIL 48/50  PART K — Phase 14 Search/qa/search-harness.js  (32 s)
+FAIL S14-DETAIL actual={"visible":true,"listHidden":true,"inputHidden":false,"name":true,"focus":true,"fields":true,"text":true,"top":0} expected={"visible":true,"listHidden":true,"inputHidden":true,"name":true,"focus":true,"fields":true,"text":true,"top":0}
+FAIL S14-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable expected="no exception"
+FAIL 28/29  BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js  (33 s)
+FAIL TB-SEARCH-EXCEPTION actual="page.click: Timeout 30000ms exceeded." expected="no exception"
+OK   25/25  PART K — Phase 11.3 App Bar/qa/appbar-harness.js  (3 s)
+OK   14/14  PART K — Phase 11.3 App Bar/qa/dependency-harness.js  (5 s)
+FAIL 29/30  PART K — Phase 14.1 Search Facets/qa/facets-harness.js  (32 s)
+FAIL F141-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded. Call log: \u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m" expected="no exception"
+FAIL 12/14  PART K — Phase 14.1 Search Facets/qa/dependency-harness.js  (6 s)
+FAIL F141-DEP-FACET-PAGE-OFF actual={"logic":3,"page":true,"bar":false,"aToZ":true,"wrapped":true,"filtered":null,"returns":null} expected={"logic":3,"page":true,"bar":false,"aToZ":true,"wrapped":false,"filtered":null,"returns":null}
+FAIL F141-DEP-FACETS-OFF actual={"logic":0,"page":true,"bar":false,"aToZ":true,"wrapped":true,"filtered":null,"returns":null} expected={"logic":0,"page":true,"bar":false,"aToZ":true,"wrapped":false,"filtered":null,"returns":null}
+FAIL 23/24  PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js  (31 s)
+FAIL REF-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m
+OK   20/20  PART K — Phase 14.2 Kata and Kiho References/qa/dependency-harness.js  (6 s)
+FAIL 1/12  BUGFIX — Search Focus on Close/qa/search-focus-harness.js  (32 s)
+FAIL SF-BACK-RETURNS-FOCUS actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-BACK-KEEPS-PLACE actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-ESCAPE-RETURNS-FOCUS actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-SECOND-ESCAPE-CLOSES actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-FILTERS-KEPT actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-NO-KEYBOARD actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-STALE-OPENER-FALLBACK actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-REOPENED-ENTRY-RETURNS-FOCUS actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-FOCUS-ELSEWHERE-LEFT actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-CHARACTER-AND-STORAGE-UNCHANGED actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL SF-NO-PAGE-ERRORS actual="not reached: page.click: Timeout 30000ms exceeded." expected="completed"
+FAIL 0/0  BUGFIX — Search Focus on Close/qa/dependency-harness.js  (31 s)
+[2m  - waiting for locator('.s14-detail [data-s14="back"]')[22m
+    `  - waiting for locator('.s14-detail [data-s14="back"]')`,
+  name: 'TimeoutError'
+FAIL 28/29  PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js  (31 s)
+FAIL REF143-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m
+OK   23/23  PART K — Phase 14.3a Skill, Weapon and Spell References/qa/dependency-harness.js  (7 s)
+OK   7/7  BUGFIX — Search Keystroke Speed/qa/speed-harness.js  (2 s)
+OK   11/11  BUGFIX — Screen Focus from the App Bar/qa/screen-focus-harness.js  (2 s)
+FAIL 34/35  PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js  (31 s)
+FAIL REF1432-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m
+OK   26/26  PART K — Phase 14.3b School, Technique, Clan and Family References/qa/dependency-harness.js  (8 s)
+FAIL 17/18  Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js  (31 s)
+FAIL FLAV91-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m
+OK   23/23  Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/dependency-harness.js  (9 s)
+OK   16/16  BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js  (4 s)
+OK   12/12  BUGFIX — Spell Names Match the Books/qa/dependency-harness.js  (5 s)
+FAIL 18/19  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js  (32 s)
+FAIL GIH-UI-EXCEPTION actual="page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.s14-detail [data-s14=\"back\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-s14=\"back\" class=\"s14-up sb15-moved\">‹ Back</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m
+OK   16/16  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/dependency-harness.js  (7 s)
+OK   187/187  PART K — Phase 13 Library/qa/library-harness.js  (81 s)
+OK   7/7  PART K — Phase 13 Library/qa/library-dependency.js  (8 s)
+LIGHT 14/25 harnesses, 695/717 checks

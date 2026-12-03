@@ -265,7 +265,7 @@ async function main() {
         [fireWant.filter(s => +s.mastery === 3).length, fireWant.filter(s => +s.mastery === 3).length + ' entries', {element:['Fire'], mastery:['3']}]);
       await page.click('.s14-row');
       check('F141-UI-HIDDEN-IN-DETAIL', [(await view()).bar, await page.evaluate(() => !document.querySelector('.s14-detail').hidden)], [false, true]);
-      await page.click('.s14-detail [data-s14="back"]');
+      await page.click('.s14-detail [data-s14="back"]:visible, #sb15Bar [data-sb15="back"]:visible');
       const back = await view();
       check('F141-UI-BACK-KEEPS-FILTERS', [back.rows, back.selects, back.filters], [both.rows, both.selects, both.filters]);
       // S11: leave Search with filters on and a scrolled list; Search again returns to the same place.
@@ -281,7 +281,7 @@ async function main() {
       const again = await view();
       check('F141-UI-RETURNS-TO-FILTERED-LIST', [again.bar, again.rows, again.selects, again.filters, Math.abs((await scroller()) - placed) <= 2, placed > 300],
         [true, kept.rows, kept.selects, {element:['Fire']}, true, true]);
-      await page.click('.s14-crumb [data-s14="up"]');
+      await page.click('.s14-crumb [data-s14="up"]:visible, #sb15Bar [data-sb15="back"]:visible');
       await page.click('[data-category="spells"]');
       const fresh = await view();
       check('F141-UI-LEAVING-CATEGORY-CLEARS', [fresh.filters, fresh.selects.map(s => s[1]), fresh.rows.length], [{}, ['', '', ''], 50]);

@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "4b873b0c57b24b102db4dc97cb5142537cb41688db79e30690b01ebfc27e24b5",
+  "expect_sha256": "183e6261f6faefe0a8047201540d8ba30909f6e5997732ca4716de547cedcd81",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
