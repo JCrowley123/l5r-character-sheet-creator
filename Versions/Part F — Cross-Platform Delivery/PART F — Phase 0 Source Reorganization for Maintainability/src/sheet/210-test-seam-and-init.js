@@ -1073,6 +1073,9 @@
   // PART H PHASE 15.2.14 BEGIN page-range-link-seam
   if(typeof PR15 === 'object' && PR15) Object.assign(window.__L5R_TEST__, {PR15, PAGE_RANGE_LINK_ENABLED});
   // END PR15 page-range-link-seam
+  // PART H PHASE 15.2.11.1 BEGIN clan-line-badge-ring-seam
+  if(typeof LR15 === 'object' && LR15) Object.assign(window.__L5R_TEST__, {LR15, CLAN_LINE_BADGE_RING_ENABLED});
+  // END LR15 clan-line-badge-ring-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

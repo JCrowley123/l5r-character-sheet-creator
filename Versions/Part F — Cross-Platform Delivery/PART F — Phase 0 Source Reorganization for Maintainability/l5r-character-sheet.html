@@ -8299,6 +8299,49 @@ html body.cn15-on #disadvList button.ghost.lm7-roll{min-width:28px; min-height:0
   }
 }
 
+/* PART H PHASE 15.2.11.1 — Release 15b, B06.1: B06's revision (owner, group 3 round-2 board, 3 December 2026, cards
+   "b06clan" and "b06ring", each "Approve"). On screen only; print keeps the card as it was.
+   1. The Clan & School card's row of pickers lines up at the top, so in Manage the Clan picker sits level with Family
+      and School (the carousel's grid rule lines every grid's cells up at the bottom; this row alone is changed).
+   2. The Affinity and Deficiency badges' circled character gives way to the sheet's ring i (A04's look: a ring in the
+      line's colour with an upright serif i), 18 px, set so the badge keeps its height whatever font it is drawn in. The character is hidden
+      (font-size 0) and the ring drawn round an ::after; this unit's script marks the character (.lr15-ring).
+   Waits for body.lr15-on, which this unit's switch sets. */
+@media screen {
+  html body.lr15-on #cfsSection > .grid {
+    align-items: start;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge {
+    align-items: center;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 18px;
+    height: 18px;
+    margin-left: 4px;
+    margin-block: -2px; /* the ring may reach into the badge's padding, so it never makes the badge taller */
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 0;
+    line-height: 1;
+    opacity: 1;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring::after {
+    content: 'i';
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+}
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -60420,6 +60463,57 @@ return fontkitCache=module.exports;}
   if(PAGE_RANGE_LINK_ENABLED) PR15.install();
   // ============ END PART H PHASE 15.2.14 PR15 ============
 
+  // ============ PART H PHASE 15.2.11.1 — THE CLAN PICKER IN LINE, AND THE BADGES' RING I ============
+  // Phase 15, Release 15b, unit B06.1: B06's revision after the owner's device round (1 December 2026, B06 "Revise").
+  // Approved on group 3's round-2 board, 3 December 2026: "In Manage, the Clan picker lines up with Family and School"
+  // and "The Affinity and Deficiency badges end in the agreed ring i", each "Approve", no note.
+  // 1. On screen, the Clan & School card's three pickers line up at the top in Manage. Their row lined its cells up at
+  //    the bottom (the carousel's rule for every grid), and Family and School each have an Apply button under them, so
+  //    the Clan picker sat lower on a laptop. This unit's stylesheet alone does it, for that one row.
+  // 2. Each Affinity and Deficiency badge (050's renderAppliedSchoolAffinity) ends in a written circled-letter i, drawn
+  //    as a capital in the badge's capitals. On screen it becomes the agreed ring i, drawn by this unit's stylesheet in
+  //    the badge's colour and sized to the badge; the character stays in the badge, hidden from screen readers here,
+  //    so the badge is read by its words alone ("Affinity Earth"). The badges are drawn again on every recalculation,
+  //    so the mark is put back each time (a MutationObserver on the badges' box, child list only: it writes only the
+  //    new badges' attributes, so it cannot feed itself). A tap on a badge does what it did. Nothing is saved.
+  const CLAN_LINE_BADGE_RING_ENABLED = true;
+
+  const LR15 = (function(){
+    const api = {installed: false, marked: 0};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return CLAN_LINE_BADGE_RING_ENABLED === true && !!document.body && !!$('cfsSection') && !!$('cfs_appliedAffinity');
+    };
+    // Marks each badge's circled character for the stylesheet's ring and takes it out of the badge's spoken name.
+    api.mark = function(){
+      let n = 0;
+      const box = $('cfs_appliedAffinity');
+      if(!box) return 0;
+      box.querySelectorAll('.school-affinity-badge .badge-hint').forEach(function(h){
+        if(h.classList.contains('lr15-ring')) return;
+        h.classList.add('lr15-ring');
+        h.setAttribute('aria-hidden', 'true');
+        n++;
+      });
+      api.marked += n;
+      return n;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.mark();
+      // UI hook: 050's renderAppliedSchoolAffinity() replaces the badges (innerHTML) on every recalculation.
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(function(){ try { api.mark(); } catch(e){} }).observe($('cfs_appliedAffinity'), {childList: true});
+      }
+      document.body.classList.add('lr15-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+  if(CLAN_LINE_BADGE_RING_ENABLED) LR15.install();
+  // ============ END PART H PHASE 15.2.11.1 LR15 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -61495,6 +61589,9 @@ return fontkitCache=module.exports;}
   // PART H PHASE 15.2.14 BEGIN page-range-link-seam
   if(typeof PR15 === 'object' && PR15) Object.assign(window.__L5R_TEST__, {PR15, PAGE_RANGE_LINK_ENABLED});
   // END PR15 page-range-link-seam
+  // PART H PHASE 15.2.11.1 BEGIN clan-line-badge-ring-seam
+  if(typeof LR15 === 'object' && LR15) Object.assign(window.__L5R_TEST__, {LR15, CLAN_LINE_BADGE_RING_ENABLED});
+  // END LR15 clan-line-badge-ring-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

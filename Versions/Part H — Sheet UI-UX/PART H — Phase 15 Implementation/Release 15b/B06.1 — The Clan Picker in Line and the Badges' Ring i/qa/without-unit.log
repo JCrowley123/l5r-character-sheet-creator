@@ -1,0 +1,22 @@
+  detail LR-SEAM-LAPTOP: {"seam":false,"on":false}
+  detail LR-CLAN-LEVEL-MANAGE-LAPTOP: {"clan":{"top":299,"bottom":334,"left":153,"right":524,"label":281},"family":{"top":261,"bottom":296,"left":534,"right":906,"label":243},"school":{"top":261,"bottom":296,"left":916,"right":1287,"label":243},"applyFamily":{"top":314,"left":534,"right":906},"applySchool":{"top":314,"left":916,"right":1287}}
+  detail LR-RING-DRAWN-PHONE: [{"id":"cfs_affinityBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null},{"id":"cfs_deficiencyBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null}]
+  detail LR-RING-SPOKEN-PHONE: {"names":[0,0],"hidden":[null,null]}
+  detail LR-RING-PLAY-PHONE: [{"id":"cfs_affinityBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null},{"id":"cfs_deficiencyBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null}]
+  detail LR-RING-AFTER-REDRAW-PHONE: {"fresh":true,"p":[{"id":"cfs_affinityBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null},{"id":"cfs_deficiencyBadgeBtn","height":25,"hintFont":"10.56px","ring":{"w":11,"h":12,"radius":"0px","border":"0px","style":"none"},"after":{"content":"none","transform":"uppercase","style":"normal"},"hidden":null}]}
+FAIL LR-SEAM-LAPTOP
+FAIL LR-CLAN-LEVEL-MANAGE-LAPTOP
+PASS LR-APPLY-UNDER-LAPTOP
+PASS LR-PLAY-LEVEL-LAPTOP
+PASS LR-NO-ERRORS-LAPTOP
+PASS LR-PHONE-STACK-UNCHANGED
+FAIL LR-RING-DRAWN-PHONE
+FAIL LR-RING-SPOKEN-PHONE
+PASS LR-BADGE-HEIGHT-PHONE
+PASS LR-BADGE-OPENS-PHONE
+FAIL LR-RING-PLAY-PHONE
+FAIL LR-RING-AFTER-REDRAW-PHONE
+PASS LR-PRINT-UNCHANGED-PHONE
+PASS LR-NOTHING-SAVED-PHONE
+PASS LR-NO-ERRORS-PHONE
+9/15 checks passed

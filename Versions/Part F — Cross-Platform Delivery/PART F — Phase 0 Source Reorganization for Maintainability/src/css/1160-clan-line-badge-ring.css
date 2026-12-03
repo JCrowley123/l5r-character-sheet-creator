@@ -1,0 +1,42 @@
+/* PART H PHASE 15.2.11.1 — Release 15b, B06.1: B06's revision (owner, group 3 round-2 board, 3 December 2026, cards
+   "b06clan" and "b06ring", each "Approve"). On screen only; print keeps the card as it was.
+   1. The Clan & School card's row of pickers lines up at the top, so in Manage the Clan picker sits level with Family
+      and School (the carousel's grid rule lines every grid's cells up at the bottom; this row alone is changed).
+   2. The Affinity and Deficiency badges' circled character gives way to the sheet's ring i (A04's look: a ring in the
+      line's colour with an upright serif i), 18 px, set so the badge keeps its height whatever font it is drawn in. The character is hidden
+      (font-size 0) and the ring drawn round an ::after; this unit's script marks the character (.lr15-ring).
+   Waits for body.lr15-on, which this unit's switch sets. */
+@media screen {
+  html body.lr15-on #cfsSection > .grid {
+    align-items: start;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge {
+    align-items: center;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 18px;
+    height: 18px;
+    margin-left: 4px;
+    margin-block: -2px; /* the ring may reach into the badge's padding, so it never makes the badge taller */
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 0;
+    line-height: 1;
+    opacity: 1;
+  }
+  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring::after {
+    content: 'i';
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+}

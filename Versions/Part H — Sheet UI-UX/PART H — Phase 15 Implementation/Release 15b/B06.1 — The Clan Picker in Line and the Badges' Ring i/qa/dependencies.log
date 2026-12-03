@@ -1,0 +1,18 @@
+fragment : src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js
+marker   : PART H PHASE 15.2.11.1
+surface  : 4 name(s) -- CLAN_LINE_BADGE_RING_ENABLED, LR15, lr15-on, lr15-ring
+
+src\css\1160-clan-line-badge-ring.css
+    own      7  [PART H PHASE 15.2.11.1 +6]  (font-size 0) and the ring drawn round an ::after; this unit's script marks the character (.lr15
+    own      8  [PART H PHASE 15.2.11.1 +7]  Waits for body.lr15-on, which this unit's switch sets. */
+    own     10  [PART H PHASE 15.2.11.1 +9]  html body.lr15-on #cfsSection > .grid {
+    own     13  [PART H PHASE 15.2.11.1 +12]  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge {
+    own     16  [PART H PHASE 15.2.11.1 +15]  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring {
+    own     32  [PART H PHASE 15.2.11.1 +31]  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring::after {
+
+src\sheet\210-test-seam-and-init.js
+    own   1077  [PART H PHASE 15.2.11.1 +1]  if(typeof LR15 === 'object' && LR15) Object.assign(window.__L5R_TEST__, {LR15, CLAN_LINE_BADGE_R
+    own   1078  [PART H PHASE 15.2.11.1 +2]  // END LR15 clan-line-badge-ring-seam
+
+every reference is inside a block PART H PHASE 15.2.11.1 owns -- surgical removal covers all of them.
+exit 0

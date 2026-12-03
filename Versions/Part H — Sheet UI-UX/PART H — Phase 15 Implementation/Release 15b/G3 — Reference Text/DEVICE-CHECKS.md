@@ -128,3 +128,32 @@ Built on stacked branches from `main` `4dadac7c` (B18 live) after the owner's "B
 - **Code review** (read-only, the group's diff against `4dadac7c`): `qa/code-review.md`. Seven questions checked, six low findings recorded; nothing needed a change.
 - **Previews** (Cloudflare, one per branch): each page, service worker, manifest and icons match the branch's committed build byte for byte (`qa/preview-files.log`). On B16's preview, which carries all five units, the group's five harnesses and the 40 touched-layer harnesses passed on the deployed files: **45 harnesses, 1,995/1,995 checks** (`qa/preview-b16.log`, `qa/hosted-preview/claude-release-15b-b16/`).
 - **B10, B11 and B11.1 depend on Search** (Phase 14), and B16 on the Library (Phase 13): those removers refuse while the units are present. Declared in both ROLLBACK files of each pair. B06 names neither.
+
+## Round 2 device checks: B06.1 (B06's revision)
+
+3 December 2026 (Claude). In the owner's default checklist style (1 December): each unit's preview link at the start of its section, a Comments column after Laptop Edge, Pass / Fail / Not run on each check, and an importable test character where a check needs one.
+
+**The owner's checklist** is the Claude Doc [15b Group 3 Round 2 Device Checklist](https://claude.ai/artifact/SjJocarYsyvdXMfo7UjSP4). This section mirrors it; the owner's results are recorded here, verbatim, when they come.
+
+**Results:** not yet.
+
+| Unit | Preview | Compared with | Checks |
+|---|---|---|---|
+| B06.1 The Clan picker in line and the badges' ring i | [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-character-sheet-creator.pages.dev/) | [claude-release-15b-b16](https://claude-release-15b-b16.l5r-character-sheet-creator.pages.dev/) (the build checked on round 1) | 1–8 |
+
+**Test character:** `B06.1 Kuni Shugenja.json` (in `B06.1 — The Clan Picker in Line and the Badges' Ring i/qa/`, and sent to the owner in the chat): a Crab Kuni Shugenja with School applied, Affinity Earth and Deficiency Air. Import it on each preview with Import JSON on the Characters screen, then open it.
+
+### B06.1 · The Clan picker in line and the badges' ring i
+
+Preview: [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-character-sheet-creator.pages.dev/), compared with [claude-release-15b-b16](https://claude-release-15b-b16.l5r-character-sheet-creator.pages.dev/). Import B06.1 Kuni Shugenja and go to the Clan & School page.
+
+| # | Check |
+|---|---|
+| 1 | Laptop, Manage: the Clan, Family and School labels and pickers sit level; Apply Family and Apply School stay under Family and School (on the iPhone the pickers stack: mark Not run) |
+| 2 | iPhone, Manage: the three pickers sit one under the other, as before (on the laptop: mark Not run) |
+| 3 | Play: the pickers look as before (in line on the laptop, stacked on the iPhone) |
+| 4 | The Affinity and Deficiency badges each end in a ring with an upright lower-case i, in the badge's own colour; no circled capital I |
+| 5 | The badges are no taller than on the B16 preview |
+| 6 | Tapping a badge opens its window as before (the Affinity's details for Earth); OK closes it |
+| 7 | After switching Manage → Play → Manage, the ring is still there on both badges |
+| 8 | With VoiceOver on, a badge is read "Affinity Earth" (or "Deficiency Air") with nothing after it (optional) |
