@@ -135,7 +135,14 @@ Built on stacked branches from `main` `4dadac7c` (B18 live) after the owner's "B
 
 **The owner's checklist** is the Claude Doc [15b Group 3 Round 2 Device Checklist](https://claude.ai/artifact/SjJocarYsyvdXMfo7UjSP4). This section mirrors it; the owner's results are recorded here, verbatim, when they come.
 
-**Results:** not yet.
+**Results** (read from the doc on 3 December 2026, rev 189; the owner's message in the chat: "I have answered the device checklist"):
+- Checks 1–7: **Pass** on iPhone Safari and on Laptop Edge (14/14). Check 8 (VoiceOver, optional): **Not run** on both.
+- Decision, marked in the doc by the owner: B06.1 **Revise**.
+- The owner's comment on check 6 (tapping a badge opens its window), verbatim:
+
+> I wonder if tapping the affinities badge opens up the same info as the "i" tool tip I wonder what is the point in having the separate tool tip "i" icon and I wonder if it should just be removed
+
+How it is read (Claude): a tap anywhere on a badge, ring i included, opens the same window; the ring is not a separate control, only a sign that the badge can be tapped. The owner asks whether it should go. Nothing is changed yet; a card comes first.
 
 | Unit | Preview | Compared with | Checks |
 |---|---|---|---|
