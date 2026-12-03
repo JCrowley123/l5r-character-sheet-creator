@@ -177,4 +177,23 @@ Same environment as round 1 (REPRODUCTION.md): the project's QA Chromium through
 
 ### The owner's answers (round 2)
 
-Not yet answered.
+Read from the board's store (collection `answers`, 3 documents) on 3 December 2026 and recorded here as they came in. No `NOTE` document was left. The owner's message in the chat: "I have answered in the borad".
+
+| Card | Answer, verbatim | Time (UTC) |
+|---|---|---|
+| `b06clan` · In Manage, the Clan picker lines up with Family and School | **Approve** | 15:27, 3 December |
+| `b06ring` · The Affinity and Deficiency badges end in the agreed ring i | **Approve** | 15:28, 3 December |
+| `s14nav` · Search keeps Back, the search box and Home in a bar at the top | **Change it** | 15:30, 3 December |
+
+The owner's note on `s14nav`, verbatim:
+
+> I like the idea of the bar and what to approve the bar, with it being hidden while scrolling
+>
+> The one thing I don't like at the moment is the idea that you can see the text behind it as it scrolls past.
+>
+> I think the search bat should not have that gap that you can see behind
+
+How it is read (Claude):
+
+- **B06's revision** is approved as shown on both cards: the three pickers line up at the top in Manage; each badge ends in the ring i, sized to the badge. Building it still needs the owner's word.
+- **Search's bar** is wanted, with the second option's behaviour: hidden while scrolling down and back on scrolling up. The change asked for: no gap round the bar through which the list shows as it scrolls past. In the round-2 pictures the bar left a strip above it (under the Characters screen's tab row) and a margin at each side, where the cards behind showed through. Revised: the bar fills Search's whole width and sits directly under the tab row, with nothing showing above or beside it. A revised card is drawn before anything is built.
