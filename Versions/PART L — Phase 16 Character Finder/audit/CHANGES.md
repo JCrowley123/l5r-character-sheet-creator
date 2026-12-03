@@ -142,3 +142,13 @@ every test together and give the best result measured: best match +0.17, top six
 9th, 15th (the group rule stays 2 of 5: try 1's answers describe a general and protector, and tries 2 and 3 never chose
 "Fast and mobile"). Suzume + scholar is a better candidate for the Kakita finding than option B (46%, which fails
 max_share). Held until the owner lifts the freeze; scripts in the session scratchpad (labels/).
+
+## Group codes kept out of the group test
+
+A code goes here when the player wanted a School the finder does not have, so the group test (each player's real
+School in their top six) cannot judge it. Decided by the owner, 3 December 2026: keep such codes out of
+known-characters.json and record them here until we know what the School is.
+
+| Recorded | Player wanted | Code | What happened |
+|---|---|---|---|
+| 3 December 2026 | Togashi Chronicler (not one of the app's 105 Schools; the only web mention is a fan document in 5th edition terms, source unconfirmed) | v2\|magic:1\|complexity:2\|niche:1\|approach:2\|fight:4\|ambition:3\|home:9\|rules:2\|bushido:4\|faith:1\|companion:5\|death:3 | Nearest School, the Togashi Tattooed Order, was 4th in the prototype and 3rd on the page (Also worth a look); first was Tengoku's Fist, 38.7 to 36.0. "On the road" decided it (Tengoku's Fist +3.7, Togashi 0): with "mountains" or "no preference" the Togashi comes first; giving back the road home that Rule B removed still leaves it 3rd. Honesty and informants scored only for investigators. |
