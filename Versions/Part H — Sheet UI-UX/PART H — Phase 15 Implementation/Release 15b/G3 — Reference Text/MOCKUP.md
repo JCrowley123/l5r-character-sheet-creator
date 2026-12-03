@@ -211,4 +211,10 @@ The owner's word, by the next-step button under "Build B06's revision and draw t
 
 ### The owner's answers (round 3)
 
-Not yet answered.
+Read from the board's store (collection `answers`, 1 document) on 3 December 2026. No `NOTE` document was left. The owner's message in the chat: "I have answered in the board".
+
+| Card | Answer, verbatim | Time (UTC) | Owner's note |
+|---|---|---|---|
+| `s14nav2` · Search’s bar hides while you scroll down, comes back when you scroll up, and leaves no gap | **Approve** | 15:50, 3 December | (none) |
+
+Read as: the Search bar is approved as the round-3 card shows it, as a new unit of its own (Search, Part K's page; not part of B06). Building it still needs the owner's word.

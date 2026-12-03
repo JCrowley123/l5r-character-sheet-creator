@@ -26,7 +26,8 @@ UNITS = [('B06', 'PART H PHASE 15.2.11', R15B / 'B06 — The School in One Line/
          ('B10', 'PART H PHASE 15.2.12', R15B / 'B10 — Old Spell Names Kept for Search Only/qa/old-names-harness.js'),
          ('B11', 'PART H PHASE 15.2.13', R15B / 'B11 — Blackmail on Four Different People/qa/blackmail-words-harness.js'),
          ('B11.1', 'PART H PHASE 15.2.13.1', R15B / 'B11.1 — Every Counted Requirement in Search/qa/counted-requirements-harness.js'),
-         ('B16', 'PART H PHASE 15.2.14', R15B / 'B16 — One Link for a Page Range/qa/page-range-harness.js')]
+         ('B16', 'PART H PHASE 15.2.14', R15B / 'B16 — One Link for a Page Range/qa/page-range-harness.js'),
+         ('B06.1', 'PART H PHASE 15.2.11.1', R15B / "B06.1 — The Clan Picker in Line and the Badges' Ring i/qa/line-ring-harness.js")]
 # Each unit's count is read from its own pinned list (G3's lesson: a revision that changes the pins cannot leave a stale number).
 UNITS = [(u, m, h, len(json.load(open(h.parent / 'expected-checks.json', encoding='utf-8'))['checks'])) for u, m, h in UNITS]
 SPLASH = F / 'PART F — Phase 0.6.2 Splash Screen/qa/splash-harness.js'
