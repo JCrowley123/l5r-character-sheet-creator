@@ -1,0 +1,127 @@
+{
+ "source_sha256": "7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56",
+ "bytes": 17845403,
+ "captured_utc": "2026-12-03T15:33:58.437Z",
+ "cards": {
+  "s14nav2": {
+   "places": [
+    {
+     "name": "Scrolling down the Schools list, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r3-phone-down-now.png",
+      "after": "r3-phone-down-after.png"
+     },
+     "bar": {
+      "panelPadding": {
+       "top": 16,
+       "left": 16,
+       "right": 16
+      },
+      "barHeight": 61
+     },
+     "under": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     }
+    },
+    {
+     "name": "Then scrolling up a little: the bar comes back, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r3-phone-up-r2.png",
+      "after": "r3-phone-up-after.png"
+     },
+     "round2": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     },
+     "under": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     }
+    },
+    {
+     "name": "A long entry (Bayushi Courtier) near its end, after scrolling up a little, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r3-phone-entry-now.png",
+      "after": "r3-phone-entry-after.png"
+     },
+     "under": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     }
+    },
+    {
+     "name": "The top of the Schools list, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r3-phone-top-now.png",
+      "after": "r3-phone-top-after.png"
+     },
+     "bar": {
+      "panelPadding": {
+       "top": 16,
+       "left": 16,
+       "right": 16
+      },
+      "barHeight": 61
+     }
+    },
+    {
+     "name": "Scrolling down the Schools list, on a laptop",
+     "device": "laptop",
+     "files": {
+      "now": "r3-laptop-down-now.png",
+      "after": "r3-laptop-down-after.png"
+     },
+     "bar": {
+      "panelPadding": {
+       "top": 16,
+       "left": 356,
+       "right": 356
+      },
+      "barHeight": 61
+     },
+     "under": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     }
+    },
+    {
+     "name": "Then scrolling up a little: the bar comes back, on a laptop",
+     "device": "laptop",
+     "files": {
+      "now": "r3-laptop-up-r2.png",
+      "after": "r3-laptop-up-after.png"
+     },
+     "round2": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     },
+     "under": {
+      "y": 2,
+      "left": "nav.ab113-bar",
+      "middle": "button.ab113-item",
+      "right": "nav.ab113-bar"
+     }
+    }
+   ]
+  }
+ },
+ "errors": [],
+ "measured": {}
+}

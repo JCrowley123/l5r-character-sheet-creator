@@ -197,3 +197,18 @@ How it is read (Claude):
 
 - **B06's revision** is approved as shown on both cards: the three pickers line up at the top in Manage; each badge ends in the ring i, sized to the badge. Building it still needs the owner's word.
 - **Search's bar** is wanted, with the second option's behaviour: hidden while scrolling down and back on scrolling up. The change asked for: no gap round the bar through which the list shows as it scrolls past. In the round-2 pictures the bar left a strip above it (under the Characters screen's tab row) and a margin at each side, where the cards behind showed through. Revised: the bar fills Search's whole width and sits directly under the tab row, with nothing showing above or beside it. A revised card is drawn before anything is built.
+
+## Round 3 (3 December 2026): Search's bar, revised
+
+The owner's word, by the next-step button under "Build B06's revision and draw the revised Search bar card?":
+
+> Yes, both
+
+- **Board (private artifact):** https://claude.ai/artifact/Y3Z6kbn3vKY547LwsxSB2M, one card (`s14nav2`), declaring `db` only; answers save in collection `answers` (`s14nav2`, `NOTE`), empty after publishing. A copy is [mockups/G3-ROUND3-MOCKUPS.html](mockups/G3-ROUND3-MOCKUPS.html). Drawn on the same build as round 2 (B16's, `7df755ec…ee56`).
+- **The card:** the bar as round 2 (“‹ Back”, the search box, “Home”; the page's own “‹ All categories” and the entry's “‹ Back” move into it; the box alone on Search's start), with the owner's changes: it **slides away while scrolling down and comes back on scrolling up**, and it **reaches the panel's edges**. Search scrolls in a panel with 16 px of padding on a phone; round 2's bar stopped at that padding, leaving a strip above it (under the tab row) and a margin at each side where the list showed through. Revised, it sits right under the tab row and runs the full width. With a keyboard it also comes back whenever one of its controls has focus. On a laptop its background runs the panel's width and its controls keep the page's width. 61 px tall on a phone.
+- **Answers offered:** Approve (recommended), Change it, No bar (keep Search as now).
+- **Reproduction:** `qa/mockup-r2/cards-r3.cjs` → `cards-r3.json` (10 pictures, no page errors), `build_board_r3.py`, `board-checks-r3.json` (phone and laptop, light and dark: no errors, no sideways scroll, every picture loaded).
+
+### The owner's answers (round 3)
+
+Not yet answered.
