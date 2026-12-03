@@ -218,3 +218,16 @@ Read from the board's store (collection `answers`, 1 document) on 3 December 202
 | `s14nav2` · Search’s bar hides while you scroll down, comes back when you scroll up, and leaves no gap | **Approve** | 15:50, 3 December | (none) |
 
 Read as: the Search bar is approved as the round-3 card shows it, as a new unit of its own (Search, Part K's page; not part of B06). Building it still needs the owner's word.
+
+## Round 4 (3 December 2026): the badges without their i
+
+From the owner's B06.1 device round (Revise; comment verbatim in DEVICE-CHECKS.md, "Round 2 device checks"). To "Draw a card for taking the i off the two badges?" the owner answered "Yes, draw it", then "start now".
+
+- **Board (private artifact):** https://claude.ai/artifact/NvoPoWN9PUKvbNhJpa9m4o, one card (`b06noi`), declaring `db` only; answers in collection `answers` (`b06noi`, `NOTE`), empty after publishing. A copy is [mockups/G3-ROUND4-MOCKUPS.html](mockups/G3-ROUND4-MOCKUPS.html). Drawn on the B06.1 build the owner checked (`fb7fdee5…ce24`), with `B06.1 Kuni Shugenja.json` imported.
+- **The card:** each badge loses its ring i and is its words alone ("Affinity Earth", "Deficiency Air"); the whole badge is still the button and opens the same window (checked). 30 px tall as now; narrower, 150 → 123 px and 143 → 116 px. Read aloud as now. The same job elsewhere: none (the two badges are the only controls on the sheet tapped as a whole with an i inside). The rest of B06.1 (the Clan picker in line) is unchanged.
+- **Answers offered:** Approve (recommended), Change it, Keep the ring i.
+- **Reproduction:** `qa/mockup-r2/cards-r4.cjs` → `cards-r4.json` (6 pictures, no page errors), `build_board_r4.py`, `board-checks-r4.json` (phone and laptop, light and dark: no errors, no sideways scroll, every picture loaded).
+
+### The owner's answers (round 4)
+
+Not yet answered.

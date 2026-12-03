@@ -1,0 +1,204 @@
+{
+ "sheet_sha256": "fb7fdee5048151a488d23ef7b3b22335c2553382b443fceafac0187cef3bce24",
+ "captured_utc": "2026-12-03T16:43:38.239Z",
+ "cards": {
+  "b06noi": {
+   "places": [
+    {
+     "name": "Manage, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r4-phone-management-now.png",
+      "after": "r4-phone-management-after.png"
+     },
+     "now": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 150,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 143,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     },
+     "after": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 123,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 116,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     },
+     "tap": "Notice Earth (Element affinity): +1 effective School Rank when casting Earth spells, and when determining which Earth sp"
+    },
+    {
+     "name": "Play, on a phone",
+     "device": "phone",
+     "files": {
+      "now": "r4-phone-play-now.png",
+      "after": "r4-phone-play-after.png"
+     },
+     "now": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 150,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 143,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     },
+     "after": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 123,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 116,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Manage, on a laptop",
+     "device": "laptop",
+     "files": {
+      "now": "r4-laptop-management-now.png",
+      "after": "r4-laptop-management-after.png"
+     },
+     "now": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 150,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 143,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     },
+     "after": {
+      "badges": [
+       {
+        "id": "cfs_affinityBadgeBtn",
+        "width": 123,
+        "height": 30
+       },
+       {
+        "id": "cfs_deficiencyBadgeBtn",
+        "width": 116,
+        "height": 30
+       }
+      ],
+      "spoken": [
+       1,
+       1
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "errors": [],
+ "wide": {
+  "iInsideControl": [
+   {
+    "tab": "Clan & School",
+    "mode": "management",
+    "id": "cfs_affinityBadgeBtn",
+    "cls": "school-affinity-badge is-affinity g3-ring",
+    "text": "AFFINITY EARTH"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "management",
+    "id": "cfs_deficiencyBadgeBtn",
+    "cls": "school-affinity-badge is-deficiency g3-ring",
+    "text": "DEFICIENCY AIR"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "management",
+    "id": "cfs_affinityBadgeBtn",
+    "cls": "school-affinity-badge is-affinity g3-ring",
+    "text": "AFFINITY EARTH"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "management",
+    "id": "cfs_deficiencyBadgeBtn",
+    "cls": "school-affinity-badge is-deficiency g3-ring",
+    "text": "DEFICIENCY AIR"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "play",
+    "id": "cfs_affinityBadgeBtn",
+    "cls": "school-affinity-badge is-affinity g3-ring",
+    "text": "AFFINITY EARTH"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "play",
+    "id": "cfs_deficiencyBadgeBtn",
+    "cls": "school-affinity-badge is-deficiency g3-ring",
+    "text": "DEFICIENCY AIR"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "play",
+    "id": "cfs_affinityBadgeBtn",
+    "cls": "school-affinity-badge is-affinity g3-ring",
+    "text": "AFFINITY EARTH"
+   },
+   {
+    "tab": "Clan & School",
+    "mode": "play",
+    "id": "cfs_deficiencyBadgeBtn",
+    "cls": "school-affinity-badge is-deficiency g3-ring",
+    "text": "DEFICIENCY AIR"
+   }
+  ]
+ }
+}
