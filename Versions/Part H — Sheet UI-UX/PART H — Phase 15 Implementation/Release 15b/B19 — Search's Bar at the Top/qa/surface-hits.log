@@ -1,0 +1,5 @@
+(".\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B19 — Search's Bar at the Top\\qa\\remove-phase.py", '209.999999999999999999994-feat-search-bar.js', ['SB15', 'SEARCH_BAR_ENABLED', 'sb15', 'sb15-away', 'sb15-bar', 'sb15-bg', 'sb15-btn', 'sb15-left', 'sb15-moved', 'sb15-on', 'sb15-right', 'sb15-top'])
+(".\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B19 — Search's Bar at the Top\\qa\\remove-phase.py", '1161-search-bar.css', ['sb15-away', 'sb15-bar', 'sb15-bg', 'sb15-btn', 'sb15-left', 'sb15-moved', 'sb15-on', 'sb15-right', 'sb15-top'])
+('.\\PART K — Phase 14 Search\\qa\\remove-phase.py', '209.999999999999999999994-feat-search-bar.js', ['SEARCHPAGE14', 's14-detail', 's14-page'])
+('.\\PART K — Phase 14 Search\\qa\\remove-phase.py', '1161-search-bar.css', ['s14-input', 's14-page'])
+(older removers whose SURFACE_RE finds a name in B19's files, other than B19's own: Phase 14 Search's, as declared — B19 wraps SEARCHPAGE14.render and works with the page's own elements; Phase 14's remover refuses while B19 is present)

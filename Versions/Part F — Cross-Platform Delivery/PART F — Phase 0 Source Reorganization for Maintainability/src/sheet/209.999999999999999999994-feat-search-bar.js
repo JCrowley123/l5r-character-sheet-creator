@@ -1,0 +1,153 @@
+  // ============ PART H PHASE 15.2.15 — SEARCH'S BAR AT THE TOP ============
+  // Phase 15, Release 15b, unit B19, from the owner's device-round comment of 1 December 2026 ("when in search
+  // navigating needs to be updated ... a static navigation bar at the top, where the search, back and an added home
+  // button sit"). Approved on group 3's round-3 board, 3 December 2026 (card "s14nav2", "Approve"), after the owner's
+  // round-2 note asked for the bar to hide while scrolling and to leave no gap the list shows through.
+  // Search (Phase 14, Part K) gets one bar at its top holding "‹ Back", the search box and "Home". "‹ Back" goes one
+  // step up (an entry to its list, at the place left; a category to all categories; a search to Search's start);
+  // "Home" goes to Search's start. The page's own "‹ All categories" and the entry's "‹ Back" are hidden on screen,
+  // their jobs taken by the bar (each is still the one that acts: the bar's Back presses it). On Search's start the bar
+  // holds the search box alone. The search box shows in an entry too, and typing in it leaves the entry for the
+  // results. The bar stays at the top while Search scrolls, flush with the panel's top and side edges (it reaches past
+  // the panel's padding), slides away while scrolling down and comes back on any scroll up, at the top, after any page
+  // change, and whenever one of its controls has focus. Runs after every draw of the page (an outermost wrap of
+  // SEARCHPAGE14.render). Nothing is saved.
+  const SEARCH_BAR_ENABLED = true;
+
+  const SB15 = (function(){
+    const api = {installed: false, hidden: 0, shown: 0};
+    let root = null, bar = null, back = null, home = null, scroller = null, last = 0, quietUntil = 0;
+    const watched = typeof WeakSet === 'function' ? new WeakSet() : null;
+    api.enabled = function(){
+      return SEARCH_BAR_ENABLED === true && !!document.body && typeof SEARCHPAGE14 === 'object' && !!SEARCHPAGE14 &&
+        typeof SEARCHPAGE14.render === 'function' && typeof SEARCHPAGE14.state === 'function' && typeof SEARCHPAGE14.open === 'function';
+    };
+    const q = function(sel){ return root ? root.querySelector(sel) : null; };
+    const now = function(){ return (typeof performance === 'object' && performance.now) ? performance.now() : Date.now(); };
+    function findScroller(){
+      for(let n = root && root.parentElement; n; n = n.parentElement){
+        const y = getComputedStyle(n).overflowY;
+        if(y === 'auto' || y === 'scroll') return n;
+      }
+      return null;
+    }
+    function button(text, job, label){
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sb15-btn';
+      b.dataset.sb15 = job;
+      b.textContent = text;
+      if(label) b.setAttribute('aria-label', label);
+      return b;
+    }
+    api.show = function(){ if(bar && bar.classList.contains('sb15-away')){ bar.classList.remove('sb15-away'); api.shown++; } };
+    api.hide = function(){ if(bar && !bar.classList.contains('sb15-away')){ bar.classList.add('sb15-away'); api.hidden++; } };
+    // One step up: an entry to its list (the entry's own Back, which keeps the list's place), a category to all
+    // categories (the page's own "All categories"), a search to Search's start.
+    api.back = function(){
+      const st = SEARCHPAGE14.state();
+      if(st.detailId){ const b = q('.s14-detail [data-s14="back"]'); if(b){ b.click(); return 'entry'; } }
+      if(st.category){ const u = q('[data-s14="up"]'); if(u){ u.click(); return 'category'; } }
+      if(st.text) return api.home();
+      return null;
+    };
+    // Search's start, at its top (after open() has finished: showing the Search tab restores the last list's place).
+    api.home = function(){
+      return Promise.resolve(SEARCHPAGE14.open({category: null, text: ''})).then(function(out){
+        if(scroller) scroller.scrollTop = 0;
+        return out;
+      });
+    };
+    function onScroll(){
+      if(!bar || !root || !root.getClientRects().length || !scroller) return;
+      const y = scroller.scrollTop, d = y - last;
+      last = y;
+      if(now() < quietUntil || y < 80 || bar.contains(document.activeElement)){ api.show(); return; }
+      if(d > 4) api.hide();
+      else if(d < -4) api.show();
+    }
+    // The bar reaches past the panel's padding on every side (no strip above it, no margin beside it), and takes the
+    // background of whatever Search is drawn on.
+    function fit(){
+      if(!bar || !scroller || !root.getClientRects().length) return;
+      const ps = getComputedStyle(scroller), pr = scroller.getBoundingClientRect(), gr = root.getBoundingClientRect();
+      const left = Math.max(0, gr.left - pr.left - parseFloat(ps.borderLeftWidth || 0));
+      const right = Math.max(0, pr.right - gr.right - parseFloat(ps.borderRightWidth || 0) - (scroller.offsetWidth - scroller.clientWidth - parseFloat(ps.borderLeftWidth || 0) - parseFloat(ps.borderRightWidth || 0)));
+      bar.style.setProperty('--sb15-top', (parseFloat(ps.paddingTop) || 0) + 'px');
+      bar.style.setProperty('--sb15-left', left + 'px');
+      bar.style.setProperty('--sb15-right', right + 'px');
+      for(let a = scroller; a; a = a.parentElement){
+        const bg = getComputedStyle(a).backgroundColor;
+        if(bg && bg !== 'transparent' && bg !== 'rgba(0, 0, 0, 0)'){ bar.style.setProperty('--sb15-bg', bg); break; }
+      }
+    }
+    function build(){
+      root = document.querySelector('.s14-page');
+      const input = q('[data-s14="input"]');
+      if(!root || !input) return false;
+      if(!bar || !root.contains(bar)){
+        bar = document.createElement('div');
+        bar.className = 'sb15-bar print-hide';
+        bar.id = 'sb15Bar';
+        bar.setAttribute('role', 'navigation');
+        bar.setAttribute('aria-label', 'Search');
+        back = button('‹ Back', 'back', 'Back');
+        home = button('Home', 'home', null);
+        back.addEventListener('click', function(){ api.back(); });
+        home.addEventListener('click', function(e){
+          const keyboard = e.detail === 0;
+          Promise.resolve(api.home()).then(function(){ const i = q('[data-s14="input"]'); if(keyboard && i) i.focus({preventScroll: true}); });
+        });
+        bar.addEventListener('focusin', function(){ api.show(); });
+        input.parentNode.insertBefore(bar, input);
+        bar.append(back, input, home);
+        // Typing in the box from an entry leaves the entry for the results (Phase 14's own listener has set the text).
+        input.addEventListener('input', function(){
+          const st = SEARCHPAGE14.state();
+          if(st.detailId) SEARCHPAGE14.open({category: st.category, text: input.value});
+        });
+      } else if(input.parentNode !== bar){
+        bar.insertBefore(input, home);
+      }
+      const s = findScroller();
+      if(s && s !== scroller){ scroller = s; last = s.scrollTop; }
+      if(scroller && watched && !watched.has(scroller)){
+        watched.add(scroller);
+        scroller.addEventListener('scroll', onScroll, {passive: true});
+        if(typeof ResizeObserver === 'function') new ResizeObserver(function(){ try { fit(); } catch(e){} }).observe(scroller);
+      }
+      return true;
+    }
+    // After every draw of Search's page: the bar's buttons for this place, the box shown, the moved controls hidden.
+    api.sync = function(){
+      if(!build()) return false;
+      const st = SEARCHPAGE14.state();
+      const start = !st.detailId && !st.text && !st.category;
+      back.hidden = start;
+      home.hidden = start;
+      const input = q('[data-s14="input"]');
+      if(input) input.hidden = false;
+      root.querySelectorAll('[data-s14="up"], .s14-detail [data-s14="back"]').forEach(function(b){ b.classList.add('sb15-moved'); });
+      quietUntil = now() + 400;
+      api.show();
+      fit();
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      // UI hook: outermost, so the bar is put right after every earlier layer has drawn Search's page.
+      const previous = SEARCHPAGE14.render;
+      SEARCHPAGE14.render = function(){
+        const out = previous.apply(this, arguments);
+        try { api.sync(); } catch(e){}
+        return out;
+      };
+      document.body.classList.add('sb15-on');
+      api.installed = true;
+      try { api.sync(); } catch(e){}
+      return true;
+    };
+    return api;
+  })();
+  if(SEARCH_BAR_ENABLED) SB15.install();
+  // ============ END PART H PHASE 15.2.15 SB15 ============

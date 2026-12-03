@@ -1,0 +1,30 @@
+  detail SB-SEAM-PHONE: {"seam":false,"on":false}
+  detail SB-START-BOX-ALONE-PHONE: {"state":{"category":null,"text":"","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},"scrollTop":0,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":true,"backs":0,"allCategories":0,"home":true,"list":false,"detail":false}
+  detail SB-LIST-BAR-PHONE: {"state":{"category":"schools","text":"","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},"scrollTop":0,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":true,"backs":0,"allCategories":1,"home":false,"list":true,"detail":false}
+  detail SB-ONE-BACK-PHONE: {"backs":0,"allCategories":1}
+  detail SB-HIDES-SCROLLING-DOWN-PHONE: {"state":{"category":"schools","text":"","detailId":null,"limit":50,"listScroll":2400,"detailScroll":0},"scrollTop":2400,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":true,"backs":0,"allCategories":1,"home":false,"list":true,"detail":false}
+  detail SB-RETURNS-SCROLLING-UP-PHONE: {"state":{"category":"schools","text":"","detailId":null,"limit":50,"listScroll":2280,"detailScroll":0},"scrollTop":2280,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":true,"backs":0,"allCategories":1,"home":false,"list":true,"detail":false}
+  detail SB-FLUSH-PHONE: {"bar":null,"scroller":{"top":45,"left":0,"right":375},"under":["section.cl11-panel","button.s14-row","section.cl11-panel"]}
+  detail SB-FOCUS-SHOWS-PHONE: "exception: Cannot read properties of null (reading 'away')"
+  detail SB-BACK-FROM-ENTRY-PHONE: {"inEntry":{"category":"schools","text":"","detailId":"schools:bayushi-courtier","limit":50,"listScroll":2880,"detailScroll":0},"after":{"category":"schools","text":"","detailId":"schools:bayushi-courtier","limit":50,"listScroll":2880,"detailScroll":0},"listScroll":2880,"scrollTop":0}
+  detail SB-BOX-IN-ENTRY-PHONE: "exception: page.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#s14Input')\u001b[22m\n\u001b[2m    - locator resolved to <input hidden=\"\" type=\"search\" id=\"s14Input\" data-s14=\"input\" class=\"s14-input\" autocomplete=\"off\" spellcheck=\"false\" autocapitalize=\"off\" enterkeyhint=\"search\" aria-label=\"Search Schools\" placeholder=\"Search Schools\"/>\u001b[22m\n\u001b[2m    - fill(\"fire\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - ele"
+  detail SB-HOME-FROM-ENTRY-PHONE: {"state":{"category":"schools","text":"","detailId":"schools:bayushi-courtier","limit":50,"listScroll":2880,"detailScroll":0},"scrollTop":0,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":false,"backs":1,"allCategories":0,"home":false,"list":false,"detail":true}
+  detail SB-BACK-FROM-CATEGORY-PHONE: {"state":{"category":"spells","text":"","detailId":null,"limit":50,"listScroll":1118,"detailScroll":0},"scrollTop":1118,"scroller":{"top":45,"left":0,"right":375},"bar":null,"inBar":[],"boxInBar":false,"boxShown":true,"backs":0,"allCategories":1,"home":false,"list":true,"detail":false}
+  detail SB-FLUSH-LAPTOP: {"bar":null,"scroller":{"top":45,"left":0,"right":1440},"u":["section.cl11-panel","button.s14-row","section.cl11-panel"],"inner":{"box":[356,1084],"list":[356,1084]}}
+FAIL SB-SEAM-PHONE
+FAIL SB-START-BOX-ALONE-PHONE
+FAIL SB-LIST-BAR-PHONE
+FAIL SB-ONE-BACK-PHONE
+FAIL SB-HIDES-SCROLLING-DOWN-PHONE
+FAIL SB-RETURNS-SCROLLING-UP-PHONE
+FAIL SB-FLUSH-PHONE
+FAIL SB-FOCUS-SHOWS-PHONE
+FAIL SB-BACK-FROM-ENTRY-PHONE
+FAIL SB-BOX-IN-ENTRY-PHONE
+FAIL SB-HOME-FROM-ENTRY-PHONE
+FAIL SB-BACK-FROM-CATEGORY-PHONE
+PASS SB-NOTHING-SAVED-PHONE
+PASS SB-NO-ERRORS-PHONE
+FAIL SB-FLUSH-LAPTOP
+PASS SB-NO-ERRORS-LAPTOP
+3/16 checks passed

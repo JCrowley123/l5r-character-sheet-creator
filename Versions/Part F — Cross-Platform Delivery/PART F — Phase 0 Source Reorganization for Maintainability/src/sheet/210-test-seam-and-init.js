@@ -1076,6 +1076,9 @@
   // PART H PHASE 15.2.11.1 BEGIN clan-line-badge-ring-seam
   if(typeof LR15 === 'object' && LR15) Object.assign(window.__L5R_TEST__, {LR15, CLAN_LINE_BADGE_RING_ENABLED});
   // END LR15 clan-line-badge-ring-seam
+  // PART H PHASE 15.2.15 BEGIN search-bar-seam
+  if(typeof SB15 === 'object' && SB15) Object.assign(window.__L5R_TEST__, {SB15, SEARCH_BAR_ENABLED});
+  // END SB15 search-bar-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
