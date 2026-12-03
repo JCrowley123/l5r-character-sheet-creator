@@ -22,7 +22,7 @@ problem, "Words" credits only Courtier Schools, which is already in the plan's s
 | 1 | How do you feel about unusual characters? | A classic samurai most players will recognise (and answer 2) | **Decided:** see card 1 |
 | 2 | In a fight, where do you want to be? | Fast and mobile: strike and get away | **Decided:** Fast and mobile: strike quickly and keep moving |
 | 3 | Where do they feel most at home? | City streets and shady corners | **Decided:** City streets, from busy markets to back alleys |
-| 4 | Which virtue of Bushido matters most to them? | one word per virtue | each virtue with a few words on what it means |
+| 4 | Which virtue of Bushido matters most to them? | one word per virtue | **Decided:** each virtue with a few words on what it means |
 | 5 | Who or what would you like at their side? | A fine blade, their family's pride | A fine duelling blade, their family's pride |
 
 ---
@@ -94,7 +94,11 @@ Magistrate came first.
 | Sincerity | Sincerity: meaning every word they say | diplomats, the spiritual |
 | None of them | (unchanged) | low Honor |
 
-**Your answer:** ☐ Use the proposal ☐ Reword (say how) ☐ Leave as it is
+Sincerity also gives 1 point to the spiritual, which its few words do not mention; the one-word answer did not either,
+and it is only 1 point, so it was left as it is.
+
+**Your answer:** ☑ Use the proposal (owner, 3 December 2026). Points unchanged (checked against the finder); to be
+applied when the freeze is lifted.
 
 ## 5. Who or what would you like at their side?
 
