@@ -167,7 +167,14 @@ Preview: [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-charact
 
 ## Round 3 device checks: B06.1 revision 1 (the badges without their i)
 
-3 December 2026 (Claude), in the owner's default style. **The owner's checklist** is the Claude Doc [15b Group 3 Round 3 Device Checklist](https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc). **Results:** not yet.
+3 December 2026 (Claude), in the owner's default style. **The owner's checklist** is the Claude Doc [15b Group 3 Round 3 Device Checklist](https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc).
+
+**Results** (read from the doc on 4 December 2026, rev 13; the owner's message in the chat: "I have answered the device checklist"):
+- Checks 1–3: **Pass** on iPhone Safari and on Laptop Edge (6/6).
+- Check 4 (the Clan picker level, a laptop check): marked **Pass** on iPhone Safari and **Not run** on Laptop Edge. The row asked for the reverse, so the laptop line-up was not looked at again this round. It passed on the laptop in round 2 (check 1), revision 1 does not change that rule (the stylesheet's first rule is the same line), and the unit's own harness checks it (`LR-CLAN-LEVEL-MANAGE-LAPTOP`, passed in `B06.1 …/qa/run-r1.log`, 15/15).
+- Check 5 (VoiceOver, optional): **Not run** on both.
+- No comments in the Comments column or the Comments section.
+- Decision, marked in the doc by the owner: B06.1 revision 1 **Accept**.
 
 Preview: [claude-release-15b-b06-1-r1](https://claude-release-15b-b06-1-r1.l5r-character-sheet-creator.pages.dev/), compared with [claude-release-15b-b06-1](https://claude-release-15b-b06-1.l5r-character-sheet-creator.pages.dev/). Test character: `B06.1 Kuni Shugenja.json`.
 

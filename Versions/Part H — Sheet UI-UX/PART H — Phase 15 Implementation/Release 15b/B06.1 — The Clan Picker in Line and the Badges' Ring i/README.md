@@ -59,4 +59,5 @@ Round-4 board, card `b06noi`, **Approve: no i on the badges** (16:51 UTC, 3 Dece
 - **The layers it touches:** 22/22 harnesses, 1,193/1,193 checks (`qa/light/touched-r1/`, `qa/light-touched-r1.out`), the same set as revision 0. None needed changing.
 - **Preview** (`claude-release-15b-b06-1-r1`): all seven files match the branch; on the deployed files **2,010/2,010** (`G3 — Reference Text/qa/preview-b06-1-r1.log`).
 - **Device checklist:** https://claude.ai/artifact/4S87CfNiZ91mn7fkNR9bnc (owner's default style), mirrored in DEVICE-CHECKS.md, "Round 3 device checks".
+- **Device round (answered 4 December 2026):** checks 1–3 Pass on iPhone Safari and Laptop Edge; check 4 (the Clan line-up) Pass on the iPhone, Not run on the laptop; check 5 (VoiceOver, optional) Not run; no comments. The owner's decision: **Accept**. Not qualified or live: that waits for the owner's word.
 - **B19** (paused, `claude/release-15b-b19`) was built on revision 0; when resumed it moves onto this revision, and its remover's and removal test's predecessor hash becomes `598a70f0…a727`.
