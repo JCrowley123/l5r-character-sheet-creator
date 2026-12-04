@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-12-04T14:30:05.461832+00:00",
+  "sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "stages": [
+    {
+      "label": "removal-final",
+      "started_utc": "2026-12-04T14:30:05.476721+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-04T14:34:46.577359+00:00"
+    },
+    {
+      "label": "dependencies",
+      "started_utc": "2026-12-04T14:34:46.602976+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-04T14:34:54.999373+00:00"
+    }
+  ],
+  "passed": true,
+  "finished_utc": "2026-12-04T14:34:55.000038+00:00"
+}

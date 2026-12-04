@@ -1,0 +1,89 @@
+== B06 PART H PHASE 15.2.11 exit 0
+fragment : src/sheet/209.99999999999999999997-feat-school-one-line.js
+marker   : PART H PHASE 15.2.11
+surface  : 11 name(s) -- SCHOOL_ONE_LINE_ENABLED, SL15, school-one-line-seam, sl15-hint, sl15-on, sl15-own-hint, sl15-row, sl15-text, sl15Hint, sl15Info, sl15School
+
+src\css\1159-school-one-line.css
+    own      6  [PART H PHASE 15.2.11 +5]  Waits for body.sl15-on, which this unit's switch sets. */
+    own      8  [PART H PHASE 15.2.11 +7]  html body.sl15-on #cfsSection > .sl15-own-hint,
+    own      9  [PART H PHASE 15.2.11 +8]  html body.sl15-on #cfs_schoolInfo {
+    own     12  [PART H PHASE 15.2.11 +11]  html body.sl15-on #cfsSection > .sl15-hint[hidden] {
+    own     15  [PART H PHASE 15.2.11 +14]  html body.sl15-on .sl15-row {
+    own     20  [PART H PHASE 15.2.11 +19]  html body.sl15-on .sl15-row[hidden] {
+    own     23  [PART H PHASE 15.2.11 +22]  html body.sl15-on .sl15-row > .sl15-text {
+    own     26  [PART H PHASE 15.2.11 +25]  html body.sl15-on .sl15-row > .adv-config-info {
+
+src\sheet\210-test-seam-and-init.js
+    own   1061  [PART H PHASE 15.2.11 +0]  // PART H PHASE 15.2.11 BEGIN school-one-line-seam
+    own   1062  [PART H PHASE 15.2.11 +1]  if(typeof SL15 === 'object' && SL15) Object.assign(window.__L5R_TEST__, {SL15, SCHOOL_ONE_LINE_E
+    own   1063  [PART H PHASE 15.2.11 +2]  // END SL15 school-one-line-seam
+
+every reference is inside a block PART H PHASE 15.2.11 owns -- surgical removal covers all of them.
+
+== B10 PART H PHASE 15.2.12 exit 0
+fragment : src/sheet/209.99999999999999999998-feat-old-spell-names.js
+marker   : PART H PHASE 15.2.12
+surface  : 4 name(s) -- FN15, OLD_SPELL_NAMES_HIDDEN_ENABLED, fn15-on, old-spell-names-seam
+
+src\sheet\210-test-seam-and-init.js
+    own   1064  [PART H PHASE 15.2.12 +0]  // PART H PHASE 15.2.12 BEGIN old-spell-names-seam
+    own   1065  [PART H PHASE 15.2.12 +1]  if(typeof FN15 === 'object' && FN15) Object.assign(window.__L5R_TEST__, {FN15, OLD_SPELL_NAMES_H
+    own   1066  [PART H PHASE 15.2.12 +2]  // END FN15 old-spell-names-seam
+
+every reference is inside a block PART H PHASE 15.2.12 owns -- surgical removal covers all of them.
+
+== B11 PART H PHASE 15.2.13 exit 0
+fragment : src/sheet/209.99999999999999999999-feat-blackmail-four-people.js
+marker   : PART H PHASE 15.2.13
+surface  : 4 name(s) -- BLACKMAIL_FOUR_PEOPLE_ENABLED, IB15, blackmail-four-people-seam, ib15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1067  [PART H PHASE 15.2.13 +0]  // PART H PHASE 15.2.13 BEGIN blackmail-four-people-seam
+    own   1068  [PART H PHASE 15.2.13 +1]  if(typeof IB15 === 'object' && IB15) Object.assign(window.__L5R_TEST__, {IB15, BLACKMAIL_FOUR_PE
+    own   1069  [PART H PHASE 15.2.13 +2]  // END IB15 blackmail-four-people-seam
+
+every reference is inside a block PART H PHASE 15.2.13 owns -- surgical removal covers all of them.
+
+== B11.1 PART H PHASE 15.2.13.1 exit 0
+fragment : src/sheet/209.999999999999999999991-feat-counted-requirements.js
+marker   : PART H PHASE 15.2.13.1
+surface  : 4 name(s) -- COUNTED_REQUIREMENTS_ENABLED, RQ15, counted-requirements-seam, rq15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1070  [PART H PHASE 15.2.13.1 +0]  // PART H PHASE 15.2.13.1 BEGIN counted-requirements-seam
+    own   1071  [PART H PHASE 15.2.13.1 +1]  if(typeof RQ15 === 'object' && RQ15) Object.assign(window.__L5R_TEST__, {RQ15, COUNTED_REQUIREME
+    own   1072  [PART H PHASE 15.2.13.1 +2]  // END RQ15 counted-requirements-seam
+
+every reference is inside a block PART H PHASE 15.2.13.1 owns -- surgical removal covers all of them.
+
+== B16 PART H PHASE 15.2.14 exit 0
+fragment : src/sheet/209.999999999999999999992-feat-page-range-link.js
+marker   : PART H PHASE 15.2.14
+surface  : 4 name(s) -- PAGE_RANGE_LINK_ENABLED, PR15, page-range-link-seam, pr15-on
+
+src\sheet\210-test-seam-and-init.js
+    own   1073  [PART H PHASE 15.2.14 +0]  // PART H PHASE 15.2.14 BEGIN page-range-link-seam
+    own   1074  [PART H PHASE 15.2.14 +1]  if(typeof PR15 === 'object' && PR15) Object.assign(window.__L5R_TEST__, {PR15, PAGE_RANGE_LINK_E
+    own   1075  [PART H PHASE 15.2.14 +2]  // END PR15 page-range-link-seam
+
+every reference is inside a block PART H PHASE 15.2.14 owns -- surgical removal covers all of them.
+
+== B06.1 PART H PHASE 15.2.11.1 exit 0
+fragment : src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js
+marker   : PART H PHASE 15.2.11.1
+surface  : 5 name(s) -- CLAN_LINE_BADGE_RING_ENABLED, LR15, clan-line-badge-ring-seam, lr15-on, lr15-ring
+
+src\css\1160-clan-line-badge-ring.css
+    own      7  [PART H PHASE 15.2.11.1 +6]  badge is still the button that opens its window. This unit's script marks the character (.lr15-r
+    own      8  [PART H PHASE 15.2.11.1 +7]  Waits for body.lr15-on, which this unit's switch sets. */
+    own     10  [PART H PHASE 15.2.11.1 +9]  html body.lr15-on #cfsSection > .grid {
+    own     13  [PART H PHASE 15.2.11.1 +12]  html body.lr15-on #cfs_appliedAffinity .school-affinity-badge .badge-hint.lr15-ring {
+
+src\sheet\210-test-seam-and-init.js
+    own   1076  [PART H PHASE 15.2.11.1 +0]  // PART H PHASE 15.2.11.1 BEGIN clan-line-badge-ring-seam
+    own   1077  [PART H PHASE 15.2.11.1 +1]  if(typeof LR15 === 'object' && LR15) Object.assign(window.__L5R_TEST__, {LR15, CLAN_LINE_BADGE_R
+    own   1078  [PART H PHASE 15.2.11.1 +2]  // END LR15 clan-line-badge-ring-seam
+
+every reference is inside a block PART H PHASE 15.2.11.1 owns -- surgical removal covers all of them.
+
+DEPENDENCIES PASSED: 6/6
