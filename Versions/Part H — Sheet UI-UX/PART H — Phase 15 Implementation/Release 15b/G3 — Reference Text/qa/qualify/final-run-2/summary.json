@@ -1,0 +1,63 @@
+{
+  "started_utc": "2026-12-04T15:14:52.574031+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 7720,
+      "total": 7720,
+      "orchestration": {
+        "expected": 7720,
+        "passed": 7720,
+        "total": 7720,
+        "leafTotal": 7720,
+        "wrapperCount": 123,
+        "leafCount": 224,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 224,
+        "fingerprint": "dca2eecc17d9bf5b061ef213d3b7c413e265800520bb8450a04f497e6a1f2f17",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 30.42
+    },
+    {
+      "label": "04-retained",
+      "passed": 7571,
+      "total": 7571,
+      "orchestration": {
+        "expected": 7571,
+        "passed": 7571,
+        "total": 7571,
+        "leafTotal": 7571,
+        "wrapperCount": 108,
+        "leafCount": 216,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 216,
+        "fingerprint": "68666640c7f258f25c9adac0d3c16cfe9c334d77ba8f33bcce6b516ae68d1b71",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 28.08
+    }
+  ],
+  "source_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "source_bytes": 17849809,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B06.1 \u2014 The Clan Picker in Line and the Badges' Ring i",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B16 \u2014 One Link for a Page Range",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B11.1 \u2014 Every Counted Requirement in Search",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B11 \u2014 Blackmail on Four Different People",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B10 \u2014 Old Spell Names Kept for Search Only",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B06 \u2014 The School in One Line"
+  ],
+  "restoration": {
+    "sha256": "92dbe6531e6c386f197380a71bcfe3664c562b145970ee4edbd9bb28af713e82",
+    "bytes": 17822452,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-04T16:13:49.225266+00:00"
+}
