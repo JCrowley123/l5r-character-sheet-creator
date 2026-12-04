@@ -4,6 +4,8 @@
 // Two older harnesses follow B10's switch (FN15), declared in B10's and those layers' ROLLBACK.md: the Spell Names fix's
 // spell-names-harness.js (16) and Search Facets' dependency-harness.js (14, test-only). Each keeps its ids and its count,
 // so no older count changes with the group present; changedHarnesses below pins those two counts as well as the six units'.
+// A third follows B06.1's (body.lr15-on), found by run 1 of the full pass (4 December 2026): Release 15a A03's
+// compact-skills-harness.js, OTHER-GRIDS-UNCHANGED, with the same ids and count (37), pinned below too.
 const path = require('path'), {spawnSync} = require('child_process');
 if (!process.argv[2]) throw new Error('Pass the built sheet path.');
 const sheet = path.resolve(process.argv[2]);
@@ -44,6 +46,7 @@ module.exports.changedHarnesses = {
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B06.1 — The Clan Picker in Line and the Badges' Ring i/qa/line-ring-harness.js": 15,
   "BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js": 16,
   "PART K — Phase 14.1 Search Facets/qa/dependency-harness.js": 14,
+  "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js": 37,
   // The B18 group's pinned counts, unchanged:
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/qa/button-names-harness.js": 35,
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18.1 — One Size for Reset/qa/reset-size-harness.js": 11,

@@ -1,0 +1,6 @@
+PASS candidate 37/37
+PASS without-b06-1 37/37
+PASS retained 37/37
+PASS neg-other-grid 36/37 fails OTHER-GRIDS-UNCHANGED
+PASS neg-row-at-end 36/37 fails OTHER-GRIDS-UNCHANGED
+5/5 cases as expected

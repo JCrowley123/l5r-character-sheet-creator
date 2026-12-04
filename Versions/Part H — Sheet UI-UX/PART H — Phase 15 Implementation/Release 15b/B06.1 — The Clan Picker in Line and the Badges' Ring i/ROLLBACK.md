@@ -38,4 +38,4 @@ No older remover names this unit's files (`qa/surface-hits.log`).
 
 ## Harnesses that follow this unit (declared)
 
-None needed changing (see the README's light checks).
+- **Release 15a A03, Top-Aligned Columns and Compact Skill Cards**, `qa/compact-skills-harness.js`, check `OTHER-GRIDS-UNCHANGED`: it checks that every grid outside Adv & Disadv keeps the carousel's bottom alignment, and this unit starts the Clan & School pickers row (`#cfsSection > .grid`) at the top. It now expects that row at the top while this unit is installed (`body.lr15-on`) and at the bottom otherwise. Found by group 3's full pass (4 December 2026, run 1, 36/37); the unit's light checks had not run A03's harness, which reads every grid without naming any. Same ids, same count (37); 37/37 with and without this unit (group 3's `qa/qualify/a03-grids-validation/`).

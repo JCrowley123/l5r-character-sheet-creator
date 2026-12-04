@@ -2,7 +2,8 @@
 // Release 15b group 3 retained: the tree with B06, B10, B11, B11.1, B16 and B06.1 removed, which is the B18 group as live
 // (92dbe653), less the 73 live-site checks. B18's 35, B18.1's 11, B18.2's 11, B18.3's 12 and B18.4's 13, plus the B18
 // group's own retained runner (group 2 as live less the same 73) 7,489 = 7,571. The two harnesses that follow B10's switch
-// (the Spell Names fix's and Search Facets' dependency harness) run here without it, with their counts pinned.
+// (the Spell Names fix's and Search Facets' dependency harness) run here without it, with their counts pinned, and so does
+// Release 15a A03's harness, which follows B06.1's (added after run 1 of the full pass, 4 December 2026).
 const path = require('path'), {spawnSync} = require('child_process');
 if (!process.argv[2]) throw new Error('Pass the built sheet path.');
 const sheet = path.resolve(process.argv[2]);
@@ -41,6 +42,7 @@ module.exports.changedHarnesses = {
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18.4 — One Look for Rank Windows/qa/rank-windows-harness.js": 13,
   "BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js": 16,
   "PART K — Phase 14.1 Search Facets/qa/dependency-harness.js": 14,
+  "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js": 37,
   // The B18 group's retained pinned counts, unchanged:
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B01 — Check Buttons Named for What They Do/qa/check-names-harness.js": 23,
   "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B03 — Lead an Ally/qa/lead-an-ally-harness.js": 15,

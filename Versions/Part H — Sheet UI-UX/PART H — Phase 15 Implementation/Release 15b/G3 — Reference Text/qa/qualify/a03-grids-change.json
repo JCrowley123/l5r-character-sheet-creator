@@ -1,0 +1,10 @@
+{
+  "check": "OTHER-GRIDS-UNCHANGED",
+  "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js",
+  "change": "otherGrids() expects the Clan & School pickers row (#cfsSection > .grid) at the top while Release 15b B06.1 is installed (body.lr15-on), as it expects Adv & Disadv's grid; every other grid at the carousel's bottom alignment as before. Check ids, count (37) and expected-checks.json unchanged; no application change.",
+  "old_harness_sha256": "78807b7aba2ecd4b66d471c572d2c6e22ce5c5b2fbb8fcfc020afc0ac5a88ada",
+  "new_harness_sha256": "84a7d9bfe3f8d2f3f304a8202bb646d2c716a4d323a7d2a33c982abec5acd642",
+  "expected_checks_sha256": "648df06d38419172caaa542e746f11ada0884622d80465a80754cf4af7959a6e",
+  "app_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "failed_run_commit": "05adc240"
+}

@@ -177,6 +177,8 @@ const columns = page => page.evaluate(() => {
     disRows: d.querySelector('#disadvList').children.length};
 });
 // Grids on every visible page other than Adv & Disadv's keep the carousel's bottom alignment; that one starts at the top.
+// Release 15b B06.1 (body.lr15-on) also starts the Clan & School pickers row (#cfsSection > .grid) at the top, so that row
+// follows B06.1 (4 December 2026, found by group 3's full pass); every other grid is checked as before.
 async function otherGrids(page) {
   const other = [];
   for (const m of ['play', 'management']) {
@@ -184,7 +186,8 @@ async function otherGrids(page) {
     for (const label of await page.evaluate(() => window.__L5R_CAROUSEL__.getTabs().filter(t => !t.panel.hidden).map(t => t.label))) {
       await go(page, label);
       other.push(...await page.evaluate(l => [...window.__cs.page().querySelectorAll('.grid')].map(g => ({l, adv: !!g.querySelector(':scope > * > #advList'),
-        align: getComputedStyle(g).alignItems})).filter(x => x.adv ? x.align !== 'start' : x.align !== 'end'), label));
+        top: document.body.classList.contains('lr15-on') && g.matches('#cfsSection > .grid'),
+        align: getComputedStyle(g).alignItems})).filter(x => x.adv || x.top ? x.align !== 'start' : x.align !== 'end'), label));
     }
   }
   return other;
