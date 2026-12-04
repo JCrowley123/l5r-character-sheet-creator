@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-12-04T15:14:37.889161+00:00",
+  "sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "failed_run_commit": "05adc240",
+  "head": "127fa1d636d5884e1d5170bd76a54cdc33484120",
+  "chain": "qualification-598a70f0.json",
+  "run1": {
+    "candidate": "7719/7720",
+    "failed_leaf": "compact-skills-harness.js 36/37",
+    "failed_check": "OTHER-GRIDS-UNCHANGED"
+  },
+  "change": "a03-grids-change.json",
+  "proof": "a03-grids-validation/results.json",
+  "changed_since_failed_run": [
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A03 \u2014 Top-Aligned Columns and Compact Skill Cards/ROLLBACK.md",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A03 \u2014 Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B06.1 \u2014 The Clan Picker in Line and the Badges' Ring i/README.md",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B06.1 \u2014 The Clan Picker in Line and the Badges' Ring i/ROLLBACK.md",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-change.json",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation.py",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/candidate.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/neg-other-grid.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/neg-row-at-end.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/results.json",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/retained.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/a03-grids-validation/without-b06-1.log",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/continue-after-a03-grids.py",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/current-suite-runner.js",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/retained-suite-runner.js",
+    "Versions/Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/G3 \u2014 Reference Text/qa/qualify/run-final-after-a03-grids.py"
+  ],
+  "passed": true
+}
