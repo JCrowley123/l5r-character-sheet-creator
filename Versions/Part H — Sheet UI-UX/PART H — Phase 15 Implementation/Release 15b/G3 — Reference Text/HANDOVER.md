@@ -1,6 +1,6 @@
 # Release 15b · group 3 (reference text) — handover
 
-4 December 2026 (Claude). **Accepted and qualified; not live.** Every unit passed the owner's device checks and was accepted: B10, B11, B11.1 and B16 on 1 December; B06's revision, B06.1, at its revision 1 on 4 December. **Qualified on 4 December** (on the owner's word, "Yes, qualify group 3"): the chain passed first time; full pass run 1 failed on one check of an older harness, which now follows B06.1, and run 2 passed; see [Qualification](#qualification-4-december-2026). Going live waits for the owner's word.
+4 December 2026 (Claude). **Accepted, qualified and live.** Every unit passed the owner's device checks and was accepted: B10, B11, B11.1 and B16 on 1 December; B06's revision, B06.1, at its revision 1 on 4 December. **Qualified on 4 December** (on the owner's word, "Yes, qualify group 3"): the chain passed first time; full pass run 1 failed on one check of an older harness, which now follows B06.1, and run 2 passed; see [Qualification](#qualification-4-december-2026). **Live on 4 December** (on the owner's word, "Yes, go live"): `main` `8cfd4c95`; production **6,929/6,929** in 186 harnesses and smoke 22/22; see [Production](#production).
 
 **What the group is:** the reference-text group of Release 15b, as the owner approved it on the mock-up boards, in six units on stacked branches on top of the B18 group as live (`main` `4dadac7c`, application `92dbe653…3e82`):
 
@@ -66,7 +66,30 @@ The owner's word: "Yes, qualify group 3". Screen-only tier. Everything is in `qa
 
 **Lesson for later groups:** a unit that changes layout should run, among its light checks, the older harnesses that check layout page-wide (A03's `OTHER-GRIDS-UNCHANGED` reads every grid on every page), not only those a name search finds.
 
+## Production
+
+**4 December 2026 · group 3 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from `4dadac7c` to `8cfd4c95` at 16:57:47 UTC, with no merge commit and no force (34 commits).
+
+Production checks:
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`, 17:00 UTC).
+  - Deployed page `0b391894ddd0e30d4fa7c35426007ca0627e93edb78a4b04120e1586ba20c112`, 17,856,586 bytes.
+  - Application `598a70f0…a727`.
+  - Service worker build `a960d0f7ba6a0480`.
+- **Harnesses:** 186 application harnesses passed **6,929/6,929** on the downloaded production files (finished 17:31 UTC).
+  - A03's 23 always run, plus each unit's own harness and the layers it touches, each counted once.
+  - Group 3 adds its six harnesses (14, 11, 10, 14, 12 and 15 checks) and the layers their light checks touched; A03's harness, which now follows B06.1, is among A03's 23.
+- **Browser/offline smoke:** **22/22** (17:31 UTC).
+
+**Evidence:**
+- [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log) and [qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json);
+- `qa/verify-live.log`, `qa/browser-smoke.log`, and the files-only check before it.
+
+**How they ran:** on the downloaded production files, with `qa/verify-live.py` (the B18 group's script with the six units added; the B18 group's lists read from its own folder) and the Older School Choices browser smoke.
+
+The ledger (MD and HTML: header, parts 1, 2, 3, 4 and one entry at the top of part 6), the roadmap and a CLAUDE.md line are updated. The ledger page is not republished; that waits for the owner.
+
 ## Next
 
-1. On the owner's word: go live (fast-forward `main` from `4dadac7c` to the tip, production checks on the downloaded files, and the ledger, roadmap and CLAUDE.md records), as for the B18 group.
+1. ~~On the owner's word: go live, and the records~~: done (4 December; see [Production](#production)). Next: Release 15b group 4 (B07, B08), mock-ups first.
 2. B19, Search's bar at the top: paused until the owner says to resume it; then rebase it onto B06.1 revision 1 (its remover's and removal test's predecessor become `598a70f0…a727`) and settle the Search Focus failure.
