@@ -1,0 +1,31 @@
+probe-check8.cjs on the group's build 8968c117…f384 (B08.1, HEAD 8ee6e5c0), 400 ms between keys, 5 December 2026
+   after "f" focus BODY.car-active
+   after "i" focus BODY.car-active
+   after "r" focus BODY.car-active
+   after "e" focus BODY.car-active
+PHONE A entry -> results {"opened":true,"inEntry":{"state":{"category":"schools","text":"","detailId":"schools:kakita-bushi"},"scrollTop":500,"max":745,"firstVisible":[]},"after":{"state":{"category":"schools","text":"f","detailId":null},"scrollTop":745,"max":4210,"firstVisible":["The Four Temples [Monk]","The Temples of the Thousand Fortunes [Monk]","Order of Peaceful Repose [Monk]"]}}
+   after "f" focus s14Input=f
+   after "i" focus s14Input=fi
+   after "r" focus s14Input=fir
+   after "e" focus s14Input=fire
+PHONE B list -> results {"inList":{"state":{"category":"schools","text":"","detailId":null},"scrollTop":3245,"max":4149,"firstVisible":["Kakita Artisan","Kakita Bushi","Kasuga Smuggler [Courtier]"]},"after":{"state":{"category":"schools","text":"fire","detailId":null},"scrollTop":620,"max":620,"firstVisible":["Kitsu Shugenja","Moshi Shugenja","Seppun Shugenja"]}}
+   after "f" focus s14Input=f
+   after "i" focus s14Input=fi
+   after "r" focus s14Input=fir
+   after "e" focus s14Input=fire
+PHONE C start -> results {"state":{"category":null,"text":"fire","detailId":null},"scrollTop":620,"max":4077,"firstVisible":["Channel the Fire Dragon","Defense of the Firestorm","Katana of Fire"]}
+   after "f" focus BODY.car-active
+   after "i" focus BODY.car-active
+   after "r" focus BODY.car-active
+   after "e" focus BODY.car-active
+LAPTOP A entry -> results {"opened":true,"inEntry":{"state":{"category":"schools","text":"","detailId":"schools:kakita-bushi"},"scrollTop":144,"max":144,"firstVisible":[]},"after":{"state":{"category":"schools","text":"f","detailId":null},"scrollTop":102,"max":3961,"firstVisible":["First Dawn Scholars [Monk]","Fudoist Order [Monk]","Fukurokujin’s Eyes [Monk]"]}}
+   after "f" focus s14Input=f
+   after "i" focus s14Input=fi
+   after "r" focus s14Input=fir
+   after "e" focus s14Input=fire
+LAPTOP B list -> results {"inList":{"state":{"category":"schools","text":"","detailId":null},"scrollTop":2602,"max":3961,"firstVisible":["Ichiro Bushi","Ide Emissary [Courtier]","Ikoma Bard [Courtier]"]},"after":{"state":{"category":"schools","text":"fire","detailId":null},"scrollTop":432,"max":432,"firstVisible":["Fuzake Shugenja","Iuchi Shugenja","Kitsu Shugenja"]}}
+   after "f" focus s14Input=f
+   after "i" focus s14Input=fi
+   after "r" focus s14Input=fir
+   after "e" focus s14Input=fire
+LAPTOP C start -> results {"state":{"category":null,"text":"fire","detailId":null},"scrollTop":0,"max":3870,"firstVisible":["Firearms","Fireman Gang Lord [Bushi]","Fire's Fleeting Speed"]}

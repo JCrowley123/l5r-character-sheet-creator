@@ -1,6 +1,6 @@
 # Release 15b group 4: hand-over (5 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage is done; the group waits for the owner's device round.** The ledger is not touched yet.
+Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The group waits for the owner's word on check 8's two B19 faults, then on qualification.** The ledger is not touched yet.
 
 ## Built
 
@@ -24,11 +24,24 @@ On the group's build (`8968c117…f384`):
 
 **Device round:** `DEVICE-CHECKS.md` mirrors the owner's checklist (the Claude Doc [15b Group 4 Device Round Checklist](https://claude.ai/artifact/BB1jg7ATio4933v5ktreuu)): 36 checks over the four units, in the owner's default style. No test character is needed.
 
+**The device round** (5 December 2026), recorded verbatim in `DEVICE-CHECKS.md`:
+- Every check passed on both devices, 36 of 36 on each.
+- **All four units: Accept.**
+- One comment, on check 8, is traced to B19: after typing in the bar's box, the results open at the old scroll position, not at their top.
+- The same probe found a second fault: typing from an entry loses the box's focus after the first letter (`qa/probe-check8.cjs`, `qa/probe-check8.out`).
+- Neither is fixed yet.
+
+**Removability double-check** (the owner asked for it before moving on): `REMOVABILITY.md`.
+- Every combination of the four units was removed, in every order: 34 orders over 11 combinations (`qa/removal-matrix.py`).
+- The order never changes the result.
+- Combinations that match an earlier stage give that stage's commit exactly, and all four removed give `main` `c9e3e90b` exactly.
+- The only refusal is the declared one: B19 refuses while B07 is present.
+- The seven combinations never built before were checked on their own harnesses and the light set: all passed, 742/742 each (`qa/combo-checks.py`).
+
 ## Next
 
-1. The owner's device round. Read the doc's answers into `DEVICE-CHECKS.md`, verbatim.
-2. On Revise: a card first, one change per card, then the revision on its own `-r1` branch.
-3. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger.
+1. The owner's word on check 8's two B19 faults. If they want them fixed: a card first, one change per card, then a B19 revision on its own branch, before qualification.
+2. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger.
 
 ## How to run things
 

@@ -15,6 +15,39 @@
 
 Each preview also contains every unit before it, so the last one shows the whole group. Rows marked (optional) can be left blank. A row that names one device: mark the other Not run.
 
+## The owner's results (5 December 2026)
+
+Read from the doc on 5 December (revision 377). Every check is marked **Pass** on both the iPhone (Safari) and the laptop (Edge), 36 of 36 on each, including check 10 on the laptop and check 11 on the iPhone, which the doc said to mark Not run. **Decision: Accept** for all four units: B19, B07, B08 and B08.1. Nothing was written in reply to the code review's question (finding 11).
+
+One comment, on check 8 (verbatim):
+
+> I have noticed that when I was in a record for example kakita bushi and I then searched fire I did leave Kakita bushi and ended on the search results as expected.
+>
+> However I expected to be at the top of the search results instead I was at the bottom looking at Seppun shugenja, tengoku’s fist, the order of rebirth etc
+
+The owner's message in the session (verbatim):
+
+> I have ran all tests and they pass
+>
+> I am happy to accept these changes and move on
+>
+> But before we do please double check that any and all of these units can cleanly and surgically removed
+>
+> I am not 100% certain if I like them and so may want to remove them later especially the units related to filters
+
+How they are read (Claude). Nothing has been changed yet.
+
+- **Check 8's comment belongs to B19, and the probe reproduces it** (`qa/probe-check8.cjs`, `qa/probe-check8.out`; group build, keys typed one at a time, 400 ms apart). When you type in the bar's box, the results open at whatever scroll position the page already had.
+  - On the phone, Kakita Bushi's entry was read 500 px down. Typing gave the results 745 px down.
+  - Well down the Schools list (3,245 px), typing "fire" left the results at their very bottom (620 of 620 px).
+  - B19's bar keeps the box on screen at any depth, so a new search can now start from far down the page. Neither Phase 14's `open` nor its own typing moves the page; only the bar's Home goes to the top.
+- **A second fault on the same path, found by the same probe and not in the comment.** From an entry, the first letter leaves the entry, and then the box loses focus. This happens on both phone and laptop.
+  - Leaving the entry goes through `SEARCHPAGE14.open`, which reopens the Characters screen and moves focus off the box (`CL11.open`).
+  - After "f", focus was on the page itself, so "ire" went nowhere: typing "fire" from an entry searched for "f".
+  - On the iPhone this would likely close the keyboard after the first letter.
+- **Why check 8 passed and B19's harness did not catch either fault.** Check 8 passes as written, because the entry is left. B19's harness fills the box with "fire" in one go (`page.fill`), so focus loss after the first key cannot show, and the harness never reads the scroll position.
+- **Next:** both are B19's to fix, so a B19 revision, with a card first (one change per card). Only on the owner's word.
+
 ## The checks
 
 ### B19 · Search's bar at the top
@@ -93,7 +126,7 @@ Preview: [claude-release-15b-b08-1](https://claude-release-15b-b08-1.l5r-charact
 
 ## Comments
 
-(The owner's, verbatim, when they come.)
+The owner's, verbatim, are in "The owner's results" above.
 
 ## The build stage (5 December 2026)
 

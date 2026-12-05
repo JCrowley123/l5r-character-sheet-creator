@@ -1,0 +1,438 @@
+{
+  "head": "8ee6e5c0a59af5940b28b849c3eccd41e340b271",
+  "combinations": [
+    {
+      "removed": [],
+      "kept": [
+        "B19",
+        "B07",
+        "B08",
+        "B08.1"
+      ],
+      "orders": [
+        []
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "8968c11794d2b10df57ef6403ebfda15b80ff03efa8da4e90a788ba04228f384",
+      "page_bytes": 17886041,
+      "stage": "the group (B08.1)",
+      "matches_stage_exactly": true
+    },
+    {
+      "removed": [
+        "B07"
+      ],
+      "kept": [
+        "B19",
+        "B08",
+        "B08.1"
+      ],
+      "orders": [
+        [
+          "B07"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "dacc5a88caebc85054657ebe568a1ef72ae214bf658a2118c9bdd52642070f03",
+      "page_bytes": 17878406,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B08"
+      ],
+      "kept": [
+        "B19",
+        "B07",
+        "B08.1"
+      ],
+      "orders": [
+        [
+          "B08"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "3ceaf586a9671c13576a326cac8eab4e8c3fbb185405733b5e63999a472dad92",
+      "page_bytes": 17877307,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B08.1"
+      ],
+      "kept": [
+        "B19",
+        "B07",
+        "B08"
+      ],
+      "orders": [
+        [
+          "B08.1"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "90eb6d965915f33dd817701c250c0e499f050ee35292edefa6ff31fd0fe378b9",
+      "page_bytes": 17878178,
+      "stage": "B08's commit",
+      "matches_stage_exactly": true
+    },
+    {
+      "removed": [
+        "B19",
+        "B07"
+      ],
+      "kept": [
+        "B08",
+        "B08.1"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B19"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "957d1c9a3b9209c71bb108fef035e29356fe2a9af3f91ef497948c62fe3cf933",
+      "page_bytes": 17866406,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B07",
+        "B08"
+      ],
+      "kept": [
+        "B19",
+        "B08.1"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B08"
+        ],
+        [
+          "B08",
+          "B07"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "e2993620ab8ff119001569e8888002f428c0a4685654682db8993c7e1232a080",
+      "page_bytes": 17869672,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B07",
+        "B08.1"
+      ],
+      "kept": [
+        "B19",
+        "B08"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B08.1"
+        ],
+        [
+          "B08.1",
+          "B07"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "f77666c9629537232afb2e15c017cbc21116e8c513041058b40ca04ffdec5def",
+      "page_bytes": 17870543,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B08",
+        "B08.1"
+      ],
+      "kept": [
+        "B19",
+        "B07"
+      ],
+      "orders": [
+        [
+          "B08",
+          "B08.1"
+        ],
+        [
+          "B08.1",
+          "B08"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "0bff9de75cf28918fc21077398aa61fe78f36227d77fdd3eafbbf7f092975427",
+      "page_bytes": 17869444,
+      "stage": "B07's commit",
+      "matches_stage_exactly": true
+    },
+    {
+      "removed": [
+        "B19",
+        "B07",
+        "B08"
+      ],
+      "kept": [
+        "B08.1"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B19",
+          "B08"
+        ],
+        [
+          "B07",
+          "B08",
+          "B19"
+        ],
+        [
+          "B08",
+          "B07",
+          "B19"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "d803b7d9440f4c7bd0714f46c30c0e6e5b2625aba0a507d6325de1641b198e09",
+      "page_bytes": 17857672,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B19",
+        "B07",
+        "B08.1"
+      ],
+      "kept": [
+        "B08"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B19",
+          "B08.1"
+        ],
+        [
+          "B07",
+          "B08.1",
+          "B19"
+        ],
+        [
+          "B08.1",
+          "B07",
+          "B19"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "9119fbdcff1429121071a43a8f6991aca20731de3658711b487616e8a43083f9",
+      "page_bytes": 17858543,
+      "stage": null,
+      "matches_stage_exactly": null
+    },
+    {
+      "removed": [
+        "B07",
+        "B08",
+        "B08.1"
+      ],
+      "kept": [
+        "B19"
+      ],
+      "orders": [
+        [
+          "B07",
+          "B08",
+          "B08.1"
+        ],
+        [
+          "B07",
+          "B08.1",
+          "B08"
+        ],
+        [
+          "B08",
+          "B07",
+          "B08.1"
+        ],
+        [
+          "B08",
+          "B08.1",
+          "B07"
+        ],
+        [
+          "B08.1",
+          "B07",
+          "B08"
+        ],
+        [
+          "B08.1",
+          "B08",
+          "B07"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "2fc4e158dcc5abd82165240a63ebc2297563663bb63202b84ee2ff06bd7d6a48",
+      "page_bytes": 17861809,
+      "stage": "B19's commit",
+      "matches_stage_exactly": true
+    },
+    {
+      "removed": [
+        "B19",
+        "B07",
+        "B08",
+        "B08.1"
+      ],
+      "kept": [],
+      "orders": [
+        [
+          "B07",
+          "B19",
+          "B08",
+          "B08.1"
+        ],
+        [
+          "B07",
+          "B19",
+          "B08.1",
+          "B08"
+        ],
+        [
+          "B07",
+          "B08",
+          "B19",
+          "B08.1"
+        ],
+        [
+          "B07",
+          "B08",
+          "B08.1",
+          "B19"
+        ],
+        [
+          "B07",
+          "B08.1",
+          "B19",
+          "B08"
+        ],
+        [
+          "B07",
+          "B08.1",
+          "B08",
+          "B19"
+        ],
+        [
+          "B08",
+          "B07",
+          "B19",
+          "B08.1"
+        ],
+        [
+          "B08",
+          "B07",
+          "B08.1",
+          "B19"
+        ],
+        [
+          "B08",
+          "B08.1",
+          "B07",
+          "B19"
+        ],
+        [
+          "B08.1",
+          "B07",
+          "B19",
+          "B08"
+        ],
+        [
+          "B08.1",
+          "B07",
+          "B08",
+          "B19"
+        ],
+        [
+          "B08.1",
+          "B08",
+          "B07",
+          "B19"
+        ]
+      ],
+      "all_orders_identical": true,
+      "page_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+      "page_bytes": 17849809,
+      "stage": "main c9e3e90b (group 3 as live)",
+      "matches_stage_exactly": true
+    }
+  ],
+  "refusals": [
+    {
+      "order": [
+        "B19"
+      ],
+      "dependents": [
+        "B07"
+      ],
+      "reason": "REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css",
+      "wrote_nothing": true
+    },
+    {
+      "order": [
+        "B08",
+        "B19"
+      ],
+      "dependents": [
+        "B07"
+      ],
+      "reason": "REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css",
+      "wrote_nothing": true
+    },
+    {
+      "order": [
+        "B08",
+        "B08.1",
+        "B19"
+      ],
+      "dependents": [
+        "B07"
+      ],
+      "reason": "REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css",
+      "wrote_nothing": true
+    },
+    {
+      "order": [
+        "B08.1",
+        "B19"
+      ],
+      "dependents": [
+        "B07"
+      ],
+      "reason": "REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css",
+      "wrote_nothing": true
+    },
+    {
+      "order": [
+        "B08.1",
+        "B08",
+        "B19"
+      ],
+      "dependents": [
+        "B07"
+      ],
+      "reason": "REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css",
+      "wrote_nothing": true
+    }
+  ],
+  "problems": [],
+  "passed": true,
+  "orders": 34
+}

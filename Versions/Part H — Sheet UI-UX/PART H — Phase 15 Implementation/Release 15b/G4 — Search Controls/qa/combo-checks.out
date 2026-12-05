@@ -1,0 +1,29 @@
+== keep B19 + B08 + B08.1 (removed B07; page dacc5a88caeb)
+OK   16/16  B19 own harness
+OK   18/18  B08 own harness
+OK   21/21  B08.1 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B08 + B08.1 (removed B19 + B07; page 957d1c9a3b92)
+OK   18/18  B08 own harness
+OK   21/21  B08.1 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B08.1 (removed B19 + B07 + B08; page d803b7d9440f)
+OK   21/21  B08.1 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B08 (removed B19 + B07 + B08.1; page 9119fbdcff14)
+OK   18/18  B08 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B19 + B08.1 (removed B07 + B08; page e2993620ab8f)
+OK   16/16  B19 own harness
+OK   21/21  B08.1 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B19 + B08 (removed B07 + B08.1; page f77666c96295)
+OK   16/16  B19 own harness
+OK   18/18  B08 own harness
+light set 24/24 harnesses, 742/742 checks
+== keep B19 + B07 + B08.1 (removed B08; page 3ceaf586a967)
+OK   16/16  B19 own harness
+OK   17/17  B07 own harness
+OK   21/21  B08.1 own harness
+light set 24/24 harnesses, 742/742 checks
+COMBINATIONS PASSED: 7 builds
