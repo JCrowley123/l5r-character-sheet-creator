@@ -158,9 +158,9 @@ const oneLink = (s, cite) => !!s && s.linked && s.text === cite && s.links.lengt
     });
     await page.evaluate(() => window.PRH.back()); await settle(page);
     // The board's second range: Scorpion Weaponmaster's entry on a phone (a result row is a button, which the Library
-    // never links, so the entry is where the range is drawn; the id keeps its pinned name).
+    // never links, so the entry is where the range is drawn). Pinned as PR-ROW-LINK-PHONE until 5 December 2026.
     const wm = await entry(page, WEAPONMASTER);
-    await check('PR-ROW-LINK-PHONE', async () => {
+    await check('PR-WEAPONMASTER-ENTRY-LINK-PHONE', async () => {
       const s = wm.s;
       return [wm.clicked && !!s && s.linked && s.links.length === 1 && s.links[0].text === s.text && /pp\.152\s?[-–]\s?153$/.test(s.text) && s.after === '', wm];
     });

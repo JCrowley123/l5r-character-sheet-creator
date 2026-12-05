@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **4 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
+Updated **5 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
 
 **Contents**
 
@@ -356,7 +356,7 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
 - **B19 · Search's bar at the top.** Approved at group 3's round 3: a bar at the top of Search that hides while you scroll down, with no gap above or beside it. Built on its own branch (`claude/release-15b-b19`), with one Search Focus timing failure open; when resumed it moves onto B06.1 revision 1. *Paused 3 Dec on your word ("Not yet") · when you say.*
-- **Left from group 3.** Two checks to tidy, neither the group's own: the removal chain registry's own check reads 9/11 (23 older `209.*` fragments unregistered, three older entries out of manifest order), and B16's check `PR-ROW-LINK-PHONE` keeps its id but reads the Scorpion Weaponmaster's entry. And a lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. *Raised 1–4 Dec (group 3) · small tasks of their own; the lesson from group 4.*
+- **Left from group 3.** A lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. (Its two checks to tidy were done on 5 December.) *Raised 1–4 Dec (group 3) · from group 4.*
 - **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · for your choice.*
 - **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · a unit of its own, from B18's inventory.*
 - **Combat: a rules read and audit first.** Before anything in the combat overhaul is built, a complete read of how combat works (initiative, Quick and Leadership among it), then an audit; status conditions such as Dazed tracked and automated by the sheet. *Raised 24 Nov (15b group 2, comments 6, 7 and 9) · before the combat overhaul.*
@@ -1657,6 +1657,25 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 5 December 2026 — Claude: the two checks left from 15b group 3 tidied
+
+**5 December 2026 · two checks tidied (Claude).** On the owner's word ("fix the two small check tidy-ups"). Neither touches the sheet: no source file changed, so the live build is unchanged (application `598a70f0…a727`).
+
+- **The removal chain registry's own check** ([`qa/test-chain.py`](<QA — Removal Chain Registry/README.md>)) read 9/11 on the live tree. Neither failure was a missing or misordered release. The 23 "unregistered" `209.*` files are each a further file of a release already in the chain (eighteen bugfixes from Social Rank and Points to Advantage Set Rules, four of the Template PDF Export's five files, and Phase 11.2.6's spell picker); the check had a hand-kept list of four such files and now reads each registered release's own remover instead. The three "out of order" entries are markers outside the build-order lane (Campaign Wound Multipliers' `105-…` logic file, and two stylesheets: Compact Advanced Schools Button and A17), whose manifest place follows the page, not the build; the order check now compares the `209.*` markers only. The chain itself and every removal fixture are unchanged. After: **11/11**. A negative proof patches the chain in memory and each mistake fails the check: a release left out (Template PDF Export, B06.1, the Import fix), B10 and B11 swapped, a marker its own remover does not remove.
+- **B16's check** `PR-ROW-LINK-PHONE` is now `PR-WEAPONMASTER-ENTRY-LINK-PHONE` ([B16's README](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B16 — One Link for a Page Range/README.md>)): it reads Scorpion Weaponmaster's entry, because result rows are buttons and are never linked. Same place in the pinned list, still 12 checks; **12/12** on the live build. Older logs keep the old id as they ran.
+
+*What was next:*
+
+**5 December 2026 · after the tidy-ups (Claude).** Unchanged: Release 15b group 4 (B07, B08), mock-ups first, in its own session. B19 stays paused.
+
+*Cost:*
+
+**5 December 2026 · the tidy-ups (Claude).** Weekly all models read 31% after group 3's records (4 December, 17:32 UTC) and 37% at 02:18 UTC on 5 December, after the next-step review, the ledger page's republish (version 114) and these two fixes; the fixes were not read on their own.
+
+*Parked or left open:*
+
+**5 December 2026 · left open (Claude).** The registry's sabotage variants (`qa/verify-variants.py`, six full copies of `Versions/`) were not run; the one case this touches, a release left unregistered, is in the negative proof. The lesson from group 3 stays parked for group 4.
 
 ### 4 December 2026 — Claude: Release 15b group 3 (B06, B10, B11, B11.1, B16, B06.1) qualified and live
 

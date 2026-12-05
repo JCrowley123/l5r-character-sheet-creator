@@ -60,7 +60,8 @@ changes the build every earlier restore point was measured against.
    `absent_text=(file, text)` for a fix that only deletes text.
 2. Give its own fixtures `THIS_RELEASE = "<folder>"` and the `_removal_chain()` locator above.
 3. Run `python3 qa/test-chain.py` here. It fails if a `src/sheet/209.*` fragment after the chain's
-   first one is not registered.
+   first one is not registered. A release with more than one such fragment registers one of them as
+   its marker; the check finds the others in that release's own `qa/remove-phase.py` (`FRAGMENTS`).
 
 ## QA
 
@@ -93,6 +94,34 @@ The variants show the registry is load-bearing:
 - The registry's own checks were run on Windows only. Nothing in them is platform-specific, but a
   cloud session has not run them yet.
 
+## 5 December 2026: two of its checks corrected
+
+Left over from Release 15b group 3: `qa/test-chain.py` read **9/11** on the live tree (`main`
+`50c0e461`; `qa/tidy-2026-12-05/before.log`). Neither failure was a missing or misordered release.
+
+- **"No unregistered sheet fragment"** listed 23 older `src/sheet/209.*` files. Every one is a
+  further file of a release already in `CHAIN`: the second `209.*` file of eighteen bugfixes, from
+  Social Rank and Points to Advantage Set Rules; four of the Template PDF Export's five; and Phase
+  11.2.6's spell picker. The check had a hand-kept list of four such files. It now reads each
+  registered release's own remover instead: a fragment in a registered remover's `FRAGMENTS` is
+  accounted for, and each release's marker must be in its own `FRAGMENTS` (all 162 fragment
+  markers are). A release that never registered has no remover in `CHAIN`, so its file is still
+  reported.
+- **"Fragments follow the manifest order"** compared three markers that sit outside the build-order
+  lane: Campaign Wound Multipliers (`src/sheet/105-…`), Compact Advanced Schools Button and A17
+  (both stylesheets). Their manifest place is where the page needs them, not when they were built.
+  The order check now compares the `src/sheet/209.*` markers only; every marker must still be in
+  the manifest.
+
+`CHAIN`, `strip_later` and every consumer are unchanged, so no removal fixture's result can move.
+
+| Check | Result |
+|---|---|
+| `qa/test-chain.py` before (live tree) | 9/11 (`qa/tidy-2026-12-05/before.log`) |
+| `qa/test-chain.py` after (live tree) | **11/11** (`qa/tidy-2026-12-05/after.log`) |
+| `qa/tidy-2026-12-05/negative.py`: `CHAIN` patched in memory | each patched case fails: Template PDF Export, B06.1 or the Import fix left out; B10 and B11 swapped; a marker its own remover does not remove. Unpatched passes (`negative.log`) |
+| `qa/verify-variants.py` | not run (six full copies of `Versions/`); its one case this touches, the Import fix not registered, is in `negative.py` |
+
 ## Files
 
 | File | What it is |
@@ -100,5 +129,6 @@ The variants show the registry is load-bearing:
 | `removal_chain.py` | The registry: `CHAIN`, `strip_later`, `later_than`, `is_present` |
 | `qa/test-chain.py` | Its checks |
 | `qa/verify-variants.py` | The sabotage variants above |
+| `qa/tidy-2026-12-05/` | The 5 December 2026 correction: logs before and after, and its negative proofs |
 | `originals/` | Verbatim pre-change copies of the 14 fixture files, for rollback |
 | `ROLLBACK.md` | How to undo this |
