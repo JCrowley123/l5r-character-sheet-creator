@@ -4,7 +4,7 @@
 
 - **Board (private artifact):** https://claude.ai/artifact/8vkk888HJQK2c52JFQYiwQ (slug `4031592b-5744-4eb5-881c-028a2c8c57df`), version `1796436574-b772` (label "Round 1 board"). It declares the `db` capability only; answers save on the board (collection `answers`: `b07b19`, `b07filters`, `b07top`, `b08cost`, `b08skill`, `b08item`, `b08clans`, `b08keep` and `NOTE`). The store was empty after publishing. A copy is [mockups/G4-MOCKUPS.html](mockups/G4-MOCKUPS.html); the page published is that copy inside the skeleton `qa/mockup/check-board.cjs` opens it in.
 - **Live sheet pictured:** `main` `50c0e461` (group 3 live), application `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727`, opened from the file in the project's test browser. B07, B19 and every "after" are drawn in that browser only.
-- **Not answered yet.** See [The owner's answers](#the-owners-answers).
+- **Answered 5 December 2026 (02:16–02:19 UTC), no notes:** B19's bar is B07's answer; Filters in the bar approved; "↑ Top" left out; Cost into More filters, Item type, All / Clans / Families and the kept behaviour approved; Skill's names kept as they are. See [The owner's answers](#the-owners-answers). Nothing is built; building needs the owner's word.
 
 ## Where the group comes from
 
@@ -70,9 +70,37 @@ FOCUS='#b07b19' sh qa/mockup/run.sh qa/mockup/check-board.cjs mockups/G4-MOCKUPS
 
 ## The owner's answers
 
-Not answered yet.
+Read from the board's store (collection `answers`, 8 documents) on 5 December 2026 and saved as read in [qa/answers-round1/answers.json](qa/answers-round1/answers.json). No `NOTE` document was left. The owner's message in the chat: "I've answered".
+
+| Card | Answer, verbatim | Time (UTC) | Owner's note |
+|---|---|---|---|
+| `b07b19` · B19’s bar is B07’s answer: one bar at the top of Search | **B19’s bar is B07’s answer** | 02:16 | (none) |
+| `b07filters` · Search’s bar gets a Filters button that opens the list’s filters | **Approve** | 02:16 | (none) |
+| `b07top` · Search’s bar gets “↑ Top”, back to the top of the list | **Leave it out** | 02:17 | (none) |
+| `b08cost` · Cost moves into “More filters” | **Approve** | 02:17 | (none) |
+| `b08skill` · Weapons’ Skill filter names the kind of weapon | **Keep Skill’s names as they are** | 02:18 | (none) |
+| `b08item` · Weapon or Arrow becomes “Item type”, in More filters | **Approve** | 02:19 | (none) |
+| `b08clans` · Clans & Families can show All, Clans or Families | **Approve** | 02:19 | (none) |
+| `b08keep` · Filters still combine, count and clear as they do today | **Approve** | 02:19 | (none) |
+
+`b08skill` is at document version 2: the answer was changed once on the board; the store keeps only the last one, recorded above. Every other card is at version 1.
+
+How it is read (Claude):
+
+- **B07 is answered by B19.** No separate B07 region is built. B19, Search's bar as approved at group 3's round 3 ("‹ Back", the box, "Home"; slides away while scrolling down; no gap), is finished in this group, with **one addition from B07: "Filters"** between the box and "Home" in a list that has filters, opening that list's own filters under the bar and closing on a second tap. **No "↑ Top".** B07's other asks (the list's place and focus kept when an entry closes; no second navigation bar) are kept as B19 already keeps them.
+- **B08, as approved:** Advantages' Cost, Disadvantages' Value and Ancestors' Cost go into a "More filters" disclosure in the cost filter's place; Weapons' Type becomes "Item type" inside More filters, so Skill is the one weapon filter in view (B08's "Skill as the primary weapon-kind filter", met by the move alone); Clans & Families gains All / Clans / Families above the Clan filter; combinations, counts and Clear filters stay as today, and a filter on inside More filters shows on its button ("More filters · 1"). **Skill's option names stay as they are** (no "— swords" etc.).
+- **Open for the build, not asked on the board:** the bar's "Filters" showing the same "· 1" count (card 8's last line said it would) is read as part of card 2's approval unless the owner says otherwise.
+- **What the approval covers.** On the board's terms it covers what the board shows. Resuming B19 (moving it onto group 3 as live, its remover's and removal test's predecessor becoming `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727`, and settling its Search Focus on Close timing failure), the build of Filters and B08, the device round, qualification (behaviour tier: a 4× CPU screen) and go-live each still need the owner's word.
+
+### For a build, if the owner says so (not started)
+
+- **B19** resumed from `claude/release-15b-b19` (WIP `79a015ad`, marker `PART H PHASE 15.2.15`), first rebased onto group 3 as live, then the open Search Focus on Close timing failure found and fixed before anything is added.
+- **B07** as its own unit on top of B19: "Filters" in the bar (marker from `15.2.16`), declaring its dependency on B19.
+- **B08** as its own unit(s): More filters (Cost, Value, Item type), All / Clans / Families; markers after B07's. Whether B08 is one unit or two is a build-time call, recorded in its README.
+- The lesson from group 3 applies: light checks also run page-wide layout harnesses (such as Release 15a A03's `compact-skills-harness.js`), not only those a name search finds.
 
 ## Usage
 
 - Start of this session (about 02:00 UTC, 5 December): weekly 33%, five-hour 13%. The weekly meter resets at 01:00 UTC on 9 December.
 - At the board's publish and records (about 02:12 UTC): weekly 35%, five-hour 28%. The board took about 2 points of the group's estimated 28 (20–42).
+- After the answers were recorded (about 02:25 UTC): weekly 37%, five-hour 42%. The mock-up stage took about 4 weekly points in all.
