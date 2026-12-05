@@ -1,0 +1,17 @@
+fragment : src/sheet/209.999999999999999999996-feat-more-filters.js
+marker   : PART H PHASE 15.2.17
+surface  : 10 name(s) -- MF17, MORE_FILTERS_ENABLED, data-mf17, mf17-arrow, mf17-box, mf17-more, mf17-on, mf17-text, mf17Box, mf17More
+
+src\css\1163-more-filters.css
+    own      5  [PART H PHASE 15.2.17 +4]  .s141-bar > .mf17-more {
+    own     25  [PART H PHASE 15.2.17 +24]  .s141-bar > .mf17-more:hover {
+    own     28  [PART H PHASE 15.2.17 +27]  .s141-bar > .mf17-more:active {
+    own     31  [PART H PHASE 15.2.17 +30]  .s141-bar > .mf17-more.mf17-on {
+    own     36  [PART H PHASE 15.2.17 +35]  .s141-bar > .mf17-box {
+    own     43  [PART H PHASE 15.2.17 +42]  .s141-bar > .mf17-box[hidden] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1086  [PART H PHASE 15.2.17 +1]  if(typeof MF17 === 'object' && MF17) Object.assign(window.__L5R_TEST__, {MF17, MORE_FILTERS_ENAB
+    own   1087  [PART H PHASE 15.2.17 +2]  // END MF17 more-filters-seam
+
+every reference is inside a block PART H PHASE 15.2.17 owns -- surgical removal covers all of them.

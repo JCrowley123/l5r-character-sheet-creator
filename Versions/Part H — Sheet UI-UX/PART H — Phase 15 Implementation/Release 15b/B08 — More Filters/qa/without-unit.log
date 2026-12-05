@@ -1,0 +1,33 @@
+  detail MF-SEAM-PHONE: {"seam":false}
+  detail MF-FIRST-ROW-PHONE: {"shown":["Type","Cost"],"more":null,"type":{"top":215,"bottom":259,"left":16,"right":184,"width":168,"height":44,"border":"rgb(201, 187, 152)","shadow":"none","font":"Arial","size":"16px","label":"Type","shown":true,"value":"","options":["Type: any","Material (11)","Mental (26)","Mystical (1)","Physical (14)","Social (26)","Spiritual (20)","Varies (1)"]},"group":{"top":215,"bottom":259,"left":16,"right":359,"width":343,"height":44,"shown":true}}
+  detail MF-EACH-LIST-PHONE: {"got":{"skills":[["Trait","Type"],[],false],"advantages":[["Type","Cost"],[],false],"disadvantages":[["Type","Value"],[],false],"schools":[["Clan"],[],false],"advanced":[["Clan","Type"],[],false],"paths":[["Technique Rank"],[],false],"techniques":[["School","Rank"],[],false],"kata":[["Ring","Mastery"],[],false],"kiho":[["Ring","Mastery","Type"],[],false],"spells":[["Element","Mastery","Maho"],[],false],"weapons":[["Skill","Type"],[],false],"clans":[["Clan"],[],false],"ancestors":[["Clan","Cost"],[],false]},"want":{"skills":[["Trait","Type"],[],false],"advantages":[["Type"],["Cost"],true],"disadvantages":[["Type"],["Value"],true],"schools":[["Clan"],[],false],"advanced":[["Clan","Type"],[],false],"paths":[["Technique Rank"],[],false],"techniques":[["School","Rank"],[],false],"kata":[["Ring","Mastery"],[],false],"kiho":[["Ring","Mastery","Type"],[],false],"spells":[["Element","Mastery","Maho"],[],false],"weapons":[["Skill"],["Item type"],true],"clans":[["Clan"],[],false],"ancestors":[["Clan"],["Cost"],true]}}
+  detail MF-OPENS-PHONE: {"more":null,"cost":{"top":215,"bottom":259,"left":192,"right":359,"width":168,"height":44,"border":"rgb(201, 187, 152)","shadow":"none","font":"Arial","size":"16px","label":"Cost","shown":true,"value":"","options":["Cost: any","1 points (7)","2 points (15)","3 points (26)","4 points (15)","5 points (16)","6 points (9)","7 points (4)","8 points (3)","9 points (1)","10 points (2)","12 points (1)"]},"group":{"top":215,"bottom":259,"left":16,"right":359,"width":343,"height":44,"shown":true},"oracle":["1 points (7)","2 points (15)","3 points (26)","4 points (15)","5 points (16)","6 points (9)","7 points (4)","8 points (3)","9 points (1)","10 points (2)","12 points (1)"]}
+  detail MF-ONE-SELECT-PHONE: {"n":1,"same":true,"inGroup":true,"moved":false}
+  detail MF-COMBINE-COUNT-PHONE: "exception: Cannot read properties of null (reading 'text')"
+  detail MF-SHUT-SHOWS-COUNT-PHONE: "exception: Cannot read properties of null (reading 'text')"
+  detail MF-CLEAR-PHONE: "exception: Cannot read properties of null (reading 'text')"
+  detail MF-ITEM-TYPE-PHONE: {"oracle":["Arrow (5)","Weapon (48)"],"count":53,"total":5,"more":null}
+  detail MF-STAYS-OPEN-ON-REDRAW-PHONE: {"redrawn":null,"shown":["Skill","Type"],"entry":true,"back":[{"category":"weapons","text":"","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},null,["Skill","Type"]]}
+  detail MF-SHUTS-ON-LIST-CHANGE-PHONE: {"other":[null,[]],"again":[{"category":"ancestors","text":"","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},null,[]]}
+  detail MF-IN-SEARCH-BAR-PHONE: "exception: Cannot read properties of null (reading 'expanded')"
+  detail MF-FIRST-ROW-LAPTOP: {"more":null,"type":{"top":215,"bottom":259,"left":356,"right":716,"width":360,"height":44,"border":"rgb(201, 187, 152)","shadow":"none","font":"Arial","size":"16px","label":"Type","shown":true,"value":"","options":["Type: any","Material (11)","Mental (26)","Mystical (1)","Physical (14)","Social (26)","Spiritual (20)","Varies (1)"]},"group":{"top":215,"bottom":259,"left":356,"right":1084,"width":728,"height":44,"shown":true}}
+  detail MF-KEYBOARD-LAPTOP: {"tabToMore":false,"enter":null,"tabToCost":true,"space":null}
+FAIL MF-SEAM-PHONE
+FAIL MF-FIRST-ROW-PHONE
+FAIL MF-EACH-LIST-PHONE
+FAIL MF-OPENS-PHONE
+FAIL MF-ONE-SELECT-PHONE
+FAIL MF-COMBINE-COUNT-PHONE
+FAIL MF-SHUT-SHOWS-COUNT-PHONE
+FAIL MF-CLEAR-PHONE
+FAIL MF-ITEM-TYPE-PHONE
+PASS MF-SKILL-NAMES-KEPT-PHONE
+FAIL MF-STAYS-OPEN-ON-REDRAW-PHONE
+FAIL MF-SHUTS-ON-LIST-CHANGE-PHONE
+FAIL MF-IN-SEARCH-BAR-PHONE
+PASS MF-NOTHING-SAVED-PHONE
+PASS MF-NO-ERRORS-PHONE
+FAIL MF-FIRST-ROW-LAPTOP
+FAIL MF-KEYBOARD-LAPTOP
+PASS MF-NO-ERRORS-LAPTOP
+4/18 checks passed

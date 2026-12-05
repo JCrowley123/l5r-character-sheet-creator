@@ -48,6 +48,13 @@ in full with the page switched off, and Search is Phase 14's page exactly.
   button in Search's bar moves this release's filter row (`#s141Bar`) into the bar and back, and reads
   `FACETPAGE141.enabled()` and `.filters()` for the count it shows. This release's remover names `FACETPAGE141` and
   `s141…`, so it refuses while B07 is present: remove B07 first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B08 — More Filters (Part H, Phase 15, 5 December 2026):** after each draw it moves
+  one select of this release's filter row (`#s141Bar`, `select[data-facet]`: Advantages' and Ancestors' Cost,
+  Disadvantages' Value, Weapons' Type) into a box in the same row beside a "More filters" button, names Weapons' Type
+  "Item type" (its first option and `aria-label`), and reads `FACETPAGE141.enabled()` and `.filters()`; its stylesheet
+  starts each rule with `.s141-bar >`. This release's remover names `FACETPAGE141` and `s141…`, so it refuses while B08
+  is present: remove B08 first (its own `ROLLBACK.md`). This release's `drawBar` finds its selects anywhere in the row,
+  so the moved ones keep their counts.
 
 ## Cross-phase fixture corrections (declared, test-only)
 

@@ -1,0 +1,24 @@
+{
+ "unit": "Release 15b B08 (PART H PHASE 15.2.17)",
+ "pinned": "5 December 2026, before the first run; MF-ONE-SELECT-PHONE tightened after run 1 (it passed without the unit); MF-SHUTS-ON-LIST-CHANGE-PHONE changed after the first round of deliberate breakages (it reached each list through open(), which shut the box by itself, so two breakages went uncaught): it now leaves by Search's own “‹ All categories” and also opens the same list afresh",
+ "checks": [
+  "MF-SEAM-PHONE",
+  "MF-FIRST-ROW-PHONE",
+  "MF-EACH-LIST-PHONE",
+  "MF-OPENS-PHONE",
+  "MF-ONE-SELECT-PHONE",
+  "MF-COMBINE-COUNT-PHONE",
+  "MF-SHUT-SHOWS-COUNT-PHONE",
+  "MF-CLEAR-PHONE",
+  "MF-ITEM-TYPE-PHONE",
+  "MF-SKILL-NAMES-KEPT-PHONE",
+  "MF-STAYS-OPEN-ON-REDRAW-PHONE",
+  "MF-SHUTS-ON-LIST-CHANGE-PHONE",
+  "MF-IN-SEARCH-BAR-PHONE",
+  "MF-NOTHING-SAVED-PHONE",
+  "MF-NO-ERRORS-PHONE",
+  "MF-FIRST-ROW-LAPTOP",
+  "MF-KEYBOARD-LAPTOP",
+  "MF-NO-ERRORS-LAPTOP"
+ ]
+}

@@ -52,7 +52,9 @@ function install() {
   // The facets' own answer for a category and filters (Phase 14.1), and the option words the list's filters show.
   H.oracle = (category, filters) => {
     const res = T().FACETS141.query({category, filters: filters || {}, limit: 1});
-    return {total: res.total, options: res.facets.map(f => [f.label + ': any'].concat(f.options.map(o => o.label + ' (' + o.count + ')')))};
+    // Release 15b B08 ("More filters"), while installed, names Weapons' Type "Item type" (test-only; declared in B08's ROLLBACK.md).
+    const named = f => category === 'weapons' && f.id === 'type' && T().MF17 && T().MF17.installed ? 'Item type' : f.label;
+    return {total: res.total, options: res.facets.map(f => [named(f) + ': any'].concat(f.options.map(o => o.label + ' (' + o.count + ')')))};
   };
   H.shownOptions = () => [...document.querySelectorAll('.s14-page select[data-facet]')].map(s => [...s.options].map(o => o.textContent));
   H.open = async (text, category) => { await T().SEARCHPAGE14.open({text, category: category || null}); };

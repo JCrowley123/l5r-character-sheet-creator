@@ -94,6 +94,10 @@ placeholder.
 - **Depended on by Release 15b B07 — Filters in Search's Bar (Part H, Phase 15, 5 December 2026):** it wraps
   `SEARCHPAGE14.render` (outermost, after B19), calls `.enabled` and `.state`, and puts Phase 14.1's filters back after
   this release's `[data-s14="crumb"]` in `.s14-page` when it closes them. Remove it first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B08 — More Filters (Part H, Phase 15, 5 December 2026):** it wraps
+  `SEARCHPAGE14.render` (outermost) and `.open` (a list opened afresh starts with its More filters shut), and calls
+  `.enabled` and `.state`. This release's remover names `SEARCHPAGE14`, so it refuses while B08 is present: remove it
+  first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

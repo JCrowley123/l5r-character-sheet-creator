@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "0bff9de75cf28918fc21077398aa61fe78f36227d77fdd3eafbbf7f092975427",
+  "expect_sha256": "90eb6d965915f33dd817701c250c0e499f050ee35292edefa6ff31fd0fe378b9",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -207,6 +207,7 @@
     { "file": "src/css/1160-clan-line-badge-ring.css", "note": "PART H PHASE 15.2.11.1 - Release 15b B06.1, the Clan & School pickers lined up at the top; the Affinity and Deficiency badges' ring i" },
     { "file": "src/css/1161-search-bar.css", "note": "PART H PHASE 15.2.15 - Release 15b B19, Search's bar at the top: Back, the search box and Home, flush and hiding while scrolling down" },
     { "file": "src/css/1162-search-bar-filters.css", "note": "PART H PHASE 15.2.16 - Release 15b B07, Filters in Search's bar: the button and the row the list's filters open on" },
+    { "file": "src/css/1163-more-filters.css", "note": "PART H PHASE 15.2.17 - Release 15b B08, More filters: the button drawn like a select and the box under the filters' row" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -577,6 +578,7 @@
     { "file": "src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js", "note": "PART H PHASE 15.2.11.1 - Release 15b B06.1, B06's revision: the Clan picker in line, and the badges' ring i" },
     { "file": "src/sheet/209.999999999999999999994-feat-search-bar.js", "note": "PART H PHASE 15.2.15 - Release 15b B19, Search's bar at the top: Back, the search box and Home" },
     { "file": "src/sheet/209.999999999999999999995-feat-search-bar-filters.js", "note": "PART H PHASE 15.2.16 - Release 15b B07, Filters in Search's bar: opens the list's own filters under the bar" },
+    { "file": "src/sheet/209.999999999999999999996-feat-more-filters.js", "note": "PART H PHASE 15.2.17 - Release 15b B08, More filters: Cost, Value and Item type in a box under the filters' row" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

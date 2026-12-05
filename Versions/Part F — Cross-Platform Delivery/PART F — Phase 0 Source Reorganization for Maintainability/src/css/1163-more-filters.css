@@ -1,0 +1,45 @@
+/* PART H PHASE 15.2.17 — Release 15b, B08: "More filters" (owner, group 4's board, 5 December 2026, cards "b08cost",
+   "b08item" and "b08keep", "Approve"). In Advantages, Disadvantages, Ancestors and Weapons, one filter moves into a box
+   under the filters' first row; "More filters ▾" stands in its place, drawn like the selects beside it (Phase 14.1's
+   .s141-select), and is outlined like a select that is on while a filter in the shut box is on. */
+.s141-bar > .mf17-more {
+  flex: 1 1 130px;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* A select does not fade or move when pressed; neither does this. */
+.s141-bar > .mf17-more:hover {
+  opacity: 1;
+}
+.s141-bar > .mf17-more:active {
+  transform: none;
+}
+.s141-bar > .mf17-more.mf17-on {
+  border-color: var(--shu-dark);
+  box-shadow: inset 0 0 0 1px var(--shu-dark);
+}
+/* The box is a row of its own under the first, with the filters' own gap. */
+.s141-bar > .mf17-box {
+  flex: 1 1 100%;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.s141-bar > .mf17-box[hidden] {
+  display: none !important;
+}

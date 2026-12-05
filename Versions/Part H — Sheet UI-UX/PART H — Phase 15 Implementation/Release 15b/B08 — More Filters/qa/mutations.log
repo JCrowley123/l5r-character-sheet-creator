@@ -1,0 +1,37 @@
+== mut-b08-nocount
+FAIL MF-COMBINE-COUNT-PHONE
+FAIL MF-SHUT-SHOWS-COUNT-PHONE
+FAIL MF-ITEM-TYPE-PHONE
+15/18 checks passed
+== mut-b08-noshut
+18/18 checks passed
+== mut-b08-noname
+FAIL MF-EACH-LIST-PHONE
+FAIL MF-ITEM-TYPE-PHONE
+FAIL MF-STAYS-OPEN-ON-REDRAW-PHONE
+15/18 checks passed
+== mut-b08-boxrow
+FAIL MF-OPENS-PHONE
+17/18 checks passed
+== mut-b08-nofont
+FAIL MF-FIRST-ROW-LAPTOP
+17/18 checks passed
+== mut-b08-nooutline
+FAIL MF-SHUT-SHOWS-COUNT-PHONE
+17/18 checks passed
+== mut-b08-noopenwrap
+18/18 checks passed
+== mut-b08-shutonredraw
+FAIL MF-COMBINE-COUNT-PHONE
+FAIL MF-SHUT-SHOWS-COUNT-PHONE
+FAIL MF-ITEM-TYPE-PHONE
+FAIL MF-STAYS-OPEN-ON-REDRAW-PHONE
+14/18 checks passed
+
+# Round 2, after MF-SHUTS-ON-LIST-CHANGE-PHONE was changed (leaves by Search's own up control; opens the same list afresh)
+== mut-b08-noshut
+FAIL MF-SHUTS-ON-LIST-CHANGE-PHONE
+17/18 checks passed
+== mut-b08-noopenwrap
+FAIL MF-SHUTS-ON-LIST-CHANGE-PHONE
+17/18 checks passed

@@ -1082,6 +1082,9 @@
   // PART H PHASE 15.2.16 BEGIN search-bar-filters-seam
   if(typeof SBF16 === 'object' && SBF16) Object.assign(window.__L5R_TEST__, {SBF16, SEARCH_BAR_FILTERS_ENABLED});
   // END SBF16 search-bar-filters-seam
+  // PART H PHASE 15.2.17 BEGIN more-filters-seam
+  if(typeof MF17 === 'object' && MF17) Object.assign(window.__L5R_TEST__, {MF17, MORE_FILTERS_ENABLED});
+  // END MF17 more-filters-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
