@@ -33,6 +33,7 @@ The rebuild is exactly B06.1 revision 1's build (group 3 as live, `main` `50c0e4
 - **Phase 14, Search (Part K):** it wraps `SEARCHPAGE14.render`, calls `SEARCHPAGE14.state` and `.open`, and works with Search's own page (`.s14-page`, `#s14Input`, `[data-s14="up"]`, the entry's `[data-s14="back"]`). Phase 14's remover names these, so it refuses while this unit is present: remove this unit first. Declared in Phase 14's `ROLLBACK.md` ("Depended on by Release 15b B19").
 - **Phase 11, Characters List (Part K), and BUGFIX — Characters Screen Top Bar, none by name:** Search scrolls inside their panel; the bar finds the nearest scrolling ancestor and measures it.
 - **BUGFIX — Search Focus on Close, none by name:** the bar's Back puts focus on the entry's heading and presses the entry's own Back, so that fix returns focus to the result as before; where it finds no result, focus goes to the bar's Back. Without the fix, focus is lost as it would be without B19.
+- **Depended on by Release 15b B07 — Filters in Search's Bar (group 4, 5 December 2026), hard:** its "Filters" button sits in this unit's bar (`#sb15Bar`, before `[data-sb15="home"]`), the list's filters open inside the bar, it calls `SB15.show()`, and its stylesheet waits for `body.sb15-on`. This unit's remover refuses while B07 is present (B07's files name `SB15` and `sb15-…`; measured by B07's `qa/test-removal.py`): remove B07 first. The removal chain does so.
 
 ## Harnesses that follow this unit (declared, test-only)
 

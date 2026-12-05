@@ -1,0 +1,19 @@
+fragment : src/sheet/209.999999999999999999995-feat-search-bar-filters.js
+marker   : PART H PHASE 15.2.16
+surface  : 7 name(s) -- SBF16, SEARCH_BAR_FILTERS_ENABLED, sbf16-drop, sbf16-filters, sbf16-open, sbf16Drop, sbf16Filters
+
+src\css\1162-search-bar-filters.css
+    own      4  [PART H PHASE 15.2.16 +3]  moved, not copied) open on a row of their own under the bar's row (#sbf16Drop), so they stay at 
+    own      7  [PART H PHASE 15.2.16 +6]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open {
+    own     11  [PART H PHASE 15.2.16 +10]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open > .s14-input {
+    own     14  [PART H PHASE 15.2.16 +13]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters {
+    own     27  [PART H PHASE 15.2.16 +26]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters[aria-expanded="true"] {
+    own     33  [PART H PHASE 15.2.16 +32]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop {
+    own     38  [PART H PHASE 15.2.16 +37]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop[hidden] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1083  [PART H PHASE 15.2.16 +1]  if(typeof SBF16 === 'object' && SBF16) Object.assign(window.__L5R_TEST__, {SBF16, SEARCH_BAR_FIL
+    own   1084  [PART H PHASE 15.2.16 +2]  // END SBF16 search-bar-filters-seam
+
+every reference is inside a block PART H PHASE 15.2.16 owns -- surgical removal covers all of them.
+exit 0

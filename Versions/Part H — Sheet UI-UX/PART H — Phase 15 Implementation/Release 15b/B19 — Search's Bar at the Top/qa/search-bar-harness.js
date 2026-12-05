@@ -84,7 +84,9 @@ const flushOk = (v, u) => !!v.bar && !v.bar.away && Math.abs(v.bar.top - v.scrol
     await check('SB-START-BOX-ALONE-PHONE', async () => { const v = await view(page); return [v.home && JSON.stringify(v.inBar) === '["[box]"]' && v.boxInBar, v]; });
     await go(page, '', 'schools');
     let v = await view(page);
-    await check('SB-LIST-BAR-PHONE', async () => [v.list && JSON.stringify(v.inBar) === '["‹ Back","[box]","Home"]' && v.boxInBar && v.boxShown, v]);
+    // With Release 15b B07 the bar also holds "Filters" between the box and Home in a list that has filters.
+    const filtersInBar = await page.evaluate(() => !!(window.__L5R_TEST__.SBF16 && window.__L5R_TEST__.SBF16.installed));
+    await check('SB-LIST-BAR-PHONE', async () => [v.list && JSON.stringify(v.inBar) === (filtersInBar ? '["‹ Back","[box]","Filters","Home"]' : '["‹ Back","[box]","Home"]') && v.boxInBar && v.boxShown, v]);
     await check('SB-ONE-BACK-PHONE', async () => [v.backs === 1 && v.allCategories === 0, {backs: v.backs, allCategories: v.allCategories}]);
     await page.evaluate(() => window.SBH.scrollBy(2400, 12)); await settle(page); await wait(300);
     await check('SB-HIDES-SCROLLING-DOWN-PHONE', async () => { const w = await view(page); return [w.scrollTop > 2000 && !!w.bar && w.bar.away && w.bar.bottom <= w.scroller.top + 1, w]; });

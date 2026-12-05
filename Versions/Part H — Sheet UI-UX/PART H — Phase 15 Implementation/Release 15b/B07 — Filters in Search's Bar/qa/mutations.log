@@ -1,0 +1,14 @@
+Release 15b B07: deliberate breakages of the unit, each a copy of the built sheet with one change, run through filters-bar-harness.js (5 December 2026).
+First version (run 1), before its list-holding script was removed:
+  mut-guard  (B19's slide not held after the script's scroll): 16/16 -- not caught
+  mut-steady (the list not held in place by script): 16/16 -- not caught
+  => both removed from the unit; phone checks now run without scroll anchoring.
+Second version (runs 2-3, 16 checks):
+  mut-gap: FAIL SBF-OPENS-UNDER-BAR-PHONE SBF-ALIGNED-LAPTOP -- 14/16 checks passed
+  mut-onerow: FAIL SBF-OPENS-UNDER-BAR-PHONE -- 15/16 checks passed
+  mut-count: FAIL SBF-FILTER-APPLIES-PHONE SBF-CLOSES-ON-ENTRY-PHONE -- 14/16 checks passed
+  mut-escape: FAIL SBF-ESCAPE-CLOSES-PHONE SBF-FILTER-APPLIES-PHONE SBF-CLOSES-ON-ENTRY-PHONE SBF-CLEAR-PHONE SBF-HOME-PHONE -- 11/16 checks passed
+  mut-noclose (no closing when one list changes straight to another): 16/16 -- not caught
+  => SBF-CLOSES-ON-LIST-CHANGE-PHONE added. Rerun with 17 checks:
+  mut-noclose: FAIL SBF-CLOSES-ON-LIST-CHANGE-PHONE SBF-CLEAR-PHONE -- 15/17 checks passed
+Changes: mut-gap padding-top 2px -> 12px; mut-onerow drops the box's flex-basis 0 while open; mut-count button always 'Filters'; mut-escape Escape closes without stopping it or returning focus; mut-noclose closes only when the filters are hidden.

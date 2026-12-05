@@ -399,6 +399,9 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.999999999999999999993-feat-clan-line-badge-ring.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B19 — Search's Bar at the Top",
             fragment="src/sheet/209.999999999999999999994-feat-search-bar.js"),
+    # Release 15b, group 4: Search's controls (B19, above, finished in it).
+    Release("PART H — Phase 15 Implementation/Release 15b/B07 — Filters in Search's Bar",
+            fragment="src/sheet/209.999999999999999999995-feat-search-bar-filters.js"),
 )
 
 

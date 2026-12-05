@@ -44,6 +44,10 @@ in full with the page switched off, and Search is Phase 14's page exactly.
 - **On the app bar, Phase 11.3:** none in code. With the bar, the bar's Search returns to the filtered list; without it,
   ⋯ → Search does (`APP-BAR-OFF`).
 - **On the trunk (no declaration needed):** none directly; the catalogues are read through Search's records.
+- **Depended on by Release 15b B07 — Filters in Search's Bar (Part H, Phase 15, 5 December 2026):** its "Filters"
+  button in Search's bar moves this release's filter row (`#s141Bar`) into the bar and back, and reads
+  `FACETPAGE141.enabled()` and `.filters()` for the count it shows. This release's remover names `FACETPAGE141` and
+  `s141…`, so it refuses while B07 is present: remove B07 first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared, test-only)
 

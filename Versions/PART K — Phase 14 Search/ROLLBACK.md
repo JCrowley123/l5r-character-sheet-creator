@@ -91,6 +91,9 @@ placeholder.
   `#s14Input` into its bar, and hides on screen `[data-s14="up"]` and the entry's `[data-s14="back"]` (its Back presses
   them). Eleven of the suite's Search harnesses click the visible Back with or without it (declared in its ROLLBACK).
   Remove it first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B07 — Filters in Search's Bar (Part H, Phase 15, 5 December 2026):** it wraps
+  `SEARCHPAGE14.render` (outermost, after B19), calls `.enabled` and `.state`, and puts Phase 14.1's filters back after
+  this release's `[data-s14="crumb"]` in `.s14-page` when it closes them. Remove it first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 
