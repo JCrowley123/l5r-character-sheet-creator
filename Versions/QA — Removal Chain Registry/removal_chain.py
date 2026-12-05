@@ -404,6 +404,8 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.999999999999999999995-feat-search-bar-filters.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B08 — More Filters",
             fragment="src/sheet/209.999999999999999999996-feat-more-filters.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B08.1 — Clans or Families",
+            fragment="src/sheet/209.999999999999999999997-feat-clans-or-families.js"),
 )
 
 

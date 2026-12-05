@@ -98,6 +98,10 @@ placeholder.
   `SEARCHPAGE14.render` (outermost) and `.open` (a list opened afresh starts with its More filters shut), and calls
   `.enabled` and `.state`. This release's remover names `SEARCHPAGE14`, so it refuses while B08 is present: remove it
   first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B08.1 — Clans or Families (Part H, Phase 15, 5 December 2026):** it wraps
+  `SEARCHPAGE14.render` (outermost) and calls `.enabled` and `.state`, and keeps only the Clans or only the Families of
+  this release's Clans & Families list by its records' `type`. This release's remover names `SEARCHPAGE14`, so it
+  refuses while B08.1 is present: remove it first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

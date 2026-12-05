@@ -1,0 +1,17 @@
+fragment : src/sheet/209.999999999999999999997-feat-clans-or-families.js
+marker   : PART H PHASE 15.2.17.1
+surface  : 6 name(s) -- CF171, CLANS_OR_FAMILIES_ENABLED, cf171-kind, cf171-seg, cf171Seg, data-cf171
+
+src\css\1164-clans-or-families.css
+    own      4  [PART H PHASE 15.2.17.1 +3]  .s141-bar > .cf171-seg {
+    own     15  [PART H PHASE 15.2.17.1 +14]  .s141-bar > .cf171-seg > .cf171-kind {
+    own     32  [PART H PHASE 15.2.17.1 +31]  .s141-bar > .cf171-seg > .cf171-kind + .cf171-kind {
+    own     36  [PART H PHASE 15.2.17.1 +35]  .s141-bar > .cf171-seg > .cf171-kind:hover {
+    own     39  [PART H PHASE 15.2.17.1 +38]  .s141-bar > .cf171-seg > .cf171-kind:active {
+    own     42  [PART H PHASE 15.2.17.1 +41]  .s141-bar > .cf171-seg > .cf171-kind[aria-pressed="true"] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1089  [PART H PHASE 15.2.17.1 +1]  if(typeof CF171 === 'object' && CF171) Object.assign(window.__L5R_TEST__, {CF171, CLANS_OR_FAMIL
+    own   1090  [PART H PHASE 15.2.17.1 +2]  // END CF171 clans-or-families-seam
+
+every reference is inside a block PART H PHASE 15.2.17.1 owns -- surgical removal covers all of them.

@@ -1085,6 +1085,9 @@
   // PART H PHASE 15.2.17 BEGIN more-filters-seam
   if(typeof MF17 === 'object' && MF17) Object.assign(window.__L5R_TEST__, {MF17, MORE_FILTERS_ENABLED});
   // END MF17 more-filters-seam
+  // PART H PHASE 15.2.17.1 BEGIN clans-or-families-seam
+  if(typeof CF171 === 'object' && CF171) Object.assign(window.__L5R_TEST__, {CF171, CLANS_OR_FAMILIES_ENABLED});
+  // END CF171 clans-or-families-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

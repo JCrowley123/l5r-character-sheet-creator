@@ -1,0 +1,46 @@
+/* PART H PHASE 15.2.17.1 — Release 15b, B08.1: All, Clans or Families (owner, group 4's board, 5 December 2026, card
+   "b08clans", "Approve"). In Search's Clans & Families list, three buttons joined in one box on a row of their own at the
+   start of the filters, drawn with the selects' border, corners and height; the one chosen is filled. */
+.s141-bar > .cf171-seg {
+  flex: 1 1 100%;
+  min-width: 0;
+  display: flex;
+  box-sizing: border-box;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+/* Equal widths where there is room; where there is not (a 320 px phone), the words keep theirs and the others give way. */
+.s141-bar > .cf171-seg > .cf171-kind {
+  flex: 1 1 0;
+  min-width: max-content;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 8px 6px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: var(--ink);
+  font-size: 16px;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.s141-bar > .cf171-seg > .cf171-kind + .cf171-kind {
+  border-left: 1px solid var(--line);
+}
+/* A filter does not fade or move when pressed; neither do these. */
+.s141-bar > .cf171-seg > .cf171-kind:hover {
+  opacity: 1;
+}
+.s141-bar > .cf171-seg > .cf171-kind:active {
+  transform: none;
+}
+.s141-bar > .cf171-seg > .cf171-kind[aria-pressed="true"] {
+  background: var(--shu-dark);
+  color: #fff;
+  font-weight: 600;
+}

@@ -55,6 +55,13 @@ in full with the page switched off, and Search is Phase 14's page exactly.
   starts each rule with `.s141-bar >`. This release's remover names `FACETPAGE141` and `s141…`, so it refuses while B08
   is present: remove B08 first (its own `ROLLBACK.md`). This release's `drawBar` finds its selects anywhere in the row,
   so the moved ones keep their counts.
+- **Depended on by Release 15b B08.1 — Clans or Families (Part H, Phase 15, 5 December 2026):** it wraps
+  `FACETS141.query` (for category `clans` with a kind among the filters, the answer keeps that kind and each Clan option
+  counts within it; every other call is this release's own answer, unchanged), adds three buttons at the start of the
+  filter row (`#s141Bar`), and sets and reads the kind through `FACETPAGE141.set('kind', …)` and `.filters()`; its
+  stylesheet starts each rule with `.s141-bar >`. This release keeps a filter it has no select for as it keeps the
+  others. Its remover names `FACETS141`, `FACETPAGE141` and `s141…`, so it refuses while B08.1 is present: remove
+  B08.1 first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared, test-only)
 
