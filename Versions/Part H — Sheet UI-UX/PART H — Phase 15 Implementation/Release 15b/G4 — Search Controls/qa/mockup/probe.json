@@ -1,0 +1,1432 @@
+{
+ "source_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+ "bytes": 17849809,
+ "captured_utc": "2026-12-05T01:59:53.427Z",
+ "phone": {
+  "advantages": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Type: any Material (11) Mental (26) Mystical (1) Physical (14) Social (26) Spiritual (20) Varies (1) Cost: any 1 points (7) 2 points (15) 3 points (26) 4 points (15) 5 points (16) 6 points (9) 7 points (4) 8 points (3) 9 points (1) 10 points (2) 12 points (1)",
+   "clear": false,
+   "count": "99 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Material (11)",
+      "Mental (26)",
+      "Mystical (1)",
+      "Physical (14)",
+      "Social (26)",
+      "Spiritual (20)",
+      "Varies (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 16
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Cost: any",
+     "options": [
+      "1 points (7)",
+      "2 points (15)",
+      "3 points (26)",
+      "4 points (15)",
+      "5 points (16)",
+      "6 points (9)",
+      "7 points (4)",
+      "8 points (3)",
+      "9 points (1)",
+      "10 points (2)",
+      "12 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 192
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "disadvantages": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Type: any Material (1) Mental (26) Physical (11) Social (27) Spiritual (14) Value: any 1 points (5) 2 points (21) 3 points (27) 4 points (19) 5 points (3) 6 points (3) 8 points (1)",
+   "clear": false,
+   "count": "79 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Material (1)",
+      "Mental (26)",
+      "Physical (11)",
+      "Social (27)",
+      "Spiritual (14)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 16
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Value: any",
+     "options": [
+      "1 points (5)",
+      "2 points (21)",
+      "3 points (27)",
+      "4 points (19)",
+      "5 points (3)",
+      "6 points (3)",
+      "8 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 192
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "ancestors": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Clan: any Badger (1) Bat (1) Boar (1) Brotherhood of Shinsei (4) Crab (4) Crane (2) Dragon (5) Dragonfly (1) Hare (1) Imperial (3) Lion (4) Mantis (4) Monkey (1) Oriole (1) Ox (1) Phoenix (4) Ronin (3) Scorpion (4) Sparrow (1) Spider (4) Tortoise (1) Unicorn (4) Cost: any 3 points (3) 4 points (2) 5 points (10) 6 points (7) 7 points (6) 8 points (6) 9 points (7) 10 points (6) 11 points (2) 12 points (5) 14 points (1)",
+   "clear": false,
+   "count": "55 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger (1)",
+      "Bat (1)",
+      "Boar (1)",
+      "Brotherhood of Shinsei (4)",
+      "Crab (4)",
+      "Crane (2)",
+      "Dragon (5)",
+      "Dragonfly (1)",
+      "Hare (1)",
+      "Imperial (3)",
+      "Lion (4)",
+      "Mantis (4)",
+      "Monkey (1)",
+      "Oriole (1)",
+      "Ox (1)",
+      "Phoenix (4)",
+      "Ronin (3)",
+      "Scorpion (4)",
+      "Sparrow (1)",
+      "Spider (4)",
+      "Tortoise (1)",
+      "Unicorn (4)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 16
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Cost: any",
+     "options": [
+      "3 points (3)",
+      "4 points (2)",
+      "5 points (10)",
+      "6 points (7)",
+      "7 points (6)",
+      "8 points (6)",
+      "9 points (7)",
+      "10 points (6)",
+      "11 points (2)",
+      "12 points (5)",
+      "14 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 192
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "weapons": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Skill: any Cannon (1) Chain Weapons (3) Firearms (2) Heavy Weapons (4) Jiujutsu (1) Kenjutsu (6) Knives (5) Kyujutsu (3) Ninjutsu (5) Polearms (5) Spears (5) Staves (7) War Fan (1) Type: any Arrow (5) Weapon (48)",
+   "clear": false,
+   "count": "53 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "skill",
+     "label": "Skill: any",
+     "options": [
+      "Cannon (1)",
+      "Chain Weapons (3)",
+      "Firearms (2)",
+      "Heavy Weapons (4)",
+      "Jiujutsu (1)",
+      "Kenjutsu (6)",
+      "Knives (5)",
+      "Kyujutsu (3)",
+      "Ninjutsu (5)",
+      "Polearms (5)",
+      "Spears (5)",
+      "Staves (7)",
+      "War Fan (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 16
+     }
+    },
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Arrow (5)",
+      "Weapon (48)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 192
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "records": {
+    "total": 53,
+    "by": {
+     "Weapon | ": 48,
+     "Arrow | ": 5
+    }
+   },
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "clans": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4676,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Clan: any Badger (2) Bat (2) Boar (2) Crab (7) Crane (5) Dragon (7) Dragonfly (2) Falcon (2) Fox (2) Hare (3) Imperial (7) Lion (5) Mantis (5) Monkey (3) Oriole (2) Ox (2) Phoenix (5) Ronin (5) Scorpion (5) Snake (2) Sparrow (2) Spider (5) Tiger (2) Tortoise (2) Unicorn (7)",
+   "clear": false,
+   "count": "93 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger (2)",
+      "Bat (2)",
+      "Boar (2)",
+      "Crab (7)",
+      "Crane (5)",
+      "Dragon (7)",
+      "Dragonfly (2)",
+      "Falcon (2)",
+      "Fox (2)",
+      "Hare (3)",
+      "Imperial (7)",
+      "Lion (5)",
+      "Mantis (5)",
+      "Monkey (3)",
+      "Oriole (2)",
+      "Ox (2)",
+      "Phoenix (5)",
+      "Ronin (5)",
+      "Scorpion (5)",
+      "Snake (2)",
+      "Sparrow (2)",
+      "Spider (5)",
+      "Tiger (2)",
+      "Tortoise (2)",
+      "Unicorn (7)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 343,
+      "left": 16
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "records": {
+    "total": 93,
+    "by": {
+     "Family": 68,
+     "Clan": 25
+    }
+   },
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "schools": {
+   "panel": {
+    "h": 767,
+    "scrollH": 4941,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Clan: any Badger Clan (1) Bat Clan (1) Boar Clan (1) Brotherhood of Shinsei (22) Crab Clan (9) Crane Clan (7) Dragon Clan (7) Dragonfly Clan (1) Falcon Clan (1) Fox Clan (1) Hare Clan (1) Imperial Clan (4) Lion Clan (7) Mantis Clan (7) Monkey Clan (2) Oriole Clan (1) Ox Clan (1) Phoenix Clan (6) Scorpion Clan (7) Snake Clan (1) Sparrow Clan (1) Spider Clan (6) Tiger Clan (1) Tortoise Clan (1) Unicorn Clan (9)",
+   "clear": false,
+   "count": "105 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger Clan (1)",
+      "Bat Clan (1)",
+      "Boar Clan (1)",
+      "Brotherhood of Shinsei (22)",
+      "Crab Clan (9)",
+      "Crane Clan (7)",
+      "Dragon Clan (7)",
+      "Dragonfly Clan (1)",
+      "Falcon Clan (1)",
+      "Fox Clan (1)",
+      "Hare Clan (1)",
+      "Imperial Clan (4)",
+      "Lion Clan (7)",
+      "Mantis Clan (7)",
+      "Monkey Clan (2)",
+      "Oriole Clan (1)",
+      "Ox Clan (1)",
+      "Phoenix Clan (6)",
+      "Scorpion Clan (7)",
+      "Snake Clan (1)",
+      "Sparrow Clan (1)",
+      "Spider Clan (6)",
+      "Tiger Clan (1)",
+      "Tortoise Clan (1)",
+      "Unicorn Clan (9)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 343,
+      "left": 16
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  },
+  "spells": {
+   "panel": {
+    "h": 767,
+    "scrollH": 5114,
+    "padTop": 16,
+    "padLeft": 16,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 343,
+    "left": 16
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 343,
+    "left": 16
+   },
+   "bar": {
+    "top": 215,
+    "h": 96,
+    "w": 343,
+    "left": 16
+   },
+   "barText": "Element: any Air (80) Earth (58) Fire (46) Water (43) Void (30) Universal (3) Mastery: any Mastery 1 (68) Mastery 2 (56) Mastery 3 (45) Mastery 4 (42) Mastery 5 (30) Mastery 6 (19) Maho: any Not maho (214) Maho (46)",
+   "clear": false,
+   "count": "260 entries",
+   "countBox": {
+    "top": 321,
+    "h": 20,
+    "w": 343,
+    "left": 16
+   },
+   "selects": [
+    {
+     "facet": "element",
+     "label": "Element: any",
+     "options": [
+      "Air (80)",
+      "Earth (58)",
+      "Fire (46)",
+      "Water (43)",
+      "Void (30)",
+      "Universal (3)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 16
+     }
+    },
+    {
+     "facet": "mastery",
+     "label": "Mastery: any",
+     "options": [
+      "Mastery 1 (68)",
+      "Mastery 2 (56)",
+      "Mastery 3 (45)",
+      "Mastery 4 (42)",
+      "Mastery 5 (30)",
+      "Mastery 6 (19)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 168,
+      "left": 192
+     }
+    },
+    {
+     "facet": "maho",
+     "label": "Maho: any",
+     "options": [
+      "Not maho (214)",
+      "Maho (46)"
+     ],
+     "box": {
+      "top": 267,
+      "h": 44,
+      "w": 343,
+      "left": 16
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 428,
+    "h": 84,
+    "w": 343,
+    "left": 16
+   },
+   "scrollTop": "none",
+   "scrolled": {
+    ".s14-input": "off screen",
+    ".s14-crumb": "off screen",
+    "#s141Bar": "off screen",
+    ".s14-count": "off screen"
+   }
+  }
+ },
+ "laptop": {
+  "advantages": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Type: any Material (11) Mental (26) Mystical (1) Physical (14) Social (26) Spiritual (20) Varies (1) Cost: any 1 points (7) 2 points (15) 3 points (26) 4 points (15) 5 points (16) 6 points (9) 7 points (4) 8 points (3) 9 points (1) 10 points (2) 12 points (1)",
+   "clear": false,
+   "count": "99 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Material (11)",
+      "Mental (26)",
+      "Mystical (1)",
+      "Physical (14)",
+      "Social (26)",
+      "Spiritual (20)",
+      "Varies (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 356
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Cost: any",
+     "options": [
+      "1 points (7)",
+      "2 points (15)",
+      "3 points (26)",
+      "4 points (15)",
+      "5 points (16)",
+      "6 points (9)",
+      "7 points (4)",
+      "8 points (3)",
+      "9 points (1)",
+      "10 points (2)",
+      "12 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 724
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none"
+  },
+  "disadvantages": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Type: any Material (1) Mental (26) Physical (11) Social (27) Spiritual (14) Value: any 1 points (5) 2 points (21) 3 points (27) 4 points (19) 5 points (3) 6 points (3) 8 points (1)",
+   "clear": false,
+   "count": "79 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Material (1)",
+      "Mental (26)",
+      "Physical (11)",
+      "Social (27)",
+      "Spiritual (14)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 356
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Value: any",
+     "options": [
+      "1 points (5)",
+      "2 points (21)",
+      "3 points (27)",
+      "4 points (19)",
+      "5 points (3)",
+      "6 points (3)",
+      "8 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 724
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none"
+  },
+  "ancestors": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Clan: any Badger (1) Bat (1) Boar (1) Brotherhood of Shinsei (4) Crab (4) Crane (2) Dragon (5) Dragonfly (1) Hare (1) Imperial (3) Lion (4) Mantis (4) Monkey (1) Oriole (1) Ox (1) Phoenix (4) Ronin (3) Scorpion (4) Sparrow (1) Spider (4) Tortoise (1) Unicorn (4) Cost: any 3 points (3) 4 points (2) 5 points (10) 6 points (7) 7 points (6) 8 points (6) 9 points (7) 10 points (6) 11 points (2) 12 points (5) 14 points (1)",
+   "clear": false,
+   "count": "55 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger (1)",
+      "Bat (1)",
+      "Boar (1)",
+      "Brotherhood of Shinsei (4)",
+      "Crab (4)",
+      "Crane (2)",
+      "Dragon (5)",
+      "Dragonfly (1)",
+      "Hare (1)",
+      "Imperial (3)",
+      "Lion (4)",
+      "Mantis (4)",
+      "Monkey (1)",
+      "Oriole (1)",
+      "Ox (1)",
+      "Phoenix (4)",
+      "Ronin (3)",
+      "Scorpion (4)",
+      "Sparrow (1)",
+      "Spider (4)",
+      "Tortoise (1)",
+      "Unicorn (4)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 356
+     }
+    },
+    {
+     "facet": "cost",
+     "label": "Cost: any",
+     "options": [
+      "3 points (3)",
+      "4 points (2)",
+      "5 points (10)",
+      "6 points (7)",
+      "7 points (6)",
+      "8 points (6)",
+      "9 points (7)",
+      "10 points (6)",
+      "11 points (2)",
+      "12 points (5)",
+      "14 points (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 724
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none"
+  },
+  "weapons": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Skill: any Cannon (1) Chain Weapons (3) Firearms (2) Heavy Weapons (4) Jiujutsu (1) Kenjutsu (6) Knives (5) Kyujutsu (3) Ninjutsu (5) Polearms (5) Spears (5) Staves (7) War Fan (1) Type: any Arrow (5) Weapon (48)",
+   "clear": false,
+   "count": "53 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "skill",
+     "label": "Skill: any",
+     "options": [
+      "Cannon (1)",
+      "Chain Weapons (3)",
+      "Firearms (2)",
+      "Heavy Weapons (4)",
+      "Jiujutsu (1)",
+      "Kenjutsu (6)",
+      "Knives (5)",
+      "Kyujutsu (3)",
+      "Ninjutsu (5)",
+      "Polearms (5)",
+      "Spears (5)",
+      "Staves (7)",
+      "War Fan (1)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 356
+     }
+    },
+    {
+     "facet": "type",
+     "label": "Type: any",
+     "options": [
+      "Arrow (5)",
+      "Weapon (48)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 360,
+      "left": 724
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none",
+   "records": {
+    "total": 53,
+    "by": {
+     "Weapon | ": 48,
+     "Arrow | ": 5
+    }
+   }
+  },
+  "clans": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4676,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Clan: any Badger (2) Bat (2) Boar (2) Crab (7) Crane (5) Dragon (7) Dragonfly (2) Falcon (2) Fox (2) Hare (3) Imperial (7) Lion (5) Mantis (5) Monkey (3) Oriole (2) Ox (2) Phoenix (5) Ronin (5) Scorpion (5) Snake (2) Sparrow (2) Spider (5) Tiger (2) Tortoise (2) Unicorn (7)",
+   "clear": false,
+   "count": "93 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger (2)",
+      "Bat (2)",
+      "Boar (2)",
+      "Crab (7)",
+      "Crane (5)",
+      "Dragon (7)",
+      "Dragonfly (2)",
+      "Falcon (2)",
+      "Fox (2)",
+      "Hare (3)",
+      "Imperial (7)",
+      "Lion (5)",
+      "Mantis (5)",
+      "Monkey (3)",
+      "Oriole (2)",
+      "Ox (2)",
+      "Phoenix (5)",
+      "Ronin (5)",
+      "Scorpion (5)",
+      "Snake (2)",
+      "Sparrow (2)",
+      "Spider (5)",
+      "Tiger (2)",
+      "Tortoise (2)",
+      "Unicorn (7)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 728,
+      "left": 356
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none",
+   "records": {
+    "total": 93,
+    "by": {
+     "Family": 68,
+     "Clan": 25
+    }
+   }
+  },
+  "schools": {
+   "panel": {
+    "h": 955,
+    "scrollH": 4919,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Clan: any Badger Clan (1) Bat Clan (1) Boar Clan (1) Brotherhood of Shinsei (22) Crab Clan (9) Crane Clan (7) Dragon Clan (7) Dragonfly Clan (1) Falcon Clan (1) Fox Clan (1) Hare Clan (1) Imperial Clan (4) Lion Clan (7) Mantis Clan (7) Monkey Clan (2) Oriole Clan (1) Ox Clan (1) Phoenix Clan (6) Scorpion Clan (7) Snake Clan (1) Sparrow Clan (1) Spider Clan (6) Tiger Clan (1) Tortoise Clan (1) Unicorn Clan (9)",
+   "clear": false,
+   "count": "105 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "clan",
+     "label": "Clan: any",
+     "options": [
+      "Badger Clan (1)",
+      "Bat Clan (1)",
+      "Boar Clan (1)",
+      "Brotherhood of Shinsei (22)",
+      "Crab Clan (9)",
+      "Crane Clan (7)",
+      "Dragon Clan (7)",
+      "Dragonfly Clan (1)",
+      "Falcon Clan (1)",
+      "Fox Clan (1)",
+      "Hare Clan (1)",
+      "Imperial Clan (4)",
+      "Lion Clan (7)",
+      "Mantis Clan (7)",
+      "Monkey Clan (2)",
+      "Oriole Clan (1)",
+      "Ox Clan (1)",
+      "Phoenix Clan (6)",
+      "Scorpion Clan (7)",
+      "Snake Clan (1)",
+      "Sparrow Clan (1)",
+      "Spider Clan (6)",
+      "Tiger Clan (1)",
+      "Tortoise Clan (1)",
+      "Unicorn Clan (9)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 728,
+      "left": 356
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 299,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none"
+  },
+  "spells": {
+   "panel": {
+    "h": 955,
+    "scrollH": 5062,
+    "padTop": 16,
+    "padLeft": 356,
+    "top": 45
+   },
+   "navBottom": 0,
+   "title": {
+    "top": 61,
+    "h": 36,
+    "w": 728,
+    "left": 356
+   },
+   "input": {
+    "top": 107,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "crumb": {
+    "top": 161,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "bar": {
+    "top": 215,
+    "h": 44,
+    "w": 728,
+    "left": 356
+   },
+   "barText": "Element: any Air (80) Earth (58) Fire (46) Water (43) Void (30) Universal (3) Mastery: any Mastery 1 (68) Mastery 2 (56) Mastery 3 (45) Mastery 4 (42) Mastery 5 (30) Mastery 6 (19) Maho: any Not maho (214) Maho (46)",
+   "clear": false,
+   "count": "260 entries",
+   "countBox": {
+    "top": 269,
+    "h": 20,
+    "w": 728,
+    "left": 356
+   },
+   "selects": [
+    {
+     "facet": "element",
+     "label": "Element: any",
+     "options": [
+      "Air (80)",
+      "Earth (58)",
+      "Fire (46)",
+      "Water (43)",
+      "Void (30)",
+      "Universal (3)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 237,
+      "left": 356
+     }
+    },
+    {
+     "facet": "mastery",
+     "label": "Mastery: any",
+     "options": [
+      "Mastery 1 (68)",
+      "Mastery 2 (56)",
+      "Mastery 3 (45)",
+      "Mastery 4 (42)",
+      "Mastery 5 (30)",
+      "Mastery 6 (19)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 237,
+      "left": 601
+     }
+    },
+    {
+     "facet": "maho",
+     "label": "Maho: any",
+     "options": [
+      "Not maho (214)",
+      "Maho (46)"
+     ],
+     "box": {
+      "top": 215,
+      "h": 44,
+      "w": 237,
+      "left": 847
+     }
+    }
+   ],
+   "rows": 50,
+   "more": true,
+   "firstRow": {
+    "top": 376,
+    "h": 84,
+    "w": 728,
+    "left": 356
+   },
+   "scrollTop": "none"
+  }
+ },
+ "errors": []
+}

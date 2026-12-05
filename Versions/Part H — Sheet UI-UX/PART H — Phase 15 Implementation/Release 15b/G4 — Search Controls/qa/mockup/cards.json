@@ -1,0 +1,508 @@
+{
+ "source_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+ "bytes": 17849809,
+ "captured_utc": "2026-12-05T02:06:15.092Z",
+ "cards": {
+  "b07b19": {
+   "places": [
+    {
+     "name": "Deep in the Schools list, after scrolling up a little, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: nothing to search with or go back with",
+       "file": "c1-phone-deep-now.png"
+      },
+      {
+       "cls": "alt",
+       "cap": "B07 as the audit proposed it",
+       "file": "c1-phone-deep-b07.png"
+      },
+      {
+       "cls": "after",
+       "cap": "B19 as you approved it (3 December)",
+       "file": "c1-phone-deep-b19.png"
+      }
+     ]
+    },
+    {
+     "name": "While you scroll down the Schools list, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "alt",
+       "cap": "B07 as audited: it stays, 105 px",
+       "file": "c1-phone-down-b07.png"
+      },
+      {
+       "cls": "after",
+       "cap": "B19: it slides away (Search as today)",
+       "file": "c1-phone-down-b19.png"
+      }
+     ]
+    },
+    {
+     "name": "Near the end of an entry (Bayushi Courtier), after scrolling up a little, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "alt",
+       "cap": "B07 as audited: an entry is not a result list, so nothing (as now)",
+       "file": "c1-phone-entry-b07.png"
+      },
+      {
+       "cls": "after",
+       "cap": "B19: the bar, with ‹ Back to the list at the place you left",
+       "file": "c1-phone-entry-b19.png"
+      }
+     ]
+    },
+    {
+     "name": "Deep in the Schools list, after scrolling up a little, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: nothing to search with or go back with",
+       "file": "c1-laptop-deep-now.png"
+      },
+      {
+       "cls": "alt",
+       "cap": "B07 as the audit proposed it",
+       "file": "c1-laptop-deep-b07.png"
+      },
+      {
+       "cls": "after",
+       "cap": "B19 as you approved it (3 December)",
+       "file": "c1-laptop-deep-b19.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b07filters": {
+   "places": [
+    {
+     "name": "Deep in the Weapons list, after scrolling up a little, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now (B19 as approved): the filters are back at the top of the list",
+       "file": "c2-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Filters in the bar",
+       "file": "c2-phone-after.png"
+      }
+     ]
+    },
+    {
+     "name": "Filters tapped, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: the Weapons filters open under the bar; Filters again closes them",
+       "file": "c2-phone-open.png"
+      }
+     ]
+    },
+    {
+     "name": "Deep in the Weapons list, after scrolling up a little, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now (B19 as approved): the filters are back at the top of the list",
+       "file": "c2-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Filters in the bar",
+       "file": "c2-laptop-after.png"
+      }
+     ]
+    },
+    {
+     "name": "Filters tapped, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: the Weapons filters open under the bar; Filters again closes them",
+       "file": "c2-laptop-open.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b07top": {
+   "places": [
+    {
+     "name": "Deep in the Weapons list, after scrolling up a little, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: the bar with Filters (card 2)",
+       "file": "c3-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: ↑ Top added; the search box is 80 px wide",
+       "file": "c3-phone-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b08cost": {
+   "places": [
+    {
+     "name": "Advantages, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Type and Cost side by side",
+       "file": "c4-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Type, and More filters",
+       "file": "c4-phone-after.png"
+      }
+     ]
+    },
+    {
+     "name": "More filters tapped, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: Cost, as today, inside More filters",
+       "file": "c4-phone-open.png"
+      }
+     ]
+    },
+    {
+     "name": "The same in Disadvantages (its Value) and Ancestors (their Cost), on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: Disadvantages",
+       "file": "c4-phone-disadv.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Ancestors",
+       "file": "c4-phone-ancestors.png"
+      }
+     ]
+    },
+    {
+     "name": "Advantages, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Type and Cost side by side",
+       "file": "c4-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Type, and More filters",
+       "file": "c4-laptop-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b08skill": {
+   "places": [
+    {
+     "name": "Weapons, with Skill set to Kenjutsu, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "c5-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the kind after the Skill’s name",
+       "file": "c5-phone-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b08item": {
+   "places": [
+    {
+     "name": "Weapons, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Skill and Type (Weapon or Arrow) side by side",
+       "file": "c6-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Skill, and More filters",
+       "file": "c6-phone-after.png"
+      }
+     ]
+    },
+    {
+     "name": "More filters tapped, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: Item type (Weapon or Arrow) inside More filters",
+       "file": "c6-phone-open.png"
+      }
+     ]
+    },
+    {
+     "name": "Weapons, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Skill and Type (Weapon or Arrow) side by side",
+       "file": "c6-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: Skill, and More filters",
+       "file": "c6-laptop-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b08clans": {
+   "places": [
+    {
+     "name": "Clans & Families, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Clans and Families in one list",
+       "file": "c7-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: All, Clans or Families",
+       "file": "c7-phone-after.png"
+      }
+     ]
+    },
+    {
+     "name": "Families tapped, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: Families only (68 entries)",
+       "file": "c7-phone-families.png"
+      }
+     ]
+    },
+    {
+     "name": "Clans & Families, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: Clans and Families in one list",
+       "file": "c7-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: All, Clans or Families",
+       "file": "c7-laptop-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b08keep": {
+   "places": [
+    {
+     "name": "Advantages, Social, costing 3 points, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: 8 entries, with Clear filters",
+       "file": "c8-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the same 8 entries; More filters shows “· 1” while Cost is on",
+       "file": "c8-phone-after.png"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "measured": {
+  "phone": {
+   "b07": {
+    "height": 105,
+    "inputWidth": 214
+   },
+   "b07under": {
+    "left": "controls",
+    "middle": "controls",
+    "right": "controls"
+   },
+   "b19": {
+    "height": 61,
+    "inputWidth": 209
+   },
+   "b19under": {
+    "left": "controls",
+    "middle": "controls",
+    "right": "controls"
+   },
+   "b19weapons": {
+    "height": 61,
+    "inputWidth": 209
+   },
+   "withFilters": {
+    "height": 61,
+    "inputWidth": 143
+   },
+   "dropOpen": {
+    "height": 117,
+    "inputWidth": 143
+   },
+   "withTop": {
+    "height": 61,
+    "inputWidth": 80
+   },
+   "moreClosed": {
+    "buttonWidth": 168
+   },
+   "skillOptions": [
+    "Skill: any",
+    "Cannon (1)",
+    "Chain Weapons (3)",
+    "Firearms (2)",
+    "Heavy Weapons (4)",
+    "Jiujutsu (1)",
+    "Kenjutsu (6)",
+    "Knives (5)",
+    "Kyujutsu (3)",
+    "Ninjutsu (5)",
+    "Polearms (5)",
+    "Spears (5)",
+    "Staves (7)",
+    "War Fan (1)"
+   ],
+   "skillOptionsAfter": [
+    "Skill: any",
+    "Cannon (1)",
+    "Chain Weapons (3)",
+    "Firearms (2)",
+    "Heavy Weapons (4)",
+    "Jiujutsu — unarmed (1)",
+    "Kenjutsu — swords (6)",
+    "Knives (5)",
+    "Kyujutsu — bows (3)",
+    "Ninjutsu — thrown weapons, blowguns (5)",
+    "Polearms (5)",
+    "Spears (5)",
+    "Staves (7)",
+    "War Fan (1)"
+   ],
+   "itemOptions": [
+    "Item type: any",
+    "Arrow (5)",
+    "Weapon (48)"
+   ],
+   "clans": {
+    "all": 93,
+    "Clan": 25,
+    "Family": 68
+   },
+   "seg": {
+    "height": 46
+   },
+   "combo": {
+    "count": "8 entries",
+    "clear": true,
+    "type": [
+     "Type: any",
+     "Material (1)",
+     "Mental (7)",
+     "Mystical (0)",
+     "Physical (7)",
+     "Social (8)",
+     "Spiritual (3)",
+     "Varies (0)"
+    ]
+   },
+   "comboAfter": {
+    "count": "8 entries",
+    "more": "More filters · 1 ▾"
+   }
+  },
+  "laptop": {
+   "b07": {
+    "height": 105,
+    "inputWidth": 599
+   },
+   "b07under": {
+    "left": "controls",
+    "middle": "controls",
+    "right": "controls"
+   },
+   "b19": {
+    "height": 61,
+    "inputWidth": 594
+   },
+   "b19under": {
+    "left": "controls",
+    "middle": "controls",
+    "right": "controls"
+   },
+   "b19weapons": {
+    "height": 61,
+    "inputWidth": 594
+   },
+   "withFilters": {
+    "height": 61,
+    "inputWidth": 528
+   },
+   "dropOpen": {
+    "height": 117,
+    "inputWidth": 528
+   },
+   "moreClosed": {
+    "buttonWidth": 360
+   },
+   "clans": {
+    "all": 93,
+    "Clan": 25,
+    "Family": 68
+   },
+   "seg": {
+    "height": 46
+   }
+  }
+ },
+ "errors": []
+}
