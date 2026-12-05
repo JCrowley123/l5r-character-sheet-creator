@@ -143,7 +143,13 @@
       if(input) input.hidden = false;
       root.querySelectorAll('[data-s14="up"], .s14-detail [data-s14="back"]').forEach(function(b){ b.classList.add('sb15-moved'); });
       quietUntil = now() + 400;
-      api.show();
+      // A page change shows the bar at once, without the slide: a tap on it then never lands while it is moving.
+      if(bar.classList.contains('sb15-away')){
+        bar.classList.add('sb15-instant');
+        api.show();
+        void bar.offsetWidth;
+        bar.classList.remove('sb15-instant');
+      }
       fit();
       return true;
     };

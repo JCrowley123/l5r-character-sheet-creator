@@ -11,8 +11,8 @@ from pathlib import Path
 import hashlib, importlib.util, re, shutil, subprocess, sys, tempfile
 sys.stdout.reconfigure(encoding='utf-8')
 THIS_RELEASE = "PART H — Phase 15 Implementation/Release 15b/B19 — Search's Bar at the Top"
-PREDECESSOR_SHA = 'fb7fdee5048151a488d23ef7b3b22335c2553382b443fceafac0187cef3bce24'   # B06.1
-PREDECESSOR_BYTES = 17850466
+PREDECESSOR_SHA = '598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727'   # B06.1 revision 1 (group 3 as live)
+PREDECESSOR_BYTES = 17849809
 BEFORE_PREDECESSOR_SHA = '7df755ec1c389abbc337ccc2d3e19468b060741b95edfdc79a8d8033d480ee56'   # B16
 BEFORE_PREDECESSOR_BYTES = 17845403
 SEAM = 'src/sheet/210-test-seam-and-init.js'

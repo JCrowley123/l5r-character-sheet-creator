@@ -1,16 +1,17 @@
 fragment : src/sheet/209.999999999999999999994-feat-search-bar.js
 marker   : PART H PHASE 15.2.15
-surface  : 8 name(s) -- SB15, SEARCH_BAR_ENABLED, sb15-away, sb15-bar, sb15-btn, sb15-moved, sb15-on, sb15Bar
+surface  : 9 name(s) -- SB15, SEARCH_BAR_ENABLED, sb15-away, sb15-bar, sb15-btn, sb15-instant, sb15-moved, sb15-on, sb15Bar
 
 src\css\1161-search-bar.css
     own      5  [PART H PHASE 15.2.15 +4]  (.sb15-away). The page's own "All categories" and the entry's "Back" are hidden on screen (.sb15
     own      6  [PART H PHASE 15.2.15 +5]  does their jobs. Waits for body.sb15-on, which this unit's switch sets. */
     own      8  [PART H PHASE 15.2.15 +7]  html body.sb15-on .s14-page > .sb15-bar {
     own     23  [PART H PHASE 15.2.15 +22]  html body.sb15-on .s14-page > .sb15-bar.sb15-away {
-    own     27  [PART H PHASE 15.2.15 +26]  html body.sb15-on .s14-page > .sb15-bar > .s14-input {
-    own     32  [PART H PHASE 15.2.15 +31]  html body.sb15-on .s14-page > .sb15-bar > .sb15-btn {
-    own     45  [PART H PHASE 15.2.15 +44]  html body.sb15-on .s14-page .sb15-moved {
-    own     50  [PART H PHASE 15.2.15 +49]  html body.sb15-on .s14-page > .sb15-bar {
+    own     28  [PART H PHASE 15.2.15 +27]  html body.sb15-on .s14-page > .sb15-bar.sb15-instant {
+    own     31  [PART H PHASE 15.2.15 +30]  html body.sb15-on .s14-page > .sb15-bar > .s14-input {
+    own     36  [PART H PHASE 15.2.15 +35]  html body.sb15-on .s14-page > .sb15-bar > .sb15-btn {
+    own     49  [PART H PHASE 15.2.15 +48]  html body.sb15-on .s14-page .sb15-moved {
+    own     54  [PART H PHASE 15.2.15 +53]  html body.sb15-on .s14-page > .sb15-bar {
 
 src\sheet\210-test-seam-and-init.js
     own   1080  [PART H PHASE 15.2.15 +1]  if(typeof SB15 === 'object' && SB15) Object.assign(window.__L5R_TEST__, {SB15, SEARCH_BAR_ENABLE

@@ -8342,6 +8342,10 @@ html body.cn15-on #disadvList button.ghost.lm7-roll{min-width:28px; min-height:0
     transform: translateY(calc(-100% - 2px));
     box-shadow: none;
   }
+  /* After a page change the bar is simply there: the slide is for scrolling only, so nothing moves under a tap. */
+  html body.sb15-on .s14-page > .sb15-bar.sb15-instant {
+    transition: none;
+  }
   html body.sb15-on .s14-page > .sb15-bar > .s14-input {
     flex: 1 1 auto;
     min-width: 0;
@@ -60688,7 +60692,13 @@ return fontkitCache=module.exports;}
       if(input) input.hidden = false;
       root.querySelectorAll('[data-s14="up"], .s14-detail [data-s14="back"]').forEach(function(b){ b.classList.add('sb15-moved'); });
       quietUntil = now() + 400;
-      api.show();
+      // A page change shows the bar at once, without the slide: a tap on it then never lands while it is moving.
+      if(bar.classList.contains('sb15-away')){
+        bar.classList.add('sb15-instant');
+        api.show();
+        void bar.offsetWidth;
+        bar.classList.remove('sb15-instant');
+      }
       fit();
       return true;
     };

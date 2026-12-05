@@ -24,6 +24,10 @@
     transform: translateY(calc(-100% - 2px));
     box-shadow: none;
   }
+  /* After a page change the bar is simply there: the slide is for scrolling only, so nothing moves under a tap. */
+  html body.sb15-on .s14-page > .sb15-bar.sb15-instant {
+    transition: none;
+  }
   html body.sb15-on .s14-page > .sb15-bar > .s14-input {
     flex: 1 1 auto;
     min-width: 0;

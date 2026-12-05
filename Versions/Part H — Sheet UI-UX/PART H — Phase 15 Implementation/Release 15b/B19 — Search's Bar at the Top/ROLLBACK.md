@@ -1,6 +1,6 @@
 # Removing B19 (Release 15b)
 
-B19 is one independently removable unit of Release 15b, group 3 (reference text), built on B06.1: Search's bar at the top.
+B19 is one independently removable unit of Release 15b, built for group 3 (reference text) and finished in group 4 (Search's controls), on B06.1 revision 1 (group 3 as live): Search's bar at the top.
 
 - **Marker:** `PART H PHASE 15.2.15`. The number is a marker only; the unit keeps its identifier.
 - **Tag:** `SB15`.
@@ -10,13 +10,13 @@ B19 is one independently removable unit of Release 15b, group 3 (reference text)
 
 | Kind | Item |
 |---|---|
-| Fragment | `src/sheet/209.999999999999999999994-feat-search-bar.js`. Holds `SB15` and the switch. Wraps `SEARCHPAGE14.render` (outermost) and after each draw keeps one bar (`#sb15Bar`, `.sb15-bar`) before Search's results: "‹ Back" (`data-sb15="back"`), Search's own search box (`#s14Input`, moved into the bar) and "Home" (`data-sb15="home"`); Back and Home hidden on Search's start; the box shown in an entry too. Back presses the entry's own Back or the page's own "All categories" (each marked `.sb15-moved`, hidden on screen), or goes to Search's start from a search; Home opens Search's start (`SEARCHPAGE14.open`) at its top. Typing in the box from an entry opens the results (`SEARCHPAGE14.open`). Listens to the scroller's scroll (and a `ResizeObserver` on it) to slide the bar away while scrolling down (`.sb15-away`) and bring it back on scrolling up, near the top, after each draw and while one of its controls has focus; measures the panel's padding into `--sb15-top`, `--sb15-left`, `--sb15-right` and its background into `--sb15-bg`. Marks the page `body.sb15-on`. |
-| Stylesheet | `src/css/1161-search-bar.css`: on screen only, the bar (sticky, flush past the panel's padding, its buttons, its slide), and `.sb15-moved` hidden. |
+| Fragment | `src/sheet/209.999999999999999999994-feat-search-bar.js`. Holds `SB15` and the switch. Wraps `SEARCHPAGE14.render` (outermost) and after each draw keeps one bar (`#sb15Bar`, `.sb15-bar`) before Search's results: "‹ Back" (`data-sb15="back"`), Search's own search box (`#s14Input`, moved into the bar) and "Home" (`data-sb15="home"`); Back and Home hidden on Search's start; the box shown in an entry too. Back presses the entry's own Back or the page's own "All categories" (each marked `.sb15-moved`, hidden on screen), or goes to Search's start from a search; Home opens Search's start (`SEARCHPAGE14.open`) at its top. Typing in the box from an entry opens the results (`SEARCHPAGE14.open`). Listens to the scroller's scroll (and a `ResizeObserver` on it) to slide the bar away while scrolling down (`.sb15-away`) and bring it back on scrolling up, near the top, after each draw (at once, without the slide: `.sb15-instant` for one layout) and while one of its controls has focus; measures the panel's padding into `--sb15-top`, `--sb15-left`, `--sb15-right` and its background into `--sb15-bg`. Marks the page `body.sb15-on`. |
+| Stylesheet | `src/css/1161-search-bar.css`: on screen only, the bar (sticky, flush past the panel's padding, its buttons, its slide, none while `.sb15-instant`), and `.sb15-moved` hidden. |
 | Manifest | The two entries naming those files: the stylesheet after B06.1's (`1160`), the script after B06.1's. |
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `search-bar-seam` (a guarded `Object.assign`), right after B06.1's. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`, after B06.1's. |
 
-It adds no save field and no storage key. Its names: `SEARCH_BAR_ENABLED`, `SB15`, `sb15-on`, `sb15-bar`, `sb15-btn`, `sb15-away`, `sb15-moved`, `sb15Bar`, `data-sb15`, `--sb15-top`, `--sb15-left`, `--sb15-right`, `--sb15-bg`.
+It adds no save field and no storage key. Its names: `SEARCH_BAR_ENABLED`, `SB15`, `sb15-on`, `sb15-bar`, `sb15-btn`, `sb15-away`, `sb15-instant`, `sb15-moved`, `sb15Bar`, `data-sb15`, `--sb15-top`, `--sb15-left`, `--sb15-right`, `--sb15-bg`.
 
 ## How to remove it
 
@@ -24,7 +24,7 @@ It adds no save field and no storage key. Its names: `SEARCH_BAR_ENABLED`, `SB15
 2. From this folder, run `python -B qa/remove-phase.py <scratch copy>`.
 3. Run the scratch copy's `build/recombine.py --verify`.
 
-The rebuild is exactly B06.1's build: 17,850,466 bytes, SHA-256 `fb7fdee5048151a488d23ef7b3b22335c2553382b443fceafac0187cef3bce24`. `qa/test-removal.py` proves that rebuild, that B06.1 removed next gives B16's build exactly (`7df755ec…ee56`), and that B06.1 can be removed with this unit kept.
+The rebuild is exactly B06.1 revision 1's build (group 3 as live, `main` `50c0e461`): 17,849,809 bytes, SHA-256 `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727`. `qa/test-removal.py` proves that rebuild, that B06.1 removed next gives B16's build exactly (`7df755ec…ee56`), and that B06.1 can be removed with this unit kept.
 
 **Switching it off instead:** set `SEARCH_BAR_ENABLED = false`. Nothing is wrapped, the body class is not set, and Search is as before (its own "All categories", the entry's own Back, the box hidden in an entry). The harness changes below work either way.
 

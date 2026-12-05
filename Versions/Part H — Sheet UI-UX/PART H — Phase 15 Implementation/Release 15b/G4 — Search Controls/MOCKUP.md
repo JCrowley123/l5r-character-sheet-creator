@@ -92,7 +92,15 @@ How it is read (Claude):
 - **Open for the build, not asked on the board:** the bar's "Filters" showing the same "· 1" count (card 8's last line said it would) is read as part of card 2's approval unless the owner says otherwise.
 - **What the approval covers.** On the board's terms it covers what the board shows. Resuming B19 (moving it onto group 3 as live, its remover's and removal test's predecessor becoming `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727`, and settling its Search Focus on Close timing failure), the build of Filters and B08, the device round, qualification (behaviour tier: a 4× CPU screen) and go-live each still need the owner's word.
 
-### For a build, if the owner says so (not started)
+### The word to build
+
+5 December 2026, the owner, by the next-step button under the question "Build group 4 here?":
+
+> Build here
+
+Read as: build in this session, on stacked branches, through the build and preview stage (light checks with the page-wide layout harnesses, removal proofs, one code review, previews, the device-round checklist), and stop for the device round: B19 resumed and moved onto group 3 as live, its Search Focus on Close timing failure settled first; B07's "Filters" as its own unit on B19; B08 as its own unit(s).
+
+### For a build (as planned before the word)
 
 - **B19** resumed from `claude/release-15b-b19` (WIP `79a015ad`, marker `PART H PHASE 15.2.15`), first rebased onto group 3 as live, then the open Search Focus on Close timing failure found and fixed before anything is added.
 - **B07** as its own unit on top of B19: "Filters" in the bar (marker from `15.2.16`), declaring its dependency on B19.

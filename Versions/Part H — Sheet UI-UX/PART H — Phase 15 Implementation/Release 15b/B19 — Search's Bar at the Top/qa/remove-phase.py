@@ -20,8 +20,8 @@ SHARED_BLOCKS = {'src/sheet/210-test-seam-and-init.js': ('search-bar-seam',)}
 HANDBACK = {}
 SURFACE_RE = re.compile(r"(?<![\w+/])(?:SEARCH_BAR_ENABLED|SB15|sb15[\w-]*)(?![\w+/])")
 OWN_RE = re.compile(r"\bPART\s+H\s+PHASE\s+15\.2\.15(?![\d.]*\d)", re.I)
-PRE_RELEASE_SHA = 'fb7fdee5048151a488d23ef7b3b22335c2553382b443fceafac0187cef3bce24'
-PRE_RELEASE_BYTES = 17850466
+PRE_RELEASE_SHA = '598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727'
+PRE_RELEASE_BYTES = 17849809
 # ---- Common ----
 MARKER_RE = re.compile(r"\b(PART\s+[A-Z]+\s+(?:PHASE|FEATURE)\s+\d+(?:\.\d+)*|BUGFIX(?:\s+[A-Z][A-Z0-9]*)?)\b", re.I)
 BEGIN_RE = re.compile(r"^\s*(?://|/\*) " + re.escape(MARKER) + r" BEGIN ([a-z][a-z0-9-]*)\s*(?:\*/)?\s*$")
