@@ -7,7 +7,7 @@ light-run.cjs, which gives each the suite's preloads, folder and arguments. Ligh
 qualification and not a production check. Feature failures are never retried; only deployment propagation is polled.
 One browser job at a time."""
 from pathlib import Path
-import datetime, hashlib, json, re, shutil, subprocess, sys, tempfile, time, urllib.request
+import datetime, hashlib, json, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.request
 
 QA = Path(__file__).resolve().parent
 V = next(d for d in QA.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file())
@@ -58,7 +58,15 @@ def main():
     head = committed(PWA / 'src/head-pwa.html').decode('utf-8').rstrip('\n') + '\n'
     expected = committed(SOURCE).decode('utf-8').replace('</head>', head + '</head>', 1).encode('utf-8')
     for attempt in range(21):           # only deployment propagation is polled; the bytes themselves are never retried
-        actual = download('')
+        try:
+            actual = download('')
+        except urllib.error.HTTPError as e:     # a branch's first deploy: its address answers 404 until the build is out
+            if e.code != 404:
+                raise
+            print('waiting for the deploy: 404 (no deployment at this address yet)', flush=True)
+            actual = b''
+            time.sleep(30)
+            continue
         if actual == expected:
             break
         print('waiting for the deploy:', hashlib.sha256(actual).hexdigest()[:12], len(actual), flush=True)

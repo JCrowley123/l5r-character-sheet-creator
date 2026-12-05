@@ -1,0 +1,21 @@
+{
+  "commit": "11c2cdeccabf916228d2163a847b3c92bee67433",
+  "ref": "11c2cdec",
+  "url": "https://claude-release-15b-b07.l5r-character-sheet-creator.pages.dev/",
+  "checked_utc": "2026-12-05T13:26:10.441515+00:00",
+  "source_sha256": "0bff9de75cf28918fc21077398aa61fe78f36227d77fdd3eafbbf7f092975427",
+  "page_sha256": "0467c669d3dc35db78d10d0a37e5419063b7d6a0679000de2291fb9564103e4c",
+  "page_bytes": 17876221,
+  "service_worker_build": "d67c42d502b905df",
+  "units": [
+    "B19",
+    "B07"
+  ],
+  "expected": {
+    "harnesses": 26,
+    "checks": 775
+  },
+  "harnesses": {},
+  "files_only": true,
+  "passed": true
+}

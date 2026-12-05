@@ -1,0 +1,35 @@
+Checking deployed files: search-bar-harness.js
+Checking deployed files: filters-bar-harness.js
+Checking deployed files: more-filters-harness.js
+Checking deployed files: clans-families-harness.js
+Checking deployed files: the light set (24 harnesses)
+PASS B19 — Search's Bar at the Top/search-bar-harness.js 16/16
+PASS B07 — Filters in Search's Bar/filters-bar-harness.js 17/17
+PASS B08 — More Filters/more-filters-harness.js 18/18
+PASS B08.1 — Clans or Families/clans-families-harness.js 21/21
+PASS Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B10 — Old Spell Names Kept for Search Only/qa/old-names-harness.js 11/11
+PASS Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11 — Blackmail on Four Different People/qa/blackmail-words-harness.js 10/10
+PASS Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11.1 — Every Counted Requirement in Search/qa/counted-requirements-harness.js 14/14
+PASS Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B16 — One Link for a Page Range/qa/page-range-harness.js 12/12
+PASS Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js 37/37
+PASS BUGFIX — Station and Shapeshifter Reference Entries/qa/station-reference-harness.js 10/10
+PASS PART K — Phase 11 Characters List and Save Model/qa/characters-harness.js 70/70
+PASS PART K — Phase 14 Search/qa/search-harness.js 62/62
+PASS BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js 30/30
+PASS PART K — Phase 11.3 App Bar/qa/appbar-harness.js 25/25
+PASS PART K — Phase 11.3 App Bar/qa/dependency-harness.js 14/14
+PASS PART K — Phase 14.1 Search Facets/qa/facets-harness.js 44/44
+PASS PART K — Phase 14.1 Search Facets/qa/dependency-harness.js 14/14
+PASS PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js 30/30
+PASS BUGFIX — Search Focus on Close/qa/search-focus-harness.js 12/12
+PASS BUGFIX — Search Focus on Close/qa/dependency-harness.js 15/15
+PASS PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js 32/32
+PASS BUGFIX — Screen Focus from the App Bar/qa/screen-focus-harness.js 11/11
+PASS PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js 40/40
+PASS Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js 19/19
+PASS BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js 16/16
+PASS BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js 20/20
+PASS PART K — Phase 13 Library/qa/library-harness.js 187/187
+PASS PART K — Phase 13 Library/qa/library-dependency.js 7/7
+units in the page: B19, B07, B08, B08.1 | page 54264ff30c0a 17892818 | source 8968c11794d2
+PREVIEW PASSED: 814/814 on the deployed files
