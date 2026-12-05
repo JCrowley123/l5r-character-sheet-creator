@@ -20,6 +20,13 @@ fail to find `removal_chain.py`.
 The whole-file restore in step 1 is safe only while no later release has edited those 14 files
 itself. With the registry in place none should need to; check `git log` on them before restoring.
 
+## The 5 December 2026 check correction
+
+It changed `qa/test-chain.py` only, and added `qa/tidy-2026-12-05/`. To undo it alone, put back the
+file as it was at `main` `50c0e461` (`git show 50c0e461:"Versions/QA — Removal Chain Registry/qa/test-chain.py"`)
+and delete that folder. The check then reads 9/11 again, as recorded in the README; nothing else
+changes.
+
 ## What it changed elsewhere (declared here and in each folder's ROLLBACK)
 
 | Folder | Files |

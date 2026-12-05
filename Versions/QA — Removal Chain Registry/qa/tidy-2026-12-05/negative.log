@@ -1,0 +1,7 @@
+FAILS as wanted | Template PDF Export unregistered | -  'src/sheet/209.9999999999972-feat-pdf-ui.js']
+FAILS as wanted | B06.1 unregistered | + []
+FAILS as wanted | B10 and B11 swapped | Diff is 1280 characters long. Set self.maxDiff to None to see it.
+FAILS as wanted | marker not in its own remover | AssertionError: 'src/sheet/209.9999999999974-bugfix-compact-points-logic.js' not found in ('src/sheet/105-bugfix-campaign-wounds-logic.js', 'src/sheet/209.9999999999973-bugfix-campaign-wounds-ui.js', 'src/css/59.99999999
+control test_no_unregistered_sheet_fragment_after_the_chain_starts passes
+control test_fragments_follow_the_manifest_order passes
+FAILS as wanted | Import File Picker Filter unregistered (verify-variants case) | + []

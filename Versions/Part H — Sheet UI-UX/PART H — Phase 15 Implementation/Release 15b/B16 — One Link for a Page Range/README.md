@@ -35,3 +35,12 @@ Every range the Library links follows: of the 46 range citations the board count
 - **Dependencies:** exit 0 (`qa/dependencies.log`). Phase 13's remover names this unit's file (`LIB13`; `qa/surface-hits.log`), so it refuses while B16 is present; declared in both ROLLBACK files. No other older remover names it.
 - **The layers it touches** (`qa/light/touched/`, group 3's runner over B18's frozen list, every leaf with the suite's two preloads): **14/14 harnesses, 547/547 checks**: Library 187/187 and its dependency harness 7/7, Search 62/62, Search Facets 44/44 and 14/14, Kata and Kiho References 30/30 and 20/20, Search Focus on Close 12/12 and 15/15, Skill, Weapon and Spell References 32/32 and 23/23, School, Technique, Clan and Family References 40/40 and 26/26, B18 35/35 (it renames the Library's "+Book"). None needed changing.
 - **Removal chain registry:** B16 registered after B11.1.
+
+## After go-live: one check renamed (5 December 2026)
+
+`PR-ROW-LINK-PHONE` became `PR-WEAPONMASTER-ENTRY-LINK-PHONE`, in `qa/page-range-harness.js` and
+`qa/expected-checks.json` (same place in the list, still 12 checks). Since run 2 the check has read
+Scorpion Weaponmaster's entry, because a result row is a button and is never linked; the new id says
+so. Nothing else in the check changed, and the unit's own code is untouched. On the live build
+(`main` `50c0e461`, application `598a70f0…a727`): **12/12** (`qa/run-3.log`). The earlier logs and
+group 3's records keep the old id as they ran.

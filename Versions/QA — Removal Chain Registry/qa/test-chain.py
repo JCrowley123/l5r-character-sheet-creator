@@ -65,7 +65,11 @@ class Registry(unittest.TestCase):
         chain = [r.fragment for r in C.CHAIN if r.fragment]
         for fragment in chain:
             self.assertIn(fragment, order)
-        self.assertEqual([order.index(f) for f in chain], sorted(order.index(f) for f in chain))
+        # Only the src/sheet/209.* lane is numbered in build order. A marker outside it (a stylesheet,
+        # or an early logic file such as 105-…) sits where the page needs it, so its manifest place
+        # says nothing about when it was built.
+        lane = [f for f in chain if f.startswith("src/sheet/209.")]
+        self.assertEqual([order.index(f) for f in lane], sorted(order.index(f) for f in lane))
 
     def test_no_unregistered_sheet_fragment_after_the_chain_starts(self):
         # A new release that forgot to register itself adds a src/sheet/209.* fragment after the
@@ -73,23 +77,17 @@ class Registry(unittest.TestCase):
         order = [f["file"] for f in json.loads((LIVE / "build/manifest.json").read_text(encoding="utf-8"))["fragments"]]
         first = order.index(C.CHAIN[0].fragment)
         chain = {r.fragment for r in C.CHAIN if r.fragment}
-        # These earlier releases own two JS fragments but need only one presence marker.
-        # Verify each companion against its registered owner's actual remover, rather than
-        # accepting an arbitrary unregistered file or adding a duplicate chain operation.
-        companions = {
-            'PART K — Phase 14 Search': 'src/sheet/209.99999992-feat-search-page.js',
-            'PART K — Phase 11.3 App Bar': 'src/sheet/209.99999997-feat-app-nav.js',
-            'PART K — Phase 14.1 Search Facets': 'src/sheet/209.999999991-feat-search-facet-page.js',
-            'PART K — Phase 13 Library': 'src/sheet/209.99999999992-feat-library-page.js',
-        }
-        for folder, fragment in companions.items():
-            self.assertIn(folder, {r.folder for r in C.CHAIN})
-            self.assertIn(fragment, order)
-            spec = importlib.util.spec_from_file_location('companion_remover', C.release_dir(folder) / 'qa/remove-phase.py')
+        # A release may own more than one src/sheet/209.* fragment but needs only one presence marker.
+        # Its others are accounted for by its own registered remover's FRAGMENTS -- the file that
+        # actually removes them -- rather than by a hand-kept list here, or a duplicate chain entry.
+        # A release that never registered has no remover in CHAIN, so its fragment is still stray.
+        for release in C.CHAIN:
+            spec = importlib.util.spec_from_file_location("owner_remover", C.release_dir(release.folder) / "qa/remove-phase.py")
             remover = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(remover)
-            self.assertIn(fragment, remover.FRAGMENTS)
-            chain.add(fragment)
+            if release.fragment:
+                self.assertIn(release.fragment, remover.FRAGMENTS, release.folder)
+            chain.update(f for f in getattr(remover, "FRAGMENTS", ()) if f in order)
         stray = [f for f in order[first:] if f.startswith("src/sheet/209.") and f not in chain]
         self.assertEqual(stray, [])
 
