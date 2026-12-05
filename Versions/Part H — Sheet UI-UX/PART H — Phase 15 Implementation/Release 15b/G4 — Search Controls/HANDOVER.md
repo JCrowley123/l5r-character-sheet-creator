@@ -1,13 +1,15 @@
 # Release 15b group 4: hand-over (5 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not pushed, not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). Paused at about 03:10 UTC on 5 December with the 5-hour usage window at 80% (it resets at 06:50 UTC); weekly 42%.
+Branch `claude/affectionate-chebyshev-7353d2` (not pushed, not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). Paused at about 03:05 UTC on 5 December with the 5-hour usage window at 86% (it resets at 06:50 UTC); weekly 43%. The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word.
 
 ## Done
 
 | Unit | Marker | Build | State |
 |---|---|---|---|
 | B19, Search's bar at the top | `PART H PHASE 15.2.15` | `2fc4e158…6a48` (17,861,809) | moved onto group 3 as live; the Focus timing failure fixed (no slide after a page change); own 16/16, removal 10/10, Search-touching set + A03 24/24, 742/742. Commit `92196353`. |
-| B07, "Filters" in Search's bar | `PART H PHASE 15.2.16` | `0bff9de7…5427` (17,869,444) | own 17/17, without 5/17, removal 10/10, dependencies exit 0, seven deliberate breakages (see its README). Commit after this note. |
+| B07, "Filters" in Search's bar | `PART H PHASE 15.2.16` | `0bff9de7…5427` (17,869,444) | own 17/17, without 5/17, removal 10/10, dependencies exit 0, Search-touching set + A03 24/24, 742/742, seven deliberate breakages (see its README). Commit `11c2cdec`. |
+
+`main` `c9e3e90b` (group 3's check tidy-ups; no sheet source) merged in as `5dde9af2`. The registry's `qa/test-chain.py` (which now reads each release's remover `FRAGMENTS`) then ran **11/11 OK** with B19 and B07 registered. The ledger is not touched yet.
 
 ## Next, in order
 
