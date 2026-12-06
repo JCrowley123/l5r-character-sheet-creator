@@ -1,0 +1,22 @@
+  detail MF-COMBINE-COUNT-PHONE: {"count":8,"oracle":8,"more":"More filters ▴"}
+  detail MF-SHUT-SHOWS-COUNT-PHONE: {"more":{"top":215,"bottom":259,"left":192,"right":359,"width":168,"height":44,"border":"rgb(124, 38, 32)","shadow":"rgb(124, 38, 32) 0px 0px 0px 1px inset","font":"Arial","size":"16px","text":"More filters ▾","expanded":"false","label":"More filters, 1 on"},"type":{"top":215,"bottom":259,"left":16,"right":184,"width":168,"height":44,"border":"rgb(124, 38, 32)","shadow":"rgb(124, 38, 32) 0px 0px 0px 1px inset","font":"Arial","size":"16px","label":"Type","shown":true,"value":"Social","options":["Type: any","Material (1)","Mental (7)","Mystical (0)","Physical (7)","Social (8)","Spiritual (3)","Varies (0)"]},"hidden":["Cost"],"count":8}
+  detail MF-ITEM-TYPE-PHONE: {"item":{"top":267,"bottom":311,"left":16,"right":359,"width":343,"height":44,"border":"rgb(201, 187, 152)","shadow":"none","font":"Arial","size":"16px","label":"Item type","shown":true,"value":"","options":["Item type: any","Arrow (5)","Weapon (48)"]},"oracle":["Arrow (5)","Weapon (48)"],"count":5,"total":5,"more":"More filters ▴"}
+PASS MF-SEAM-PHONE
+PASS MF-FIRST-ROW-PHONE
+PASS MF-EACH-LIST-PHONE
+PASS MF-OPENS-PHONE
+PASS MF-ONE-SELECT-PHONE
+FAIL MF-COMBINE-COUNT-PHONE
+FAIL MF-SHUT-SHOWS-COUNT-PHONE
+PASS MF-CLEAR-PHONE
+FAIL MF-ITEM-TYPE-PHONE
+PASS MF-SKILL-NAMES-KEPT-PHONE
+PASS MF-STAYS-OPEN-ON-REDRAW-PHONE
+PASS MF-SHUTS-ON-LIST-CHANGE-PHONE
+PASS MF-IN-SEARCH-BAR-PHONE
+PASS MF-NOTHING-SAVED-PHONE
+PASS MF-NO-ERRORS-PHONE
+PASS MF-FIRST-ROW-LAPTOP
+PASS MF-KEYBOARD-LAPTOP
+PASS MF-NO-ERRORS-LAPTOP
+15/18 checks passed

@@ -1,0 +1,432 @@
+{
+  "checked_utc": "2026-12-06T18:07:03.701591+00:00",
+  "cases": [
+    {
+      "id": "B19:baseline",
+      "expected_failures": [
+        "SB-BACK-FROM-CATEGORY-PHONE",
+        "SB-BACK-FROM-ENTRY-PHONE",
+        "SB-BOX-IN-ENTRY-PHONE",
+        "SB-FLUSH-LAPTOP",
+        "SB-FLUSH-PHONE",
+        "SB-FOCUS-SHOWS-PHONE",
+        "SB-HIDES-SCROLLING-DOWN-PHONE",
+        "SB-HOME-FROM-ENTRY-PHONE",
+        "SB-LIST-BAR-PHONE",
+        "SB-ONE-BACK-PHONE",
+        "SB-RETURNS-SCROLLING-UP-PHONE",
+        "SB-SEAM-PHONE",
+        "SB-START-BOX-ALONE-PHONE",
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "actual_failures": [
+        "SB-BACK-FROM-CATEGORY-PHONE",
+        "SB-BACK-FROM-ENTRY-PHONE",
+        "SB-BOX-IN-ENTRY-PHONE",
+        "SB-FLUSH-LAPTOP",
+        "SB-FLUSH-PHONE",
+        "SB-FOCUS-SHOWS-PHONE",
+        "SB-HIDES-SCROLLING-DOWN-PHONE",
+        "SB-HOME-FROM-ENTRY-PHONE",
+        "SB-LIST-BAR-PHONE",
+        "SB-ONE-BACK-PHONE",
+        "SB-RETURNS-SCROLLING-UP-PHONE",
+        "SB-SEAM-PHONE",
+        "SB-START-BOX-ALONE-PHONE",
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "counts": [
+        4,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B07:baseline",
+      "expected_failures": [
+        "SBF-ALIGNED-LAPTOP",
+        "SBF-CLEAR-PHONE",
+        "SBF-CLOSES-ON-ENTRY-PHONE",
+        "SBF-CLOSES-ON-LIST-CHANGE-PHONE",
+        "SBF-CLOSES-ON-TAP-PHONE",
+        "SBF-ESCAPE-CLOSES-PHONE",
+        "SBF-FILTER-APPLIES-PHONE",
+        "SBF-IN-LIST-ONE-ROW-PHONE",
+        "SBF-OPENS-UNDER-BAR-PHONE",
+        "SBF-SAME-FILTERS-PHONE",
+        "SBF-SEAM-PHONE",
+        "SBF-SLIDES-WITH-BAR-PHONE"
+      ],
+      "actual_failures": [
+        "SBF-ALIGNED-LAPTOP",
+        "SBF-CLEAR-PHONE",
+        "SBF-CLOSES-ON-ENTRY-PHONE",
+        "SBF-CLOSES-ON-LIST-CHANGE-PHONE",
+        "SBF-CLOSES-ON-TAP-PHONE",
+        "SBF-ESCAPE-CLOSES-PHONE",
+        "SBF-FILTER-APPLIES-PHONE",
+        "SBF-IN-LIST-ONE-ROW-PHONE",
+        "SBF-OPENS-UNDER-BAR-PHONE",
+        "SBF-SAME-FILTERS-PHONE",
+        "SBF-SEAM-PHONE",
+        "SBF-SLIDES-WITH-BAR-PHONE"
+      ],
+      "counts": [
+        5,
+        17
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08:baseline",
+      "expected_failures": [
+        "MF-CLEAR-PHONE",
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-EACH-LIST-PHONE",
+        "MF-FIRST-ROW-LAPTOP",
+        "MF-FIRST-ROW-PHONE",
+        "MF-IN-SEARCH-BAR-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-KEYBOARD-LAPTOP",
+        "MF-ONE-SELECT-PHONE",
+        "MF-OPENS-PHONE",
+        "MF-SEAM-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE",
+        "MF-SHUTS-ON-LIST-CHANGE-PHONE",
+        "MF-STAYS-OPEN-ON-REDRAW-PHONE"
+      ],
+      "actual_failures": [
+        "MF-CLEAR-PHONE",
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-EACH-LIST-PHONE",
+        "MF-FIRST-ROW-LAPTOP",
+        "MF-FIRST-ROW-PHONE",
+        "MF-IN-SEARCH-BAR-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-KEYBOARD-LAPTOP",
+        "MF-ONE-SELECT-PHONE",
+        "MF-OPENS-PHONE",
+        "MF-SEAM-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE",
+        "MF-SHUTS-ON-LIST-CHANGE-PHONE",
+        "MF-STAYS-OPEN-ON-REDRAW-PHONE"
+      ],
+      "counts": [
+        4,
+        18
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08.1:baseline",
+      "expected_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-CLAN-COUNTS-WITHIN-KIND-PHONE",
+        "CF-CLAN-FILTER-NARROWS-PHONE",
+        "CF-CLANS-PHONE",
+        "CF-CLEAR-PHONE",
+        "CF-FAMILIES-PHONE",
+        "CF-IN-SEARCH-BAR-PHONE",
+        "CF-KEPT-AFTER-ENTRY-PHONE",
+        "CF-KEYBOARD-LAPTOP",
+        "CF-NEW-LIST-ALL-PHONE",
+        "CF-ROW-LAPTOP",
+        "CF-SEAM-PHONE",
+        "CF-TEXT-PHONE",
+        "CF-THREE-BUTTONS-PHONE",
+        "CF-WORDS-FIT-PHONE"
+      ],
+      "actual_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-CLAN-COUNTS-WITHIN-KIND-PHONE",
+        "CF-CLAN-FILTER-NARROWS-PHONE",
+        "CF-CLANS-PHONE",
+        "CF-CLEAR-PHONE",
+        "CF-FAMILIES-PHONE",
+        "CF-IN-SEARCH-BAR-PHONE",
+        "CF-KEPT-AFTER-ENTRY-PHONE",
+        "CF-KEYBOARD-LAPTOP",
+        "CF-NEW-LIST-ALL-PHONE",
+        "CF-ROW-LAPTOP",
+        "CF-SEAM-PHONE",
+        "CF-TEXT-PHONE",
+        "CF-THREE-BUTTONS-PHONE",
+        "CF-WORDS-FIT-PHONE"
+      ],
+      "counts": [
+        6,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B19:disabled",
+      "expected_failures": [
+        "SB-BACK-FROM-CATEGORY-PHONE",
+        "SB-BACK-FROM-ENTRY-PHONE",
+        "SB-BOX-IN-ENTRY-PHONE",
+        "SB-FLUSH-LAPTOP",
+        "SB-FLUSH-PHONE",
+        "SB-FOCUS-SHOWS-PHONE",
+        "SB-HIDES-SCROLLING-DOWN-PHONE",
+        "SB-HOME-FROM-ENTRY-PHONE",
+        "SB-LIST-BAR-PHONE",
+        "SB-ONE-BACK-PHONE",
+        "SB-RETURNS-SCROLLING-UP-PHONE",
+        "SB-SEAM-PHONE",
+        "SB-START-BOX-ALONE-PHONE",
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "actual_failures": [
+        "SB-BACK-FROM-CATEGORY-PHONE",
+        "SB-BACK-FROM-ENTRY-PHONE",
+        "SB-BOX-IN-ENTRY-PHONE",
+        "SB-FLUSH-LAPTOP",
+        "SB-FLUSH-PHONE",
+        "SB-FOCUS-SHOWS-PHONE",
+        "SB-HIDES-SCROLLING-DOWN-PHONE",
+        "SB-HOME-FROM-ENTRY-PHONE",
+        "SB-LIST-BAR-PHONE",
+        "SB-ONE-BACK-PHONE",
+        "SB-RETURNS-SCROLLING-UP-PHONE",
+        "SB-SEAM-PHONE",
+        "SB-START-BOX-ALONE-PHONE",
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "counts": [
+        4,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B19:no-capture",
+      "expected_failures": [
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "actual_failures": [
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
+        "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "counts": [
+        17,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B19:no-top",
+      "expected_failures": [
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-ON-LIST-AT-TOP-LAPTOP"
+      ],
+      "actual_failures": [
+        "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+        "SB-TYPE-ON-LIST-AT-TOP-LAPTOP"
+      ],
+      "counts": [
+        19,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B19:clears",
+      "expected_failures": [
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "actual_failures": [
+        "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE"
+      ],
+      "counts": [
+        20,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B07:disabled",
+      "expected_failures": [
+        "SBF-ALIGNED-LAPTOP",
+        "SBF-CLEAR-PHONE",
+        "SBF-CLOSES-ON-ENTRY-PHONE",
+        "SBF-CLOSES-ON-LIST-CHANGE-PHONE",
+        "SBF-CLOSES-ON-TAP-PHONE",
+        "SBF-ESCAPE-CLOSES-PHONE",
+        "SBF-FILTER-APPLIES-PHONE",
+        "SBF-IN-LIST-ONE-ROW-PHONE",
+        "SBF-OPENS-UNDER-BAR-PHONE",
+        "SBF-SAME-FILTERS-PHONE",
+        "SBF-SEAM-PHONE",
+        "SBF-SLIDES-WITH-BAR-PHONE"
+      ],
+      "actual_failures": [
+        "SBF-ALIGNED-LAPTOP",
+        "SBF-CLEAR-PHONE",
+        "SBF-CLOSES-ON-ENTRY-PHONE",
+        "SBF-CLOSES-ON-LIST-CHANGE-PHONE",
+        "SBF-CLOSES-ON-TAP-PHONE",
+        "SBF-ESCAPE-CLOSES-PHONE",
+        "SBF-FILTER-APPLIES-PHONE",
+        "SBF-IN-LIST-ONE-ROW-PHONE",
+        "SBF-OPENS-UNDER-BAR-PHONE",
+        "SBF-SAME-FILTERS-PHONE",
+        "SBF-SEAM-PHONE",
+        "SBF-SLIDES-WITH-BAR-PHONE"
+      ],
+      "counts": [
+        5,
+        17
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B07:no-focus-back",
+      "expected_failures": [
+        "SBF-ESCAPE-CLOSES-PHONE"
+      ],
+      "actual_failures": [
+        "SBF-ESCAPE-CLOSES-PHONE"
+      ],
+      "counts": [
+        16,
+        17
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08:disabled",
+      "expected_failures": [
+        "MF-CLEAR-PHONE",
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-EACH-LIST-PHONE",
+        "MF-FIRST-ROW-LAPTOP",
+        "MF-FIRST-ROW-PHONE",
+        "MF-IN-SEARCH-BAR-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-KEYBOARD-LAPTOP",
+        "MF-ONE-SELECT-PHONE",
+        "MF-OPENS-PHONE",
+        "MF-SEAM-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE",
+        "MF-SHUTS-ON-LIST-CHANGE-PHONE",
+        "MF-STAYS-OPEN-ON-REDRAW-PHONE"
+      ],
+      "actual_failures": [
+        "MF-CLEAR-PHONE",
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-EACH-LIST-PHONE",
+        "MF-FIRST-ROW-LAPTOP",
+        "MF-FIRST-ROW-PHONE",
+        "MF-IN-SEARCH-BAR-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-KEYBOARD-LAPTOP",
+        "MF-ONE-SELECT-PHONE",
+        "MF-OPENS-PHONE",
+        "MF-SEAM-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE",
+        "MF-SHUTS-ON-LIST-CHANGE-PHONE",
+        "MF-STAYS-OPEN-ON-REDRAW-PHONE"
+      ],
+      "counts": [
+        4,
+        18
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08:no-count",
+      "expected_failures": [
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE"
+      ],
+      "actual_failures": [
+        "MF-COMBINE-COUNT-PHONE",
+        "MF-ITEM-TYPE-PHONE",
+        "MF-SHUT-SHOWS-COUNT-PHONE"
+      ],
+      "counts": [
+        15,
+        18
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08.1:disabled",
+      "expected_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-CLAN-COUNTS-WITHIN-KIND-PHONE",
+        "CF-CLAN-FILTER-NARROWS-PHONE",
+        "CF-CLANS-PHONE",
+        "CF-CLEAR-PHONE",
+        "CF-FAMILIES-PHONE",
+        "CF-IN-SEARCH-BAR-PHONE",
+        "CF-KEPT-AFTER-ENTRY-PHONE",
+        "CF-KEYBOARD-LAPTOP",
+        "CF-NEW-LIST-ALL-PHONE",
+        "CF-ROW-LAPTOP",
+        "CF-SEAM-PHONE",
+        "CF-TEXT-PHONE",
+        "CF-THREE-BUTTONS-PHONE",
+        "CF-WORDS-FIT-PHONE"
+      ],
+      "actual_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-CLAN-COUNTS-WITHIN-KIND-PHONE",
+        "CF-CLAN-FILTER-NARROWS-PHONE",
+        "CF-CLANS-PHONE",
+        "CF-CLEAR-PHONE",
+        "CF-FAMILIES-PHONE",
+        "CF-IN-SEARCH-BAR-PHONE",
+        "CF-KEPT-AFTER-ENTRY-PHONE",
+        "CF-KEYBOARD-LAPTOP",
+        "CF-NEW-LIST-ALL-PHONE",
+        "CF-ROW-LAPTOP",
+        "CF-SEAM-PHONE",
+        "CF-TEXT-PHONE",
+        "CF-THREE-BUTTONS-PHONE",
+        "CF-WORDS-FIT-PHONE"
+      ],
+      "counts": [
+        6,
+        21
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B08.1:static-counts",
+      "expected_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-TEXT-PHONE"
+      ],
+      "actual_failures": [
+        "CF-BUTTON-COUNTS-FOLLOW-PHONE",
+        "CF-TEXT-PHONE"
+      ],
+      "counts": [
+        19,
+        21
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": false
+}

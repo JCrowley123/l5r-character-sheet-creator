@@ -1,0 +1,37 @@
+  detail CF-SEAM-PHONE: {"seam":false,"enabled":false}
+  detail CF-THREE-BUTTONS-PHONE: {"show":null,"clan":{"top":215,"bottom":259,"left":16,"right":359,"width":343,"height":44,"value":"","font":"Arial","options":["Clan: any","Badger (2)","Bat (2)","Boar (2)","Crab (7)","Crane (5)","Dragon (7)","Dragonfly (2)","Falcon (2)","Fox (2)","Hare (3)","Imperial (7)","Lion (5)","Mantis (5)","Monkey (3)","Oriole (2)","Ox (2)","Phoenix (5)","Ronin (5)","Scorpion (5)","Snake (2)","Sparrow (2)","Spider (5)","Tiger (2)","Tortoise (2)","Unicorn (7)"]},"group":{"top":215,"bottom":259,"left":16,"right":359,"width":343,"height":44},"oracle":{"texts":["All (93)","Clans (25)","Families (68)"]}}
+  detail CF-FAMILIES-PHONE: {"count":93,"want":68,"buttons":null,"strays":["clans:badger-clan","clans:bat-clan","clans:boar-clan","clans:crab-clan","clans:crane-clan"]}
+  detail CF-CLAN-COUNTS-WITHIN-KIND-PHONE: {"shown":["Badger (2)","Bat (2)","Boar (2)","Crab (7)","Crane (5)","Dragon (7)","Dragonfly (2)","Falcon (2)","Fox (2)","Hare (3)","Imperial (7)","Lion (5)","Mantis (5)","Monkey (3)","Oriole (2)","Ox (2)","Phoenix (5)","Ronin (5)","Scorpion (5)","Snake (2)","Sparrow (2)","Spider (5)","Tiger (2)","Tortoise (2)","Unicorn (7)"],"want":["Badger (1)","Bat (1)","Boar (1)","Crab (6)","Crane (4)","Dragon (6)","Dragonfly (1)","Falcon (1)","Fox (1)","Hare (2)","Imperial (6)","Lion (4)","Mantis (4)","Monkey (2)","Oriole (1)","Ox (1)","Phoenix (4)","Ronin (4)","Scorpion (4)","Snake (1)","Sparrow (1)","Spider (4)","Tiger (1)","Tortoise (1)","Unicorn (6)"]}
+  detail CF-CLANS-PHONE: {"count":93,"want":25,"buttons":null}
+  detail CF-CLAN-FILTER-NARROWS-PHONE: {"count":7,"want":6,"rows":["clans:crab-clan","clans:hida","clans:hiruma","clans:kaiu","clans:kuni","clans:toritaka","clans:yasuki"]}
+  detail CF-BUTTON-COUNTS-FOLLOW-PHONE: {"buttons":null,"want":["All (7)","Clans (1)","Families (6)"]}
+  detail CF-TEXT-PHONE: {"text":"ka","buttons":null,"want":["All (12)","Clans (6)","Families (6)"],"count":12}
+  detail CF-KEPT-AFTER-ENTRY-PHONE: {"entry":true,"buttons":null,"count":93}
+  detail CF-CLEAR-PHONE: {"buttons":null,"count":93}
+  detail CF-NEW-LIST-ALL-PHONE: {"buttons":null,"count":93}
+  detail CF-IN-SEARCH-BAR-PHONE: {"inBar":true,"buttons":null,"count":93}
+  detail CF-WORDS-FIT-PHONE: {"320":null,"375":null}
+  detail CF-ROW-LAPTOP: {"show":null,"clan":{"top":215,"bottom":259,"left":356,"right":1084,"width":728,"height":44,"value":"","font":"Arial","options":["Clan: any","Badger (2)","Bat (2)","Boar (2)","Crab (7)","Crane (5)","Dragon (7)","Dragonfly (2)","Falcon (2)","Fox (2)","Hare (3)","Imperial (7)","Lion (5)","Mantis (5)","Monkey (3)","Oriole (2)","Ox (2)","Phoenix (5)","Ronin (5)","Scorpion (5)","Snake (2)","Sparrow (2)","Spider (5)","Tiger (2)","Tortoise (2)","Unicorn (7)"]},"group":{"top":215,"bottom":259,"left":356,"right":1084,"width":728,"height":44}}
+  detail CF-KEYBOARD-LAPTOP: {"reached":null,"k":{"focus":"Asahina","pressed":null},"count":93}
+FAIL CF-SEAM-PHONE
+FAIL CF-THREE-BUTTONS-PHONE
+PASS CF-OPENS-ON-ALL-PHONE
+FAIL CF-FAMILIES-PHONE
+FAIL CF-CLANS-PHONE
+FAIL CF-CLAN-FILTER-NARROWS-PHONE
+FAIL CF-BUTTON-COUNTS-FOLLOW-PHONE
+FAIL CF-CLAN-COUNTS-WITHIN-KIND-PHONE
+FAIL CF-TEXT-PHONE
+FAIL CF-CLEAR-PHONE
+FAIL CF-KEPT-AFTER-ENTRY-PHONE
+FAIL CF-NEW-LIST-ALL-PHONE
+PASS CF-ONLY-CLANS-LIST-PHONE
+FAIL CF-IN-SEARCH-BAR-PHONE
+FAIL CF-WORDS-FIT-PHONE
+PASS CF-NOTHING-SAVED-PHONE
+PASS CF-NO-ERRORS-PHONE
+FAIL CF-ROW-LAPTOP
+FAIL CF-KEYBOARD-LAPTOP
+PASS CF-KEYSTROKE-UNDER-50MS-LAPTOP
+PASS CF-NO-ERRORS-LAPTOP
+6/21 checks passed

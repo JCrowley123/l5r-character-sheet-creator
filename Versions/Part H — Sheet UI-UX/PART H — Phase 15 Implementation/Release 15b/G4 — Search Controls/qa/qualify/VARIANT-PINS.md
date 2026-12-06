@@ -74,4 +74,13 @@ The dependency check (`dependencies.py`) expects exit 0 for B07, B08 and B08.1. 
 
 ## Discovery
 
-To be run once after these predictions are committed and pushed. Any correction is explained here before the qualification chain.
+Discovery ran once on 6 December 2026 (18:07 to 18:15 UTC), after the predictions were committed and pushed (`01e0ec32`).
+
+- **Evidence:** `variants-discover.log` and `variants-discover-099e5041/summary.json`.
+- **All 14 cases matched every predicted id exactly.** Every reasoned prediction held, including `SB-TYPE-ON-LIST-AT-TOP-LAPTOP` holding on group 3 as live.
+- **Counts:**
+  - B19: baseline and disabled 4/21; no-capture 17/21, no-top 19/21, clears 20/21.
+  - B07: baseline and disabled 5/17; no-focus-back 16/17.
+  - B08: baseline and disabled 4/18; no-count 15/18.
+  - B08.1: baseline and disabled 6/21; static-counts 19/21.
+- **No correction was needed.** The qualification chain asserts every pin as written.

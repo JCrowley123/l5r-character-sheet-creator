@@ -1,0 +1,30 @@
+  detail SBF-SEAM-PHONE: {"seam":false,"enabled":false,"bar":true}
+  detail SBF-IN-LIST-ONE-ROW-PHONE: {"inBar":["‹ Back","[box]","Home"],"rowTops":[115,115,115],"button":null}
+  detail SBF-OPENS-UNDER-BAR-PHONE: {"deep":{"scrollTop":1900,"list":{"top":-1601,"bottom":2979,"left":16,"right":359,"height":4580}},"open":{"filters":{"top":-1685,"bottom":-1641,"left":16,"right":359,"height":44,"shown":true,"inBar":false,"afterCrumb":true},"button":null,"bar":{"top":45,"bottom":106,"left":0,"right":375,"height":61,"away":false},"list":{"top":-1601,"bottom":2979,"left":16,"right":359,"height":4580},"rowTops":[53,53,53],"groups":1}}
+  detail SBF-SAME-FILTERS-PHONE: {"inBar":false,"shown":[["Skill: any","Cannon (1)","Chain Weapons (3)","Firearms (2)","Heavy Weapons (4)","Jiujutsu (1)","Kenjutsu (6)","Knives (5)","Kyujutsu (3)","Ninjutsu (5)","Polearms (5)","Spears (5)","Staves (7)","War Fan (1)"],["Item type: any","Arrow (5)","Weapon (48)"]],"oracle":[["Skill: any","Cannon (1)","Chain Weapons (3)","Firearms (2)","Heavy Weapons (4)","Jiujutsu (1)","Kenjutsu (6)","Knives (5)","Kyujutsu (3)","Ninjutsu (5)","Polearms (5)","Spears (5)","Staves (7)","War Fan (1)"],["Item type: any","Arrow (5)","Weapon (48)"]]}
+  detail SBF-CLOSES-ON-TAP-PHONE: "exception: Cannot read properties of null (reading 'expanded')"
+  detail SBF-SLIDES-WITH-BAR-PHONE: {"away":{"bar":{"top":-18,"bottom":43,"left":0,"right":375,"height":61,"away":true},"filters":{"top":-2285,"bottom":-2241,"left":16,"right":359,"height":44,"shown":true,"inBar":false,"afterCrumb":true},"scrollerTop":45},"back":{"bar":{"top":45,"bottom":106,"left":0,"right":375,"height":61,"away":false},"filters":{"top":-2165,"bottom":-2121,"left":16,"right":359,"height":44,"shown":true,"inBar":false,"afterCrumb":true},"button":null}}
+  detail SBF-ESCAPE-CLOSES-PHONE: {"page":false,"filters":{"top":0,"bottom":0,"left":0,"right":0,"height":0,"shown":false,"inBar":false,"afterCrumb":true},"button":null,"active":"BODY"}
+  detail SBF-FILTER-APPLIES-PHONE: {"first":null,"count":53,"want":null,"button":null,"filters":{"top":0,"bottom":0,"left":0,"right":0,"height":0,"shown":false,"inBar":false,"afterCrumb":true}}
+  detail SBF-CLOSES-ON-ENTRY-PHONE: {"entry":{"detail":false,"button":null,"filters":{"top":0,"bottom":0,"left":0,"right":0,"height":0,"shown":false,"inBar":false,"afterCrumb":true}},"returned":{"filters":{"top":0,"bottom":0,"left":0,"right":0,"height":0,"shown":false,"inBar":false,"afterCrumb":true},"button":null,"count":53}}
+  detail SBF-CLOSES-ON-LIST-CHANGE-PHONE: {"wasOpen":false,"state":{"category":"advantages","text":"","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},"filters":{"top":215,"bottom":259,"left":16,"right":359,"height":44,"shown":true,"inBar":false,"afterCrumb":true},"button":null}
+  detail SBF-CLEAR-PHONE: {"count":53,"total":53,"button":null}
+  detail SBF-ALIGNED-LAPTOP: {"filters":{"top":-1685,"bottom":-1641,"left":356,"right":1084,"height":44,"shown":true,"inBar":false,"afterCrumb":true},"list":{"top":-1601,"bottom":2979,"left":356,"right":1084,"height":4580},"rowTops":[53,53,53]}
+FAIL SBF-SEAM-PHONE
+PASS SBF-NOT-ON-START-OR-SEARCH-PHONE
+FAIL SBF-IN-LIST-ONE-ROW-PHONE
+FAIL SBF-OPENS-UNDER-BAR-PHONE
+FAIL SBF-SAME-FILTERS-PHONE
+FAIL SBF-CLOSES-ON-TAP-PHONE
+FAIL SBF-SLIDES-WITH-BAR-PHONE
+FAIL SBF-ESCAPE-CLOSES-PHONE
+FAIL SBF-FILTER-APPLIES-PHONE
+FAIL SBF-CLOSES-ON-ENTRY-PHONE
+FAIL SBF-CLOSES-ON-LIST-CHANGE-PHONE
+FAIL SBF-CLEAR-PHONE
+PASS SBF-HOME-PHONE
+PASS SBF-NOTHING-SAVED-PHONE
+PASS SBF-NO-ERRORS-PHONE
+FAIL SBF-ALIGNED-LAPTOP
+PASS SBF-NO-ERRORS-LAPTOP
+5/17 checks passed
