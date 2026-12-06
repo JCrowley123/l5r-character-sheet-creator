@@ -33,3 +33,11 @@ Luck's i stays with its pips and Reset: on a phone in Manage that group wraps un
 - **Removal:** `qa/test-removal.py` **10/10** (`qa/removal.log`, on the tip). Removing B18.2 rebuilds B18 + B18.1 exactly (`a85cb648…c429`, 17,809,947 bytes); B18.1 removed next gives B18 exactly; B18.1 removed with B18.2 kept verifies.
 - **Dependencies:** exit 0 (`qa/dependencies.log`); older removers that name its stylesheet: only Dark Paragon's (`qa/surface-hits.log`).
 - **The live suite on the group's tip** before B18's revision (application `c7d7f0a3…1b19`): **213/213 harnesses, 7,562/7,562 checks**, five at a time, the live-site leaves included (`qa/light/full-tip/`). After the revision: see the group's HANDOVER.
+
+## IE-OTHERS-STAY-PHONE reads against the page (6 December 2026)
+
+Found by Release 15b group 4's qualification, the first time this harness ran under a CPU throttle: at 4× CPU, `IE-OTHERS-STAY-PHONE` failed (10/11) on the production page as well as group 4's. It compared the screen positions of the i's that must stay, and the carousel's settle answer can come while its track is still a few pixels past the page; the track can also come to rest 1 px off a page at normal speed. Nothing a user sees.
+
+On the owner's word, the check now reads each Skills i and the Ancestor's i against the left edge of its own carousel page (`H.onPage`, `b.closest('#carTrack > *')`), so where the track rests does not enter the reading. Kharmic Tie's reading was already against its card. The comparison stays exact, no wait is added, and the assertion gains one test (every Skills reading is a number, so an i found on no page cannot pass by reading nothing). Same ids, count (11) and `expected-checks.json`; no application change. Harness `27e62f75` → `8715c45b` (`6baeadea`).
+
+Proof: 6/6, 11/11 on group 4's candidate and on group 3 as live, at normal speed and at 4× CPU, and the check still catches the Skills i's moved 12 px on their page at both speeds. The full account, including a first correction (a wait) that failed its proof and was withdrawn: `../G4 — Search Controls/qa/qualify/OTHERS-STAY-UNDER-LOAD-INVESTIGATION.md`; the qualification in `../G4 — Search Controls/HANDOVER.md`.

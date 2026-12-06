@@ -1,0 +1,61 @@
+{
+  "started_utc": "2026-12-06T22:42:02.793279+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 7797,
+      "total": 7797,
+      "orchestration": {
+        "expected": 7797,
+        "passed": 7797,
+        "total": 7797,
+        "leafTotal": 7797,
+        "wrapperCount": 124,
+        "leafCount": 228,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 228,
+        "fingerprint": "73e16d7855a47d5e79353f2fa36b71af0394d103a87479d1c944e1732b578f69",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 31.63
+    },
+    {
+      "label": "04-retained",
+      "passed": 7647,
+      "total": 7647,
+      "orchestration": {
+        "expected": 7647,
+        "passed": 7647,
+        "total": 7647,
+        "leafTotal": 7647,
+        "wrapperCount": 109,
+        "leafCount": 222,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 222,
+        "fingerprint": "9c43af743a7af3ddca8b11a9add20c9a32ab77ed132b22f33d143b656de09d2a",
+        "navigationTimeoutMs": 60000,
+        "pass": true
+      },
+      "minutes": 28.5
+    }
+  ],
+  "source_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "source_bytes": 17887824,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B08.1 \u2014 Clans or Families",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B08 \u2014 More Filters",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B07 \u2014 Filters in Search's Bar",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B19 \u2014 Search's Bar at the Top"
+  ],
+  "restoration": {
+    "sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+    "bytes": 17849809,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-06T23:42:32.088630+00:00"
+}
