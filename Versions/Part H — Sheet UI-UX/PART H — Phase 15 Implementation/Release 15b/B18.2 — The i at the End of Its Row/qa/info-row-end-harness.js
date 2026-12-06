@@ -55,8 +55,12 @@ function install() {
   H.moved = list => list.map(([l, n]) => { const d = H.entry(l, n); return [n, H.gap(d, H.rowI(d))]; });
   H.tie = () => { const d = H.entry('advList', 'Kharmic Tie'); return H.gap(d, d && d.querySelector('.kt15-info')); };
   // Where the i's that stay are, and the page order a screen reader follows (every button's spoken name in order).
-  H.stay = () => ({skills: Array.from(document.querySelectorAll('#skillsBody .sk-info-btn')).slice(0, 3).map(b => Math.round(b.getBoundingClientRect().left)),
-    anc: (() => { const b = document.getElementById('anc48Info'); return b ? Math.round(b.getBoundingClientRect().left) : null; })(),
+  // Each i is read against the left edge of its own carousel page, not the screen's, so where the swipe track has come to
+  // rest does not enter the reading: at 4x CPU whenSettled() answered with the track up to 37 px past the page, and at normal
+  // speed it can rest 1 px off one (Release 15b group 4, 6 December 2026: G4's qa/qualify/OTHERS-STAY-UNDER-LOAD-INVESTIGATION.md).
+  H.onPage = b => { const p = b.closest('#carTrack > *'); return p ? Math.round(b.getBoundingClientRect().left - p.getBoundingClientRect().left) : null; };
+  H.stay = () => ({skills: Array.from(document.querySelectorAll('#skillsBody .sk-info-btn')).slice(0, 3).map(b => H.onPage(b)),
+    anc: (() => { const b = document.getElementById('anc48Info'); return b ? H.onPage(b) : null; })(),
     tie: H.tie()});
   H.order = () => Array.from(document.querySelectorAll('#advList button, #disadvList button')).map(b => b.getAttribute('aria-label') || b.textContent.trim());
   H.mark = on => { document.body.classList.toggle('ie15-on', on); };
@@ -124,20 +128,10 @@ async function marked(page) {
       await check('IE-RIGHT-END-PLAY-PHONE', () => rightEnd(page, 'play'));
       await check('IE-OTHERS-STAY-PHONE', async () => {
         await mode(page, 'management');
-        // These i's are read where they are on the screen, so each read waits for the carousel's track to rest on the page it
-        // went to (that page's left edge on the track's, with the same scrollLeft on two frames running): at 4x CPU
-        // whenSettled() answered with the track still up to 37 px past the page (Release 15b group 4, 6 December 2026: G4's
-        // qa/qualify/OTHERS-STAY-UNDER-LOAD-INVESTIGATION.md).
-        const rest = async () => {
-          await page.evaluate(() => { window.IEH.restAt = null; });
-          await page.waitForFunction(() => { const t = document.getElementById('carTrack'), p = window.__L5R_CAROUSEL__.getActiveTab().panel, s = t.scrollLeft;
-            const on = Math.abs(p.getBoundingClientRect().left - t.getBoundingClientRect().left) < 0.5, steady = on && window.IEH.restAt === s;
-            window.IEH.restAt = on ? s : null; return steady; }, null, {polling: 'raf'});
-        };
-        const read = async () => { const out = {}; for (const t of ['Skills', 'Clan & School', 'Adv & Disadv']) { await goTo(page, t); await rest(); Object.assign(out, await page.evaluate(() => window.IEH.stay())); } return out; };
+        const read = async () => { const out = {}; for (const t of ['Skills', 'Clan & School', 'Adv & Disadv']) { await goTo(page, t); Object.assign(out, await page.evaluate(() => window.IEH.stay())); } return out; };
         await page.evaluate(() => window.IEH.mark(false)); const off = await read();
         await page.evaluate(() => window.IEH.mark(true)); const on = await read();
-        return [same(off, on) && on.skills.length === 3 && on.anc !== null && !!on.tie, {off, on}];
+        return [same(off, on) && on.skills.length === 3 && on.skills.every(Number.isFinite) && on.anc !== null && !!on.tie, {off, on}];
       });
       await check('IE-READING-ORDER-PHONE', async () => {
         await goTo(page, 'Adv & Disadv');

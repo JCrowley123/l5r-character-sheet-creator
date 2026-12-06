@@ -134,3 +134,22 @@ The check is meant to show that an i which should stay sits in the same place on
 A scratch feasibility run (`scratch-copies/patch_debug3.py`, the failed chain's harness with only this reading changed) read the Skills i's at **322** and the Ancestor i at **148** on their pages, with the mark off and on, and passed 11/11. That held at normal speed once and at 4x CPU three times. Those values are the resting screen positions (−68 and −1412) plus the pages' resting offsets (390 and 1560).
 
 Before anything more runs, the owner decides whether this correction goes ahead with a new scoped proof, pinned and committed first, on the same six inputs. Only then would a continuation and the two full passes follow.
+
+## Second correction, approved by the owner on 6 December
+
+The owner approved the second correction and a new scoped proof. It is recorded in `others-stay-page-change.json`, and the harness goes from `27e62f75` (the failed chain's) to `8715c45b`. Since the failed chain, B18.2's harness differs in two places:
+
+- **`H.stay`** reads each Skills i and the Ancestor's i against the left edge of its own carousel page, through a new `H.onPage`. A comment above it points here. Kharmic Tie's reading is unchanged.
+- **The assertion** gains `on.skills.every(Number.isFinite)`. An i found on no page reads `null`, so without this a Skills reading could pass by reading nothing. The Ancestor's i already had `on.anc !== null`. Nothing is dropped or widened.
+
+The first correction's `rest()` wait is gone. The check's body is the failed chain's again, apart from that one added test.
+
+The new scoped proof is `others-stay-page-validation.py`, writing to `others-stay-page-validation/`. It runs the same six inputs once each, with the same mutation, pinned again in `others-stay-page-pins.json` before it runs. One thing is stricter than the first proof: a moved-i case passes only if the check's own detail shows the three Skills i's **12 px** further along their page with the mark on, and the Ancestor's i and Kharmic Tie unchanged. That way a timeout or an error can't match the pin, which is what made the first proof's normal-speed mutation case hollow.
+
+If it passes 6/6, `continue-after-others-stay-page.py` records the qualification as `qualification-099e5041-others-stay-page.json`. Before it does, it asserts:
+
+- the failed chain and the first proof are both kept exactly as committed;
+- the withdrawn continuation (`continue-after-others-stay-wait.py`) was never run;
+- nothing outside B18.2's harness and group 4's records has changed since `e37037fa`.
+
+`run-final-twice.py` now opens the full passes from that record only, and refuses if the withdrawn continuation's record exists.
