@@ -43,3 +43,11 @@ Group 4 (Search's controls). The audit's B08 ([AUDIT.md](<../../PART H — Phase
 - **Removal:** `qa/test-removal.py` **10/10** (`qa/removal.log`). Removing B08.1 rebuilds B08's build exactly; B08 removed next gives B07's build exactly (`0bff9de7…5427`); B08's remover runs with B08.1 kept and the rebuild verifies (no dependency either way).
 - **Dependencies:** exit 0 (`qa/dependencies.log`). Phase 14's and Phase 14.1's removers name this unit's surface, so each refuses while it is present; declared in all three ROLLBACK files.
 - **Removal chain registry:** B08.1 registered after B08; the registry's `qa/test-chain.py` with all of group 4 registered: **11/11 OK** ([`test-chain-g4.log`](<../G4 — Search Controls/qa/test-chain-g4.log>)).
+
+## Restacked on B19 revision 1 (6 December 2026)
+
+B19 changed under this unit (its input listener: the owner's check-8 card; [B19's README](<../B19 — Search's Bar at the Top/README.md>), "Revision 1"). This unit's own files are unchanged.
+
+- Own harness on the revision build (`099e5041…24fb`): **21/21** (`G4 — Search Controls/qa/own-rev1.out`).
+- `qa/test-removal.py`: its predecessor re-pinned to B08 on B19 revision 1, `c153768b…2f00` (17,879,961; before it `90eb6d96…78b9`); the one before that to B07 on B19 revision 1, `d0a20b9c…ac05` (before it `0bff9de7…5427`). **10/10** (`qa/rev1-removal.log`).
+- The group's removal matrix with the stages as revised: passed (`G4 — Search Controls/qa/removal-matrix-rev1.out`).

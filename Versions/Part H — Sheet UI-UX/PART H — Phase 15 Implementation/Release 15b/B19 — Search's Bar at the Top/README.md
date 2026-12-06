@@ -7,6 +7,8 @@ Group 3 (reference text): a new unit from the owner's device-round comment of 1 
 - **Approved:** group 3's round-3 board, card `s14nav2` ("Search’s bar hides while you scroll down, comes back when you scroll up, and leaves no gap"), **Approve** at 15:50 UTC on 3 December 2026, no note, after the owner's round-2 note on `s14nav` (verbatim in [MOCKUP.md](<../G3 — Reference Text/MOCKUP.md>), "Round 2"). Board https://claude.ai/artifact/Y3Z6kbn3vKY547LwsxSB2M. The owner's word to build: "Build the Search bar unit here".
 - **Built:** 3 December 2026 (Claude), on branch `claude/release-15b-b19`, stacked on B06.1 (`claude/release-15b-b06-1`). Paused on the owner's word ("Not yet") with one timing failure open.
 - **Resumed:** 5 December 2026 (Claude), in Release 15b group 4 ([G4 — Search Controls/MOCKUP.md](<../G4 — Search Controls/MOCKUP.md>)): the owner answered group 4's board "B19’s bar is B07’s answer" and gave the word "Build here". Moved onto group 3 as live (`main` `50c0e461`, application `598a70f0…a727`) on branch `claude/affectionate-chebyshev-7353d2`, and the timing failure fixed (below).
+- **Device round:** 5 December 2026, all 36 checks Pass on both devices, **Accept** ([G4 DEVICE-CHECKS.md](<../G4 — Search Controls/DEVICE-CHECKS.md>)); one comment, on check 8.
+- **Revision 1:** 6 December 2026 (Claude), from that comment, on the owner's check-8 card ([CHECK8-FIXES.md](<../G4 — Search Controls/CHECK8-FIXES.md>)): all three answers as recommended. Below, "Revision 1".
 - **Not live.**
 
 ## What changes (screen only)
@@ -18,7 +20,8 @@ Group 3 (reference text): a new unit from the owner's device-round comment of 1 
 | Scrolling up, near the top, after any move, or with a bar control focused | — | the bar is back; after a move it is simply there, without the slide |
 | "‹ Back" | the entry's own (to its list, at the place left) and the page's "‹ All categories" | the bar's: an entry to its list at the place left; a category to all categories; a search to Search's start. The page's own two are hidden on screen; the bar's presses them |
 | "Home" | — | Search's start (all categories, the box cleared), at its top |
-| The search box in an entry | hidden | shown; typing in it leaves the entry for the results |
+| The search box in an entry | hidden | shown; typing in it leaves the entry for the results, every letter going in and the list's filters kept (revision 1) |
+| Typing in the box | — | the results open at their top, wherever Search was scrolled (revision 1) |
 | Search's start | the box | the box alone in the bar (nothing to go back to) |
 
 61 px tall on a phone. **Unchanged:** what Search finds and shows, Escape in an entry, focus returning to the row after Back (BUGFIX — Search Focus on Close), the facets bar, the Library's links, paper, and saved characters.
@@ -33,6 +36,8 @@ Group 3 (reference text): a new unit from the owner's device-round comment of 1 
 
 | Build | SHA-256 | Bytes |
 |---|---|---|
+| Revision 1, the group with all four units (6 December, commit `9d7086f5`) | `099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb` | 17,887,824 |
+| Revision 1 alone, on group 3 as live (B07, B08 and B08.1 removed) | `be13efbfcb1f546418bd0a233c9d75a1bb67aa937828c96c7e3e106ff1cada11` | 17,863,592 |
 | With B19, on group 3 as live (5 December) | `2fc4e158dcc5abd82165240a63ebc2297563663bb63202b84ee2ff06bd7d6a48` | 17,861,809 |
 | B19 removed (group 3 as live, B06.1 revision 1) | `598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727` | 17,849,809 |
 
@@ -54,3 +59,30 @@ On 3 December, on B06.1 revision 0: with B19 `ef146790…c545` (17,861,977), rem
 - **Removal:** `qa/test-removal.py` **10/10** (`qa/removal.log`), with its predecessor now group 3 as live: removing B19 rebuilds `598a70f0…a727` (17,849,809) exactly; B06.1 removed next gives B16's build exactly (`7df755ec…ee56`); B06.1 removed with B19 kept verifies.
 - **Dependencies:** exit 0 (`qa/dependencies.log`, `sb15-instant` added to the names).
 - **The Search-touching harnesses**, read from group 3's frozen candidate list by `G4 — Search Controls/qa/touched.py` (23 harnesses that name Search's page, its filters, its box or the Characters screen's panel), with Release 15a A03's page-wide `compact-skills-harness.js` (group 3's lesson): **24/24 harnesses, 742/742 checks** (`qa/light-on-live.out`), Search Focus on Close 12/12 and its dependency harness 15/15 in the same run. Earlier, on their own, 12/12 and 15/15.
+
+## Revision 1 (6 December 2026, the owner's check-8 card)
+
+The device round passed every check on both devices, and all four units were accepted. Check 8 carried one comment: after typing "fire" in Kakita Bushi's entry, the results opened at their end, not their top. A probe found a second fault: typing from an entry, the browser took focus off the box after the first letter (Chromium; the owner's iPhone kept the word). The owner answered the card ([CHECK8-FIXES.md](<../G4 — Search Controls/CHECK8-FIXES.md>)): **Approve**, **Approve** and **Keep the filters**. Built on the same branch (`claude/affectionate-chebyshev-7353d2`, commit `9d7086f5`); preview branch `claude/release-15b-b19-check8`.
+
+- **Typing opens the results at their top.** After each change of the box's text, Search's scroller goes to its top. Where `open()` is still used (an entry with no Back), the top is set again after it finishes, because showing the Search tab restores the list's place.
+- **From an entry, every letter goes in.** A capturing `input` listener on the bar runs before Phase 14's listener on the box. It leaves the entry through the entry's own Back and puts the typed text and caret back, so Phase 14 draws the results with no entry open and the box is never hidden.
+- **The list's filters are kept**, because the entry's own Back keeps them, as typing on the list does. A word outside the filter then finds "No matches." until the filter is cleared, as on the list.
+- Only the fragment changed: its input listener and its header comment. The stylesheet, the seam block and the unit's names are unchanged, and so is ROLLBACK's list of blocks (its description of the listener is updated).
+
+| Check (revision 1) | Result |
+|---|---|
+| Own harness, 21 checks: 16, and 5 `SB-TYPE-*` pinned before their first run that type one key at a time. Phone: from Kakita Bushi's entry, read part way down, every letter goes in with focus kept, and the results open at their top; from Katana's entry with Skill Kenjutsu, "blade" gives the same results as on the filtered list, Kenjutsu still chosen. Laptop: well down the Schools list, the results open at their top; from Akodo Bushi's entry every letter goes in | **21/21** on the first run (`qa/rev1-run-1.log`) |
+| The same harness on the group build before the revision (`8968c117…f384`) | 16/21: exactly the five new checks fail (`qa/rev1-on-before.log`) |
+| Deliberate breakages of the revision build (`qa/rev1-breakages.py`, `qa/rev1-breakages.txt`) | without the capturing listener 17/21 (both every-letter checks, the phone's top, the filters); without the top 19/21 (both top checks); with the filters cleared 20/21 (the filters check) (`qa/rev1-breakage-*.log`) |
+| The group's other own harnesses on the revision build | B07 17/17, B08 18/18, B08.1 21/21 (`G4 — Search Controls/qa/own-rev1.out`) |
+| The light set: the 23 Search-touching harnesses and Release 15a A03's page-wide harness | **24/24 harnesses, 742/742 checks**, as before the revision (`G4 — Search Controls/qa/light-rev1.out`) |
+| `qa/test-removal.py` | **10/10** (`qa/rev1-removal.log`): later units off first, then B19, gives group 3 as live exactly |
+| The later units' `test-removal.py`, their predecessors re-pinned to the stages as revised (B07: this unit's revision alone; B08: B07 on it; B08.1: B08 on it) | 10/10 each (each unit's `qa/rev1-removal.log`) |
+| `feature-dependencies.py` | exit 1, as expected: every reference outside this unit's blocks is B07's (marker 15.2.16), the declared dependency (`qa/rev1-dependencies.log`) |
+| The group's removal matrix, a stage that keeps B19 compared with B19's files as at HEAD, rebuilt | **PASSED**: 34 orders over 11 combinations, identical in every order; the three stages that keep B19 match exactly as revised; every combination without B19 gives the same page as on 5 December; the only refusal is B19 while B07 is present (`G4 — Search Controls/qa/removal-matrix-rev1.out`) |
+| The removal chain registry's `test-chain.py` | 11/11 OK (`G4 — Search Controls/qa/test-chain-rev1.log`) |
+| Preview, branch `claude/release-15b-b19-check8`, at [claude-release-15b-b19-check](https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/) (Cloudflare cuts the address to 28 characters) | The page, service worker, manifest and icons match the committed build (page `5d623ccc…8a82`, 17,894,601 bytes); on the deployed page the four units' harnesses and the light set, **28 harnesses, 819/819** (`G4 — Search Controls/qa/preview-b19-check8.log`) |
+
+**Not re-run:** `combo-checks.py` (own harnesses and the light set on the combinations never built as a stage). The four of them that keep B19 differ from those checked on 5 December only by this unit's fragment (1,783 bytes); the three without it are byte for byte the same.
+
+**Not covered by the harness:** Safari on a real iPhone (the harness types on Chromium; the owner's iPhone already kept the word before the revision), and keyboards that compose text (such as Japanese input). The short device check covers the real devices.

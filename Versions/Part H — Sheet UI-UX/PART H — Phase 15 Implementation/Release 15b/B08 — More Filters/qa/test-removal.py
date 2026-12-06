@@ -12,10 +12,10 @@ from pathlib import Path
 import hashlib, importlib.util, re, shutil, subprocess, sys, tempfile
 sys.stdout.reconfigure(encoding='utf-8')
 THIS_RELEASE = "PART H — Phase 15 Implementation/Release 15b/B08 — More Filters"
-PREDECESSOR_SHA = '0bff9de75cf28918fc21077398aa61fe78f36227d77fdd3eafbbf7f092975427'   # B07
-PREDECESSOR_BYTES = 17869444
-BEFORE_PREDECESSOR_SHA = '2fc4e158dcc5abd82165240a63ebc2297563663bb63202b84ee2ff06bd7d6a48'   # B19 on group 3 as live
-BEFORE_PREDECESSOR_BYTES = 17861809
+PREDECESSOR_SHA = 'd0a20b9cead19c6fbea18d52a2b47fe2ac5d6dbdf851a345e377137a0e4fac05'   # B07 on B19 revision 1 (6 December; before it 0bff9de7..., 17869444)
+PREDECESSOR_BYTES = 17871227
+BEFORE_PREDECESSOR_SHA = 'be13efbfcb1f546418bd0a233c9d75a1bb67aa937828c96c7e3e106ff1cada11'   # B19 revision 1 on group 3 as live (before it 2fc4e158..., 17861809)
+BEFORE_PREDECESSOR_BYTES = 17863592
 SEAM = 'src/sheet/210-test-seam-and-init.js'
 BEGIN = '// PART H PHASE 15.2.17 BEGIN more-filters-seam'
 Q = Path(__file__).resolve().parent

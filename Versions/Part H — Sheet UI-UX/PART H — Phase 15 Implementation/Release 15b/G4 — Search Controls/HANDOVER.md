@@ -1,6 +1,6 @@
-# Release 15b group 4: hand-over (5 December 2026)
+# Release 15b group 4: hand-over (6 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. On the owner's word ("Card for the fixes", 6 December) the check-8 fixes to B19 are on a card, waiting for the owner's answers; then a B19 revision, then qualification.** The ledger is not touched yet.
+Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The owner answered the check-8 card (6 December: Approve, Approve, Keep the filters), and B19 revision 1 is built and light-checked; its short device check waits on the owner; then qualification.** The ledger is not touched yet.
 
 ## Built
 
@@ -10,6 +10,7 @@ Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word:
 | B07, "Filters" in Search's bar | `PART H PHASE 15.2.16` | `0bff9de7…5427` (17,869,444) | `11c2cdec` | `claude/release-15b-b07` |
 | B08, More filters | `PART H PHASE 15.2.17` | `90eb6d96…78b9` (17,878,178) | `6ac919f8` | `claude/release-15b-b08` |
 | B08.1, All, Clans or Families | `PART H PHASE 15.2.17.1` | `8968c117…f384` (17,886,041) | `592b9489` | `claude/release-15b-b08-1` |
+| B19 revision 1 (the check-8 fixes), with all four | `PART H PHASE 15.2.15` | `099e5041…24fb` (17,887,824) | `9d7086f5` | `claude/release-15b-b19-check8` |
 
 Each unit's README has its own harness, without-unit run, deliberate breakages, removal and dependency results. `claude/release-15b-b19` already exists on the remote from group 3's round (an older line that this branch does not continue), so B19's preview branch is `-b19-r1`; nothing was force-pushed.
 
@@ -40,16 +41,23 @@ On the group's build (`8968c117…f384`):
 - The only refusal is the declared one: B19 refuses while B07 is present.
 - The seven combinations never built before were checked on their own harnesses and the light set: all passed, 742/742 each (`qa/combo-checks.py`).
 
+**B19 revision 1** (6 December, after the owner's "I've answered"): all three card answers as recommended. B19's input listener now leaves an entry through its own Back before Phase 14 draws (every letter goes in, the filters are kept) and sets the results at their top. Records in B19's README, "Revision 1":
+- B19's harness 21/21 (five new key-by-key `SB-TYPE-*` checks; 16/21 on the build before, exactly the five; each of three deliberate breakages fails its own checks);
+- B07 17/17, B08 18/18, B08.1 21/21 (`qa/own-rev1.out`); the light set 24/24, 742/742 (`qa/light-rev1.out`);
+- the four removal tests 10/10 each (B07's, B08's and B08.1's predecessors re-pinned to the stages as revised); `qa/test-chain.py` 11/11 (`qa/test-chain-rev1.log`); the removal matrix PASSED with stages compared as revised (`qa/removal-matrix-rev1.out`; `removal-matrix.py` gained that comparison and `--report=`);
+- preview `claude/release-15b-b19-check8`: served at https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/ (the address is cut to 28 characters). The page, service worker, manifest and icons match the committed build (page `5d623ccc…8a82`, 17,894,601 bytes, source `099e5041…24fb`); on the deployed page the four units' harnesses and the light set passed, **28 harnesses, 819/819** (`qa/preview-b19-check8.log`, `qa/hosted-preview/claude-release-15b-b19-check/`). The two earlier attempts waited on the uncut address and found no deployment (`qa/preview-b19-check8-first.log`, `-second.log`);
+- the short device check: the Claude Doc [15b Group 4 B19 Revision 1 Device Check](https://claude.ai/artifact/8jcC2BtoKYNNUjJ1dpabU5), six checks, mirrored at the end of `DEVICE-CHECKS.md`.
+
 ## Next
 
-1. The owner's answers on the check-8 card (`CHECK8-FIXES.md`). Then, for what is approved, a B19 revision on its own branch (the plan is at the end of `CHECK8-FIXES.md`), with a preview and a short device check, before qualification.
+1. The owner's short device check of B19 revision 1 (the doc above). Read the results from the doc and record them in `DEVICE-CHECKS.md`.
 2. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger.
 
 ## How to run things
 
 - Environment: `PLAYWRIGHT_BROWSERS_PATH=C:/Users/jcrow/l5r-qa-tools/ms-playwright`, `NODE_PATH=C:/Users/jcrow/l5r-qa-tools/node_modules`, `PYTHONUTF8=1`, `NODE_OPTIONS` unset. One browser job at a time.
 - The light set: `python -X utf8 qa/touched.py` prints the regex; run `MSYS_NO_PATHCONV=1 node <Windows path to qa/light-run.cjs> <sheet> "<regex>" <log folder>`. Under `MSYS_NO_PATHCONV=1` every path must be a Windows path (`pwd -W`): a `/c/…` path reaches Node as `C:\c\…`.
-- A preview: `python -B qa/verify-preview.py --url=https://<branch-alias>.l5r-character-sheet-creator.pages.dev/ --ref=<branch> [--files-only]` (the page, service worker, manifest and icons byte for byte; then the units found in the page and the light set, on the deployed page).
+- A preview: `python -B qa/verify-preview.py --url=https://<branch-alias>.l5r-character-sheet-creator.pages.dev/ --ref=origin/<branch> [--files-only]` (`origin/`: a preview branch exists only on the remote). **A preview's address is the branch name with `/` as `-`, cut to 28 characters:** `claude/release-15b-b19-check8` is at `claude-release-15b-b19-check` (found 6 December after 37 minutes of 404 at the uncut address; the delete and re-push in between was not needed). (the page, service worker, manifest and icons byte for byte; then the units found in the page and the light set, on the deployed page).
 - Run the light set on a COPY of the sheet when building at the same time, and never edit the Phase 0 tree while the registry's chain test runs (it asserts the live tree does not change).
 - B19's `SB-LIST-BAR-PHONE` expects "Filters" while B07 is installed; B07's `SBF-SAME-FILTERS-PHONE` names Weapons' Type "Item type" while B08 is installed.
 - Line endings: Markdown and JSON LF; keep an existing file's endings (B19's harness is CRLF; Phase 14's ROLLBACK has four CRLF lines at its end). Edit bytes, not `read_text`, where a file mixes them.

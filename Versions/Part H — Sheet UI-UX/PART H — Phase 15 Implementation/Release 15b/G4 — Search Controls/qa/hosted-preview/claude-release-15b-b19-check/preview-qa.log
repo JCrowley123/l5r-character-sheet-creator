@@ -1,0 +1,117 @@
+Preview page matches the committed build byte for byte.
+Service worker matches build 440dfa641c37c8a5.
+== B19 — Search's Bar at the Top/search-bar-harness.js
+PASS SB-SEAM-PHONE
+PASS SB-START-BOX-ALONE-PHONE
+PASS SB-LIST-BAR-PHONE
+PASS SB-ONE-BACK-PHONE
+PASS SB-HIDES-SCROLLING-DOWN-PHONE
+PASS SB-RETURNS-SCROLLING-UP-PHONE
+PASS SB-FLUSH-PHONE
+PASS SB-FOCUS-SHOWS-PHONE
+PASS SB-BACK-FROM-ENTRY-PHONE
+PASS SB-BOX-IN-ENTRY-PHONE
+PASS SB-HOME-FROM-ENTRY-PHONE
+PASS SB-BACK-FROM-CATEGORY-PHONE
+PASS SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE
+PASS SB-TYPE-FROM-ENTRY-AT-TOP-PHONE
+PASS SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE
+PASS SB-NOTHING-SAVED-PHONE
+PASS SB-NO-ERRORS-PHONE
+PASS SB-FLUSH-LAPTOP
+PASS SB-TYPE-ON-LIST-AT-TOP-LAPTOP
+PASS SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP
+PASS SB-NO-ERRORS-LAPTOP
+21/21 checks passed
+
+== B07 — Filters in Search's Bar/filters-bar-harness.js
+PASS SBF-SEAM-PHONE
+PASS SBF-NOT-ON-START-OR-SEARCH-PHONE
+PASS SBF-IN-LIST-ONE-ROW-PHONE
+PASS SBF-OPENS-UNDER-BAR-PHONE
+PASS SBF-SAME-FILTERS-PHONE
+PASS SBF-CLOSES-ON-TAP-PHONE
+PASS SBF-SLIDES-WITH-BAR-PHONE
+PASS SBF-ESCAPE-CLOSES-PHONE
+PASS SBF-FILTER-APPLIES-PHONE
+PASS SBF-CLOSES-ON-ENTRY-PHONE
+PASS SBF-CLOSES-ON-LIST-CHANGE-PHONE
+PASS SBF-CLEAR-PHONE
+PASS SBF-HOME-PHONE
+PASS SBF-NOTHING-SAVED-PHONE
+PASS SBF-NO-ERRORS-PHONE
+PASS SBF-ALIGNED-LAPTOP
+PASS SBF-NO-ERRORS-LAPTOP
+17/17 checks passed
+
+== B08 — More Filters/more-filters-harness.js
+PASS MF-SEAM-PHONE
+PASS MF-FIRST-ROW-PHONE
+PASS MF-EACH-LIST-PHONE
+PASS MF-OPENS-PHONE
+PASS MF-ONE-SELECT-PHONE
+PASS MF-COMBINE-COUNT-PHONE
+PASS MF-SHUT-SHOWS-COUNT-PHONE
+PASS MF-CLEAR-PHONE
+PASS MF-ITEM-TYPE-PHONE
+PASS MF-SKILL-NAMES-KEPT-PHONE
+PASS MF-STAYS-OPEN-ON-REDRAW-PHONE
+PASS MF-SHUTS-ON-LIST-CHANGE-PHONE
+PASS MF-IN-SEARCH-BAR-PHONE
+PASS MF-NOTHING-SAVED-PHONE
+PASS MF-NO-ERRORS-PHONE
+PASS MF-FIRST-ROW-LAPTOP
+PASS MF-KEYBOARD-LAPTOP
+PASS MF-NO-ERRORS-LAPTOP
+18/18 checks passed
+
+== B08.1 — Clans or Families/clans-families-harness.js
+PASS CF-SEAM-PHONE
+PASS CF-THREE-BUTTONS-PHONE
+PASS CF-OPENS-ON-ALL-PHONE
+PASS CF-FAMILIES-PHONE
+PASS CF-CLANS-PHONE
+PASS CF-CLAN-FILTER-NARROWS-PHONE
+PASS CF-BUTTON-COUNTS-FOLLOW-PHONE
+PASS CF-CLAN-COUNTS-WITHIN-KIND-PHONE
+PASS CF-TEXT-PHONE
+PASS CF-CLEAR-PHONE
+PASS CF-KEPT-AFTER-ENTRY-PHONE
+PASS CF-NEW-LIST-ALL-PHONE
+PASS CF-ONLY-CLANS-LIST-PHONE
+PASS CF-IN-SEARCH-BAR-PHONE
+PASS CF-WORDS-FIT-PHONE
+PASS CF-NOTHING-SAVED-PHONE
+PASS CF-NO-ERRORS-PHONE
+PASS CF-ROW-LAPTOP
+PASS CF-KEYBOARD-LAPTOP
+PASS CF-KEYSTROKE-UNDER-50MS-LAPTOP
+PASS CF-NO-ERRORS-LAPTOP
+21/21 checks passed
+
+== light set
+OK   11/11  Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B10 — Old Spell Names Kept for Search Only/qa/old-names-harness.js  (3 s)
+OK   10/10  Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11 — Blackmail on Four Different People/qa/blackmail-words-harness.js  (4 s)
+OK   14/14  Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11.1 — Every Counted Requirement in Search/qa/counted-requirements-harness.js  (4 s)
+OK   12/12  Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B16 — One Link for a Page Range/qa/page-range-harness.js  (3 s)
+OK   37/37  Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js  (46 s)
+OK   10/10  BUGFIX — Station and Shapeshifter Reference Entries/qa/station-reference-harness.js  (1 s)
+OK   70/70  PART K — Phase 11 Characters List and Save Model/qa/characters-harness.js  (84 s)
+OK   62/62  PART K — Phase 14 Search/qa/search-harness.js  (2 s)
+OK   30/30  BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js  (3 s)
+OK   25/25  PART K — Phase 11.3 App Bar/qa/appbar-harness.js  (3 s)
+OK   14/14  PART K — Phase 11.3 App Bar/qa/dependency-harness.js  (5 s)
+OK   44/44  PART K — Phase 14.1 Search Facets/qa/facets-harness.js  (3 s)
+OK   14/14  PART K — Phase 14.1 Search Facets/qa/dependency-harness.js  (6 s)
+OK   30/30  PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js  (1 s)
+OK   12/12  BUGFIX — Search Focus on Close/qa/search-focus-harness.js  (2 s)
+OK   15/15  BUGFIX — Search Focus on Close/qa/dependency-harness.js  (4 s)
+OK   32/32  PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js  (2 s)
+OK   11/11  BUGFIX — Screen Focus from the App Bar/qa/screen-focus-harness.js  (2 s)
+OK   40/40  PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js  (2 s)
+OK   19/19  Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js  (1 s)
+OK   16/16  BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js  (1 s)
+OK   20/20  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js  (2 s)
+OK   187/187  PART K — Phase 13 Library/qa/library-harness.js  (77 s)
+OK   7/7  PART K — Phase 13 Library/qa/library-dependency.js  (9 s)
+LIGHT 24/24 harnesses, 742/742 checks

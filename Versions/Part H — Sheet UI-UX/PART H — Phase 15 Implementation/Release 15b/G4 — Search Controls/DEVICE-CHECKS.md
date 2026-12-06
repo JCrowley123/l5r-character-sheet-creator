@@ -145,3 +145,26 @@ Built on one branch, stacked unit by unit on group 3 as live (`main` `50c0e461`;
 - **Code review** (read-only, the group's diff against `c9e3e90b`): `qa/code-review.md`. Ten questions checked, three low findings recorded; nothing needed a change. Finding 11 is under B19's checks above as a question.
 - **Previews** (Cloudflare, one per branch): each preview's page, service worker, manifest and icons match its branch's committed build byte for byte (`qa/preview-files.log`, `qa/preview-files-2.log`). On B08.1's preview, which carries all four units, the group's four harnesses and the light set passed on the deployed files: **28 harnesses, 814/814 checks** (`qa/preview-b08-1.log`, `qa/hosted-preview/claude-release-15b-b08-1/`). B07's and B08's previews deployed after the checker's first wait had run out (it now also waits while a new branch's address answers 404), and B08's only after its branch was deleted and pushed again on the same commit at 13:47 UTC: 45 minutes after the first push it was still 404, while the commit built cleanly here (`build.py`, page `d821a86b…`, the bytes the preview then served).
 - **Dependencies:** B07 depends on B19 (declared; B19's remover refuses while B07 is present). B08 and B08.1 depend on neither, nor on each other. All four depend on Search (Phase 14) and its facets (Phase 14.1), whose removers refuse while they are present; declared in both ROLLBACK files of each pair.
+
+## B19 revision 1: the short device check (6 December 2026)
+
+After the owner's answers on the check-8 card (`CHECK8-FIXES.md`: Approve, Approve, Keep the filters), B19 revision 1 was built (B19's README, "Revision 1"). **The owner's checklist** is the Claude Doc [15b Group 4 B19 Revision 1 Device Check](https://claude.ai/artifact/8jcC2BtoKYNNUjJ1dpabU5), in the owner's default style; this section mirrors it. No character is needed.
+
+| Unit | Preview | Compared with | Checks |
+|---|---|---|---|
+| B19 revision 1, typing in Search's bar | [claude-release-15b-b19-check](https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/) (branch `claude/release-15b-b19-check8`; Cloudflare cuts the address to 28 characters) | [claude-release-15b-b08-1](https://claude-release-15b-b08-1.l5r-character-sheet-creator.pages.dev/) (the group as accepted) | 1–6 |
+
+| # | Check |
+|---|---|
+| 1 | Your check-8 case. Open Schools, scroll well down, open Kakita Bushi and read part way down. Scroll up a little so the bar shows, tap the box and type "fire". All four letters go in, and the results open at their top: "12 matches", then Agasha Shugenja |
+| 2 | Open Schools and scroll well down the list (no entry open), then type "fire" in the bar's box. The results open at their top |
+| 3 | Open Akodo Bushi's entry, tap the box and type "fire". All four letters go in and the cursor stays in the box (before the revision, Edge kept only the "f") |
+| 4 | Weapons: "Filters", choose Skill Kenjutsu, then open Katana's entry and type "blade". 2 matches (Ninja-to, Parangu), and the bar reads "Filters · 1" |
+| 5 | Still with Kenjutsu chosen, open Katana again and type "yari". "No matches.", the same as typing "yari" on the filtered list. Then "Filters", "Clear filters": Yari and Nage-yari |
+| 6 | Unchanged: in any entry, the bar's "‹ Back" returns to the list where you left it, and "Home" goes to Search's start at its top |
+
+Each check has Pass / Fail / Not run for the iPhone (Safari) and the laptop (Edge), and a Comments column; a **Decision** (Accept / Revise / Remove) follows the table, and Comments end the doc.
+
+### The owner's results
+
+Not yet.

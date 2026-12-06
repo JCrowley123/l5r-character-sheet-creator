@@ -1,0 +1,51 @@
+fragment : src/sheet/209.999999999999999999994-feat-search-bar.js
+marker   : PART H PHASE 15.2.15
+surface  : 9 name(s) -- SB15, SEARCH_BAR_ENABLED, sb15-away, sb15-bar, sb15-btn, sb15-instant, sb15-moved, sb15-on, sb15Bar
+
+src\css\1161-search-bar.css
+    own      5  [PART H PHASE 15.2.15 +4]  (.sb15-away). The page's own "All categories" and the entry's "Back" are hidden on screen (.sb15
+    own      6  [PART H PHASE 15.2.15 +5]  does their jobs. Waits for body.sb15-on, which this unit's switch sets. */
+    own      8  [PART H PHASE 15.2.15 +7]  html body.sb15-on .s14-page > .sb15-bar {
+    own     23  [PART H PHASE 15.2.15 +22]  html body.sb15-on .s14-page > .sb15-bar.sb15-away {
+    own     28  [PART H PHASE 15.2.15 +27]  html body.sb15-on .s14-page > .sb15-bar.sb15-instant {
+    own     31  [PART H PHASE 15.2.15 +30]  html body.sb15-on .s14-page > .sb15-bar > .s14-input {
+    own     36  [PART H PHASE 15.2.15 +35]  html body.sb15-on .s14-page > .sb15-bar > .sb15-btn {
+    own     49  [PART H PHASE 15.2.15 +48]  html body.sb15-on .s14-page .sb15-moved {
+    own     54  [PART H PHASE 15.2.15 +53]  html body.sb15-on .s14-page > .sb15-bar {
+
+src\css\1162-search-bar-filters.css
+  >>NOT      5  [PART H PHASE 15.2.16 +4]  tapped again they close and go back to the top of the list. Waits for body.sb15-on, which B19's 
+  >>NOT      7  [PART H PHASE 15.2.16 +6]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open {
+  >>NOT     11  [PART H PHASE 15.2.16 +10]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open > .s14-input {
+  >>NOT     14  [PART H PHASE 15.2.16 +13]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters {
+  >>NOT     27  [PART H PHASE 15.2.16 +26]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters[aria-expanded="true"] {
+  >>NOT     33  [PART H PHASE 15.2.16 +32]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop {
+  >>NOT     38  [PART H PHASE 15.2.16 +37]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop[hidden] {
+
+src\sheet\209.999999999999999999995-feat-search-bar-filters.js
+  >>NOT      4  [PART H PHASE 15.2.16 +3]  // filters", Approve); "↑ Top" was left out. In a result list that has filters, Search's bar (B1
+  >>NOT      9  [PART H PHASE 15.2.16 +8]  // Hard dependency on B19 (its bar, #sb15Bar, and its Home button); without it this unit does no
+  >>NOT     18  [PART H PHASE 15.2.16 +17]  typeof SB15 === 'object' && !!SB15 && typeof FACETPAGE141 === 'object' && !!FACETPAGE141 && FACE
+  >>NOT     21  [PART H PHASE 15.2.16 +20]  function bar(){ return document.getElementById('sb15Bar'); }
+  >>NOT     54  [PART H PHASE 15.2.16 +53]  SB15.show();
+
+src\sheet\210-test-seam-and-init.js
+    own   1080  [PART H PHASE 15.2.15 +1]  if(typeof SB15 === 'object' && SB15) Object.assign(window.__L5R_TEST__, {SB15, SEARCH_BAR_ENABLE
+    own   1081  [PART H PHASE 15.2.15 +2]  // END SB15 search-bar-seam
+
+12 reference(s) NOT owned by PART H PHASE 15.2.15:
+  src\css\1162-search-bar-filters.css:5  (PART H PHASE 15.2.16 +4)
+  src\css\1162-search-bar-filters.css:7  (PART H PHASE 15.2.16 +6)
+  src\css\1162-search-bar-filters.css:11  (PART H PHASE 15.2.16 +10)
+  src\css\1162-search-bar-filters.css:14  (PART H PHASE 15.2.16 +13)
+  src\css\1162-search-bar-filters.css:27  (PART H PHASE 15.2.16 +26)
+  src\css\1162-search-bar-filters.css:33  (PART H PHASE 15.2.16 +32)
+  src\css\1162-search-bar-filters.css:38  (PART H PHASE 15.2.16 +37)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:4  (PART H PHASE 15.2.16 +3)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:9  (PART H PHASE 15.2.16 +8)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:18  (PART H PHASE 15.2.16 +17)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:21  (PART H PHASE 15.2.16 +20)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:54  (PART H PHASE 15.2.16 +53)
+
+Each one is either a block that needs this phase's marker added, or a real
+dependency -- declare it in both phases' ROLLBACK.md before shipping.

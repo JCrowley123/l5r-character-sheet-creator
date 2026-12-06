@@ -107,3 +107,5 @@ Read from the board's `answers` collection on 6 December 2026, after the owner's
 | `b19filters`, typing from an entry keeps the list's filters | **Keep the filters** | 13:00:35 |
 
 All three as recommended, so the revision is built as tried on `both.html` (no `--clear`): B19 revision 1, recorded in [B19's README](<../B19 — Search's Bar at the Top/README.md>).
+
+**Built** the same day as planned above: commit `9d7086f5`, build `099e5041…24fb` (17,887,824 bytes), preview branch `claude/release-15b-b19-check8`. B19's harness 21/21 with five new key-by-key checks, the group's own harnesses and the light set passed, and every removal check passed. The short device check is the Claude Doc [15b Group 4 B19 Revision 1 Device Check](https://claude.ai/artifact/8jcC2BtoKYNNUjJ1dpabU5).

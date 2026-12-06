@@ -1,0 +1,26 @@
+  detail SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE: {"deep":{"category":"schools","text":"","detailId":"schools:kakita-bushi","limit":50,"listScroll":2500,"detailScroll":500},"tapped":true,"box":"f","boxFocused":false,"after":{"category":"schools","text":"f","detailId":null,"limit":50,"listScroll":0,"detailScroll":440}}
+  detail SB-TYPE-FROM-ENTRY-AT-TOP-PHONE: {"deepScroll":500,"tapped":true,"after":{"category":"schools","text":"f","detailId":null,"limit":50,"listScroll":0,"detailScroll":440},"scrollTop":0}
+  detail SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE: {"chose":"Kenjutsu","onList":["Ninja-to","Parangu"],"entered":true,"fromEntry":["Bisento","Blowgun","Bo","Humming Bulb","Sang Kauw (Crescent Blade)","Tetsubo","Tsubute","Aiguchi","Armor Piercing","Cannon","Dai-kyu","Dai Tsuchi","Flesh Cutter","Han-kyu","Jitte","Jo","Kama","Katana","Kumade","Kusarigama","Kyoketsu-shoge","Lance","Machi-kanshisha","Mai Chong","Manrikigusari","Masakari","Musket","Nagamaki","Nage-yari","Nageteppo (Smoke)","Naginata","Ninja-to","No-dachi","Nunchaku","Ono","Parangu","Pistol","Rope Cutter","Sai","Sang Kauw (Shield)","Sasumata","Scimitar","Shuriken","Sodegarami","Tanto","Tonfa","Unarmed","Wakizashi","War Fan (Tessen)","Willow Leaf"],"still":"","after":{"category":"weapons","text":"b","detailId":null,"limit":50,"listScroll":0,"detailScroll":0}}
+  detail SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP: {"akodo":{"category":"schools","text":"","detailId":"schools:akodo-bushi","limit":50,"listScroll":0,"detailScroll":0},"entryTapped":true,"box":"f","boxFocused":false,"after":{"category":"schools","text":"f","detailId":null,"limit":50,"listScroll":0,"detailScroll":0}}
+PASS SB-SEAM-PHONE
+PASS SB-START-BOX-ALONE-PHONE
+PASS SB-LIST-BAR-PHONE
+PASS SB-ONE-BACK-PHONE
+PASS SB-HIDES-SCROLLING-DOWN-PHONE
+PASS SB-RETURNS-SCROLLING-UP-PHONE
+PASS SB-FLUSH-PHONE
+PASS SB-FOCUS-SHOWS-PHONE
+PASS SB-BACK-FROM-ENTRY-PHONE
+PASS SB-BOX-IN-ENTRY-PHONE
+PASS SB-HOME-FROM-ENTRY-PHONE
+PASS SB-BACK-FROM-CATEGORY-PHONE
+FAIL SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE
+FAIL SB-TYPE-FROM-ENTRY-AT-TOP-PHONE
+FAIL SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE
+PASS SB-NOTHING-SAVED-PHONE
+PASS SB-NO-ERRORS-PHONE
+PASS SB-FLUSH-LAPTOP
+PASS SB-TYPE-ON-LIST-AT-TOP-LAPTOP
+FAIL SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP
+PASS SB-NO-ERRORS-LAPTOP
+17/21 checks passed

@@ -43,3 +43,11 @@ The list does not move when the filters open or close: in the bar they have the 
 - **B19's harness:** `SB-LIST-BAR-PHONE` now expects "Filters" in a list while B07 is installed (test-only, declared in ROLLBACK.md): 16/16 with B07 (`qa/b19-harness.log`), 16/16 without it.
 - **The Search-touching harnesses** (`G4 — Search Controls/qa/touched.py`, 23 harnesses) with Release 15a A03's page-wide `compact-skills-harness.js`, on a copy of B07's build: **24/24 harnesses, 742/742 checks** (`qa/light-touched.out`). With B19's and this unit's own harnesses, 26/26.
 - **Removal chain registry:** B07 registered after B19.
+
+## Restacked on B19 revision 1 (6 December 2026)
+
+B19 changed under this unit (its input listener: the owner's check-8 card; [B19's README](<../B19 — Search's Bar at the Top/README.md>), "Revision 1"). This unit's own files are unchanged.
+
+- Own harness on the revision build (`099e5041…24fb`): **17/17** (`G4 — Search Controls/qa/own-rev1.out`).
+- `qa/test-removal.py`: its predecessor re-pinned to B19 revision 1 alone on group 3 as live, `be13efbf…da11` (17,863,592; before it `2fc4e158…6a48`); the one before that to B06.1 revision 1, unchanged. **10/10** (`qa/rev1-removal.log`).
+- The group's removal matrix with the stages as revised: passed (`G4 — Search Controls/qa/removal-matrix-rev1.out`).

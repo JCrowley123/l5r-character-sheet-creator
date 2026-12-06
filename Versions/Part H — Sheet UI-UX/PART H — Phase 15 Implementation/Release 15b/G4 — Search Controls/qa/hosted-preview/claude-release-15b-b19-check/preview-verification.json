@@ -1,0 +1,248 @@
+{
+  "commit": "9d7086f50b06440bd93394db300d5b6d28c460c5",
+  "ref": "origin/claude/release-15b-b19-check8",
+  "url": "https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/",
+  "checked_utc": "2026-12-06T13:53:43.602109+00:00",
+  "source_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "page_sha256": "5d623ccc31feb35d673c05960df2abdb98f33259fd833e4967c401621c738a82",
+  "page_bytes": 17894601,
+  "service_worker_build": "440dfa641c37c8a5",
+  "units": [
+    "B19",
+    "B07",
+    "B08",
+    "B08.1"
+  ],
+  "expected": {
+    "harnesses": 28,
+    "checks": 819
+  },
+  "harnesses": {
+    "B19 \u2014 Search's Bar at the Top/search-bar-harness.js": {
+      "counts": [
+        "21",
+        "21"
+      ],
+      "expected": 21,
+      "passed": true
+    },
+    "B07 \u2014 Filters in Search's Bar/filters-bar-harness.js": {
+      "counts": [
+        "17",
+        "17"
+      ],
+      "expected": 17,
+      "passed": true
+    },
+    "B08 \u2014 More Filters/more-filters-harness.js": {
+      "counts": [
+        "18",
+        "18"
+      ],
+      "expected": 18,
+      "passed": true
+    },
+    "B08.1 \u2014 Clans or Families/clans-families-harness.js": {
+      "counts": [
+        "21",
+        "21"
+      ],
+      "expected": 21,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B10 \u2014 Old Spell Names Kept for Search Only/qa/old-names-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B11 \u2014 Blackmail on Four Different People/qa/blackmail-words-harness.js": {
+      "counts": [
+        "10",
+        "10"
+      ],
+      "expected": 10,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B11.1 \u2014 Every Counted Requirement in Search/qa/counted-requirements-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B16 \u2014 One Link for a Page Range/qa/page-range-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A03 \u2014 Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js": {
+      "counts": [
+        "37",
+        "37"
+      ],
+      "expected": 37,
+      "passed": true
+    },
+    "BUGFIX \u2014 Station and Shapeshifter Reference Entries/qa/station-reference-harness.js": {
+      "counts": [
+        "10",
+        "10"
+      ],
+      "expected": 10,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11 Characters List and Save Model/qa/characters-harness.js": {
+      "counts": [
+        "70",
+        "70"
+      ],
+      "expected": 70,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14 Search/qa/search-harness.js": {
+      "counts": [
+        "62",
+        "62"
+      ],
+      "expected": 62,
+      "passed": true
+    },
+    "BUGFIX \u2014 Characters Screen Top Bar/qa/topbar-harness.js": {
+      "counts": [
+        "30",
+        "30"
+      ],
+      "expected": 30,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.3 App Bar/qa/appbar-harness.js": {
+      "counts": [
+        "25",
+        "25"
+      ],
+      "expected": 25,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.3 App Bar/qa/dependency-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.1 Search Facets/qa/facets-harness.js": {
+      "counts": [
+        "44",
+        "44"
+      ],
+      "expected": 44,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.1 Search Facets/qa/dependency-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.2 Kata and Kiho References/qa/references-harness.js": {
+      "counts": [
+        "30",
+        "30"
+      ],
+      "expected": 30,
+      "passed": true
+    },
+    "BUGFIX \u2014 Search Focus on Close/qa/search-focus-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "BUGFIX \u2014 Search Focus on Close/qa/dependency-harness.js": {
+      "counts": [
+        "15",
+        "15"
+      ],
+      "expected": 15,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js": {
+      "counts": [
+        "32",
+        "32"
+      ],
+      "expected": 32,
+      "passed": true
+    },
+    "BUGFIX \u2014 Screen Focus from the App Bar/qa/screen-focus-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "PART K \u2014 Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js": {
+      "counts": [
+        "40",
+        "40"
+      ],
+      "expected": 40,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 9.1 School Flavour Text/qa/flavour-harness.js": {
+      "counts": [
+        "19",
+        "19"
+      ],
+      "expected": 19,
+      "passed": true
+    },
+    "BUGFIX \u2014 Spell Names Match the Books/qa/spell-names-harness.js": {
+      "counts": [
+        "16",
+        "16"
+      ],
+      "expected": 16,
+      "passed": true
+    },
+    "BUGFIX \u2014 Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "PART K \u2014 Phase 13 Library/qa/library-harness.js": {
+      "counts": [
+        "187",
+        "187"
+      ],
+      "expected": 187,
+      "passed": true
+    },
+    "PART K \u2014 Phase 13 Library/qa/library-dependency.js": {
+      "counts": [
+        "7",
+        "7"
+      ],
+      "expected": 7,
+      "passed": true
+    }
+  },
+  "files_only": false,
+  "passed": true
+}

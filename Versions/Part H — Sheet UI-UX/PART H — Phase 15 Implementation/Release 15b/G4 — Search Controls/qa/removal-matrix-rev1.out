@@ -1,0 +1,56 @@
+start    the group's Phase 0 tree at HEAD 9d7086f5: page 099e504170b5 17,887,824
+REFUSED  B19  (REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css)
+removed  B07  -> page 5eaa50ec7f64 17,880,189
+removed  B07 then B19  -> page 957d1c9a3b92 17,866,406
+removed  B07 then B19 then B08  -> page d803b7d9440f 17,857,672
+removed  B07 then B19 then B08 then B08.1  -> page 598a70f005d8 17,849,809
+removed  B07 then B19 then B08.1  -> page 9119fbdcff14 17,858,543
+removed  B07 then B19 then B08.1 then B08  -> page 598a70f005d8 17,849,809
+removed  B07 then B08  -> page 3431363bd55e 17,871,455
+removed  B07 then B08 then B19  -> page d803b7d9440f 17,857,672
+removed  B07 then B08 then B19 then B08.1  -> page 598a70f005d8 17,849,809
+removed  B07 then B08 then B08.1  -> page be13efbfcb1f 17,863,592
+removed  B07 then B08 then B08.1 then B19  -> page 598a70f005d8 17,849,809
+removed  B07 then B08.1  -> page e81c31613688 17,872,326
+removed  B07 then B08.1 then B19  -> page 9119fbdcff14 17,858,543
+removed  B07 then B08.1 then B19 then B08  -> page 598a70f005d8 17,849,809
+removed  B07 then B08.1 then B08  -> page be13efbfcb1f 17,863,592
+removed  B07 then B08.1 then B08 then B19  -> page 598a70f005d8 17,849,809
+removed  B08  -> page 79fe71762507 17,879,090
+REFUSED  B08 then B19  (REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css)
+removed  B08 then B07  -> page 3431363bd55e 17,871,455
+removed  B08 then B07 then B19  -> page d803b7d9440f 17,857,672
+removed  B08 then B07 then B19 then B08.1  -> page 598a70f005d8 17,849,809
+removed  B08 then B07 then B08.1  -> page be13efbfcb1f 17,863,592
+removed  B08 then B07 then B08.1 then B19  -> page 598a70f005d8 17,849,809
+removed  B08 then B08.1  -> page d0a20b9cead1 17,871,227
+REFUSED  B08 then B08.1 then B19  (REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css)
+removed  B08 then B08.1 then B07  -> page be13efbfcb1f 17,863,592
+removed  B08 then B08.1 then B07 then B19  -> page 598a70f005d8 17,849,809
+removed  B08.1  -> page c153768b0ae2 17,879,961
+REFUSED  B08.1 then B19  (REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css)
+removed  B08.1 then B07  -> page e81c31613688 17,872,326
+removed  B08.1 then B07 then B19  -> page 9119fbdcff14 17,858,543
+removed  B08.1 then B07 then B19 then B08  -> page 598a70f005d8 17,849,809
+removed  B08.1 then B07 then B08  -> page be13efbfcb1f 17,863,592
+removed  B08.1 then B07 then B08 then B19  -> page 598a70f005d8 17,849,809
+removed  B08.1 then B08  -> page d0a20b9cead1 17,871,227
+REFUSED  B08.1 then B08 then B19  (REFUSED: retained source contains owned marker/surface: src/css/1162-search-bar-filters.css)
+removed  B08.1 then B08 then B07  -> page be13efbfcb1f 17,863,592
+removed  B08.1 then B08 then B07 then B19  -> page 598a70f005d8 17,849,809
+
+remove nothing                     keep B19 + B07 + B08 + B08.1   1 order(s), identical; page 099e504170b5 17,887,824; = the group (B08.1)
+remove B07                         keep B19 + B08 + B08.1         1 order(s), identical; page 5eaa50ec7f64 17,880,189; never built as a stage
+remove B08                         keep B19 + B07 + B08.1         1 order(s), identical; page 79fe71762507 17,879,090; never built as a stage
+remove B08.1                       keep B19 + B07 + B08           1 order(s), identical; page c153768b0ae2 17,879,961; = B08's commit with 209.999999999999999999994-feat-search-bar.js as at HEAD
+remove B19 + B07                   keep B08 + B08.1               1 order(s), identical; page 957d1c9a3b92 17,866,406; never built as a stage
+remove B07 + B08                   keep B19 + B08.1               2 order(s), identical; page 3431363bd55e 17,871,455; never built as a stage
+remove B07 + B08.1                 keep B19 + B08                 2 order(s), identical; page e81c31613688 17,872,326; never built as a stage
+remove B08 + B08.1                 keep B19 + B07                 2 order(s), identical; page d0a20b9cead1 17,871,227; = B07's commit with 209.999999999999999999994-feat-search-bar.js as at HEAD
+remove B19 + B07 + B08             keep B08.1                     3 order(s), identical; page d803b7d9440f 17,857,672; never built as a stage
+remove B19 + B07 + B08.1           keep B08                       3 order(s), identical; page 9119fbdcff14 17,858,543; never built as a stage
+remove B07 + B08 + B08.1           keep B19                       6 order(s), identical; page be13efbfcb1f 17,863,592; = B19's commit with 209.999999999999999999994-feat-search-bar.js as at HEAD
+remove B19 + B07 + B08 + B08.1     keep none                     12 order(s), identical; page 598a70f005d8 17,849,809; = main c9e3e90b (group 3 as live)
+
+34 removal orders over 11 combinations (every combination the declared dependency allows); 5 refusals, all B19 while B07 was present
+REMOVAL MATRIX PASSED

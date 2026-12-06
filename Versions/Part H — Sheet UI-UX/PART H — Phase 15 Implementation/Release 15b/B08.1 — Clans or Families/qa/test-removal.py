@@ -12,10 +12,10 @@ from pathlib import Path
 import hashlib, importlib.util, re, shutil, subprocess, sys, tempfile
 sys.stdout.reconfigure(encoding='utf-8')
 THIS_RELEASE = "PART H — Phase 15 Implementation/Release 15b/B08.1 — Clans or Families"
-PREDECESSOR_SHA = '90eb6d965915f33dd817701c250c0e499f050ee35292edefa6ff31fd0fe378b9'   # B08
-PREDECESSOR_BYTES = 17878178
-BEFORE_PREDECESSOR_SHA = '0bff9de75cf28918fc21077398aa61fe78f36227d77fdd3eafbbf7f092975427'   # B07
-BEFORE_PREDECESSOR_BYTES = 17869444
+PREDECESSOR_SHA = 'c153768b0ae2906ec972adbb1ff658bd2c8cc6e05b56d758f23053fbb4dd2f00'   # B08 on B19 revision 1 (6 December; before it 90eb6d96..., 17878178)
+PREDECESSOR_BYTES = 17879961
+BEFORE_PREDECESSOR_SHA = 'd0a20b9cead19c6fbea18d52a2b47fe2ac5d6dbdf851a345e377137a0e4fac05'   # B07 on B19 revision 1 (before it 0bff9de7..., 17869444)
+BEFORE_PREDECESSOR_BYTES = 17871227
 SEAM = 'src/sheet/210-test-seam-and-init.js'
 BEGIN = '// PART H PHASE 15.2.17.1 BEGIN clans-or-families-seam'
 Q = Path(__file__).resolve().parent
