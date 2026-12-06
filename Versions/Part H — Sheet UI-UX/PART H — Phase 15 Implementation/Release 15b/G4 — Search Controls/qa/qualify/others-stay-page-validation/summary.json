@@ -1,0 +1,201 @@
+{
+  "started_utc": "2026-12-06T21:39:24.554031+00:00",
+  "app_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "change": {
+    "harness": "Release 15b B18.2: The i at the End of Its Row/qa/info-row-end-harness.js",
+    "check": "IE-OTHERS-STAY-PHONE",
+    "approved": "6 December 2026, by the owner, after the first correction's scoped proof failed 2/6",
+    "change": "The harness's H.stay reads each Skills i and the Ancestor's i against the left edge of the carousel page it is on (b.closest('#carTrack > *')) instead of the screen's, so where the swipe track has come to rest no longer enters the reading. Kharmic Tie's reading (already against its card) is unchanged. The comparison stays exact and no wait is added. The assertion gains one test, that every Skills reading is a number, so an i found on no page (read as null) cannot make the check pass by reading nothing; nothing in it is dropped or widened. The first correction's rest() wait (0d124a8b) is withdrawn: the check's body is the failed chain's again apart from that one added test. The pages read, the check ids, the count and expected-checks.json are unchanged; no other check changes; no application change.",
+    "old_harness_sha256": "27e62f75e41f320edd10383988f0bfd15fccc3bf65736ebb656b9c3a108737ca",
+    "withdrawn_harness_sha256": "5b33da0af6b431e5f8b1f1596bb14653cc2c41e3462620678ad24b26daabef4e",
+    "new_harness_sha256": "8715c45b37a1f094dd9b2106251919f0169e64f96342c0e6f79618403dd8abc3",
+    "expected_checks_sha256": "5068205c584c60c323c7534986bcbefd9a7a1d5c4a5f324895e1f108945e1c14",
+    "character_fixtures_sha256": "f55aec236f64a2038389b868ef19a6d2fc81d779306daf8ae704d3ae1d5108f9",
+    "app_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+    "retained_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+    "failed_chain_commit": "e37037fa",
+    "withdrawn_correction_commit": "0d124a8b",
+    "failed_proof_commit": "baae2dfc"
+  },
+  "pins": {
+    "pinned": "6 December 2026, before the second scoped proof ran (Claude); the same mutation as others-stay-wait-pins.json",
+    "mutation": "The frozen page with one rule added to B18.2's own stylesheet block: under the page's mark (body.ie15-on) the Skills list's i buttons move 12 px to the right (translate: 12px 0). Those are among the i's that must stay, so the corrected check must still catch them moving on their page, at normal speed and at 4x CPU, and nothing else may fail.",
+    "anchor": "  html body.ie15-on .adv-config-row > .adv-config-resource-controls:has(> .adv-config-info) {\n    flex: 1 1 auto;\n  }\n",
+    "added": "  html body.ie15-on #skillsBody .sk-info-btn {\n    translate: 12px 0;\n  }\n",
+    "B18.2:moves-skills-i": [
+      "IE-OTHERS-STAY-PHONE"
+    ],
+    "B18.2:moves-skills-i-cpu4": [
+      "IE-OTHERS-STAY-PHONE"
+    ],
+    "moved_by_px": 12
+  },
+  "cases": [
+    {
+      "label": "candidate",
+      "page_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+      "page_bytes": 17887824,
+      "cpu_rate": null,
+      "exit": 0,
+      "counts": [
+        11,
+        11
+      ],
+      "failed": [],
+      "expected_failures": null,
+      "moved_detail": null,
+      "passed": true,
+      "log_sha256": "24b9ab0908c5bef9025cb37ab7b70e6ed4356f811b7eae2b61fd54c5e40fe53f"
+    },
+    {
+      "label": "candidate-cpu4",
+      "page_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+      "page_bytes": 17887824,
+      "cpu_rate": "4",
+      "exit": 0,
+      "counts": [
+        11,
+        11
+      ],
+      "failed": [],
+      "expected_failures": null,
+      "moved_detail": null,
+      "passed": true,
+      "log_sha256": "24b9ab0908c5bef9025cb37ab7b70e6ed4356f811b7eae2b61fd54c5e40fe53f"
+    },
+    {
+      "label": "retained",
+      "page_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+      "page_bytes": 17849809,
+      "cpu_rate": null,
+      "exit": 0,
+      "counts": [
+        11,
+        11
+      ],
+      "failed": [],
+      "expected_failures": null,
+      "moved_detail": null,
+      "passed": true,
+      "log_sha256": "24b9ab0908c5bef9025cb37ab7b70e6ed4356f811b7eae2b61fd54c5e40fe53f"
+    },
+    {
+      "label": "retained-cpu4",
+      "page_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+      "page_bytes": 17849809,
+      "cpu_rate": "4",
+      "exit": 0,
+      "counts": [
+        11,
+        11
+      ],
+      "failed": [],
+      "expected_failures": null,
+      "moved_detail": null,
+      "passed": true,
+      "log_sha256": "24b9ab0908c5bef9025cb37ab7b70e6ed4356f811b7eae2b61fd54c5e40fe53f"
+    },
+    {
+      "label": "B18.2:moves-skills-i",
+      "page_sha256": "e39957d18ab6a84c1f8bce5aaa2497284c588a6bbee648fa49d20694ac6b7778",
+      "page_bytes": 17887898,
+      "cpu_rate": null,
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "moved_detail": {
+        "off": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        },
+        "on": {
+          "skills": [
+            334,
+            334,
+            334
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        },
+        "as_pinned": true
+      },
+      "passed": true,
+      "log_sha256": "ace70845b02f78e61a6204eb520a02f4b72b2865b97bdfdd81bc7f3ba96331d1"
+    },
+    {
+      "label": "B18.2:moves-skills-i-cpu4",
+      "page_sha256": "e39957d18ab6a84c1f8bce5aaa2497284c588a6bbee648fa49d20694ac6b7778",
+      "page_bytes": 17887898,
+      "cpu_rate": "4",
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "moved_detail": {
+        "off": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        },
+        "on": {
+          "skills": [
+            334,
+            334,
+            334
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        },
+        "as_pinned": true
+      },
+      "passed": true,
+      "log_sha256": "ace70845b02f78e61a6204eb520a02f4b72b2865b97bdfdd81bc7f3ba96331d1"
+    }
+  ],
+  "passed": true,
+  "finished_utc": "2026-12-06T21:41:03.684447+00:00"
+}

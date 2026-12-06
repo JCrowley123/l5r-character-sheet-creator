@@ -1,0 +1,7 @@
+PASS candidate [11, 11]
+PASS candidate-cpu4 [11, 11]
+PASS retained [11, 11]
+PASS retained-cpu4 [11, 11]
+PASS B18.2:moves-skills-i [10, 11]
+PASS B18.2:moves-skills-i-cpu4 [10, 11]
+SCOPED PROOF PASSED: 6/6
