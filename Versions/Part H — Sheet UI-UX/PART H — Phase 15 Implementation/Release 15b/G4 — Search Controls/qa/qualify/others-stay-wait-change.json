@@ -1,0 +1,12 @@
+{
+  "harness": "Release 15b B18.2: The i at the End of Its Row/qa/info-row-end-harness.js",
+  "check": "IE-OTHERS-STAY-PHONE",
+  "change": "Each of the check's six reads (three pages, with the mark off and on) waits, after the harness's own goTo, for the carousel's track to rest on the page it went to: that page's left edge on the track's left edge (within 0.5 px) with the same scrollLeft on two frames running. The deadline is Playwright's default for a wait. The assertion, the pages read, what is read, the check ids, the count and expected-checks.json are unchanged; no other check changes; no application change.",
+  "old_harness_sha256": "27e62f75e41f320edd10383988f0bfd15fccc3bf65736ebb656b9c3a108737ca",
+  "new_harness_sha256": "5b33da0af6b431e5f8b1f1596bb14653cc2c41e3462620678ad24b26daabef4e",
+  "expected_checks_sha256": "5068205c584c60c323c7534986bcbefd9a7a1d5c4a5f324895e1f108945e1c14",
+  "character_fixtures_sha256": "f55aec236f64a2038389b868ef19a6d2fc81d779306daf8ae704d3ae1d5108f9",
+  "app_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "retained_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+  "failed_chain_commit": "e37037fa"
+}

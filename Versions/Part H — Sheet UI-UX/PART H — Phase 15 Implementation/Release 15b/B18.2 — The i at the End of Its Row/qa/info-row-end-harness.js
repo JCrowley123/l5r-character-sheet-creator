@@ -124,7 +124,17 @@ async function marked(page) {
       await check('IE-RIGHT-END-PLAY-PHONE', () => rightEnd(page, 'play'));
       await check('IE-OTHERS-STAY-PHONE', async () => {
         await mode(page, 'management');
-        const read = async () => { const out = {}; for (const t of ['Skills', 'Clan & School', 'Adv & Disadv']) { await goTo(page, t); Object.assign(out, await page.evaluate(() => window.IEH.stay())); } return out; };
+        // These i's are read where they are on the screen, so each read waits for the carousel's track to rest on the page it
+        // went to (that page's left edge on the track's, with the same scrollLeft on two frames running): at 4x CPU
+        // whenSettled() answered with the track still up to 37 px past the page (Release 15b group 4, 6 December 2026: G4's
+        // qa/qualify/OTHERS-STAY-UNDER-LOAD-INVESTIGATION.md).
+        const rest = async () => {
+          await page.evaluate(() => { window.IEH.restAt = null; });
+          await page.waitForFunction(() => { const t = document.getElementById('carTrack'), p = window.__L5R_CAROUSEL__.getActiveTab().panel, s = t.scrollLeft;
+            const on = Math.abs(p.getBoundingClientRect().left - t.getBoundingClientRect().left) < 0.5, steady = on && window.IEH.restAt === s;
+            window.IEH.restAt = on ? s : null; return steady; }, null, {polling: 'raf'});
+        };
+        const read = async () => { const out = {}; for (const t of ['Skills', 'Clan & School', 'Adv & Disadv']) { await goTo(page, t); await rest(); Object.assign(out, await page.evaluate(() => window.IEH.stay())); } return out; };
         await page.evaluate(() => window.IEH.mark(false)); const off = await read();
         await page.evaluate(() => window.IEH.mark(true)); const on = await read();
         return [same(off, on) && on.skills.length === 3 && on.anc !== null && !!on.tie, {off, on}];

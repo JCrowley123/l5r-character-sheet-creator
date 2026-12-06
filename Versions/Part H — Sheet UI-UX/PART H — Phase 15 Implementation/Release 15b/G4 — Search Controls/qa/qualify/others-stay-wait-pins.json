@@ -1,0 +1,8 @@
+{
+  "pinned": "6 December 2026, before the scoped proof ran (Claude)",
+  "mutation": "The frozen page with one rule added to B18.2's own stylesheet block: under the page's mark (body.ie15-on) the Skills list's i buttons move 12 px to the right (translate: 12px 0). Those are among the i's that must stay, so the corrected check must still catch them moving, at normal speed and at 4x CPU.",
+  "anchor": "  html body.ie15-on .adv-config-row > .adv-config-resource-controls:has(> .adv-config-info) {\n    flex: 1 1 auto;\n  }\n",
+  "added": "  html body.ie15-on #skillsBody .sk-info-btn {\n    translate: 12px 0;\n  }\n",
+  "B18.2:moves-skills-i": ["IE-OTHERS-STAY-PHONE"],
+  "B18.2:moves-skills-i-cpu4": ["IE-OTHERS-STAY-PHONE"]
+}
