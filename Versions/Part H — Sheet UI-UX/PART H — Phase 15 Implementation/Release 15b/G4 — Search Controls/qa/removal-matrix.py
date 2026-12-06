@@ -12,7 +12,13 @@ It checks:
   4. in every result no removed unit leaves its marker, its tag or any of its names in src/, the manifest or the page,
      and every kept unit's own files are byte for byte as they were, with its seam block and its marker in the page.
 With --builds, the page of each combination that was never built as a stage is written there, with builds.json, for
-combo-checks.py (each kept unit's own harness and the group's light set on those combinations)."""
+combo-checks.py (each kept unit's own harness and the group's light set on those combinations).
+With --report=<name>, the report is written to that file in this folder instead of removal-matrix.json.
+
+A unit revised after a stage was built (B19 revision 1, 6 December 2026): a stage that keeps that unit is compared as
+it would be with the revision, that is the stage's committed tree with every kept unit's own files as they are at HEAD,
+rebuilt (the page, and the manifest's expected hash, follow from the build). Where no kept unit's file differs from the
+stage, the stage is compared as committed, as before."""
 import hashlib, importlib.util, itertools, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
@@ -32,6 +38,7 @@ STAGES = {frozenset(): 'HEAD', frozenset({'B08.1'}): '6ac919f8', frozenset({'B08
 NAMES = {'HEAD': 'the group (B08.1)', '6ac919f8': "B08's commit", '11c2cdec': "B07's commit",
          '92196353': "B19's commit", 'c9e3e90b': 'main c9e3e90b (group 3 as live)'}
 BUILDS = next((Path(a.split('=', 1)[1]) for a in sys.argv if a.startswith('--builds=')), None)
+REPORT = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--report=')), 'removal-matrix.json')
 
 
 def load(unit):
@@ -66,6 +73,42 @@ def committed(rev):
         meta, name = line.split('\t', 1)
         files[name[len(P0_REL) + 1:]] = meta.split()[2]
     return files
+
+
+def expected_stage(rev, kept, base_root):
+    """A stage's tree as it would be with every kept unit's own files as at HEAD (see the docstring). Returns the
+    snapshot and the files that were taken from HEAD (none: the stage as committed)."""
+    want = committed(rev)
+    revised = sorted(rel for unit in kept for rel in REMOVERS[unit][1].FRAGMENTS
+                     if rel in base_snapshot and want.get(rel) != base_snapshot[rel])
+    if not revised:
+        return want, []
+    with tempfile.TemporaryDirectory(prefix='l5r-15b-g4-stage-') as tmp:
+        root = Path(tmp).resolve() / 'stage'
+        # The stage's committed files, blob for blob (git cat-file, so no line-ending conversion on the way out).
+        names = sorted(want)
+        batch = subprocess.run(['git', 'cat-file', '--batch'], cwd=REPO, check=True, capture_output=True,
+                               input=b''.join((want[n] + '\n').encode() for n in names)).stdout
+        at = 0
+        for n in names:
+            header_end = batch.index(b'\n', at)
+            oid, kind, size = batch[at:header_end].decode().split()
+            assert oid == want[n] and kind == 'blob', (n, oid, kind)
+            start = header_end + 1
+            target = root / n
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(batch[start:start + int(size)])
+            at = start + int(size) + 1
+        for rel in revised:
+            shutil.copyfile(base_root / rel, root / rel)
+        build = run([sys.executable, '-B', 'build/recombine.py'], cwd=root)
+        assert build.returncode == 0, build.stdout + build.stderr
+        digest = hashlib.sha256((root / PAGE).read_bytes()).hexdigest()
+        manifest = root / 'build' / 'manifest.json'
+        text = manifest.read_bytes()
+        assert len(re.findall(rb'"expect_sha256": "[0-9a-f]{64}"', text)) == 1
+        manifest.write_bytes(re.sub(rb'"expect_sha256": "[0-9a-f]{64}"', b'"expect_sha256": "' + digest.encode() + b'"', text))
+        return snapshot(root), revised
 
 
 def copy(source, dest):
@@ -193,20 +236,21 @@ def main():
                     problems.append(f'removing {sorted(removed)}: order {r["order"]} differs from order {runs[0]["order"]} in '
                                     + ', '.join(diff(runs[0]['snapshot'], r['snapshot'])[:5]))
         stage = STAGES.get(removed)
-        stage_ok = None
+        kept = [u for u in UNITS if u not in removed]
+        stage_ok, revised = None, []
         if stage:
-            want = committed(stage)
+            want, revised = expected_stage(stage, kept, P0)
             d = diff(want, runs[0]['snapshot'])
             stage_ok = not d
             if d:
-                problems.append(f'removing {sorted(removed)}: differs from {NAMES[stage]} in ' + ', '.join(d[:8]))
-        kept = [u for u in UNITS if u not in removed]
+                problems.append(f'removing {sorted(removed)}: differs from {NAMES[stage]}{" as revised" if revised else ""} in ' + ', '.join(d[:8]))
         rows.append({'removed': [u for u in UNITS if u in removed], 'kept': kept, 'orders': [r['order'] for r in runs],
                      'all_orders_identical': same, 'page_sha256': runs[0]['page_sha256'], 'page_bytes': runs[0]['page_bytes'],
-                     'stage': stage and NAMES[stage], 'matches_stage_exactly': stage_ok})
+                     'stage': stage and NAMES[stage], 'stage_files_from_head': revised, 'matches_stage_exactly': stage_ok})
         note(f'{"remove " + " + ".join(rows[-1]["removed"]) if removed else "remove nothing":34} keep {" + ".join(kept) or "none":24}'
              f' {len(runs):2} order(s), {"identical" if same else "DIFFER"}; page {runs[0]["page_sha256"][:12]} {runs[0]["page_bytes"]:,}'
-             + (f'; {"=" if stage_ok else "DIFFERS FROM"} {NAMES[stage]}' if stage else '; never built as a stage'))
+             + (f'; {"=" if stage_ok else "DIFFERS FROM"} {NAMES[stage]}{" with " + ", ".join(Path(r).name for r in revised) + " as at HEAD" if revised else ""}'
+                if stage else '; never built as a stage'))
     ok = not problems
     expected_sets = [s for s in (frozenset(c) for n in range(len(UNITS) + 1) for c in itertools.combinations(UNITS, n))
                      if not any(u not in s and need in s for u, need in NEEDS.items())]
@@ -223,7 +267,7 @@ def main():
     note('REMOVAL MATRIX ' + ('PASSED' if ok else 'FAILED'))
     report = {'head': head, 'combinations': rows, 'refusals': refusals, 'problems': problems, 'passed': ok,
               'orders': orders}
-    (QA / 'removal-matrix.json').write_bytes((json.dumps(report, indent=2) + '\n').encode('utf-8'))
+    (QA / REPORT).write_bytes((json.dumps(report, indent=2) + '\n').encode('utf-8'))
     if BUILDS:
         (BUILDS / 'builds.json').write_bytes((json.dumps(manifest_builds, indent=2) + '\n').encode('utf-8'))
     return 0 if ok else 1

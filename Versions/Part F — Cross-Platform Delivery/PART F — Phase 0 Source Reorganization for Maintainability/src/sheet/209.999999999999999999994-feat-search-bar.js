@@ -12,6 +12,9 @@
   // the panel's padding), slides away while scrolling down and comes back on any scroll up, at the top, after any page
   // change, and whenever one of its controls has focus. Runs after every draw of the page (an outermost wrap of
   // SEARCHPAGE14.render). Nothing is saved.
+  // Revision 1 (6 December 2026), from the owner's check-8 comment and card (all three answers as recommended):
+  // typing in the box opens the results at their top, and from an entry every letter goes in and the list's
+  // filters are kept.
   const SEARCH_BAR_ENABLED = true;
 
   const SB15 = (function(){
@@ -115,10 +118,29 @@
         bar.addEventListener('focusin', function(){ api.show(); });
         input.parentNode.insertBefore(bar, input);
         bar.append(back, input, home);
-        // Typing in the box from an entry leaves the entry for the results (Phase 14's own listener has set the text).
+        // Typing in the box from an entry leaves the entry first, through the entry's own Back (revision 1). In an
+        // entry Phase 14 hides its box, and its own input listener draws the page before this unit's sync shows the
+        // box again, so the browser took focus off the box after the first letter. This listener, capturing on the
+        // bar, runs before Phase 14's listener on the box, so the results are drawn with no entry open and the box
+        // never hides. The entry's Back keeps the list's filters, as typing on the list does (the owner's answer:
+        // "Keep the filters"). Closing redraws the box with the old words, so the typed text and caret are put back.
+        bar.addEventListener('input', function(e){
+          if(e.target !== input || !SEARCHPAGE14.state().detailId) return;
+          const b = q('.s14-detail [data-s14="back"]');
+          if(!b) return;
+          const v = input.value, s = input.selectionStart, t = input.selectionEnd;
+          b.click();
+          if(input.value !== v){ input.value = v; try { input.setSelectionRange(s, t); } catch(x){} }
+        }, true);
+        // Typing in the box opens the results at their top (revision 1): neither Phase 14's listener nor its open()
+        // scrolls, so the results opened wherever Search had been scrolled. Where an entry is still open (one with no
+        // Back), it is left through open() as before, and the top is set again once open() has finished, because
+        // showing the Search tab restores the list's place.
         input.addEventListener('input', function(){
           const st = SEARCHPAGE14.state();
-          if(st.detailId) SEARCHPAGE14.open({category: st.category, text: input.value});
+          const top = function(){ if(scroller) scroller.scrollTop = 0; };
+          if(st.detailId) Promise.resolve(SEARCHPAGE14.open({category: st.category, text: input.value})).then(top);
+          top();
         });
       } else if(input.parentNode !== bar){
         bar.insertBefore(input, home);

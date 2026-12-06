@@ -98,4 +98,12 @@ The build is a B19 revision on its own branch, off this one. It would:
 
 ## The owner's answers
 
-Not yet answered.
+Read from the board's `answers` collection on 6 December 2026, after the owner's word "I've answered". No notes.
+
+| Card | Answer | Saved (UTC) |
+|---|---|---|
+| `b19top`, the results open at their top | **Approve** | 13:00:20 |
+| `b19focus`, every letter goes in from an entry | **Approve** | 13:00:27 |
+| `b19filters`, typing from an entry keeps the list's filters | **Keep the filters** | 13:00:35 |
+
+All three as recommended, so the revision is built as tried on `both.html` (no `--clear`): B19 revision 1, recorded in [B19's README](<../B19 — Search's Bar at the Top/README.md>).

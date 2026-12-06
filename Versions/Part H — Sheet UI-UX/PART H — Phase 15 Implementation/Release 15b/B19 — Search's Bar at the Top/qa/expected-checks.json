@@ -1,6 +1,7 @@
 {
  "unit": "Release 15b B19 (PART H PHASE 15.2.15)",
  "pinned": "3 December 2026, before the first run",
+ "pinned_revision_1": "6 December 2026, before the revision's first run: the five SB-TYPE-* checks (the owner's check-8 card)",
  "checks": [
   "SB-SEAM-PHONE",
   "SB-START-BOX-ALONE-PHONE",
@@ -14,9 +15,14 @@
   "SB-BOX-IN-ENTRY-PHONE",
   "SB-HOME-FROM-ENTRY-PHONE",
   "SB-BACK-FROM-CATEGORY-PHONE",
+  "SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE",
+  "SB-TYPE-FROM-ENTRY-AT-TOP-PHONE",
+  "SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE",
   "SB-NOTHING-SAVED-PHONE",
   "SB-NO-ERRORS-PHONE",
   "SB-FLUSH-LAPTOP",
+  "SB-TYPE-ON-LIST-AT-TOP-LAPTOP",
+  "SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP",
   "SB-NO-ERRORS-LAPTOP"
  ]
 }

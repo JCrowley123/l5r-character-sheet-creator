@@ -8,6 +8,10 @@
 // gap above or beside it; Back one step up, keeping the list's place; Home to Search's start; typing in an entry leaves
 // it for the results), Search's own state (SEARCHPAGE14.state, Phase 14) and the saved character. The unit's own
 // state is read only to say whether it is there (the seam). Search is opened on a blank sheet.
+// Revision 1 (6 December 2026, the owner's check-8 card): the SB-TYPE-* checks type one key at a time, as a person
+// does (page.fill puts a word in at once and never showed either fault). Their oracles are the card's words: every
+// letter goes in and the box keeps focus; the results open at their top; from an entry the list's filters are kept,
+// so the results are the ones typing the same word on the filtered list gives (Search's own behaviour).
 const path = require('path'), {pathToFileURL} = require('url');
 const {chromium} = require('playwright');
 const pins = require('./expected-checks.json');
@@ -39,6 +43,8 @@ function install() {
       bar: br && {top: Math.round(br.top), bottom: Math.round(br.bottom), left: Math.round(br.left), right: Math.round(br.right), away: bar.classList.contains('sb15-away')},
       inBar: bar ? [...bar.children].filter(vis).map(e => e.tagName === 'INPUT' ? '[box]' : e.textContent.trim()) : [],
       boxInBar: !!bar && bar.contains(document.getElementById('s14Input')), boxShown: vis(document.getElementById('s14Input')),
+      box: document.getElementById('s14Input').value, boxFocused: document.activeElement === document.getElementById('s14Input'),
+      names: [...document.querySelectorAll('.s14-list .s14-row .s14-name')].filter(vis).map(n => n.textContent),
       backs: buttons.filter(t => /Back/.test(t)).length, allCategories: buttons.filter(t => /All categories/.test(t)).length,
       home: vis(document.querySelector('.s14-home')), list: vis(document.querySelector('.s14-list')), detail: vis(document.querySelector('.s14-detail'))};
   };
@@ -48,6 +54,9 @@ function install() {
   H.open = async (text, category) => { await T().SEARCHPAGE14.open({text, category: category || null}); };
   H.click = name => { const b = [...document.querySelectorAll('.s14-row')].find(x => x.querySelector('.s14-name').textContent === name); if (!b) return false; b.click(); return true; };
   H.clickFirst = () => { const n = [...document.querySelectorAll('.s14-row .s14-name')].find(x => x.getClientRects().length); return n ? H.click(n.textContent) : false; };
+  // A filter chosen in Phase 14.1's facets bar (its own select, whether or not a later unit shows the bar in a panel).
+  H.choose = (facet, v) => { const s = document.querySelector('#s141Bar select[data-facet="' + facet + '"]'); if (!s) return null; s.value = v; s.dispatchEvent(new Event('change', {bubbles: true})); return s.value; };
+  H.chosen = facet => { const s = document.querySelector('#s141Bar select[data-facet="' + facet + '"]'); return s ? s.value : null; };
   H.scrollBy = async (dy, steps) => { const sc = H.scroller(); for (let i = 0; i < steps; i++) { sc.scrollTop += dy / steps; await new Promise(r => setTimeout(r, 60)); } };
   H.data = () => JSON.stringify(T().collectData()) + '|' + JSON.stringify(Object.entries(localStorage).filter(([k]) => !/^l5r.*(search|library)/i.test(k)).sort());
   window.SBH = H;
@@ -68,6 +77,14 @@ const view = page => page.evaluate(() => window.SBH.view());
 // A tap on the bar's button for `job`, or false when there is no such button (the build without the unit).
 const tapBar = async (page, job) => { const l = page.locator('#sb15Bar [data-sb15="' + job + '"]'); if (!(await l.count())) return false; await l.click({timeout: 5000}); return true; };
 const go = async (page, text, category) => { await page.evaluate(([t, c]) => window.SBH.open(t, c), [text, category]); await settle(page); await wait(500); };
+// Revision 1: a tap on the box (after a short scroll up, which brings the bar back, as a person does), then the word
+// typed one key at a time. False when the box cannot be tapped (the build without the unit: it is hidden in an entry).
+const typeInBox = async (page, text) => {
+  await page.evaluate(() => window.SBH.scrollBy(-60, 3)); await settle(page); await wait(300);
+  try { await page.locator('#s14Input').click({timeout: 5000}); } catch (e) { return false; }
+  await page.keyboard.type(text, {delay: 120}); await settle(page); await wait(700);
+  return true;
+};
 const flushOk = (v, u) => !!v.bar && !v.bar.away && Math.abs(v.bar.top - v.scroller.top) <= 1 && Math.abs(v.bar.left - v.scroller.left) <= 1 && Math.abs(v.bar.right - v.scroller.right) <= 1 && u.every(x => x === 'bar');
 
 (async () => {
@@ -125,6 +142,29 @@ const flushOk = (v, u) => !!v.bar && !v.bar.away && Math.abs(v.bar.top - v.scrol
     await go(page, '', 'spells');
     await tapBar(page, 'back'); await settle(page); await wait(400);
     await check('SB-BACK-FROM-CATEGORY-PHONE', async () => { const w = await view(page); return [w.home && w.state.category === null && !w.detail, w]; });
+    // Revision 1, the owner's case: well down the Schools list, Kakita Bushi's entry read part way down, then "fire".
+    await go(page, '', 'schools');
+    await page.evaluate(() => window.SBH.scrollBy(2500, 10)); await settle(page); await wait(300);
+    await page.evaluate(() => window.SBH.click('Kakita Bushi') || window.SBH.clickFirst()); await settle(page); await wait(400);
+    await page.evaluate(() => window.SBH.scrollBy(500, 5)); await settle(page); await wait(300);
+    const deep = await view(page);
+    const tapped = await typeInBox(page, 'fire'), typed = await view(page);
+    await check('SB-TYPE-FROM-ENTRY-EVERY-LETTER-PHONE', async () => [deep.detail && tapped && typed.box === 'fire' && typed.boxFocused && typed.state.text === 'fire' && !typed.detail && typed.list,
+      {deep: deep.state, tapped, box: typed.box, boxFocused: typed.boxFocused, after: typed.state}]);
+    await check('SB-TYPE-FROM-ENTRY-AT-TOP-PHONE', async () => [deep.detail && deep.scrollTop > 100 && typed.state.text === 'fire' && !typed.detail && typed.scrollTop === 0,
+      {deepScroll: deep.scrollTop, tapped, after: typed.state, scrollTop: typed.scrollTop}]);
+    // Revision 1, the filters kept: Weapons with Skill Kenjutsu. "blade" typed on the list gives the oracle; then from
+    // Katana's entry the same word must give the same results, with Kenjutsu still chosen.
+    await go(page, '', 'weapons');
+    const chose = await page.evaluate(() => window.SBH.choose('skill', 'Kenjutsu')); await settle(page); await wait(300);
+    const onListTapped = await typeInBox(page, 'blade'), onList = await view(page);
+    await page.locator('#s14Input').fill(''); await settle(page); await wait(400);
+    const entered = await page.evaluate(() => window.SBH.click('Katana')); await settle(page); await wait(400);
+    const inKatana = await view(page);
+    const fromEntryTapped = await typeInBox(page, 'blade'), fromEntry = await view(page), still = await page.evaluate(() => window.SBH.chosen('skill'));
+    await check('SB-TYPE-FROM-ENTRY-KEEPS-FILTERS-PHONE', async () => [chose === 'Kenjutsu' && onListTapped && onList.state.text === 'blade' && onList.names.length > 0 &&
+      entered && inKatana.detail && fromEntryTapped && fromEntry.state.text === 'blade' && !fromEntry.detail && still === 'Kenjutsu' &&
+      JSON.stringify(fromEntry.names) === JSON.stringify(onList.names), {chose, onList: onList.names, entered, fromEntry: fromEntry.names, still, after: fromEntry.state}]);
     await check('SB-NOTHING-SAVED-PHONE', async () => { const after = await page.evaluate(() => window.SBH.data()); return [after === before, {same: after === before}]; });
     await check('SB-NO-ERRORS-PHONE', async () => [errors.length === 0, errors]);
     await context.close();
@@ -138,6 +178,20 @@ const flushOk = (v, u) => !!v.bar && !v.bar.away && Math.abs(v.bar.top - v.scrol
       const inner = await page.evaluate(() => { const r = document.getElementById('s14Input').getBoundingClientRect(), g = document.querySelector('.s14-list').getBoundingClientRect(); return {box: [Math.round(r.left), Math.round(r.right)], list: [Math.round(g.left), Math.round(g.right)]}; });
       return [flushOk(w, u) && inner.box[0] >= inner.list[0] - 120 && inner.box[1] <= inner.list[1] + 120, {bar: w.bar, scroller: w.scroller, u, inner}];
     });
+    // Revision 1 on the laptop: well down the Schools list, "fire" typed; then from Akodo Bushi's entry (near the
+    // list's top, so only the letters can differ), "fire" typed.
+    await go(page, '', 'schools');
+    await page.evaluate(() => window.SBH.scrollBy(2560, 10)); await settle(page); await wait(300);
+    const deepList = await view(page);
+    const listTapped = await typeInBox(page, 'fire'), typedList = await view(page);
+    await check('SB-TYPE-ON-LIST-AT-TOP-LAPTOP', async () => [deepList.list && deepList.scrollTop > 1000 && listTapped && typedList.box === 'fire' && typedList.state.text === 'fire' && typedList.scrollTop === 0,
+      {deepScroll: deepList.scrollTop, listTapped, box: typedList.box, after: typedList.state, scrollTop: typedList.scrollTop}]);
+    await go(page, '', 'schools');
+    await page.evaluate(() => window.SBH.click('Akodo Bushi') || window.SBH.clickFirst()); await settle(page); await wait(400);
+    const akodo = await view(page);
+    const entryTapped = await typeInBox(page, 'fire'), typedEntry = await view(page);
+    await check('SB-TYPE-FROM-ENTRY-EVERY-LETTER-LAPTOP', async () => [akodo.detail && entryTapped && typedEntry.box === 'fire' && typedEntry.boxFocused && typedEntry.state.text === 'fire' && !typedEntry.detail && typedEntry.list,
+      {akodo: akodo.state, entryTapped, box: typedEntry.box, boxFocused: typedEntry.boxFocused, after: typedEntry.state}]);
     await check('SB-NO-ERRORS-LAPTOP', async () => [errors.length === 0, errors]);
     await context.close();
   } finally {
