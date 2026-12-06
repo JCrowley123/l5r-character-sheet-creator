@@ -167,4 +167,4 @@ Each check has Pass / Fail / Not run for the iPhone (Safari) and the laptop (Edg
 
 ### The owner's results
 
-Not yet.
+Read from the doc on 6 December (revision 18). All six checks are marked **Pass** on both the iPhone (Safari) and the laptop (Edge), 6 of 6 on each. **Decision: Accept.** Nothing was written in the Comments. In chat the owner said: "I have ran the tests / All pass and I have marked them as so".

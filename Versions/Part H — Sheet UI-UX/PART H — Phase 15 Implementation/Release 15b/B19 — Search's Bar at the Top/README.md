@@ -8,7 +8,7 @@ Group 3 (reference text): a new unit from the owner's device-round comment of 1 
 - **Built:** 3 December 2026 (Claude), on branch `claude/release-15b-b19`, stacked on B06.1 (`claude/release-15b-b06-1`). Paused on the owner's word ("Not yet") with one timing failure open.
 - **Resumed:** 5 December 2026 (Claude), in Release 15b group 4 ([G4 — Search Controls/MOCKUP.md](<../G4 — Search Controls/MOCKUP.md>)): the owner answered group 4's board "B19’s bar is B07’s answer" and gave the word "Build here". Moved onto group 3 as live (`main` `50c0e461`, application `598a70f0…a727`) on branch `claude/affectionate-chebyshev-7353d2`, and the timing failure fixed (below).
 - **Device round:** 5 December 2026, all 36 checks Pass on both devices, **Accept** ([G4 DEVICE-CHECKS.md](<../G4 — Search Controls/DEVICE-CHECKS.md>)); one comment, on check 8.
-- **Revision 1:** 6 December 2026 (Claude), from that comment, on the owner's check-8 card ([CHECK8-FIXES.md](<../G4 — Search Controls/CHECK8-FIXES.md>)): all three answers as recommended. Below, "Revision 1".
+- **Revision 1:** 6 December 2026 (Claude), from that comment, on the owner's check-8 card ([CHECK8-FIXES.md](<../G4 — Search Controls/CHECK8-FIXES.md>)): all three answers as recommended. Below, "Revision 1". Short device check 6 December: all six checks Pass on both devices, **Accept**.
 - **Not live.**
 
 ## What changes (screen only)
@@ -82,7 +82,8 @@ The device round passed every check on both devices, and all four units were acc
 | The group's removal matrix, a stage that keeps B19 compared with B19's files as at HEAD, rebuilt | **PASSED**: 34 orders over 11 combinations, identical in every order; the three stages that keep B19 match exactly as revised; every combination without B19 gives the same page as on 5 December; the only refusal is B19 while B07 is present (`G4 — Search Controls/qa/removal-matrix-rev1.out`) |
 | The removal chain registry's `test-chain.py` | 11/11 OK (`G4 — Search Controls/qa/test-chain-rev1.log`) |
 | Preview, branch `claude/release-15b-b19-check8`, at [claude-release-15b-b19-check](https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/) (Cloudflare cuts the address to 28 characters) | The page, service worker, manifest and icons match the committed build (page `5d623ccc…8a82`, 17,894,601 bytes); on the deployed page the four units' harnesses and the light set, **28 harnesses, 819/819** (`G4 — Search Controls/qa/preview-b19-check8.log`) |
+| The owner's short device check, the Claude Doc [15b Group 4 B19 Revision 1 Device Check](https://claude.ai/artifact/8jcC2BtoKYNNUjJ1dpabU5) (mirrored in [G4 DEVICE-CHECKS.md](<../G4 — Search Controls/DEVICE-CHECKS.md>)) | 6 December, doc revision 18: all six checks **Pass** on the iPhone (Safari) and the laptop (Edge); **Decision: Accept**; no comments |
 
 **Not re-run:** `combo-checks.py` (own harnesses and the light set on the combinations never built as a stage). The four of them that keep B19 differ from those checked on 5 December only by this unit's fragment (1,783 bytes); the three without it are byte for byte the same.
 
-**Not covered by the harness:** Safari on a real iPhone (the harness types on Chromium; the owner's iPhone already kept the word before the revision), and keyboards that compose text (such as Japanese input). The short device check covers the real devices.
+**Not covered by the harness:** Safari on a real iPhone (the harness types on Chromium; the owner's iPhone already kept the word before the revision), and keyboards that compose text (such as Japanese input). The short device check covers the real devices, and passed on both.

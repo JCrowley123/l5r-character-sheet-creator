@@ -1,6 +1,6 @@
 # Release 15b group 4: hand-over (6 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The owner answered the check-8 card (6 December: Approve, Approve, Keep the filters), and B19 revision 1 is built and light-checked; its short device check waits on the owner; then qualification.** The ledger is not touched yet.
+Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The owner answered the check-8 card (6 December: Approve, Approve, Keep the filters), and B19 revision 1 is built and light-checked; its short device check passed (6 December: 6/6 Pass on both devices, Accept). Qualification waits on the owner's word.** The ledger is not touched yet.
 
 ## Built
 
@@ -47,11 +47,11 @@ On the group's build (`8968c117…f384`):
 - the four removal tests 10/10 each (B07's, B08's and B08.1's predecessors re-pinned to the stages as revised); `qa/test-chain.py` 11/11 (`qa/test-chain-rev1.log`); the removal matrix PASSED with stages compared as revised (`qa/removal-matrix-rev1.out`; `removal-matrix.py` gained that comparison and `--report=`);
 - preview `claude/release-15b-b19-check8`: served at https://claude-release-15b-b19-check.l5r-character-sheet-creator.pages.dev/ (the address is cut to 28 characters). The page, service worker, manifest and icons match the committed build (page `5d623ccc…8a82`, 17,894,601 bytes, source `099e5041…24fb`); on the deployed page the four units' harnesses and the light set passed, **28 harnesses, 819/819** (`qa/preview-b19-check8.log`, `qa/hosted-preview/claude-release-15b-b19-check/`). The two earlier attempts waited on the uncut address and found no deployment (`qa/preview-b19-check8-first.log`, `-second.log`);
 - the short device check: the Claude Doc [15b Group 4 B19 Revision 1 Device Check](https://claude.ai/artifact/8jcC2BtoKYNNUjJ1dpabU5), six checks, mirrored at the end of `DEVICE-CHECKS.md`.
+- the owner's results (6 December, doc revision 18): all six checks **Pass** on the iPhone (Safari) and the laptop (Edge); **Decision: Accept**; no comments.
 
 ## Next
 
-1. The owner's short device check of B19 revision 1 (the doc above). Read the results from the doc and record them in `DEVICE-CHECKS.md`.
-2. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger.
+1. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger. (B19 revision 1's short device check is done: 6/6 Pass on both devices, Accept.)
 
 ## How to run things
 
