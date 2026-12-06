@@ -1,0 +1,4636 @@
+{
+  "label": "candidate-cpu4-timed-2",
+  "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\affectionate-chebyshev-7353d2\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+  "rate": "4",
+  "started_utc": "2026-12-06T20:08:07.551Z",
+  "moves": [
+    {
+      "to": "Adv & Disadv",
+      "mark": null,
+      "whenSettled": {
+        "ok": true,
+        "ms": 848,
+        "scrollLeft": 1950
+      },
+      "frames": 90,
+      "runs": [
+        [
+          1950,
+          914,
+          2396,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 914,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 930,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 947,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 963,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 980,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 996,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1013,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1029,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1047,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1063,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1079,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1097,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1113,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1130,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1146,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1163,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1180,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1196,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1214,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1229,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1246,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1263,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1280,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1296,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1313,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1329,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1347,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1364,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1380,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1396,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1413,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1430,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1446,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1463,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1481,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1496,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1513,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1530,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1546,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1564,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1580,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1597,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1613,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1630,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1646,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1663,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1680,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1696,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1713,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1730,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1746,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1763,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1780,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1796,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1813,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1830,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1846,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1863,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1880,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1896,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1913,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1929,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1946,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1964,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1979,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1996,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2013,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2030,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2046,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2063,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2080,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2096,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2113,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2130,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2147,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2163,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2180,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2196,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2214,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2230,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2247,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2264,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2279,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2296,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2313,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2330,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2346,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2364,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2380,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2396,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1950,
+          "restAt": 1950,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Skills",
+      "mark": false,
+      "whenSettled": {
+        "ok": true,
+        "ms": 447,
+        "scrollLeft": 1560
+      },
+      "frames": 90,
+      "runs": [
+        [
+          1560,
+          512,
+          1995,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 512,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 529,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 546,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 562,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 579,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 595,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 612,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 628,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 646,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 676,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 678,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 695,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 711,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 728,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 745,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 761,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 779,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 795,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 811,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 828,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 844,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 861,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 879,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 895,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 912,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 928,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 945,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 961,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 978,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 996,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1011,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1028,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1045,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1062,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1079,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1096,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1112,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1128,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1145,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1162,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1179,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1195,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1212,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1228,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1245,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1262,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1279,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1295,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1312,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1328,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1345,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1362,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1378,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1395,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1411,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1428,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1445,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1462,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1479,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1495,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1512,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1529,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1545,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1562,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1578,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1595,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1612,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1628,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1645,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1662,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1679,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1695,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1712,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1729,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1745,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1761,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1778,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1795,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1811,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1828,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1845,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1861,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1879,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1894,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1912,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1928,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1944,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1962,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1979,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1995,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1560,
+          "restAt": 1560,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Clan & School",
+      "mark": false,
+      "whenSettled": {
+        "ok": true,
+        "ms": 690,
+        "scrollLeft": 390
+      },
+      "frames": 90,
+      "runs": [
+        [
+          390,
+          756,
+          2238,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 756,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 772,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 789,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 806,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 821,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 845,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 865,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 872,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 889,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 905,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 922,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 938,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 956,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 972,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 989,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1005,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1023,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1039,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1055,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1072,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1089,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1106,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1122,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1139,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1156,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1173,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1189,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1206,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1222,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1239,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1256,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1272,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1289,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1305,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1322,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1338,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1355,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1372,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1389,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1406,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1423,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1438,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1455,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1472,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1489,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1505,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1522,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1539,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1555,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1572,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1589,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1606,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1622,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1639,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1656,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1672,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1688,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1705,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1722,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1739,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1756,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1772,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1788,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1805,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1822,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1839,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1855,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1872,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1889,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1905,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1923,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1938,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1955,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1972,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1989,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2005,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2023,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2038,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2055,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2072,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2090,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2105,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2122,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2139,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2155,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2172,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2189,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2206,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2222,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2238,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 390,
+          "restAt": 390,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Adv & Disadv",
+      "mark": false,
+      "whenSettled": {
+        "ok": true,
+        "ms": 758,
+        "scrollLeft": 1950
+      },
+      "frames": 90,
+      "runs": [
+        [
+          1950,
+          824,
+          2307,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 824,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 840,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 857,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 874,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 890,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 907,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 924,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 940,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 957,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 973,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 990,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1007,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1024,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1041,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1057,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1074,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1090,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1107,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1124,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1141,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1157,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1174,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1191,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1208,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1224,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1240,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1258,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1274,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1290,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1308,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1325,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1342,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1357,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1374,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1391,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1407,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1423,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1440,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1458,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1474,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1490,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1506,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1523,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1540,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1557,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1574,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1590,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1608,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1623,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1641,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1657,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1674,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1690,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1707,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1724,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1741,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1757,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1773,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1791,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1806,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1824,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1841,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1857,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1874,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1890,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1907,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1923,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1940,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1957,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1973,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1990,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2007,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2024,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2040,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2057,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2073,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2090,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2107,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2123,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2140,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2157,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2173,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2190,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2207,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2223,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2240,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2257,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2273,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2290,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2307,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1950,
+          "restAt": 1950,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Skills",
+      "mark": true,
+      "whenSettled": {
+        "ok": true,
+        "ms": 438,
+        "scrollLeft": 1560
+      },
+      "frames": 90,
+      "runs": [
+        [
+          1560,
+          505,
+          1987,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 505,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 521,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 537,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 554,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 571,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 587,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 603,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 620,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 638,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 654,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 670,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 688,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 704,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 720,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 736,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 754,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 770,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 787,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 803,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 820,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 838,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 854,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 870,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 887,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 904,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 920,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 937,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 954,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 970,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 987,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1004,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1020,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1037,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1053,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1070,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1087,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1104,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1121,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1137,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1154,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1170,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1186,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1203,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1220,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1237,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1253,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1270,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1286,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1303,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1320,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1337,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1353,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1370,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1387,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1404,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1420,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1437,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1453,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1470,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1487,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1503,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1520,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1537,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1553,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1571,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1587,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1604,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1620,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1637,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1654,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1671,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1688,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1704,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1721,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1737,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1754,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1770,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1788,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1804,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1819,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1837,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1854,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1870,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1886,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1903,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1920,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1937,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1953,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1971,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        },
+        {
+          "t": 1987,
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1560,
+          "restAt": 1560,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Clan & School",
+      "mark": true,
+      "whenSettled": {
+        "ok": true,
+        "ms": 676,
+        "scrollLeft": 390
+      },
+      "frames": 90,
+      "runs": [
+        [
+          390,
+          741,
+          2225,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 741,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 758,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 775,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 792,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 808,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 830,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 848,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 859,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 876,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 892,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 909,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 925,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 941,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 959,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 975,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 991,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1008,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1025,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1041,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1058,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1075,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1092,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1108,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1125,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1141,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1157,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1174,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1191,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1208,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1225,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1241,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1258,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1275,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1291,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1308,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1325,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1342,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1358,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1375,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1392,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1409,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1425,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1441,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1459,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1475,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1491,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1509,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1525,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1541,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1558,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1574,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1591,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1609,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1625,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1642,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1658,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1675,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1691,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1708,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1725,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1741,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1758,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1775,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1792,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1808,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1825,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1841,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1859,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1874,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1891,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1909,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1925,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1941,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1958,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1975,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 1991,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2009,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2024,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2041,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2057,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2075,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2092,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2108,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2125,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2142,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2158,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2175,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2191,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2208,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        },
+        {
+          "t": 2225,
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 390,
+          "restAt": 390,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Adv & Disadv",
+      "mark": true,
+      "whenSettled": {
+        "ok": true,
+        "ms": 760,
+        "scrollLeft": 1950
+      },
+      "frames": 90,
+      "runs": [
+        [
+          1950,
+          825,
+          2308,
+          90
+        ]
+      ],
+      "samples": [
+        {
+          "t": 825,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 842,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 858,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 875,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 892,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 908,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 924,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 941,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 958,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 975,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 992,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1009,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1025,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1042,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1059,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1076,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1091,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1108,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1125,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1142,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1158,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1176,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1192,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1208,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1224,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1241,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1258,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1276,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1291,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1308,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1325,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1342,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1359,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1376,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1392,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1408,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1425,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1441,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1458,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1475,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1492,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1508,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1525,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1542,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1558,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1576,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1591,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1608,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1625,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1641,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1659,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1675,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1693,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1708,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1725,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1742,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1759,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1774,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1791,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1808,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1825,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1841,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1859,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1876,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1892,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1908,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1925,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1941,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1958,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1975,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 1991,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2009,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2025,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2042,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2058,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2075,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2092,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2108,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2125,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2141,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2158,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2175,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2192,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2209,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2225,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2241,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2258,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2276,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2292,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        },
+        {
+          "t": 2308,
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1950,
+          "restAt": 1950,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    }
+  ],
+  "finished_utc": "2026-12-06T20:08:26.507Z"
+}

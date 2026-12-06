@@ -1,0 +1,7 @@
+FAIL candidate [10, 11] ["IE-OTHERS-STAY-PHONE"]
+FAIL candidate-cpu4 [10, 11] ["IE-OTHERS-STAY-PHONE"]
+FAIL retained [10, 11] ["IE-OTHERS-STAY-PHONE"]
+FAIL retained-cpu4 [10, 11] ["IE-OTHERS-STAY-PHONE"]
+PASS B18.2:moves-skills-i [10, 11]
+PASS B18.2:moves-skills-i-cpu4 [10, 11]
+SCOPED PROOF FAILED: 2/6

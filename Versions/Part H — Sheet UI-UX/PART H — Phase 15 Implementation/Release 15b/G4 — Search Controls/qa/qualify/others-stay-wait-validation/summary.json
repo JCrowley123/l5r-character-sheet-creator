@@ -1,0 +1,138 @@
+{
+  "started_utc": "2026-12-06T20:01:10.874245+00:00",
+  "app_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "change": {
+    "harness": "Release 15b B18.2: The i at the End of Its Row/qa/info-row-end-harness.js",
+    "check": "IE-OTHERS-STAY-PHONE",
+    "change": "Each of the check's six reads (three pages, with the mark off and on) waits, after the harness's own goTo, for the carousel's track to rest on the page it went to: that page's left edge on the track's left edge (within 0.5 px) with the same scrollLeft on two frames running. The deadline is Playwright's default for a wait. The assertion, the pages read, what is read, the check ids, the count and expected-checks.json are unchanged; no other check changes; no application change.",
+    "old_harness_sha256": "27e62f75e41f320edd10383988f0bfd15fccc3bf65736ebb656b9c3a108737ca",
+    "new_harness_sha256": "5b33da0af6b431e5f8b1f1596bb14653cc2c41e3462620678ad24b26daabef4e",
+    "expected_checks_sha256": "5068205c584c60c323c7534986bcbefd9a7a1d5c4a5f324895e1f108945e1c14",
+    "character_fixtures_sha256": "f55aec236f64a2038389b868ef19a6d2fc81d779306daf8ae704d3ae1d5108f9",
+    "app_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+    "retained_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+    "failed_chain_commit": "e37037fa"
+  },
+  "pins": {
+    "pinned": "6 December 2026, before the scoped proof ran (Claude)",
+    "mutation": "The frozen page with one rule added to B18.2's own stylesheet block: under the page's mark (body.ie15-on) the Skills list's i buttons move 12 px to the right (translate: 12px 0). Those are among the i's that must stay, so the corrected check must still catch them moving, at normal speed and at 4x CPU.",
+    "anchor": "  html body.ie15-on .adv-config-row > .adv-config-resource-controls:has(> .adv-config-info) {\n    flex: 1 1 auto;\n  }\n",
+    "added": "  html body.ie15-on #skillsBody .sk-info-btn {\n    translate: 12px 0;\n  }\n",
+    "B18.2:moves-skills-i": [
+      "IE-OTHERS-STAY-PHONE"
+    ],
+    "B18.2:moves-skills-i-cpu4": [
+      "IE-OTHERS-STAY-PHONE"
+    ]
+  },
+  "cases": [
+    {
+      "label": "candidate",
+      "page_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+      "page_bytes": 17887824,
+      "cpu_rate": null,
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": null,
+      "passed": false,
+      "log_sha256": "7e4d16f176e921b087ebb3160fc5618ba5ab820a08058bf0314b3de2fc767cbf"
+    },
+    {
+      "label": "candidate-cpu4",
+      "page_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+      "page_bytes": 17887824,
+      "cpu_rate": "4",
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": null,
+      "passed": false,
+      "log_sha256": "7e4d16f176e921b087ebb3160fc5618ba5ab820a08058bf0314b3de2fc767cbf"
+    },
+    {
+      "label": "retained",
+      "page_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+      "page_bytes": 17849809,
+      "cpu_rate": null,
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": null,
+      "passed": false,
+      "log_sha256": "7e4d16f176e921b087ebb3160fc5618ba5ab820a08058bf0314b3de2fc767cbf"
+    },
+    {
+      "label": "retained-cpu4",
+      "page_sha256": "598a70f005d824325bcaa6c8d276117bd3397a2c1a06f500e0aa94104fc3a727",
+      "page_bytes": 17849809,
+      "cpu_rate": "4",
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": null,
+      "passed": false,
+      "log_sha256": "7e4d16f176e921b087ebb3160fc5618ba5ab820a08058bf0314b3de2fc767cbf"
+    },
+    {
+      "label": "B18.2:moves-skills-i",
+      "page_sha256": "e39957d18ab6a84c1f8bce5aaa2497284c588a6bbee648fa49d20694ac6b7778",
+      "page_bytes": 17887898,
+      "cpu_rate": null,
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "passed": true,
+      "log_sha256": "7e4d16f176e921b087ebb3160fc5618ba5ab820a08058bf0314b3de2fc767cbf"
+    },
+    {
+      "label": "B18.2:moves-skills-i-cpu4",
+      "page_sha256": "e39957d18ab6a84c1f8bce5aaa2497284c588a6bbee648fa49d20694ac6b7778",
+      "page_bytes": 17887898,
+      "cpu_rate": "4",
+      "exit": 1,
+      "counts": [
+        10,
+        11
+      ],
+      "failed": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "expected_failures": [
+        "IE-OTHERS-STAY-PHONE"
+      ],
+      "passed": true,
+      "log_sha256": "75865c51096c0466ba19c119ac723893915e34a3b454c4edab3d2133d8f1ee10"
+    }
+  ],
+  "passed": false,
+  "finished_utc": "2026-12-06T20:05:14.008192+00:00"
+}

@@ -1,0 +1,117 @@
+{
+  "label": "candidate-normal-2",
+  "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\affectionate-chebyshev-7353d2\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+  "rate": null,
+  "started_utc": "2026-12-06T20:06:32.866Z",
+  "moves": [
+    {
+      "to": "Adv & Disadv",
+      "frames": 40,
+      "distinct": [
+        {
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950,
+          "offsetLeft": 1950,
+          "parentIsTrack": true,
+          "panelWidth": 390,
+          "trackWidth": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1950,
+          "restAt": 1950,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Skills",
+      "frames": 40,
+      "distinct": [
+        {
+          "label": "Skills",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1560,
+          "offsetLeft": 1560,
+          "parentIsTrack": true,
+          "panelWidth": 390,
+          "trackWidth": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1560,
+          "restAt": 1560,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Clan & School",
+      "frames": 40,
+      "distinct": [
+        {
+          "label": "Clan & School",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 390,
+          "offsetLeft": 390,
+          "parentIsTrack": true,
+          "panelWidth": 390,
+          "trackWidth": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 390,
+          "restAt": 390,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    },
+    {
+      "to": "Adv & Disadv",
+      "frames": 40,
+      "distinct": [
+        {
+          "label": "Adv & Disadv",
+          "panelLeft": 0,
+          "trackLeft": 0,
+          "scrollLeft": 1950,
+          "offsetLeft": 1950,
+          "parentIsTrack": true,
+          "panelWidth": 390,
+          "trackWidth": 390
+        }
+      ],
+      "rest_wait": "resolved",
+      "rest_wait_seen": {
+        "calls": 2,
+        "last": {
+          "on": true,
+          "s": 1950,
+          "restAt": 1950,
+          "steady": true
+        },
+        "ieh": "object"
+      }
+    }
+  ],
+  "finished_utc": "2026-12-06T20:06:39.411Z"
+}

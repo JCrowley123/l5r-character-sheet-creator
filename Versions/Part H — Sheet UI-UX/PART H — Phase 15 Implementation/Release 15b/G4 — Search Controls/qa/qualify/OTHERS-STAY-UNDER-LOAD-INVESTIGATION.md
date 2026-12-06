@@ -92,3 +92,45 @@ A continuation (`continue-after-others-stay-wait.py`) then checks:
 - that nothing but B18.2's harness and group 4's own records changed since `e37037fa`.
 
 It records the qualification as a separate file. The two full passes (`run-final-twice.py`) start only from that record. The first chain is not described as an uninterrupted pass.
+
+## The first correction's scoped proof failed, 2/6, kept as run
+
+The scoped proof was committed before it ran (`0d124a8b`) and ran once, 6 December 2026, 20:01 to 20:05 UTC. It **failed 2/6** (`others-stay-wait-validation.log`, `others-stay-wait-validation/summary.json`, one log per case):
+
+| Input | Result |
+|---|---|
+| The candidate, normal speed | **10/11**: the new wait timed out (30 s) |
+| The candidate at 4x CPU | **10/11**: the new wait timed out |
+| Group 3 as live | **10/11**: the new wait timed out |
+| Group 3 as live at 4x CPU | **10/11**: the new wait timed out |
+| Moved Skills i, normal speed | 10/11, its pin, but only because the wait timed out: it proves nothing |
+| Moved Skills i, 4x CPU | 10/11, its pin, and genuinely: the wait succeeded and the check read the moved i (−68 against −56) |
+
+This first correction is withdrawn. Its proof is kept exactly as it ran and is not run again. `continue-after-others-stay-wait.py` was never run, and `run-final-twice.py` cannot start without its record.
+
+### Why the wait never held
+
+The probes below run no checks.
+
+- **Probe 2, first form** (`diagnose-rest-wait.cjs`, `rest-wait-candidate-normal*.json`). It repeated the moves with the harness's setup and ran the corrected wait, character for character, after each one. The wait resolved on its second frame on every page, and the page's edge sat on the track's edge on every sampled frame.
+- **A scratch copy of the corrected harness** (`scratch-copies/patch_debug.py`, run from the scratchpad, not a record). It gave the wait a 5-second deadline and printed what the wait last saw. On the check's first reading (mark off), all three pages rested and the wait resolved. On the second reading (mark on) the track came to rest on Skills at **`scrollLeft` 1559, one pixel short of the page's 1560**, with the page's edge 1 px from the track's. It stayed there for the full 5 seconds, and that was at normal speed.
+
+So the carousel can come to rest a pixel off a page, and a test of exact alignment can never be met. The same thing would fail the original check whenever it happened on the last page the check reads (Adv & Disadv). Readings taken on the screen depend on exactly where the carousel stopped, and no wait can fix that.
+
+### Timed frames inside the harness hide the effect
+
+The probe's second form (`rest-wait-candidate-cpu4-timed-*.json`) and a scratch copy of the harness (`scratch-copies/patch_debug2.py`) both sampled 90 to 120 frames after each move. With those pauses every page rested exactly on its slot, at normal speed and at 4x CPU, and the harness passed. The two seconds of sampling give the sheet time to finish what the Play-to-Manage switch started. A sampler therefore cannot show the transient, but probe 1 already shows it (first table above).
+
+## Proposed second correction: read each i against its own page (waits for the owner's word)
+
+The check is meant to show that an i which should stay sits in the same place on its page with and without the mark. The proposed correction reads exactly that:
+
+- each i's left edge is measured against the left edge of the carousel page it is on (`b.closest('#carTrack > *')`);
+- the measurement is no longer taken against the screen, which carries the track's scroll with it;
+- Kharmic Tie's reading is already against its card, and stays as it is;
+- the rest is unchanged: the comparison stays exact, no wait is added, and the assertion, pages, ids, count and `expected-checks.json` all stay the same;
+- the first correction's wait is removed.
+
+A scratch feasibility run (`scratch-copies/patch_debug3.py`, the failed chain's harness with only this reading changed) read the Skills i's at **322** and the Ancestor i at **148** on their pages, with the mark off and on, and passed 11/11. That held at normal speed once and at 4x CPU three times. Those values are the resting screen positions (−68 and −1412) plus the pages' resting offsets (390 and 1560).
+
+Before anything more runs, the owner decides whether this correction goes ahead with a new scoped proof, pinned and committed first, on the same six inputs. Only then would a continuation and the two full passes follow.
