@@ -41,12 +41,13 @@ How they are read (Claude). Nothing has been changed yet.
   - On the phone, Kakita Bushi's entry was read 500 px down. Typing gave the results 745 px down.
   - Well down the Schools list (3,245 px), typing "fire" left the results at their very bottom (620 of 620 px).
   - B19's bar keeps the box on screen at any depth, so a new search can now start from far down the page. Neither Phase 14's `open` nor its own typing moves the page; only the bar's Home goes to the top.
-- **A second fault on the same path, found by the same probe and not in the comment.** From an entry, the first letter leaves the entry, and then the box loses focus. This happens on both phone and laptop.
-  - Leaving the entry goes through `SEARCHPAGE14.open`, which reopens the Characters screen and moves focus off the box (`CL11.open`).
+- **A second fault on the same path, found by the same probe and not in the comment.** From an entry, the first letter leaves the entry, and then the box loses focus. In the test browser (Chromium, the engine Edge uses) this happens at both phone and laptop size.
   - After "f", focus was on the page itself, so "ire" went nowhere: typing "fire" from an entry searched for "f".
-  - On the iPhone this would likely close the keyboard after the first letter.
+  - **Cause, corrected 6 December** (the first reading blamed `SEARCHPAGE14.open` and `CL11.open`; leaving the entry without `open` still lost focus). Inside an entry Phase 14 hides its own box, and B19 shows it in the bar. Phase 14's own input listener runs first and draws the page with the entry still open, which hides the focused box for a moment; the browser takes focus off it before B19 shows it again. See `CHECK8-FIXES.md`.
+  - On the owner's iPhone the whole word went in (their results were for "fire"), so Safari may not do this. The first reading's "would likely close the keyboard" is withdrawn.
 - **Why check 8 passed and B19's harness did not catch either fault.** Check 8 passes as written, because the entry is left. B19's harness fills the box with "fire" in one go (`page.fill`), so focus loss after the first key cannot show, and the harness never reads the scroll position.
 - **Next:** both are B19's to fix, so a B19 revision, with a card first (one change per card). Only on the owner's word.
+- **The owner's word (6 December): "Card for the fixes".** The card is published: `CHECK8-FIXES.md`.
 
 ## The checks
 

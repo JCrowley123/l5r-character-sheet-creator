@@ -1,0 +1,494 @@
+{
+ "captured_utc": "2026-12-06T01:17:42.805Z",
+ "pages": {
+  "now": {
+   "file": "group-build.html",
+   "sha256": "8968c11794d2b10df57ef6403ebfda15b80ff03efa8da4e90a788ba04228f384",
+   "bytes": 17886041
+  },
+  "scroll": {
+   "file": "scroll-only.html",
+   "sha256": "8135bef5d521f3f32d6774af46a2a440da54473bac864bc9a0ba62016ff5552b",
+   "bytes": 17886159
+  },
+  "focus": {
+   "file": "focus-only.html",
+   "sha256": "744506e0dd8b5f8c376da48d3453aa74ce3b709a2cfcdd4d882dc46aa06f8164",
+   "bytes": 17886472
+  }
+ },
+ "cards": {
+  "b19top": {
+   "places": [
+    {
+     "device": "phone",
+     "name": "Phone: in Kakita Bushi’s entry, read part way down, then “fire” in the box",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: the end of the results",
+       "file": "c1-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the top of the results",
+       "file": "c1-phone-scroll.png"
+      }
+     ]
+    },
+    {
+     "device": "laptop",
+     "name": "Laptop: well down the Schools list, then “fire” typed in the box",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: the end of the results",
+       "file": "c1-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the top of the results",
+       "file": "c1-laptop-scroll.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b19focus": {
+   "places": [
+    {
+     "device": "laptop",
+     "name": "Laptop: in Akodo Bushi’s entry, then “fire” typed in the box",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: the box holds “f”",
+       "file": "c2-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the box holds “fire”",
+       "file": "c2-laptop-focus.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b19filters": {
+   "places": [
+    {
+     "device": "phone",
+     "name": "Phone: Weapons with Skill Kenjutsu, in Katana’s entry, then “blade” in the box",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now: the filter is cleared",
+       "file": "c3-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After: the filter is kept",
+       "file": "c3-phone-focus.png"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "measured": {
+  "c1phone_now": {
+   "inEntry": {
+    "category": "schools",
+    "text": "",
+    "detailId": "schools:kakita-bushi",
+    "scrollTop": 558,
+    "max": 745,
+    "shownRows": [],
+    "count": null,
+    "countInView": false,
+    "box": "",
+    "boxFocused": false,
+    "focus": "H3",
+    "filtersButton": null
+   },
+   "after": {
+    "category": "schools",
+    "text": "fire",
+    "detailId": null,
+    "scrollTop": 620,
+    "max": 620,
+    "shownRows": [
+     "Kitsu Shugenja",
+     "Moshi Shugenja",
+     "Seppun Shugenja",
+     "Tengoku’s Fist [Monk]",
+     "The Order of Rebirth [Monk]",
+     "The Temple of Heavenly Wisdom [Monk]",
+     "Tonbo Shugenja"
+    ],
+    "count": "12 matches",
+    "countInView": false,
+    "box": "fire",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   }
+  },
+  "c1phone_scroll": {
+   "inEntry": {
+    "category": "schools",
+    "text": "",
+    "detailId": "schools:kakita-bushi",
+    "scrollTop": 558,
+    "max": 745,
+    "shownRows": [],
+    "count": null,
+    "countInView": false,
+    "box": "",
+    "boxFocused": false,
+    "focus": "H3",
+    "filtersButton": null
+   },
+   "after": {
+    "category": "schools",
+    "text": "fire",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 620,
+    "shownRows": [
+     "Agasha Shugenja",
+     "Asahina Shugenja",
+     "Asako Henshin [Monk]",
+     "Fuzake Shugenja",
+     "Iuchi Shugenja",
+     "Kitsu Shugenja"
+    ],
+    "count": "12 matches",
+    "countInView": true,
+    "box": "fire",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   }
+  },
+  "c1laptop_now": {
+   "inList": {
+    "category": "schools",
+    "text": "",
+    "detailId": null,
+    "scrollTop": 2560,
+    "max": 3961,
+    "shownRows": [
+     "Horiuchi Shugenja",
+     "Ichiro Bushi",
+     "Ide Emissary [Courtier]",
+     "Ikoma Bard [Courtier]",
+     "Ikoma Lion’s Shadow [Bushi]",
+     "Isawa Shugenja",
+     "Iuchi Shugenja",
+     "Kaiu Engineer [Artisan/Bushi]",
+     "Kakita Artisan",
+     "Kakita Bushi",
+     "Kasuga Smuggler [Courtier]"
+    ],
+    "count": "105 entries",
+    "countInView": false,
+    "box": "",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   },
+   "after": {
+    "category": "schools",
+    "text": "fire",
+    "detailId": null,
+    "scrollTop": 432,
+    "max": 432,
+    "shownRows": [
+     "Fuzake Shugenja",
+     "Iuchi Shugenja",
+     "Kitsu Shugenja",
+     "Moshi Shugenja",
+     "Seppun Shugenja",
+     "Tengoku’s Fist [Monk]",
+     "The Order of Rebirth [Monk]",
+     "The Temple of Heavenly Wisdom [Monk]",
+     "Tonbo Shugenja"
+    ],
+    "count": "12 matches",
+    "countInView": false,
+    "box": "fire",
+    "boxFocused": true,
+    "focus": "INPUT#s14Input",
+    "filtersButton": "Filters"
+   }
+  },
+  "c1laptop_scroll": {
+   "inList": {
+    "category": "schools",
+    "text": "",
+    "detailId": null,
+    "scrollTop": 2560,
+    "max": 3961,
+    "shownRows": [
+     "Horiuchi Shugenja",
+     "Ichiro Bushi",
+     "Ide Emissary [Courtier]",
+     "Ikoma Bard [Courtier]",
+     "Ikoma Lion’s Shadow [Bushi]",
+     "Isawa Shugenja",
+     "Iuchi Shugenja",
+     "Kaiu Engineer [Artisan/Bushi]",
+     "Kakita Artisan",
+     "Kakita Bushi",
+     "Kasuga Smuggler [Courtier]"
+    ],
+    "count": "105 entries",
+    "countInView": false,
+    "box": "",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   },
+   "after": {
+    "category": "schools",
+    "text": "fire",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 432,
+    "shownRows": [
+     "Agasha Shugenja",
+     "Asahina Shugenja",
+     "Asako Henshin [Monk]",
+     "Fuzake Shugenja",
+     "Iuchi Shugenja",
+     "Kitsu Shugenja",
+     "Moshi Shugenja",
+     "Seppun Shugenja"
+    ],
+    "count": "12 matches",
+    "countInView": true,
+    "box": "fire",
+    "boxFocused": true,
+    "focus": "INPUT#s14Input",
+    "filtersButton": "Filters"
+   }
+  },
+  "c2laptop_now": {
+   "category": "schools",
+   "text": "f",
+   "detailId": null,
+   "scrollTop": 0,
+   "max": 3961,
+   "shownRows": [
+    "First Dawn Scholars [Monk]",
+    "Fudoist Order [Monk]",
+    "Fukurokujin’s Eyes [Monk]",
+    "Fuzake Shugenja",
+    "Order of the Five Rings [Monk]",
+    "Tengoku’s Fist [Monk]",
+    "The Four Temples [Monk]",
+    "The Temples of the Thousand Fortunes [Monk]"
+   ],
+   "count": "105 matches",
+   "countInView": true,
+   "box": "f",
+   "boxFocused": false,
+   "focus": "BODY",
+   "filtersButton": "Filters"
+  },
+  "c2laptop_focus": {
+   "category": "schools",
+   "text": "fire",
+   "detailId": null,
+   "scrollTop": 0,
+   "max": 432,
+   "shownRows": [
+    "Agasha Shugenja",
+    "Asahina Shugenja",
+    "Asako Henshin [Monk]",
+    "Fuzake Shugenja",
+    "Iuchi Shugenja",
+    "Kitsu Shugenja",
+    "Moshi Shugenja",
+    "Seppun Shugenja"
+   ],
+   "count": "12 matches",
+   "countInView": true,
+   "box": "fire",
+   "boxFocused": true,
+   "focus": "INPUT#s14Input",
+   "filtersButton": "Filters"
+  },
+  "c2kakita": {
+   "category": "schools",
+   "text": "fire",
+   "detailId": null,
+   "scrollTop": 432,
+   "max": 432,
+   "shownRows": [
+    "Fuzake Shugenja",
+    "Iuchi Shugenja",
+    "Kitsu Shugenja",
+    "Moshi Shugenja",
+    "Seppun Shugenja",
+    "Tengoku’s Fist [Monk]",
+    "The Order of Rebirth [Monk]",
+    "The Temple of Heavenly Wisdom [Monk]",
+    "Tonbo Shugenja"
+   ],
+   "count": "12 matches",
+   "countInView": false,
+   "box": "fire",
+   "boxFocused": true,
+   "focus": "INPUT#s14Input",
+   "filtersButton": "Filters"
+  },
+  "c3phone_now": {
+   "chosen": "Kenjutsu",
+   "onList": {
+    "category": "weapons",
+    "text": "",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 121,
+    "shownRows": [
+     "Katana",
+     "Ninja-to",
+     "No-dachi",
+     "Parangu",
+     "Scimitar"
+    ],
+    "count": "6 entries",
+    "countInView": true,
+    "box": "",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters · 1"
+   },
+   "after": {
+    "category": "weapons",
+    "text": "blade",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [
+     "Sang Kauw (Crescent Blade)",
+     "Musket",
+     "Ninja-to",
+     "Parangu"
+    ],
+    "count": "4 matches",
+    "countInView": true,
+    "box": "blade",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   }
+  },
+  "c3phone_focus": {
+   "chosen": "Kenjutsu",
+   "onList": {
+    "category": "weapons",
+    "text": "",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 121,
+    "shownRows": [
+     "Katana",
+     "Ninja-to",
+     "No-dachi",
+     "Parangu",
+     "Scimitar"
+    ],
+    "count": "6 entries",
+    "countInView": true,
+    "box": "",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters · 1"
+   },
+   "after": {
+    "category": "weapons",
+    "text": "blade",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [
+     "Ninja-to",
+     "Parangu"
+    ],
+    "count": "2 matches",
+    "countInView": true,
+    "box": "blade",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters · 1"
+   }
+  },
+  "c3yari_now": {
+   "onList": {
+    "category": "weapons",
+    "text": "yari",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [],
+    "count": "No matches.",
+    "countInView": true,
+    "box": "yari",
+    "boxFocused": true,
+    "focus": "INPUT#s14Input",
+    "filtersButton": "Filters · 1"
+   },
+   "fromEntry": {
+    "category": "weapons",
+    "text": "yari",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [
+     "Yari",
+     "Nage-yari"
+    ],
+    "count": "2 matches",
+    "countInView": true,
+    "box": "yari",
+    "boxFocused": false,
+    "focus": "BODY",
+    "filtersButton": "Filters"
+   }
+  },
+  "c3yari_focus": {
+   "onList": {
+    "category": "weapons",
+    "text": "yari",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [],
+    "count": "No matches.",
+    "countInView": true,
+    "box": "yari",
+    "boxFocused": true,
+    "focus": "INPUT#s14Input",
+    "filtersButton": "Filters · 1"
+   },
+   "fromEntry": {
+    "category": "weapons",
+    "text": "yari",
+    "detailId": null,
+    "scrollTop": 0,
+    "max": 0,
+    "shownRows": [],
+    "count": "No matches.",
+    "countInView": true,
+    "box": "yari",
+    "boxFocused": true,
+    "focus": "INPUT#s14Input",
+    "filtersButton": "Filters · 1"
+   }
+  }
+ },
+ "errors": []
+}

@@ -1,6 +1,6 @@
 # Release 15b group 4: hand-over (5 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The group waits for the owner's word on check 8's two B19 faults, then on qualification.** The ledger is not touched yet.
+Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. On the owner's word ("Card for the fixes", 6 December) the check-8 fixes to B19 are on a card, waiting for the owner's answers; then a B19 revision, then qualification.** The ledger is not touched yet.
 
 ## Built
 
@@ -28,8 +28,10 @@ On the group's build (`8968c117…f384`):
 - Every check passed on both devices, 36 of 36 on each.
 - **All four units: Accept.**
 - One comment, on check 8, is traced to B19: after typing in the bar's box, the results open at the old scroll position, not at their top.
-- The same probe found a second fault: typing from an entry loses the box's focus after the first letter (`qa/probe-check8.cjs`, `qa/probe-check8.out`).
+- The same probe found a second fault: typing from an entry loses the box's focus after the first letter (`qa/probe-check8.cjs`, `qa/probe-check8.out`). Its cause was first misread as `CL11.open`; corrected 6 December (Phase 14 hides its own box while an entry shows, and its own listener draws with the entry still open).
 - Neither is fixed yet.
+
+**The check-8 card** (6 December, the owner's "Card for the fixes"): `CHECK8-FIXES.md`, board https://claude.ai/artifact/7BjS748fGiX321iVdxGLT9 (answers in its `answers` collection). Three cards: the results open at their top (`b19top`), every letter goes in from an entry (`b19focus`), and typing from an entry keeps the list's filters (`b19filters`, the code review's finding 11). All three were tried on scratch copies of the group build (`qa/fix-card/make_after.py`); nothing is built.
 
 **Removability double-check** (the owner asked for it before moving on): `REMOVABILITY.md`.
 - Every combination of the four units was removed, in every order: 34 orders over 11 combinations (`qa/removal-matrix.py`).
@@ -40,7 +42,7 @@ On the group's build (`8968c117…f384`):
 
 ## Next
 
-1. The owner's word on check 8's two B19 faults. If they want them fixed: a card first, one change per card, then a B19 revision on its own branch, before qualification.
+1. The owner's answers on the check-8 card (`CHECK8-FIXES.md`). Then, for what is approved, a B19 revision on its own branch (the plan is at the end of `CHECK8-FIXES.md`), with a preview and a short device check, before qualification.
 2. On the owner's word: qualification (the full suite, the 4× CPU screen for behaviour units), then go-live and the ledger.
 
 ## How to run things
