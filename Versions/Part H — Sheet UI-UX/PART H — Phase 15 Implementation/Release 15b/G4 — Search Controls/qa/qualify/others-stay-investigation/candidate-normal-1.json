@@ -1,0 +1,356 @@
+{
+  "label": "candidate-normal-1",
+  "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\affectionate-chebyshev-7353d2\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+  "rate": null,
+  "throttled": false,
+  "started_utc": "2026-12-06T19:51:50.316Z",
+  "as_the_check_read": {
+    "off": {
+      "skills": [
+        -68,
+        -68,
+        -68
+      ],
+      "anc": -1412,
+      "tie": {
+        "gap": 13,
+        "level": 0,
+        "w": 28,
+        "h": 28
+      }
+    },
+    "on": {
+      "skills": [
+        -68,
+        -68,
+        -68
+      ],
+      "anc": -1412,
+      "tie": {
+        "gap": 13,
+        "level": 0,
+        "w": 28,
+        "h": 28
+      }
+    },
+    "same": true
+  },
+  "moves": [
+    {
+      "to": "Skills",
+      "from": "Adv & Disadv",
+      "settled": true,
+      "settle_ms": 363,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1560,
+          "width": 390,
+          "active": "Skills"
+        },
+        "stay": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": -1022,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "off"
+    },
+    {
+      "to": "Clan & School",
+      "from": "Skills",
+      "settled": true,
+      "settle_ms": 613,
+      "at_check": {
+        "track": {
+          "scrollLeft": 390,
+          "width": 390,
+          "active": "Clan & School"
+        },
+        "stay": {
+          "skills": [
+            1492,
+            1492,
+            1492
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "off"
+    },
+    {
+      "to": "Adv & Disadv",
+      "from": "Clan & School",
+      "settled": true,
+      "settle_ms": 697,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1950,
+          "width": 390,
+          "active": "Adv & Disadv"
+        },
+        "stay": {
+          "skills": [
+            -68,
+            -68,
+            -68
+          ],
+          "anc": -1412,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "off"
+    },
+    {
+      "to": "Skills",
+      "from": "Adv & Disadv",
+      "settled": true,
+      "settle_ms": 358,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1560,
+          "width": 390,
+          "active": "Skills"
+        },
+        "stay": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": -1022,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "on"
+    },
+    {
+      "to": "Clan & School",
+      "from": "Skills",
+      "settled": true,
+      "settle_ms": 64,
+      "at_check": {
+        "track": {
+          "scrollLeft": 375,
+          "width": 390,
+          "active": "Clan & School"
+        },
+        "stay": {
+          "skills": [
+            1507,
+            1507,
+            1507
+          ],
+          "anc": 163,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "on"
+    },
+    {
+      "to": "Adv & Disadv",
+      "from": "Clan & School",
+      "settled": true,
+      "settle_ms": 696,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1950,
+          "width": 390,
+          "active": "Adv & Disadv"
+        },
+        "stay": {
+          "skills": [
+            -68,
+            -68,
+            -68
+          ],
+          "anc": -1412,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "read": "on"
+    }
+  ],
+  "resting": [
+    {
+      "to": "Skills",
+      "from": "Adv & Disadv",
+      "settled": true,
+      "settle_ms": 362,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1560,
+          "width": 390,
+          "active": "Skills"
+        },
+        "stay": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": -1022,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "two_s_later": {
+        "track": {
+          "scrollLeft": 1560,
+          "width": 390,
+          "active": "Skills"
+        },
+        "stay": {
+          "skills": [
+            322,
+            322,
+            322
+          ],
+          "anc": -1022,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      }
+    },
+    {
+      "to": "Clan & School",
+      "from": "Skills",
+      "settled": true,
+      "settle_ms": 614,
+      "at_check": {
+        "track": {
+          "scrollLeft": 390,
+          "width": 390,
+          "active": "Clan & School"
+        },
+        "stay": {
+          "skills": [
+            1492,
+            1492,
+            1492
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "two_s_later": {
+        "track": {
+          "scrollLeft": 390,
+          "width": 390,
+          "active": "Clan & School"
+        },
+        "stay": {
+          "skills": [
+            1492,
+            1492,
+            1492
+          ],
+          "anc": 148,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      }
+    },
+    {
+      "to": "Adv & Disadv",
+      "from": "Clan & School",
+      "settled": true,
+      "settle_ms": 684,
+      "at_check": {
+        "track": {
+          "scrollLeft": 1950,
+          "width": 390,
+          "active": "Adv & Disadv"
+        },
+        "stay": {
+          "skills": [
+            -68,
+            -68,
+            -68
+          ],
+          "anc": -1412,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      },
+      "two_s_later": {
+        "track": {
+          "scrollLeft": 1950,
+          "width": 390,
+          "active": "Adv & Disadv"
+        },
+        "stay": {
+          "skills": [
+            -68,
+            -68,
+            -68
+          ],
+          "anc": -1412,
+          "tie": {
+            "gap": 13,
+            "level": 0,
+            "w": 28,
+            "h": 28
+          }
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "finished_utc": "2026-12-06T19:52:03.542Z"
+}

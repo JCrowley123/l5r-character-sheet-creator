@@ -1,0 +1,88 @@
+== B19 declared dependent PART H PHASE 15.2.16: 12 references outside, owners ['PART H PHASE 15.2.16']
+== B19 PART H PHASE 15.2.15 exit 1 (as declared)
+5.show();
+
+src\sheet\210-test-seam-and-init.js
+    own   1079  [PART H PHASE 15.2.15 +0]  // PART H PHASE 15.2.15 BEGIN search-bar-seam
+    own   1080  [PART H PHASE 15.2.15 +1]  if(typeof SB15 === 'object' && SB15) Object.assign(window.__L5R_TEST__, {SB15, SEARCH_BAR_ENABLE
+    own   1081  [PART H PHASE 15.2.15 +2]  // END SB15 search-bar-seam
+
+12 reference(s) NOT owned by PART H PHASE 15.2.15:
+  src\css\1162-search-bar-filters.css:5  (PART H PHASE 15.2.16 +4)
+  src\css\1162-search-bar-filters.css:7  (PART H PHASE 15.2.16 +6)
+  src\css\1162-search-bar-filters.css:11  (PART H PHASE 15.2.16 +10)
+  src\css\1162-search-bar-filters.css:14  (PART H PHASE 15.2.16 +13)
+  src\css\1162-search-bar-filters.css:27  (PART H PHASE 15.2.16 +26)
+  src\css\1162-search-bar-filters.css:33  (PART H PHASE 15.2.16 +32)
+  src\css\1162-search-bar-filters.css:38  (PART H PHASE 15.2.16 +37)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:4  (PART H PHASE 15.2.16 +3)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:9  (PART H PHASE 15.2.16 +8)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:18  (PART H PHASE 15.2.16 +17)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:21  (PART H PHASE 15.2.16 +20)
+  src\sheet\209.999999999999999999995-feat-search-bar-filters.js:54  (PART H PHASE 15.2.16 +53)
+
+Each one is either a block that needs this phase's marker added, or a real
+dependency -- declare it in both phases' ROLLBACK.md before shipping.
+
+== B07 PART H PHASE 15.2.16 exit 0
+9999999999999999995-feat-search-bar-filters.js
+marker   : PART H PHASE 15.2.16
+surface  : 8 name(s) -- SBF16, SEARCH_BAR_FILTERS_ENABLED, sbf16-drop, sbf16-filters, sbf16-open, sbf16Drop, sbf16Filters, search-bar-filters-seam
+
+src\css\1162-search-bar-filters.css
+    own      4  [PART H PHASE 15.2.16 +3]  moved, not copied) open on a row of their own under the bar's row (#sbf16Drop), so they stay at 
+    own      7  [PART H PHASE 15.2.16 +6]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open {
+    own     11  [PART H PHASE 15.2.16 +10]  html body.sb15-on .s14-page > .sb15-bar.sbf16-open > .s14-input {
+    own     14  [PART H PHASE 15.2.16 +13]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters {
+    own     27  [PART H PHASE 15.2.16 +26]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-filters[aria-expanded="true"] {
+    own     33  [PART H PHASE 15.2.16 +32]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop {
+    own     38  [PART H PHASE 15.2.16 +37]  html body.sb15-on .s14-page > .sb15-bar > .sbf16-drop[hidden] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1082  [PART H PHASE 15.2.16 +0]  // PART H PHASE 15.2.16 BEGIN search-bar-filters-seam
+    own   1083  [PART H PHASE 15.2.16 +1]  if(typeof SBF16 === 'object' && SBF16) Object.assign(window.__L5R_TEST__, {SBF16, SEARCH_BAR_FIL
+    own   1084  [PART H PHASE 15.2.16 +2]  // END SBF16 search-bar-filters-seam
+
+every reference is inside a block PART H PHASE 15.2.16 owns -- surgical removal covers all of them.
+
+== B08 PART H PHASE 15.2.17 exit 0
+fragment : src/sheet/209.999999999999999999996-feat-more-filters.js
+marker   : PART H PHASE 15.2.17
+surface  : 11 name(s) -- MF17, MORE_FILTERS_ENABLED, data-mf17, mf17-arrow, mf17-box, mf17-more, mf17-on, mf17-text, mf17Box, mf17More, more-filters-seam
+
+src\css\1163-more-filters.css
+    own      5  [PART H PHASE 15.2.17 +4]  .s141-bar > .mf17-more {
+    own     25  [PART H PHASE 15.2.17 +24]  .s141-bar > .mf17-more:hover {
+    own     28  [PART H PHASE 15.2.17 +27]  .s141-bar > .mf17-more:active {
+    own     31  [PART H PHASE 15.2.17 +30]  .s141-bar > .mf17-more.mf17-on {
+    own     36  [PART H PHASE 15.2.17 +35]  .s141-bar > .mf17-box {
+    own     43  [PART H PHASE 15.2.17 +42]  .s141-bar > .mf17-box[hidden] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1085  [PART H PHASE 15.2.17 +0]  // PART H PHASE 15.2.17 BEGIN more-filters-seam
+    own   1086  [PART H PHASE 15.2.17 +1]  if(typeof MF17 === 'object' && MF17) Object.assign(window.__L5R_TEST__, {MF17, MORE_FILTERS_ENAB
+    own   1087  [PART H PHASE 15.2.17 +2]  // END MF17 more-filters-seam
+
+every reference is inside a block PART H PHASE 15.2.17 owns -- surgical removal covers all of them.
+
+== B08.1 PART H PHASE 15.2.17.1 exit 0
+fragment : src/sheet/209.999999999999999999997-feat-clans-or-families.js
+marker   : PART H PHASE 15.2.17.1
+surface  : 7 name(s) -- CF171, CLANS_OR_FAMILIES_ENABLED, cf171-kind, cf171-seg, cf171Seg, clans-or-families-seam, data-cf171
+
+src\css\1164-clans-or-families.css
+    own      4  [PART H PHASE 15.2.17.1 +3]  .s141-bar > .cf171-seg {
+    own     15  [PART H PHASE 15.2.17.1 +14]  .s141-bar > .cf171-seg > .cf171-kind {
+    own     32  [PART H PHASE 15.2.17.1 +31]  .s141-bar > .cf171-seg > .cf171-kind + .cf171-kind {
+    own     36  [PART H PHASE 15.2.17.1 +35]  .s141-bar > .cf171-seg > .cf171-kind:hover {
+    own     39  [PART H PHASE 15.2.17.1 +38]  .s141-bar > .cf171-seg > .cf171-kind:active {
+    own     42  [PART H PHASE 15.2.17.1 +41]  .s141-bar > .cf171-seg > .cf171-kind[aria-pressed="true"] {
+
+src\sheet\210-test-seam-and-init.js
+    own   1088  [PART H PHASE 15.2.17.1 +0]  // PART H PHASE 15.2.17.1 BEGIN clans-or-families-seam
+    own   1089  [PART H PHASE 15.2.17.1 +1]  if(typeof CF171 === 'object' && CF171) Object.assign(window.__L5R_TEST__, {CF171, CLANS_OR_FAMIL
+    own   1090  [PART H PHASE 15.2.17.1 +2]  // END CF171 clans-or-families-seam
+
+every reference is inside a block PART H PHASE 15.2.17.1 owns -- surgical removal covers all of them.
+
+DEPENDENCIES PASSED: 4/4
