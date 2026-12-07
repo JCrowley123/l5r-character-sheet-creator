@@ -1,0 +1,31 @@
+  detail PC-INSTALLED: {"installed":false,"cls":false}
+  detail PC-NO-BUTTONS-LAPTOP-PLAY: ["Wealthy information","Kharmic Tie information","Zakyo Toshi Citizen information","ADD 1.5 KOKU","ALREADY ADDED","RESIST LORD MOON (TN 20)","Hotei’s Curse information","CAST","?","CAST","?","CAST","?","👁"]
+  detail PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY: {"pips":31,"badges":["AFFINITY EARTH Ⓘ","DEFICIENCY AIR Ⓘ"],"badgeHints":2}
+  detail PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"none","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"auto","underline":true}]
+  detail PC-NO-BUTTONS-LAPTOP-MANAGE: ["CHOOSE…","Wealthy information","CHOOSE…","Kharmic Tie information","CHOOSE…","Zakyo Toshi Citizen information","ADD 1.5 KOKU","ALREADY ADDED","CHANGE","RESIST LORD MOON (TN 20)","CHANGE","Hotei’s Curse information","CAST","?","CAST","?","CAST","?","👁"]
+  detail PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE: {"pips":31,"badges":["AFFINITY EARTH Ⓘ","DEFICIENCY AIR Ⓘ"],"badgeHints":2}
+  detail PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"auto","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"auto","underline":true}]
+  detail PC-NO-BUTTONS-PHONE-PLAY: ["Wealthy information","Kharmic Tie information","Zakyo Toshi Citizen information","ADD 1.5 KOKU","ALREADY ADDED","RESIST LORD MOON (TN 20)","Hotei’s Curse information","CAST","?","CAST","?","CAST","?","👁"]
+  detail PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY: {"pips":31,"badges":["AFFINITY EARTH Ⓘ","DEFICIENCY AIR Ⓘ"],"badgeHints":2}
+  detail PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"none","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"auto","underline":true}]
+FAIL PC-INSTALLED
+PASS PC-SCREEN-UNCHANGED-LAPTOP-PLAY
+FAIL PC-NO-BUTTONS-LAPTOP-PLAY
+FAIL PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY
+PASS PC-PICKER-VALUE-ONLY-LAPTOP-PLAY
+FAIL PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY
+PASS PC-NO-ERRORS-LAPTOP-PLAY
+PASS PC-SCREEN-UNCHANGED-LAPTOP-MANAGE
+FAIL PC-NO-BUTTONS-LAPTOP-MANAGE
+FAIL PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE
+PASS PC-PICKER-VALUE-ONLY-LAPTOP-MANAGE
+FAIL PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE
+PASS PC-CLASS-IS-THE-CHANGE
+PASS PC-NO-ERRORS-LAPTOP-MANAGE
+PASS PC-SCREEN-UNCHANGED-PHONE-PLAY
+FAIL PC-NO-BUTTONS-PHONE-PLAY
+FAIL PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY
+PASS PC-PICKER-VALUE-ONLY-PHONE-PLAY
+FAIL PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY
+PASS PC-NO-ERRORS-PHONE-PLAY
+10/20 checks passed

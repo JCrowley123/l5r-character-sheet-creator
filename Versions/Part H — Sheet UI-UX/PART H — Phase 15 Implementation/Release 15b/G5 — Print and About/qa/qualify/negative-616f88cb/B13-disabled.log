@@ -1,0 +1,16 @@
+  detail FT-INSTALLED: {"installed":false,"cls":false}
+  detail FT-NOT-ON-SCREEN-LAPTOP: {"copies":2,"shown":2,"stamp":true,"lastSection":"Equipment & Money"}
+  detail FT-NOT-ON-PAPER-LAPTOP: {"copies":2,"shown":1,"stamp":true,"lastSection":"Equipment & Money"}
+  detail FT-NOT-ON-SCREEN-PHONE: {"copies":2,"shown":2,"stamp":true,"lastSection":"Equipment & Money"}
+  detail FT-NOT-ON-PAPER-PHONE: {"copies":2,"shown":1,"stamp":true,"lastSection":"Equipment & Money"}
+FAIL FT-INSTALLED
+FAIL FT-NOT-ON-SCREEN-LAPTOP
+PASS FT-PAGE-CONTENT-STAYS-LAPTOP
+FAIL FT-NOT-ON-PAPER-LAPTOP
+PASS FT-CLASS-IS-THE-CHANGE
+PASS FT-NO-ERRORS-LAPTOP
+FAIL FT-NOT-ON-SCREEN-PHONE
+PASS FT-PAGE-CONTENT-STAYS-PHONE
+FAIL FT-NOT-ON-PAPER-PHONE
+PASS FT-NO-ERRORS-PHONE
+5/10 checks passed

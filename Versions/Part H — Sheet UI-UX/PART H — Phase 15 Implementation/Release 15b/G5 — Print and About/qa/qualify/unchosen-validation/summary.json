@@ -1,0 +1,46 @@
+{
+  "harness_sha256": "6f0fecf51ca56b29ec3a7c8e9b2579baec0d25534b6e1566c0dab57c00d8ae3d",
+  "runs": [
+    {
+      "page": "candidate",
+      "sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
+      "bytes": 17910439,
+      "failed": [],
+      "counts": [
+        20,
+        20
+      ],
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "page": "release-15a-removed",
+      "sha256": "ce23a2bf56d23d84e04c18a1a0a78515cfb7b19dd8ad839f1e440011a6a92cb8",
+      "bytes": 17717216,
+      "failed": [],
+      "counts": [
+        20,
+        20
+      ],
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "page": "no-unchosen-rule",
+      "sha256": "fbf11b9aa695b902521150742e4cb9008a1b16ca8371b71d558b2cc7f4a192fe",
+      "bytes": 17910409,
+      "failed": [
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"
+      ],
+      "counts": [
+        17,
+        20
+      ],
+      "exit": 1,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,24 @@
+  detail PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"none","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"none","underline":true}]
+  detail PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"none","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"none","underline":true}]
+  detail PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY: [{"value":"","text":"— No Ancestor —","color":"rgb(0, 0, 0)","appearance":"none","underline":true},{"value":"","text":"— choose —","color":"rgb(0, 0, 0)","appearance":"none","underline":true}]
+PASS PC-INSTALLED
+PASS PC-SCREEN-UNCHANGED-LAPTOP-PLAY
+PASS PC-NO-BUTTONS-LAPTOP-PLAY
+PASS PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY
+PASS PC-PICKER-VALUE-ONLY-LAPTOP-PLAY
+FAIL PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY
+PASS PC-NO-ERRORS-LAPTOP-PLAY
+PASS PC-SCREEN-UNCHANGED-LAPTOP-MANAGE
+PASS PC-NO-BUTTONS-LAPTOP-MANAGE
+PASS PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE
+PASS PC-PICKER-VALUE-ONLY-LAPTOP-MANAGE
+FAIL PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE
+PASS PC-CLASS-IS-THE-CHANGE
+PASS PC-NO-ERRORS-LAPTOP-MANAGE
+PASS PC-SCREEN-UNCHANGED-PHONE-PLAY
+PASS PC-NO-BUTTONS-PHONE-PLAY
+PASS PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY
+PASS PC-PICKER-VALUE-ONLY-PHONE-PLAY
+FAIL PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY
+PASS PC-NO-ERRORS-PHONE-PLAY
+17/20 checks passed

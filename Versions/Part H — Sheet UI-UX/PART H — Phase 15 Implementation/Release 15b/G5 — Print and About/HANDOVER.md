@@ -1,6 +1,6 @@
 # Release 15b group 5: hand-over
 
-7 December 2026 (Claude). Group 5 is built and stopped for the device round. Nothing is on `main`; the ledger is not edited until go-live.
+7 December 2026 (Claude). Group 5 is built and passed the device round. Qualification has stopped at the continuation's 4x CPU screen, on a keystroke-timing check that the live build fails too, and awaits the owner's decision (see Qualification). Nothing is on `main`; the ledger is not edited until go-live.
 
 ## Where it is
 
@@ -41,7 +41,19 @@ The owner's word: "I am happy to move to the qualify part and then the go live".
 - **The chain** (17:10–17:21 UTC; `qualify-launch.log`, `qualification-616f88cb.json`) **stopped at its first stage**: removal-final **106/107** (`removal-final-616f88cb.log`). Variants, dependencies and the 4x CPU screen did not start; the full passes did not launch. Kept as it ran, not run again.
   - The failure: B12.1's harness 17/20 on the build with all of Release 15a removed and the group kept (the owner's decision 3 of 20 November), on `PC-UNCHOSEN-EMPTY-LINE` at all three readings.
   - **Cause** (`UNCHOSEN-PICKERS-INVESTIGATION.md`): the check demands exactly two unchosen pickers, the number the test character shows with Release 15a present. Without Release 15a only the Ancestor picker is shown, and it prints as an empty line exactly as intended. The sheet is right; the check counts something B12.1 does not depend on.
-  - **Proposed correction, awaiting the owner:** at least one unchosen picker, the Ancestor picker among them, every one an empty line; same ids and count; then a scoped proof and a continuation, as group 4 did.
+  - **Correction, approved by the owner** ("Yes, go ahead"): at least one unchosen picker, the Ancestor picker among them, every one an empty line; same ids and count (`unchosen-change.json`, harness `33efa4f9…` → `6f0fecf5…`).
+  - **Scoped proof 3/3** (`unchosen-validation.log`): the candidate 20/20; Release 15a removed 20/20; the candidate without B12.1's unchosen-picker rule 17/20, failing exactly the three pinned `PC-UNCHOSEN-EMPTY-LINE` readings.
+
+- **The continuation** (`ATTEMPT='-unchosen'`, 17:42–19:30 UTC; `qualify-launch-unchosen.log`, `qualification-616f88cb-unchosen.json`) **stopped at its fourth stage**:
+  - removal-final **107/107**;
+  - variants-final **18/18**;
+  - dependencies **9/9**;
+  - the 4x CPU screen **209/210** (`under-load-final-616f88cb-unchosen.log`).
+
+  The full passes did not launch. Kept as it ran, not run again.
+  - The failure: Phase 14.1's (Part K) facets harness 43/44 at 4x, on `F141-UI-KEYSTROKE-UNDER-50MS` (the slowest of ten filtered keystrokes must be under 50 ms; the harness throttles itself to 4x, so every full pass takes the same measurement). All nine group 5 harnesses passed.
+  - **Cause** (`KEYSTROKE-UNDER-LOAD-INVESTIGATION.md`): not group 5's, which adds no Search code. Three runs each at 4x: group 4 as live failed the check **2 of 3**, the candidate **1 of 3**, and it was the only failure in each run. The check sits close to its limit on this machine today, with the owner's Chrome (24 processes) and the Codex app open. No check or limit was changed (the standing rule since 14 October).
+  - **Proposed, awaiting the owner:** a quiet-machine continuation with no change to any code or check: Chrome and Codex closed; a trial of three facets runs per build; then a second continuation (`ATTEMPT='-keystroke'`), the 4x screen alone, then the two full passes.
 
 ## Tools (`qa/build/`)
 

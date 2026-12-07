@@ -1,0 +1,158 @@
+== B12 PART H PHASE 15.2.18 exit 0
+fragment : src/sheet/209.999999999999999999998-feat-print-rings-fit.js
+marker   : PART H PHASE 15.2.18
+surface  : 3 name(s) -- PRINT_RINGS_FIT_ENABLED, RF18, rf18-on
+
+src\css\1165-print-rings-fit.css
+    own      5  [PART H PHASE 15.2.18 +4]  Waits for body.rf18-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+    own      7  [PART H PHASE 15.2.18 +6]  html body.rf18-on.car-active .car-page .rings {
+    own     11  [PART H PHASE 15.2.18 +10]  html body.rf18-on.car-active .car-page .rings > .ring-card {
+    own     16  [PART H PHASE 15.2.18 +15]  html body.rf18-on.car-active .car-page .rings .trait-row label {
+    own     20  [PART H PHASE 15.2.18 +19]  html body.rf18-on.car-active .car-page .rings .trait-row input {
+
+src\sheet\210-test-seam-and-init.js
+    own   1092  [PART H PHASE 15.2.18 +1]  if(typeof RF18 === 'object' && RF18) Object.assign(window.__L5R_TEST__, {RF18, PRINT_RINGS_FIT_E
+    own   1093  [PART H PHASE 15.2.18 +2]  // END RF18 print-rings-fit-seam
+
+every reference is inside a block PART H PHASE 15.2.18 owns -- surgical removal covers all of them.
+
+== B12.1 PART H PHASE 15.2.19 exit 0
+fragment : src/sheet/209.9999999999999999999981-feat-print-no-controls.js
+marker   : PART H PHASE 15.2.19
+surface  : 3 name(s) -- PC19, PRINT_WITHOUT_CONTROLS_ENABLED, pc19-on
+
+src\css\1166-print-no-controls.css
+    own      6  [PART H PHASE 15.2.19 +5]  Waits for body.pc19-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+    own      8  [PART H PHASE 15.2.19 +7]  html body.pc19-on .section button:not(.void-pip):not(.spell-pip):not(.spell-bonus-pip):not(.scho
+    own      9  [PART H PHASE 15.2.19 +8]  html body.pc19-on .section .school-affinity-badge .badge-hint {
+    own     12  [PART H PHASE 15.2.19 +11]  html body.pc19-on .section select {
+    own     17  [PART H PHASE 15.2.19 +16]  html body.pc19-on .section select:has(option:checked[value=""]) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1095  [PART H PHASE 15.2.19 +1]  if(typeof PC19 === 'object' && PC19) Object.assign(window.__L5R_TEST__, {PC19, PRINT_WITHOUT_CON
+    own   1096  [PART H PHASE 15.2.19 +2]  // END PC19 print-no-controls-seam
+
+every reference is inside a block PART H PHASE 15.2.19 owns -- surgical removal covers all of them.
+
+== B12.2 PART H PHASE 15.2.20 exit 0
+fragment : src/sheet/209.9999999999999999999982-feat-print-no-roll-column.js
+marker   : PART H PHASE 15.2.20
+surface  : 3 name(s) -- PRINT_WITHOUT_ROLL_COLUMN_ENABLED, RC20, rc20-on
+
+src\css\1167-print-no-roll-column.css
+    own      4  [PART H PHASE 15.2.20 +3]  leave the paper; the other columns take the room. Waits for body.rc20-on, which this unit's swit
+    own      7  [PART H PHASE 15.2.20 +6]  html body.rc20-on #skillsTable > thead > tr > th:nth-last-child(2),
+    own      8  [PART H PHASE 15.2.20 +7]  html body.rc20-on #skillsTable > tbody > tr > td:has(> .sk-roll) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1098  [PART H PHASE 15.2.20 +1]  if(typeof RC20 === 'object' && RC20) Object.assign(window.__L5R_TEST__, {RC20, PRINT_WITHOUT_ROL
+    own   1099  [PART H PHASE 15.2.20 +2]  // END RC20 print-no-roll-column-seam
+
+every reference is inside a block PART H PHASE 15.2.20 owns -- surgical removal covers all of them.
+
+== B12.3 PART H PHASE 15.2.21 exit 0
+fragment : src/sheet/209.9999999999999999999983-feat-print-no-screen-hints.js
+marker   : PART H PHASE 15.2.21
+surface  : 4 name(s) -- PRINT_WITHOUT_SCREEN_HINTS_ENABLED, SI21, si21-hint, si21-on
+
+src\css\1168-print-no-screen-hints.css
+    own      7  [PART H PHASE 15.2.21 +6]  text stays: each Ring's "Ring = lower of its two traits (auto)" and Hotei's own line. Waits for 
+    own     10  [PART H PHASE 15.2.21 +9]  html body.si21-on .void-pts-block + .void-note,
+    own     11  [PART H PHASE 15.2.21 +10]  html body.si21-on #addSchoolHint,
+    own     12  [PART H PHASE 15.2.21 +11]  html body.si21-on .is4535-detail.si21-hint,
+    own     13  [PART H PHASE 15.2.21 +12]  html body.si21-on .wp-note-custom,
+    own     14  [PART H PHASE 15.2.21 +13]  html body.si21-on .hotei4536-note,
+    own     15  [PART H PHASE 15.2.21 +14]  html body.si21-on .ht7-note {
+
+src\sheet\210-test-seam-and-init.js
+    own   1101  [PART H PHASE 15.2.21 +1]  if(typeof SI21 === 'object' && SI21) Object.assign(window.__L5R_TEST__, {SI21, PRINT_WITHOUT_SCR
+    own   1102  [PART H PHASE 15.2.21 +2]  // END SI21 print-no-screen-hints-seam
+
+every reference is inside a block PART H PHASE 15.2.21 owns -- surgical removal covers all of them.
+
+== B12.4 PART H PHASE 15.2.22 exit 0
+fragment : src/sheet/209.9999999999999999999984-feat-print-advantages-top.js
+marker   : PART H PHASE 15.2.22
+surface  : 3 name(s) -- AT22, PRINT_ADVANTAGES_AT_TOP_ENABLED, at22-on
+
+src\css\1169-print-advantages-top.css
+    own      3  [PART H PHASE 15.2.22 +2]  Advantages begin beside Disadvantages instead of far below them. Waits for body.at22-on, which t
+    own      6  [PART H PHASE 15.2.22 +5]  html body.at22-on .section .grid.g-2:has(> div > #advList) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1104  [PART H PHASE 15.2.22 +1]  if(typeof AT22 === 'object' && AT22) Object.assign(window.__L5R_TEST__, {AT22, PRINT_ADVANTAGES_
+    own   1105  [PART H PHASE 15.2.22 +2]  // END AT22 print-advantages-top-seam
+
+every reference is inside a block PART H PHASE 15.2.22 owns -- surgical removal covers all of them.
+
+== B12.5 PART H PHASE 15.2.23 exit 0
+ {
+    own     16  [PART H PHASE 15.2.23 +15]  html body.ro23-on .entry,
+    own     17  [PART H PHASE 15.2.23 +16]  html body.ro23-on tr,
+    own     18  [PART H PHASE 15.2.23 +17]  html body.ro23-on .ring-card,
+    own     19  [PART H PHASE 15.2.23 +18]  html body.ro23-on #ringsWrap,
+    own     20  [PART H PHASE 15.2.23 +19]  html body.ro23-on .rank-block,
+    own     21  [PART H PHASE 15.2.23 +20]  html body.ro23-on .cp7-card,
+    own     22  [PART H PHASE 15.2.23 +21]  html body.ro23-on .field,
+    own     23  [PART H PHASE 15.2.23 +22]  html body.ro23-on .combat-details,
+    own     24  [PART H PHASE 15.2.23 +23]  html body.ro23-on .spell-slot-row,
+    own     25  [PART H PHASE 15.2.23 +24]  html body.ro23-on .void-pts-block {
+    own     28  [PART H PHASE 15.2.23 +27]  html body.ro23-on #advList,
+    own     29  [PART H PHASE 15.2.23 +28]  html body.ro23-on #disadvList,
+    own     30  [PART H PHASE 15.2.23 +29]  html body.ro23-on .entry-list {
+    own     33  [PART H PHASE 15.2.23 +32]  html body.ro23-on .grid.g-2 > div > label,
+    own     34  [PART H PHASE 15.2.23 +33]  html body.ro23-on .grid.g-2 > div > .lbl {
+
+src\sheet\210-test-seam-and-init.js
+    own   1107  [PART H PHASE 15.2.23 +1]  if(typeof RO23 === 'object' && RO23) Object.assign(window.__L5R_TEST__, {RO23, PRINT_SECTIONS_RU
+    own   1108  [PART H PHASE 15.2.23 +2]  // END RO23 print-sections-run-on-seam
+
+every reference is inside a block PART H PHASE 15.2.23 owns -- surgical removal covers all of them.
+
+== B12.6 PART H PHASE 15.2.24 exit 0
+fragment : src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js
+marker   : PART H PHASE 15.2.24
+surface  : 3 name(s) -- EP24, PRINT_WITHOUT_EMPTY_PANELS_ENABLED, ep24-on
+
+src\css\1171-print-no-empty-panels.css
+    own      4  [PART H PHASE 15.2.24 +3]  body holds nothing else; a panel that ever holds something that prints is kept. Waits for body.e
+    own      7  [PART H PHASE 15.2.24 +6]  html body.ep24-on #stanceDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden
+    own      8  [PART H PHASE 15.2.24 +7]  html body.ep24-on #voidDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden])
+
+src\sheet\210-test-seam-and-init.js
+    own   1110  [PART H PHASE 15.2.24 +1]  if(typeof EP24 === 'object' && EP24) Object.assign(window.__L5R_TEST__, {EP24, PRINT_WITHOUT_EMP
+    own   1111  [PART H PHASE 15.2.24 +2]  // END EP24 print-no-empty-panels-seam
+
+every reference is inside a block PART H PHASE 15.2.24 owns -- surgical removal covers all of them.
+
+== B13 PART H PHASE 15.2.25 exit 0
+fragment : src/sheet/209.9999999999999999999987-feat-no-footer.js
+marker   : PART H PHASE 15.2.25
+surface  : 3 name(s) -- FOOTER_REMOVED_ENABLED, FT25, ft25-on
+
+src\css\1172-no-footer.css
+    own      4  [PART H PHASE 15.2.25 +3]  go: the Background page's own and the carousel's. Waits for body.ft25-on, which this unit's swit
+    own      5  [PART H PHASE 15.2.25 +4]  html body.ft25-on footer.note {
+
+src\sheet\210-test-seam-and-init.js
+    own   1113  [PART H PHASE 15.2.25 +1]  if(typeof FT25 === 'object' && FT25) Object.assign(window.__L5R_TEST__, {FT25, FOOTER_REMOVED_EN
+    own   1114  [PART H PHASE 15.2.25 +2]  // END FT25 no-footer-seam
+
+every reference is inside a block PART H PHASE 15.2.25 owns -- surgical removal covers all of them.
+
+== B13.1 PART H PHASE 15.2.26 exit 0
+fragment : src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js
+marker   : PART H PHASE 15.2.26
+surface  : 3 name(s) -- TAB_BAR_MON_REMOVED_ENABLED, TM26, tm26-on
+
+src\css\1173-no-tab-bar-mon.css
+    own      5  [PART H PHASE 15.2.26 +4]  body.tm26-on, which this unit's switch sets. */
+    own      6  [PART H PHASE 15.2.26 +5]  html body.tm26-on #clanMonColophon {
+
+src\sheet\210-test-seam-and-init.js
+    own   1116  [PART H PHASE 15.2.26 +1]  if(typeof TM26 === 'object' && TM26) Object.assign(window.__L5R_TEST__, {TM26, TAB_BAR_MON_REMOV
+    own   1117  [PART H PHASE 15.2.26 +2]  // END TM26 no-tab-bar-mon-seam
+
+every reference is inside a block PART H PHASE 15.2.26 owns -- surgical removal covers all of them.
+
+DEPENDENCIES PASSED: 9/9

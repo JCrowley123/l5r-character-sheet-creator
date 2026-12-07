@@ -1,0 +1,11 @@
+removal-final passed
+variants-final passed
+dependencies passed
+Traceback (most recent call last):
+  File "C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\release-15b-g5-mockups-1a092c\Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\G5 — Print and About\qa\qualify\qualify-before-full.py", line 48, in <module>
+    run('under-load-final',[sys.executable,'-B',str(Q/'run-under-load.py'),'under-load-final-'+PREFIX,'4'])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\release-15b-g5-mockups-1a092c\Versions\Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\G5 — Print and About\qa\qualify\qualify-before-full.py", line 39, in run
+    assert result.returncode==0,label+' failed; later stages were not started'
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: under-load-final failed; later stages were not started
