@@ -1,0 +1,1898 @@
+{
+ "source_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+ "bytes": 17887824,
+ "captured_utc": "2026-12-07T01:16:58.086Z",
+ "cards": {
+  "b12rings": {
+   "places": [
+    {
+     "name": "Rings & Traits, on paper (A4)",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12rings-rings-now.pdf",
+       "crop": "frame",
+       "file": "b12rings-rings-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12rings-rings-after.pdf",
+       "crop": "frame",
+       "file": "b12rings-rings-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12controls": {
+   "places": [
+    {
+     "name": "A Disadvantage on paper: Lord Moon’s Curse",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12controls-lordmoon-now.pdf",
+       "crop": "frame",
+       "file": "b12controls-lordmoon-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12controls-lordmoon-after.pdf",
+       "crop": "frame",
+       "file": "b12controls-lordmoon-after.png"
+      }
+     ]
+    },
+    {
+     "name": "An Advantage on paper: Zakyo Toshi Citizen",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12controls-zakyo-now.pdf",
+       "crop": "frame",
+       "file": "b12controls-zakyo-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12controls-zakyo-after.pdf",
+       "crop": "frame",
+       "file": "b12controls-zakyo-after.png"
+      }
+     ]
+    },
+    {
+     "name": "A spell on paper: Sense",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12controls-sense-now.pdf",
+       "crop": "frame",
+       "file": "b12controls-sense-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12controls-sense-after.pdf",
+       "crop": "frame",
+       "file": "b12controls-sense-after.png"
+      }
+     ]
+    },
+    {
+     "name": "A choice not yet made on paper: Missing Limb",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12controls-limb-now.pdf",
+       "crop": "frame",
+       "file": "b12controls-limb-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12controls-limb-after.pdf",
+       "crop": "frame",
+       "file": "b12controls-limb-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12roll": {
+   "places": [
+    {
+     "name": "Skills, on paper",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12roll-skills-now.pdf",
+       "crop": "frame",
+       "file": "b12roll-skills-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12roll-skills-after.pdf",
+       "crop": "frame",
+       "file": "b12roll-skills-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12hints": {
+   "places": [
+    {
+     "name": "The Void Ring on paper",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12hints-void-now.pdf",
+       "crop": "frame",
+       "file": "b12hints-void-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12hints-void-after.pdf",
+       "crop": "frame",
+       "file": "b12hints-void-after.png"
+      }
+     ]
+    },
+    {
+     "name": "Combat’s Armor & TN on paper",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12hints-armor-now.pdf",
+       "crop": "frame",
+       "file": "b12hints-armor-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12hints-armor-after.pdf",
+       "crop": "frame",
+       "file": "b12hints-armor-after.png"
+      }
+     ]
+    },
+    {
+     "name": "Seven Fortunes’ Curse on paper",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12hints-seven-now.pdf",
+       "crop": "frame",
+       "file": "b12hints-seven-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12hints-seven-after.pdf",
+       "crop": "frame",
+       "file": "b12hints-seven-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12adv": {
+   "places": [
+    {
+     "name": "Advantages & Disadvantages, on paper (the page where it starts)",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12adv-now.pdf",
+       "crop": "page:Advantages & Disadvantages",
+       "file": "b12adv-now-p4.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12adv-after.pdf",
+       "crop": "page:Advantages & Disadvantages",
+       "file": "b12adv-after-p4.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12flow": {
+   "places": [
+    {
+     "name": "The whole print, page by page (A4)",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "now.pdf",
+       "crop": "pages",
+       "file": "now-pages.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12flow-after.pdf",
+       "crop": "pages",
+       "file": "b12flow-after-pages.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12empty": {
+   "places": [
+    {
+     "name": "Combat, on paper",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b12empty-combat-now.pdf",
+       "crop": "frame",
+       "file": "b12empty-combat-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12empty-combat-after.pdf",
+       "crop": "frame",
+       "file": "b12empty-combat-after.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b12keep": {
+   "places": [
+    {
+     "name": "The whole print with every change on this board’s paper cards (A4)",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "now.pdf",
+       "crop": "pages",
+       "file": "now-pages.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b12keep-after.pdf",
+       "crop": "pages",
+       "file": "b12keep-after-pages.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b13about": {
+   "places": [
+    {
+     "name": "The ⋯ menu, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13about-phone-menu-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13about-phone-menu-after.png"
+      }
+     ]
+    },
+    {
+     "name": "About, on a phone (new)",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: About, opened from the ⋯ menu",
+       "file": "b13about-phone-window.png"
+      }
+     ]
+    },
+    {
+     "name": "The ⋯ menu, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13about-laptop-menu-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13about-laptop-menu-after.png"
+      }
+     ]
+    },
+    {
+     "name": "About, on a laptop (new)",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: About, opened from the ⋯ menu",
+       "file": "b13about-laptop-window.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b13footer": {
+   "places": [
+    {
+     "name": "The end of the Background page, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13footer-phone-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13footer-phone-after.png"
+      }
+     ]
+    },
+    {
+     "name": "The end of the Background page, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13footer-laptop-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13footer-laptop-after.png"
+      }
+     ]
+    },
+    {
+     "name": "The last page, on paper (A4)",
+     "device": "paper",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "pdf": "b13footer-paper-now.pdf",
+       "crop": "last",
+       "file": "b13footer-paper-now-last.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "pdf": "b13footer-paper-after.pdf",
+       "crop": "last",
+       "file": "b13footer-paper-after-last.png"
+      }
+     ]
+    }
+   ]
+  },
+  "b13mon": {
+   "places": [
+    {
+     "name": "The tab bar on a phone, on Clan & School",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13mon-phone-clanschool-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13mon-phone-clanschool-after.png"
+      }
+     ]
+    },
+    {
+     "name": "The tab bar on a phone, on Identity",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13mon-phone-identity-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13mon-phone-identity-after.png"
+      }
+     ]
+    },
+    {
+     "name": "The tab bar on a phone, on Adv & Disadv",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13mon-phone-advdisadv-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13mon-phone-advdisadv-after.png"
+      }
+     ]
+    },
+    {
+     "name": "About, with the mon at its head, on a phone",
+     "device": "phone",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: the Clan’s mon heads About",
+       "file": "b13mon-phone-about.png"
+      }
+     ]
+    },
+    {
+     "name": "The tab bar on a laptop, on Clan & School",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "now",
+       "cap": "Now",
+       "file": "b13mon-laptop-clanschool-now.png"
+      },
+      {
+       "cls": "after",
+       "cap": "After",
+       "file": "b13mon-laptop-clanschool-after.png"
+      }
+     ]
+    },
+    {
+     "name": "About, with the mon at its head, on a laptop",
+     "device": "laptop",
+     "figs": [
+      {
+       "cls": "after",
+       "cap": "After: the Clan’s mon heads About",
+       "file": "b13mon-laptop-about.png"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "prints": {
+  "now.pdf": {
+   "changes": [],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12rings-rings-now.pdf": {
+   "changes": [],
+   "marks": "rings",
+   "after": false,
+   "frame": "G5.sec('Rings & Traits')"
+  },
+  "b12rings-rings-after.pdf": {
+   "changes": [
+    "rings"
+   ],
+   "marks": "rings",
+   "after": true,
+   "frame": "G5.sec('Rings & Traits')"
+  },
+  "m-rings.pdf": {
+   "changes": [
+    "rings"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12controls-lordmoon-now.pdf": {
+   "changes": [],
+   "marks": "controls",
+   "after": false,
+   "frame": "G5.entry('disadvList','Lord Moon’s Curse')"
+  },
+  "b12controls-lordmoon-after.pdf": {
+   "changes": [
+    "controls"
+   ],
+   "marks": "controls",
+   "after": true,
+   "frame": "G5.entry('disadvList','Lord Moon’s Curse')"
+  },
+  "b12controls-zakyo-now.pdf": {
+   "changes": [],
+   "marks": "controls",
+   "after": false,
+   "frame": "G5.entry('advList','Zakyo Toshi Citizen')"
+  },
+  "b12controls-zakyo-after.pdf": {
+   "changes": [
+    "controls"
+   ],
+   "marks": "controls",
+   "after": true,
+   "frame": "G5.entry('advList','Zakyo Toshi Citizen')"
+  },
+  "b12controls-sense-now.pdf": {
+   "changes": [],
+   "marks": "controls",
+   "after": false,
+   "frame": "[...document.querySelectorAll('.entry')].find(e=>[...e.querySelectorAll('input')].some(i=>i.value==='Sense'))"
+  },
+  "b12controls-sense-after.pdf": {
+   "changes": [
+    "controls"
+   ],
+   "marks": "controls",
+   "after": true,
+   "frame": "[...document.querySelectorAll('.entry')].find(e=>[...e.querySelectorAll('input')].some(i=>i.value==='Sense'))"
+  },
+  "b12controls-limb-now.pdf": {
+   "changes": [],
+   "marks": "controls",
+   "after": false,
+   "frame": "G5.entry('disadvList','Missing Limb')"
+  },
+  "b12controls-limb-after.pdf": {
+   "changes": [
+    "controls"
+   ],
+   "marks": "controls",
+   "after": true,
+   "frame": "G5.entry('disadvList','Missing Limb')"
+  },
+  "m-controls.pdf": {
+   "changes": [
+    "controls"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12roll-skills-now.pdf": {
+   "changes": [],
+   "marks": "roll",
+   "after": false,
+   "frame": "G5.sec('Skills')"
+  },
+  "b12roll-skills-after.pdf": {
+   "changes": [
+    "roll"
+   ],
+   "marks": "roll",
+   "after": true,
+   "frame": "G5.sec('Skills')"
+  },
+  "m-roll.pdf": {
+   "changes": [
+    "roll"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12hints-void-now.pdf": {
+   "changes": [],
+   "marks": "hints",
+   "after": false,
+   "frame": "G5.ringCard('Void')"
+  },
+  "b12hints-void-after.pdf": {
+   "changes": [
+    "hints"
+   ],
+   "marks": "hints",
+   "after": true,
+   "frame": "G5.ringCard('Void')"
+  },
+  "b12hints-armor-now.pdf": {
+   "changes": [],
+   "marks": "hints",
+   "after": false,
+   "frame": "G5.combat('Armor & TN')"
+  },
+  "b12hints-armor-after.pdf": {
+   "changes": [
+    "hints"
+   ],
+   "marks": "hints",
+   "after": true,
+   "frame": "G5.combat('Armor & TN')"
+  },
+  "b12hints-seven-now.pdf": {
+   "changes": [],
+   "marks": "hints",
+   "after": false,
+   "frame": "G5.entry('disadvList','Seven Fortunes’ Curse')"
+  },
+  "b12hints-seven-after.pdf": {
+   "changes": [
+    "hints"
+   ],
+   "marks": "hints",
+   "after": true,
+   "frame": "G5.entry('disadvList','Seven Fortunes’ Curse')"
+  },
+  "m-hints.pdf": {
+   "changes": [
+    "hints"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12adv-now.pdf": {
+   "changes": [],
+   "marks": "adv",
+   "after": false,
+   "frame": null
+  },
+  "b12adv-after.pdf": {
+   "changes": [
+    "adv"
+   ],
+   "marks": "adv",
+   "after": true,
+   "frame": null
+  },
+  "m-adv.pdf": {
+   "changes": [
+    "adv"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12flow-after.pdf": {
+   "changes": [
+    "flow"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "m-flow.pdf": {
+   "changes": [
+    "flow"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12empty-combat-now.pdf": {
+   "changes": [],
+   "marks": "empty",
+   "after": false,
+   "frame": "G5.sec('Combat')"
+  },
+  "b12empty-combat-after.pdf": {
+   "changes": [
+    "empty"
+   ],
+   "marks": "empty",
+   "after": true,
+   "frame": "G5.sec('Combat')"
+  },
+  "m-empty.pdf": {
+   "changes": [
+    "empty"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b12keep-after.pdf": {
+   "changes": [
+    "rings",
+    "controls",
+    "roll",
+    "hints",
+    "adv",
+    "flow",
+    "empty"
+   ],
+   "marks": null,
+   "after": false,
+   "frame": null
+  },
+  "b13footer-paper-now.pdf": {
+   "changes": [],
+   "marks": "footer",
+   "after": false,
+   "frame": null
+  },
+  "b13footer-paper-after.pdf": {
+   "changes": [
+    "footer"
+   ],
+   "marks": "footer",
+   "after": true,
+   "frame": null
+  }
+ },
+ "measured": {
+  "now": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 3090,
+   "disadvTop": 2179,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "ringsAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 560,
+    "y": 1340,
+    "w": 128,
+    "h": 231,
+    "right": 688
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 231,
+    "right": 688
+   },
+   "ringCards": [
+    128,
+    128,
+    128,
+    128,
+    128
+   ],
+   "advTop": 3000,
+   "disadvTop": 2090,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "controlsAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 3116,
+   "disadvTop": 2179,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [],
+   "badgeHints": 0,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "rollAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 3075,
+   "disadvTop": 2164,
+   "roll": {
+    "visible": 0,
+    "cells": 6,
+    "withText": 6,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "hintsAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1324,
+    "w": 144,
+    "h": 225,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1324,
+    "w": 673,
+    "h": 225,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 2879,
+   "disadvTop": 2068,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "advAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 2179,
+   "disadvTop": 2179,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "flowAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 3090,
+   "disadvTop": 2179,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    "Stance",
+    "Void"
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Background",
+     "breakInside": "auto"
+    }
+   ]
+  },
+  "emptyAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 618,
+    "y": 1340,
+    "w": 144,
+    "h": 321,
+    "right": 763
+   },
+   "rings": {
+    "x": 15,
+    "y": 1340,
+    "w": 673,
+    "h": 321,
+    "right": 688
+   },
+   "ringCards": [
+    145,
+    158,
+    95,
+    149,
+    144
+   ],
+   "advTop": 3090,
+   "disadvTop": 2179,
+   "roll": {
+    "visible": 7,
+    "cells": 6,
+    "withText": 0,
+    "tableW": 673
+   },
+   "buttons": [
+    "Wealthy information",
+    "Kharmic Tie information",
+    "Zakyo Toshi Citizen information",
+    "Add 1.5 koku",
+    "Already added",
+    "Resist Lord Moon (TN 20)",
+    "Hotei’s Curse information",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "Cast",
+    "?",
+    "👁"
+   ],
+   "badgeHints": 2,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [
+    "Click a filled circle to spend a Void Point. Click (or right-click) a blank circle to get it back.",
+    "Purchase the Multiple Schools Advantage to enable this.",
+    "Roll Initiative, or type the total you rolled.",
+    "Custom weapon — rolls whatever you type in the Attack and Damage boxes.",
+    "Void card: “For a Technique or Advantage” takes 2 points at once; tap a blank pip to give both back.",
+    "Where the sheet spends the Void Point itself (Dark Paragon, your Ancestor’s gifts), it takes both. Use the button for a Technique."
+   ],
+   "stanceVoid": [
+    null,
+    null
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "avoid-page"
+    },
+    {
+     "title": "Background",
+     "breakInside": "avoid-page"
+    }
+   ]
+  },
+  "allAfter": {
+   "docW": 703,
+   "earth": {
+    "x": 560,
+    "y": 1324,
+    "w": 128,
+    "h": 209,
+    "right": 688
+   },
+   "rings": {
+    "x": 15,
+    "y": 1324,
+    "w": 673,
+    "h": 209,
+    "right": 688
+   },
+   "ringCards": [
+    128,
+    128,
+    128,
+    128,
+    128
+   ],
+   "advTop": 2037,
+   "disadvTop": 2037,
+   "roll": {
+    "visible": 0,
+    "cells": 6,
+    "withText": 6,
+    "tableW": 673
+   },
+   "buttons": [],
+   "badgeHints": 0,
+   "selects": [
+    {
+     "value": "",
+     "text": "— No Ancestor —"
+    },
+    {
+     "value": "Cipher",
+     "text": "Cipher"
+    },
+    {
+     "value": "Control",
+     "text": "Control"
+    },
+    {
+     "value": "",
+     "text": "— choose —"
+    }
+   ],
+   "hints": [],
+   "stanceVoid": [
+    null,
+    null
+   ],
+   "pips": 31,
+   "sections": [
+    {
+     "title": "Clan, Family & School",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Identity",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Rings & Traits",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Skills",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Advantages & Disadvantages",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Techniques, Kata & Spells",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Spell Slots",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Combat",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Equipment & Money",
+     "breakInside": "auto"
+    },
+    {
+     "title": "Background",
+     "breakInside": "auto"
+    }
+   ]
+  },
+  "phoneMenu": {
+   "now": [
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "after": [
+    "Print",
+    "Export JSON",
+    "History",
+    "About"
+   ]
+  },
+  "phoneAbout": {
+   "x": 36,
+   "y": 120,
+   "w": 318,
+   "h": 604
+  },
+  "phoneFooter": {
+   "top": 687,
+   "bottom": 735,
+   "secBottom": 657
+  },
+  "phoneMon": [
+   {
+    "x": 181,
+    "w": 28,
+    "activeX": 10,
+    "activeW": 128,
+    "opacity": "0.55",
+    "tab": "Clan & School"
+   },
+   {
+    "x": 181,
+    "w": 28,
+    "activeX": 142,
+    "activeW": 87,
+    "opacity": "0.55",
+    "tab": "Identity"
+   },
+   {
+    "x": 5,
+    "w": 28,
+    "activeX": 264,
+    "activeW": 114,
+    "opacity": "0.55",
+    "tab": "Adv & Disadv"
+   }
+  ],
+  "laptopMenu": {
+   "now": [
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "after": [
+    "Print",
+    "Export JSON",
+    "History",
+    "About"
+   ]
+  },
+  "laptopAbout": {
+   "x": 440,
+   "y": 274,
+   "w": 560,
+   "h": 452
+  },
+  "laptopFooter": {
+   "top": 589,
+   "bottom": 622,
+   "secBottom": 559
+  },
+  "laptopMon": [
+   {
+    "x": 706,
+    "w": 28,
+    "activeX": 188,
+    "activeW": 126,
+    "opacity": "0.55",
+    "tab": "Clan & School"
+   }
+  ]
+ },
+ "errors": []
+}

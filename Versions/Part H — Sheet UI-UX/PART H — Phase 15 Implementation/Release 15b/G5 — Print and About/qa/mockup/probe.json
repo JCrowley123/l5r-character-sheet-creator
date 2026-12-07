@@ -1,0 +1,3106 @@
+{
+ "source_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+ "bytes": 17887824,
+ "captured_utc": "2026-12-07T00:45:44.484Z",
+ "phone": {
+  "tabs": [
+   "Clan & School",
+   "Identity",
+   "Rings & Traits",
+   "Skills",
+   "Adv & Disadv",
+   "Techniques",
+   "Spell Slots",
+   "Combat",
+   "Equipment",
+   "Background"
+  ],
+  "perTab": [
+   {
+    "tab": "Clan & School",
+    "colophon": {
+     "x": 181,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 10,
+     "y": 793,
+     "w": 128,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -380,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Identity",
+    "colophon": {
+     "x": 181,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 142,
+     "y": 793,
+     "w": 87,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -770,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Rings & Traits",
+    "colophon": {
+     "x": 181,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 233,
+     "y": 793,
+     "w": 126,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -1160,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Skills",
+    "colophon": {
+     "x": 123,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 305,
+     "y": 793,
+     "w": 73,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -1550,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Adv & Disadv",
+    "colophon": {
+     "x": 5,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 264,
+     "y": 793,
+     "w": 114,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -1940,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Techniques",
+    "colophon": {
+     "x": -109,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 268,
+     "y": 793,
+     "w": 110,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -2330,
+     "y": 687,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Spell Slots",
+    "colophon": {
+     "x": -222,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 269,
+     "y": 793,
+     "w": 109,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -2762,
+     "y": 654,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Combat",
+    "colophon": {
+     "x": -308,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 297,
+     "y": 793,
+     "w": 81,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -3110,
+     "y": 654,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Equipment",
+    "colophon": {
+     "x": -416,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 274,
+     "y": 793,
+     "w": 104,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -3500,
+     "y": 654,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Background",
+    "colophon": {
+     "x": -534,
+     "y": 801,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 785,
+     "w": 390,
+     "h": 59,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 264,
+     "y": 793,
+     "w": 116,
+     "h": 44,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -3890,
+     "y": 654,
+     "w": 370,
+     "h": 48,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   }
+  ],
+  "footerText": "",
+  "menu": [
+   {
+    "id": "btnPrint",
+    "text": "Print"
+   },
+   {
+    "id": "btnExport",
+    "text": "Export JSON"
+   },
+   {
+    "id": "al71SheetHistory",
+    "text": "History"
+   }
+  ],
+  "moreLabel": "More: save a copy, print, export",
+  "errors": []
+ },
+ "laptop": {
+  "tabs": [
+   "Clan & School",
+   "Identity",
+   "Rings & Traits",
+   "Skills",
+   "Adv & Disadv",
+   "Techniques",
+   "Spell Slots",
+   "Combat",
+   "Equipment",
+   "Background"
+  ],
+  "perTab": [
+   {
+    "tab": "Clan & School",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 188,
+     "y": 959,
+     "w": 126,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -1310,
+     "y": 594,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Identity",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 318,
+     "y": 959,
+     "w": 85,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -2750,
+     "y": 594,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Rings & Traits",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 407,
+     "y": 959,
+     "w": 124,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -4190,
+     "y": 594,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Skills",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 535,
+     "y": 959,
+     "w": 71,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -5630,
+     "y": 594,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Adv & Disadv",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 610,
+     "y": 959,
+     "w": 112,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -7101,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Techniques",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 726,
+     "y": 959,
+     "w": 108,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -8510,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Spell Slots",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 838,
+     "y": 959,
+     "w": 107,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -9950,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Combat",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 949,
+     "y": 959,
+     "w": 79,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -11390,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Equipment",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 1033,
+     "y": 959,
+     "w": 102,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -12830,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   },
+   {
+    "tab": "Background",
+    "colophon": {
+     "x": 706,
+     "y": 962,
+     "w": 28,
+     "h": 28,
+     "display": "block",
+     "opacity": "0.55",
+     "visibility": "visible"
+    },
+    "tabbar": {
+     "x": 0,
+     "y": 951,
+     "w": 1440,
+     "h": 49,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "activeTab": {
+     "x": 1138,
+     "y": 959,
+     "w": 114,
+     "h": 34,
+     "display": "flex",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footer": {
+     "x": -14270,
+     "y": 589,
+     "w": 1180,
+     "h": 32,
+     "display": "block",
+     "opacity": "1",
+     "visibility": "visible"
+    },
+    "footerInPage": false,
+    "footerParent": "car-page-inner",
+    "monUrl": "url(\"data:image/png;base64,iVBORw0KGgoAA"
+   }
+  ],
+  "footerText": "",
+  "menu": [
+   {
+    "id": "btnPrint",
+    "text": "Print"
+   },
+   {
+    "id": "btnExport",
+    "text": "Export JSON"
+   },
+   {
+    "id": "al71SheetHistory",
+    "text": "History"
+   }
+  ],
+  "moreLabel": "More: save a copy, print, export",
+  "errors": []
+ },
+ "print": {
+  "laptop": {
+   "pdf": "print-laptop.pdf",
+   "bytes": 747945,
+   "layout": {
+    "docW": 703,
+    "docH": 6720,
+    "controls": [
+     {
+      "tag": "button",
+      "cls": "school-affinity-badge is-affinity",
+      "text": "Affinity Earthⓘ",
+      "page": "",
+      "box": {
+       "x": 15,
+       "y": 118,
+       "w": 141,
+       "h": 30
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "school-affinity-badge is-deficiency",
+      "text": "Deficiency Airⓘ",
+      "page": "",
+      "box": {
+       "x": 164,
+       "y": 118,
+       "w": 134,
+       "h": 30
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 364,
+       "y": 1486,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 398,
+       "y": 1486,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 381,
+       "y": 1520,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "sk-emph-select",
+      "text": "CipherHigh Rokugani",
+      "page": "",
+      "box": {
+       "x": 428,
+       "y": 1742,
+       "w": 97,
+       "h": 29
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1758,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1843,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1918,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1956,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 2002,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "sk-emph-select",
+      "text": "BullyingControlTorture",
+      "page": "",
+      "box": {
+       "x": 428,
+       "y": 2040,
+       "w": 139,
+       "h": 29
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 2056,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Wealthy information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3133,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Kharmic Tie information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3466,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Zakyo Toshi Citizen information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3891,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost supp4540-btn",
+      "text": "Add 1.5 koku",
+      "page": "",
+      "box": {
+       "x": 28,
+       "y": 3946,
+       "w": 120,
+       "h": 44
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost supp4540-btn",
+      "text": "Already added",
+      "page": "",
+      "box": {
+       "x": 158,
+       "y": 3946,
+       "w": 134,
+       "h": 44
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2268,
+       "w": 22,
+       "h": 22
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost lm7-roll",
+      "text": "Resist Lord Moon (TN 20)",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2309,
+       "w": 197,
+       "h": 20
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ip15-hotei-info",
+      "text": "Hotei’s Curse information",
+      "page": "",
+      "box": {
+       "x": 426,
+       "y": 2512,
+       "w": 30,
+       "h": 18
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "chk4531-limb",
+      "text": "— choose —Left armRight armLeft legRight",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2938,
+       "w": 200,
+       "h": 44
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4283,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4283,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4289,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4399,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4399,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4405,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4515,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4515,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4520,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 150,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 150,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Armor & TN\n                ⓘ",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5152,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Weapons\n                ⓘ",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5439,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "wp-info-btn bn15-i",
+      "text": "👁",
+      "page": "",
+      "box": {
+       "x": 201,
+       "y": 5513,
+       "w": 24,
+       "h": 26
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Stance",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5629,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Void",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5695,
+       "w": 671,
+       "h": 34
+      }
+     }
+    ],
+    "sections": [
+     {
+      "title": "Clan, Family & School",
+      "id": "cfsSection",
+      "box": {
+       "x": 0,
+       "y": 72,
+       "w": 703,
+       "h": 208
+      },
+      "fields": 1,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Identity",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 279,
+       "w": 703,
+       "h": 1018
+      },
+      "fields": 15,
+      "filled": 13,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Rings & Traits",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 1298,
+       "w": 703,
+       "h": 376
+      },
+      "fields": 13,
+      "filled": 13,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Skills",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 1673,
+       "w": 703,
+       "h": 443
+      },
+      "fields": 50,
+      "filled": 44,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Advantages & Disadvantages",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 2116,
+       "w": 703,
+       "h": 2001
+      },
+      "fields": 70,
+      "filled": 67,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Techniques, Kata & Spells",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 4117,
+       "w": 703,
+       "h": 483
+      },
+      "fields": 16,
+      "filled": 16,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Spell Slots",
+      "id": "spellSlotsSection",
+      "box": {
+       "x": 0,
+       "y": 4600,
+       "w": 703,
+       "h": 509
+      },
+      "fields": 0,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Combat",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 5109,
+       "w": 703,
+       "h": 767
+      },
+      "fields": 13,
+      "filled": 11,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Equipment & Money",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 5876,
+       "w": 703,
+       "h": 569
+      },
+      "fields": 30,
+      "filled": 30,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Background",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 6445,
+       "w": 703,
+       "h": 213
+      },
+      "fields": 4,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     }
+    ],
+    "forced": [],
+    "wide": [
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-card",
+      "box": {
+       "x": 618,
+       "y": 1340,
+       "w": 144,
+       "h": 321
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-top",
+      "box": {
+       "x": 633,
+       "y": 1355,
+       "w": 114,
+       "h": 66
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-name",
+      "box": {
+       "x": 633,
+       "y": 1355,
+       "w": 114,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-val",
+      "box": {
+       "x": 633,
+       "y": 1389,
+       "w": 114,
+       "h": 32
+      }
+     },
+     {
+      "tag": "input",
+      "id": "ring_earth",
+      "cls": "",
+      "box": {
+       "x": 667,
+       "y": 1389,
+       "w": 48,
+       "h": 32
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "trait-row",
+      "box": {
+       "x": 633,
+       "y": 1431,
+       "w": 114,
+       "h": 35
+      }
+     },
+     {
+      "tag": "input",
+      "id": "trait_stamina",
+      "cls": "",
+      "box": {
+       "x": 702,
+       "y": 1436,
+       "w": 44,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "trait-row",
+      "box": {
+       "x": 633,
+       "y": 1471,
+       "w": 114,
+       "h": 35
+      }
+     },
+     {
+      "tag": "input",
+      "id": "trait_willpower",
+      "cls": "",
+      "box": {
+       "x": 702,
+       "y": 1476,
+       "w": 44,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "void-note",
+      "box": {
+       "x": 633,
+       "y": 1512,
+       "w": 114,
+       "h": 26
+      }
+     }
+    ],
+    "roll": {
+     "index": 6,
+     "header": {
+      "x": 652,
+      "y": 1715,
+      "w": 36,
+      "h": 22
+     },
+     "cells": 6,
+     "cellsWithText": 0,
+     "cellsWithVisible": 0,
+     "tableW": 673
+    },
+    "ad": {
+     "adv": {
+      "x": 15,
+      "y": 3090,
+      "w": 332,
+      "h": 1014
+     },
+     "disadv": {
+      "x": 357,
+      "y": 2179,
+      "w": 332,
+      "h": 1925
+     },
+     "advHead": null,
+     "disHead": null
+    },
+    "footer": null,
+    "rings": [
+     {
+      "cls": "printrings-enabled pdf111-enabled pw-enabled pwc-enabled pse",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 703,
+       "h": 6720
+      }
+     },
+     {
+      "cls": "rings",
+      "id": "ringsWrap",
+      "box": {
+       "x": 15,
+       "y": 1340,
+       "w": 673,
+       "h": 321
+      }
+     }
+    ]
+   },
+   "errors": []
+  },
+  "phone": {
+   "pdf": "print-phone.pdf",
+   "bytes": 747941,
+   "layout": {
+    "docW": 703,
+    "docH": 6720,
+    "controls": [
+     {
+      "tag": "button",
+      "cls": "school-affinity-badge is-affinity",
+      "text": "Affinity Earthⓘ",
+      "page": "",
+      "box": {
+       "x": 15,
+       "y": 118,
+       "w": 141,
+       "h": 30
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "school-affinity-badge is-deficiency",
+      "text": "Deficiency Airⓘ",
+      "page": "",
+      "box": {
+       "x": 164,
+       "y": 118,
+       "w": 134,
+       "h": 30
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 364,
+       "y": 1486,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 398,
+       "y": 1486,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "void-pip filled",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 381,
+       "y": 1520,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "sk-emph-select",
+      "text": "CipherHigh Rokugani",
+      "page": "",
+      "box": {
+       "x": 428,
+       "y": 1742,
+       "w": 97,
+       "h": 29
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1758,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1843,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1918,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 1956,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 2002,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "sk-emph-select",
+      "text": "BullyingControlTorture",
+      "page": "",
+      "box": {
+       "x": 428,
+       "y": 2040,
+       "w": 139,
+       "h": 29
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "sk-school",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 592,
+       "y": 2056,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Wealthy information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3133,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Kharmic Tie information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3466,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "adv-config-info",
+      "text": "Zakyo Toshi Citizen information",
+      "page": "",
+      "box": {
+       "x": 119,
+       "y": 3891,
+       "w": 18,
+       "h": 18
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost supp4540-btn",
+      "text": "Add 1.5 koku",
+      "page": "",
+      "box": {
+       "x": 28,
+       "y": 3946,
+       "w": 120,
+       "h": 44
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost supp4540-btn",
+      "text": "Already added",
+      "page": "",
+      "box": {
+       "x": 158,
+       "y": 3946,
+       "w": 134,
+       "h": 44
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2268,
+       "w": 22,
+       "h": 22
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost lm7-roll",
+      "text": "Resist Lord Moon (TN 20)",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2309,
+       "w": 197,
+       "h": 20
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ip15-hotei-info",
+      "text": "Hotei’s Curse information",
+      "page": "",
+      "box": {
+       "x": 426,
+       "y": 2512,
+       "w": 30,
+       "h": 18
+      }
+     },
+     {
+      "tag": "select",
+      "cls": "chk4531-limb",
+      "text": "— choose —Left armRight armLeft legRight",
+      "page": "",
+      "box": {
+       "x": 370,
+       "y": 2938,
+       "w": 200,
+       "h": 44
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4283,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4283,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4289,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4399,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4399,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4405,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost spell-cast-btn",
+      "text": "Cast",
+      "page": "",
+      "box": {
+       "x": 491,
+       "y": 4515,
+       "w": 50,
+       "h": 28
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "ghost cast-why-btn cwd-caution",
+      "text": "?",
+      "page": "",
+      "box": {
+       "x": 551,
+       "y": 4515,
+       "w": 28,
+       "h": 28
+      }
+     },
+     {
+      "tag": "input",
+      "cls": "spell-memo-checkbox",
+      "text": "on",
+      "page": "",
+      "box": {
+       "x": 593,
+       "y": 4520,
+       "w": 13,
+       "h": 13
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 150,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-air",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4696,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 150,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-earth",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4787,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-fire",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 4878,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-water",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 4969,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 67,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 101,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-pip spell-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 135,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 184,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 218,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "spell-bonus-pip spell-bonus-pip-void",
+      "text": "",
+      "page": "",
+      "box": {
+       "x": 252,
+       "y": 5060,
+       "w": 26,
+       "h": 26
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Armor & TN\n                ⓘ",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5152,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Weapons\n                ⓘ",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5439,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "button",
+      "cls": "wp-info-btn bn15-i",
+      "text": "👁",
+      "page": "",
+      "box": {
+       "x": 201,
+       "y": 5513,
+       "w": 24,
+       "h": 26
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Stance",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5629,
+       "w": 671,
+       "h": 34
+      }
+     },
+     {
+      "tag": "summary",
+      "cls": "combat-summary",
+      "text": "Void",
+      "page": "",
+      "box": {
+       "x": 16,
+       "y": 5695,
+       "w": 671,
+       "h": 34
+      }
+     }
+    ],
+    "sections": [
+     {
+      "title": "Clan, Family & School",
+      "id": "cfsSection",
+      "box": {
+       "x": 0,
+       "y": 72,
+       "w": 703,
+       "h": 208
+      },
+      "fields": 1,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Identity",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 279,
+       "w": 703,
+       "h": 1018
+      },
+      "fields": 15,
+      "filled": 13,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Rings & Traits",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 1298,
+       "w": 703,
+       "h": 376
+      },
+      "fields": 13,
+      "filled": 13,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Skills",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 1673,
+       "w": 703,
+       "h": 443
+      },
+      "fields": 50,
+      "filled": 44,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Advantages & Disadvantages",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 2116,
+       "w": 703,
+       "h": 2001
+      },
+      "fields": 70,
+      "filled": 67,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Techniques, Kata & Spells",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 4117,
+       "w": 703,
+       "h": 483
+      },
+      "fields": 16,
+      "filled": 16,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Spell Slots",
+      "id": "spellSlotsSection",
+      "box": {
+       "x": 0,
+       "y": 4600,
+       "w": 703,
+       "h": 509
+      },
+      "fields": 0,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Combat",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 5109,
+       "w": 703,
+       "h": 767
+      },
+      "fields": 13,
+      "filled": 11,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Equipment & Money",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 5876,
+       "w": 703,
+       "h": 569
+      },
+      "fields": 30,
+      "filled": 30,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     },
+     {
+      "title": "Background",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 6445,
+       "w": 703,
+       "h": 213
+      },
+      "fields": 4,
+      "filled": 0,
+      "breakBefore": "auto",
+      "breakAfter": "auto",
+      "breakInside": "avoid-page"
+     }
+    ],
+    "forced": [],
+    "wide": [
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-card",
+      "box": {
+       "x": 618,
+       "y": 1340,
+       "w": 144,
+       "h": 321
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-top",
+      "box": {
+       "x": 633,
+       "y": 1355,
+       "w": 114,
+       "h": 66
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-name",
+      "box": {
+       "x": 633,
+       "y": 1355,
+       "w": 114,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "ring-val",
+      "box": {
+       "x": 633,
+       "y": 1389,
+       "w": 114,
+       "h": 32
+      }
+     },
+     {
+      "tag": "input",
+      "id": "ring_earth",
+      "cls": "",
+      "box": {
+       "x": 667,
+       "y": 1389,
+       "w": 48,
+       "h": 32
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "trait-row",
+      "box": {
+       "x": 633,
+       "y": 1431,
+       "w": 114,
+       "h": 35
+      }
+     },
+     {
+      "tag": "input",
+      "id": "trait_stamina",
+      "cls": "",
+      "box": {
+       "x": 702,
+       "y": 1436,
+       "w": 44,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "trait-row",
+      "box": {
+       "x": 633,
+       "y": 1471,
+       "w": 114,
+       "h": 35
+      }
+     },
+     {
+      "tag": "input",
+      "id": "trait_willpower",
+      "cls": "",
+      "box": {
+       "x": 702,
+       "y": 1476,
+       "w": 44,
+       "h": 26
+      }
+     },
+     {
+      "tag": "div",
+      "id": "",
+      "cls": "void-note",
+      "box": {
+       "x": 633,
+       "y": 1512,
+       "w": 114,
+       "h": 26
+      }
+     }
+    ],
+    "roll": {
+     "index": 6,
+     "header": {
+      "x": 652,
+      "y": 1715,
+      "w": 36,
+      "h": 22
+     },
+     "cells": 6,
+     "cellsWithText": 0,
+     "cellsWithVisible": 0,
+     "tableW": 673
+    },
+    "ad": {
+     "adv": {
+      "x": 15,
+      "y": 3090,
+      "w": 332,
+      "h": 1014
+     },
+     "disadv": {
+      "x": 357,
+      "y": 2179,
+      "w": 332,
+      "h": 1925
+     },
+     "advHead": null,
+     "disHead": null
+    },
+    "footer": null,
+    "rings": [
+     {
+      "cls": "printrings-enabled pdf111-enabled pw-enabled pwc-enabled pse",
+      "id": "",
+      "box": {
+       "x": 0,
+       "y": 0,
+       "w": 703,
+       "h": 6720
+      }
+     },
+     {
+      "cls": "rings",
+      "id": "ringsWrap",
+      "box": {
+       "x": 15,
+       "y": 1340,
+       "w": 673,
+       "h": 321
+      }
+     }
+    ]
+   },
+   "errors": []
+  }
+ },
+ "errors": []
+}
