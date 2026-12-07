@@ -1,0 +1,184 @@
+{
+ "artifact": "d5b24c1a-5563-456b-8a5b-da59ef3d1772",
+ "collection": "answers",
+ "read_utc": "2026-12-07",
+ "count": 11,
+ "docs": [
+  {
+   "id": "b12adv",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12adv",
+    "note": "",
+    "round": 1,
+    "title": "Advantages start at the top of the page, beside Disadvantages",
+    "updated": "2026-12-07T08:35:48.181Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:35:47.387651Z",
+   "version": 1
+  },
+  {
+   "id": "b12controls",
+   "data": {
+    "board": "15b-g5",
+    "choice": "change",
+    "group": "B12",
+    "id": "b12controls",
+    "note": "I Think it be that non of the buttons are printed, unless it is a picker for example missing limb",
+    "round": 1,
+    "title": "Buttons and picker arrows leave the paper",
+    "updated": "2026-12-07T08:34:50.499Z",
+    "word": "Change it"
+   },
+   "updatedAt": "2026-12-07T08:34:49.714412Z",
+   "version": 15
+  },
+  {
+   "id": "b12empty",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12empty",
+    "note": "",
+    "round": 1,
+    "title": "Empty Stance and Void panels leave the paper",
+    "updated": "2026-12-07T08:36:06.799Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:36:06.021659Z",
+   "version": 1
+  },
+  {
+   "id": "b12flow",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12flow",
+    "note": "",
+    "round": 1,
+    "title": "Sections run on from page to page",
+    "updated": "2026-12-07T08:35:59.160Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:35:58.390202Z",
+   "version": 1
+  },
+  {
+   "id": "b12hints",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12hints",
+    "note": "",
+    "round": 1,
+    "title": "Instructions for the screen leave the paper",
+    "updated": "2026-12-07T08:35:34.190Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:35:33.413811Z",
+   "version": 1
+  },
+  {
+   "id": "b12keep",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12keep",
+    "note": "",
+    "round": 1,
+    "title": "Cards 1 to 7 together: 7 pages, nothing of the character lost",
+    "updated": "2026-12-07T08:36:19.015Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:36:18.230117Z",
+   "version": 1
+  },
+  {
+   "id": "b12rings",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12rings",
+    "note": "",
+    "round": 1,
+    "title": "The Rings row fits the page",
+    "updated": "2026-12-07T08:33:02.336Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:33:01.656656Z",
+   "version": 1
+  },
+  {
+   "id": "b12roll",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B12",
+    "id": "b12roll",
+    "note": "",
+    "round": 1,
+    "title": "The Skills table drops its empty Roll column",
+    "updated": "2026-12-07T08:35:01.053Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:35:00.268634Z",
+   "version": 1
+  },
+  {
+   "id": "b13about",
+   "data": {
+    "board": "15b-g5",
+    "choice": "out",
+    "group": "B13",
+    "id": "b13about",
+    "note": "",
+    "round": 1,
+    "title": "About, in the ⋯ menu: version, saving and credits",
+    "updated": "2026-12-07T08:36:59.281Z",
+    "word": "Leave it out"
+   },
+   "updatedAt": "2026-12-07T08:36:58.499676Z",
+   "version": 1
+  },
+  {
+   "id": "b13footer",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B13",
+    "id": "b13footer",
+    "note": "",
+    "round": 1,
+    "title": "The old footer goes, from the Background page and the paper",
+    "updated": "2026-12-07T08:37:44.438Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:37:43.651373Z",
+   "version": 1
+  },
+  {
+   "id": "b13mon",
+   "data": {
+    "board": "15b-g5",
+    "choice": "approve",
+    "group": "B13",
+    "id": "b13mon",
+    "note": "",
+    "round": 1,
+    "title": "The Clan mon leaves the tab bar and heads About",
+    "updated": "2026-12-07T08:38:32.225Z",
+    "word": "Approve"
+   },
+   "updatedAt": "2026-12-07T08:38:31.491739Z",
+   "version": 1
+  }
+ ]
+}
