@@ -1,0 +1,9 @@
+{
+ "harness": "B12.1 — No Buttons on Paper/qa/no-buttons-harness.js",
+ "old_harness_sha256": "33efa4f9e6effee074d5989d12d7b764694e5f9592e7c161f3f2699bc615bdbe",
+ "new_harness_sha256": "6f0fecf51ca56b29ec3a7c8e9b2579baec0d25534b6e1566c0dab57c00d8ae3d",
+ "expected_checks_sha256": "d352594b005a243d69a5085f7b1ff04fe7bffededec3f6899b5e2d4bb0b791ba",
+ "approved": "the owner, 7 December 2026: \"Yes, go ahead\"",
+ "mutation": "the candidate with B12.1's one declaration `color: transparent !important;` (the unchosen-picker rule) removed",
+ "mutation_pinned_failures": ["PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE", "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY", "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"]
+}

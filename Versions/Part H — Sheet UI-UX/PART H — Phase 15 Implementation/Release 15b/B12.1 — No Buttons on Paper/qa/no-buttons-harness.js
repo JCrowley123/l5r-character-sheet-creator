@@ -43,7 +43,10 @@ L.run(require('./expected-checks.json'), async T => {
     });
     await T.check('PC-UNCHOSEN-EMPTY-LINE-' + tag, async () => {
       const blank = m.selects.filter(s => s.value === '');
-      return [blank.length === 2 && blank.every(s => s.appearance === 'none' && s.color === 'rgba(0, 0, 0, 0)' && s.underline), blank];
+      // At least one unchosen picker, the Ancestor picker (Phase 4.8, in every build) among them, and every one an empty line.
+      // Not a fixed number: without Release 15a the test character shows one fewer (qualification, 7 December 2026).
+      return [blank.length >= 1 && blank.some(s => s.text === '— No Ancestor —') &&
+        blank.every(s => s.appearance === 'none' && s.color === 'rgba(0, 0, 0, 0)' && s.underline), blank];
     });
     if (tag === 'LAPTOP-MANAGE') {
       const without = await T.withoutClass(p, CLS, read);

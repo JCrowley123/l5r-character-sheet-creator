@@ -11,7 +11,7 @@ first = int(sys.argv[1])
 # Group 4's run-final-twice.py, opened only by this candidate's one chain record, which must have passed every stage.
 assert first == 1, 'Group 5 has one full qualification: runs 1 and 2 only'
 prefix=(Q/'qualified-sha256.txt').read_text().strip()[:8]
-qualified = json.loads((Q / ('qualification-'+prefix+'.json')).read_bytes())
+qualified = json.loads((Q / ('qualification-'+prefix+'-unchosen.json')).read_bytes())  # the continuation after the kept failure
 assert qualified.get('passed') is True and all(s['exit'] == 0 for s in qualified['stages'])
 assert [s['label'] for s in qualified['stages']] == ['removal-final', 'variants-final', 'dependencies', 'under-load-final']
 source = next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file()) / 'Part F — Cross-Platform Delivery/PART F — Phase 0 Source Reorganization for Maintainability/l5r-character-sheet.html'

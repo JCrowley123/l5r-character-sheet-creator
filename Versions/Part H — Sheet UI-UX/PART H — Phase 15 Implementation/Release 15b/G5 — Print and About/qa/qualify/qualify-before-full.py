@@ -11,7 +11,15 @@ PH=Q
 PREFIX=(Q/'qualified-sha256.txt').read_text().strip()[:8]
 # Release 15b group 5 (G6's chain: removal, variants, dependencies, then the 4x CPU screen). One chain for this candidate; a failed stage is kept
 # and investigated, never re-run.
-ATTEMPT=''
+# 7 December 2026: the first chain stopped at removal-final (106/107; B12.1's PC-UNCHOSEN-EMPTY-LINE) and is kept as
+# qualification-<prefix>.json. After the owner-approved correction ("Yes, go ahead") and its scoped proof, this
+# continuation runs every stage once more, recorded separately; the kept failure and the proof must be exactly as left.
+ATTEMPT='-unchosen'
+_kept=json.loads((Q/('qualification-'+(Q/'qualified-sha256.txt').read_text().strip()[:8]+'.json')).read_bytes())
+assert _kept['passed'] is False and [s['exit'] for s in _kept['stages']]==[1]
+assert json.loads((Q/'unchosen-validation/summary.json').read_bytes())['passed'] is True
+_ch=json.loads((Q/'unchosen-change.json').read_bytes())
+assert hashlib.sha256((Q.parents[2]/_ch['harness']).read_bytes()).hexdigest()==_ch['new_harness_sha256']
 LOCK='full-launched.txt'
 STATE=Q/('qualification-'+PREFIX+ATTEMPT+'.json')
 assert not (Q/LOCK).exists(), 'The full run is single-use.'
