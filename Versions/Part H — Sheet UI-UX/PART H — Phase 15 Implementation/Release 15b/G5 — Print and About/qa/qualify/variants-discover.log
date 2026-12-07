@@ -1,0 +1,29 @@
+9 mutations unique.
+B12 baseline: 9 removed, 099e5041 exactly
+B12.1 baseline: 8 removed, 28bb5f89 exactly
+B12.2 baseline: 7 removed, 9a5d8f35 exactly
+B12.3 baseline: 6 removed, 19d281d9 exactly
+B12.4 baseline: 5 removed, e5ca042a exactly
+B12.5 baseline: 4 removed, 166c8a78 exactly
+B12.6 baseline: 3 removed, 3d822d82 exactly
+B13 baseline: 2 removed, 77f6f686 exactly
+B13.1 baseline: 1 removed, d62605f8 exactly
+B12:baseline MATCH {"extra": [], "missing": []} [6, 14]
+B12.1:baseline MATCH {"extra": [], "missing": []} [10, 20]
+B12.2:baseline MATCH {"extra": [], "missing": []} [6, 13]
+B12.3:baseline MATCH {"extra": [], "missing": []} [9, 13]
+B12.4:baseline MATCH {"extra": [], "missing": []} [7, 11]
+B12.5:baseline MATCH {"extra": [], "missing": []} [4, 12]
+B12.6:baseline MATCH {"extra": [], "missing": []} [7, 11]
+B13:baseline MATCH {"extra": [], "missing": []} [5, 10]
+B13.1:baseline MATCH {"extra": [], "missing": []} [9, 12]
+B12:disabled DIFF {"extra": [], "missing": ["RF-CLASS-IS-THE-CHANGE", "RF-FIVE-EQUAL-CARDS-LAPTOP", "RF-FIVE-EQUAL-CARDS-PHONE", "RF-PAGE-FITS-LAPTOP", "RF-PAGE-FITS-PHONE", "RF-TRAIT-VALUES-PRINT-LAPTOP", "RF-TRAIT-VALUES-PRINT-PHONE"]} [13, 14]
+B12.1:disabled DIFF {"extra": [], "missing": ["PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE", "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY", "PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY", "PC-NO-BUTTONS-LAPTOP-MANAGE", "PC-NO-BUTTONS-LAPTOP-PLAY", "PC-NO-BUTTONS-PHONE-PLAY", "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE", "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY", "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"]} [19, 20]
+B12.2:disabled DIFF {"extra": [], "missing": ["RC-NO-DIE-CELLS-LAPTOP", "RC-NO-DIE-CELLS-PHONE", "RC-NO-ROLL-HEADING-LAPTOP", "RC-NO-ROLL-HEADING-PHONE", "RC-OTHER-CELLS-STAY-LAPTOP", "RC-OTHER-CELLS-STAY-PHONE"]} [12, 13]
+B12.3:disabled MATCH {"extra": [], "missing": []} [9, 13]
+B12.4:disabled DIFF {"extra": [], "missing": ["AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-MANAGE", "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-PLAY", "AT-SIDE-BY-SIDE-AT-TOP-PHONE-PLAY"]} [10, 11]
+B12.5:disabled DIFF {"extra": [], "missing": ["RO-FEWER-PAGES", "RO-NO-HEADING-ALONE-LAPTOP", "RO-NO-HEADING-ALONE-PHONE", "RO-NOTHING-SPLIT-LAPTOP", "RO-NOTHING-SPLIT-PHONE", "RO-SECTIONS-MAY-BREAK-LAPTOP", "RO-SECTIONS-MAY-BREAK-PHONE"]} [11, 12]
+B12.6:disabled DIFF {"extra": [], "missing": ["EP-EMPTY-PANELS-OFF-LAPTOP", "EP-EMPTY-PANELS-OFF-PHONE", "EP-PANEL-WITH-CONTENT-KEPT"]} [10, 11]
+B13:disabled MATCH {"extra": [], "missing": []} [5, 10]
+B13.1:disabled MATCH {"extra": [], "missing": []} [9, 12]
+Discovery done.

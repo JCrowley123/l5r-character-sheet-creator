@@ -11,7 +11,7 @@
 
 ## What was checked
 
-- Own harnesses on the group's build: 126/126 (`qa/own-g5.out`).
+- Own harnesses on the group's build: 116/116 (`qa/own-g5.out`).
 - Each unit removed alone: its own checks fail, its guards pass (`qa/build/without-each.json`).
 - Light set: 25/25 harnesses, 547/547 checks (`qa/light-g5.out`).
 - Print of A03's dense character: 8 → 7 pages at full size, word by word in Play and Manage on a laptop and a phone (`qa/build/keep/`).
@@ -24,6 +24,19 @@
 ## Device round
 
 The owner's checklist: the Claude Doc [15b Group 5 Device Round Checklist](https://claude.ai/artifact/TCUR5jnPiodGy7rA2AMUM5) (group 4's structure, the owner's standard); mirror `DEVICE-CHECKS.md` (33 checks); test character `qa/device/G5 Kuni Shugenja (dense).json`.
+
+## Device round (results)
+
+7 December 2026: **all 33 checks Pass on the iPhone and the laptop, and all nine units Accept** (doc rev 88; recorded in `DEVICE-CHECKS.md`). The owner's first try had used the app's Print / Export PDF button, which makes the standard 4e sheet; the checklist then said which print to use (commit `b0690922`).
+
+## Qualification (7 December 2026)
+
+The owner's word: "I am happy to move to the qualify part and then the go live". Group 4's procedure (behaviour tier): the chain (removal, the negative variants, dependencies, the 4x CPU screen), then two full passes, each of which must pass first time; a failed stage is kept and investigated, never re-run. Everything is in `qa/qualify/`; the application qualified is `616f88cb…47fb`, 17,910,439 bytes (`qualified-sha256.txt`), the build the owner checked. `main` has not moved since group 4 went live (`7629b938`), so the candidate needs no merge.
+
+- **Counts, pinned before any run** by arithmetic and by the recorded leaf lists (`candidate-list.json`, `retained-list.json`): candidate **7,913** (237 leaves: group 4's 7,797 in 228, plus the group's nine harnesses, 116); retained **7,724** (226 leaves: group 4 as live, less the two live-site leaves, 73 checks); the 4x CPU screen **210** leaves (group 4's 201 and the nine).
+- **A correction to the records:** the nine own harnesses hold 116 checks (14 + 20 + 13 + 13 + 11 + 12 + 11 + 10 + 12), not the 126 first written in this file and the nine READMEs; every run was N/N, and the previews' 663 was already 116 + 547.
+- **Trials before the chain** (not qualification stages): the dependency check 9/9 exit 0 (`pre-run-dependencies.log`); the nine baselines rebuilt exactly by removal (`verify-variants.py --dry-run`); the refusals of Phase 4.5.35's and Phase 4.5.36's removers (Part I) while B12.3 is present, each naming B12.3's stylesheet and writing nothing.
+- **Variant discovery found a fault in the group's own test helper**, not in the sheet (`VARIANT-PINS.md`): `qa/build/print-lib.cjs`'s `withoutClass` always put a unit's body class back after a reading, so with a unit's switch off the harness turned the unit on itself and six switch-off cases failed only their `*-INSTALLED` check. Corrected test-only before any stage (the class goes back only if the sheet had it); the nine own harnesses 116/116 on the candidate with it (`qa/own-g5-helper-fix.out`); then all 18 cases matched the pins written from the build's evidence, none changed.
 
 ## Tools (`qa/build/`)
 

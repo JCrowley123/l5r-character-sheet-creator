@@ -1,0 +1,399 @@
+{
+  "checked_utc": "2026-12-07T16:54:23.113170+00:00",
+  "cases": [
+    {
+      "id": "B12:baseline",
+      "expected_failures": [
+        "RF-CLASS-IS-THE-CHANGE",
+        "RF-FIVE-EQUAL-CARDS-LAPTOP",
+        "RF-FIVE-EQUAL-CARDS-PHONE",
+        "RF-INSTALLED",
+        "RF-PAGE-FITS-LAPTOP",
+        "RF-PAGE-FITS-PHONE",
+        "RF-TRAIT-VALUES-PRINT-LAPTOP",
+        "RF-TRAIT-VALUES-PRINT-PHONE"
+      ],
+      "actual_failures": [
+        "RF-CLASS-IS-THE-CHANGE",
+        "RF-FIVE-EQUAL-CARDS-LAPTOP",
+        "RF-FIVE-EQUAL-CARDS-PHONE",
+        "RF-INSTALLED",
+        "RF-PAGE-FITS-LAPTOP",
+        "RF-PAGE-FITS-PHONE",
+        "RF-TRAIT-VALUES-PRINT-LAPTOP",
+        "RF-TRAIT-VALUES-PRINT-PHONE"
+      ],
+      "counts": [
+        6,
+        14
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.1:baseline",
+      "expected_failures": [
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE",
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY",
+        "PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY",
+        "PC-INSTALLED",
+        "PC-NO-BUTTONS-LAPTOP-MANAGE",
+        "PC-NO-BUTTONS-LAPTOP-PLAY",
+        "PC-NO-BUTTONS-PHONE-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"
+      ],
+      "actual_failures": [
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE",
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY",
+        "PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY",
+        "PC-INSTALLED",
+        "PC-NO-BUTTONS-LAPTOP-MANAGE",
+        "PC-NO-BUTTONS-LAPTOP-PLAY",
+        "PC-NO-BUTTONS-PHONE-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"
+      ],
+      "counts": [
+        10,
+        20
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.2:baseline",
+      "expected_failures": [
+        "RC-INSTALLED",
+        "RC-NO-DIE-CELLS-LAPTOP",
+        "RC-NO-DIE-CELLS-PHONE",
+        "RC-NO-ROLL-HEADING-LAPTOP",
+        "RC-NO-ROLL-HEADING-PHONE",
+        "RC-OTHER-CELLS-STAY-LAPTOP",
+        "RC-OTHER-CELLS-STAY-PHONE"
+      ],
+      "actual_failures": [
+        "RC-INSTALLED",
+        "RC-NO-DIE-CELLS-LAPTOP",
+        "RC-NO-DIE-CELLS-PHONE",
+        "RC-NO-ROLL-HEADING-LAPTOP",
+        "RC-NO-ROLL-HEADING-PHONE",
+        "RC-OTHER-CELLS-STAY-LAPTOP",
+        "RC-OTHER-CELLS-STAY-PHONE"
+      ],
+      "counts": [
+        6,
+        13
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.3:baseline",
+      "expected_failures": [
+        "SI-INSTALLED",
+        "SI-ONLY-THE-INSTRUCTION-MARKED",
+        "SI-SIX-OFF-PAPER-LAPTOP",
+        "SI-SIX-OFF-PAPER-PHONE"
+      ],
+      "actual_failures": [
+        "SI-INSTALLED",
+        "SI-ONLY-THE-INSTRUCTION-MARKED",
+        "SI-SIX-OFF-PAPER-LAPTOP",
+        "SI-SIX-OFF-PAPER-PHONE"
+      ],
+      "counts": [
+        9,
+        13
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.4:baseline",
+      "expected_failures": [
+        "AT-INSTALLED",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-MANAGE",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-PLAY",
+        "AT-SIDE-BY-SIDE-AT-TOP-PHONE-PLAY"
+      ],
+      "actual_failures": [
+        "AT-INSTALLED",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-MANAGE",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-PLAY",
+        "AT-SIDE-BY-SIDE-AT-TOP-PHONE-PLAY"
+      ],
+      "counts": [
+        7,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.5:baseline",
+      "expected_failures": [
+        "RO-FEWER-PAGES",
+        "RO-INSTALLED",
+        "RO-NO-HEADING-ALONE-LAPTOP",
+        "RO-NO-HEADING-ALONE-PHONE",
+        "RO-NOTHING-SPLIT-LAPTOP",
+        "RO-NOTHING-SPLIT-PHONE",
+        "RO-SECTIONS-MAY-BREAK-LAPTOP",
+        "RO-SECTIONS-MAY-BREAK-PHONE"
+      ],
+      "actual_failures": [
+        "RO-FEWER-PAGES",
+        "RO-INSTALLED",
+        "RO-NO-HEADING-ALONE-LAPTOP",
+        "RO-NO-HEADING-ALONE-PHONE",
+        "RO-NOTHING-SPLIT-LAPTOP",
+        "RO-NOTHING-SPLIT-PHONE",
+        "RO-SECTIONS-MAY-BREAK-LAPTOP",
+        "RO-SECTIONS-MAY-BREAK-PHONE"
+      ],
+      "counts": [
+        4,
+        12
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.6:baseline",
+      "expected_failures": [
+        "EP-EMPTY-PANELS-OFF-LAPTOP",
+        "EP-EMPTY-PANELS-OFF-PHONE",
+        "EP-INSTALLED",
+        "EP-PANEL-WITH-CONTENT-KEPT"
+      ],
+      "actual_failures": [
+        "EP-EMPTY-PANELS-OFF-LAPTOP",
+        "EP-EMPTY-PANELS-OFF-PHONE",
+        "EP-INSTALLED",
+        "EP-PANEL-WITH-CONTENT-KEPT"
+      ],
+      "counts": [
+        7,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B13:baseline",
+      "expected_failures": [
+        "FT-INSTALLED",
+        "FT-NOT-ON-PAPER-LAPTOP",
+        "FT-NOT-ON-PAPER-PHONE",
+        "FT-NOT-ON-SCREEN-LAPTOP",
+        "FT-NOT-ON-SCREEN-PHONE"
+      ],
+      "actual_failures": [
+        "FT-INSTALLED",
+        "FT-NOT-ON-PAPER-LAPTOP",
+        "FT-NOT-ON-PAPER-PHONE",
+        "FT-NOT-ON-SCREEN-LAPTOP",
+        "FT-NOT-ON-SCREEN-PHONE"
+      ],
+      "counts": [
+        5,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B13.1:baseline",
+      "expected_failures": [
+        "TM-INSTALLED",
+        "TM-NOT-IN-TAB-BAR-LAPTOP",
+        "TM-NOT-IN-TAB-BAR-PHONE"
+      ],
+      "actual_failures": [
+        "TM-INSTALLED",
+        "TM-NOT-IN-TAB-BAR-LAPTOP",
+        "TM-NOT-IN-TAB-BAR-PHONE"
+      ],
+      "counts": [
+        9,
+        12
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12:disabled",
+      "expected_failures": [
+        "RF-CLASS-IS-THE-CHANGE",
+        "RF-FIVE-EQUAL-CARDS-LAPTOP",
+        "RF-FIVE-EQUAL-CARDS-PHONE",
+        "RF-INSTALLED",
+        "RF-PAGE-FITS-LAPTOP",
+        "RF-PAGE-FITS-PHONE",
+        "RF-TRAIT-VALUES-PRINT-LAPTOP",
+        "RF-TRAIT-VALUES-PRINT-PHONE"
+      ],
+      "actual_failures": [
+        "RF-INSTALLED"
+      ],
+      "counts": [
+        13,
+        14
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.1:disabled",
+      "expected_failures": [
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE",
+        "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY",
+        "PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY",
+        "PC-INSTALLED",
+        "PC-NO-BUTTONS-LAPTOP-MANAGE",
+        "PC-NO-BUTTONS-LAPTOP-PLAY",
+        "PC-NO-BUTTONS-PHONE-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE",
+        "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY",
+        "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"
+      ],
+      "actual_failures": [
+        "PC-INSTALLED"
+      ],
+      "counts": [
+        19,
+        20
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.2:disabled",
+      "expected_failures": [
+        "RC-INSTALLED",
+        "RC-NO-DIE-CELLS-LAPTOP",
+        "RC-NO-DIE-CELLS-PHONE",
+        "RC-NO-ROLL-HEADING-LAPTOP",
+        "RC-NO-ROLL-HEADING-PHONE",
+        "RC-OTHER-CELLS-STAY-LAPTOP",
+        "RC-OTHER-CELLS-STAY-PHONE"
+      ],
+      "actual_failures": [
+        "RC-INSTALLED"
+      ],
+      "counts": [
+        12,
+        13
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.3:disabled",
+      "expected_failures": [
+        "SI-INSTALLED",
+        "SI-ONLY-THE-INSTRUCTION-MARKED",
+        "SI-SIX-OFF-PAPER-LAPTOP",
+        "SI-SIX-OFF-PAPER-PHONE"
+      ],
+      "actual_failures": [
+        "SI-INSTALLED",
+        "SI-ONLY-THE-INSTRUCTION-MARKED",
+        "SI-SIX-OFF-PAPER-LAPTOP",
+        "SI-SIX-OFF-PAPER-PHONE"
+      ],
+      "counts": [
+        9,
+        13
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.4:disabled",
+      "expected_failures": [
+        "AT-INSTALLED",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-MANAGE",
+        "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-PLAY",
+        "AT-SIDE-BY-SIDE-AT-TOP-PHONE-PLAY"
+      ],
+      "actual_failures": [
+        "AT-INSTALLED"
+      ],
+      "counts": [
+        10,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.5:disabled",
+      "expected_failures": [
+        "RO-FEWER-PAGES",
+        "RO-INSTALLED",
+        "RO-NO-HEADING-ALONE-LAPTOP",
+        "RO-NO-HEADING-ALONE-PHONE",
+        "RO-NOTHING-SPLIT-LAPTOP",
+        "RO-NOTHING-SPLIT-PHONE",
+        "RO-SECTIONS-MAY-BREAK-LAPTOP",
+        "RO-SECTIONS-MAY-BREAK-PHONE"
+      ],
+      "actual_failures": [
+        "RO-INSTALLED"
+      ],
+      "counts": [
+        11,
+        12
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B12.6:disabled",
+      "expected_failures": [
+        "EP-EMPTY-PANELS-OFF-LAPTOP",
+        "EP-EMPTY-PANELS-OFF-PHONE",
+        "EP-INSTALLED",
+        "EP-PANEL-WITH-CONTENT-KEPT"
+      ],
+      "actual_failures": [
+        "EP-INSTALLED"
+      ],
+      "counts": [
+        10,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B13:disabled",
+      "expected_failures": [
+        "FT-INSTALLED",
+        "FT-NOT-ON-PAPER-LAPTOP",
+        "FT-NOT-ON-PAPER-PHONE",
+        "FT-NOT-ON-SCREEN-LAPTOP",
+        "FT-NOT-ON-SCREEN-PHONE"
+      ],
+      "actual_failures": [
+        "FT-INSTALLED",
+        "FT-NOT-ON-PAPER-LAPTOP",
+        "FT-NOT-ON-PAPER-PHONE",
+        "FT-NOT-ON-SCREEN-LAPTOP",
+        "FT-NOT-ON-SCREEN-PHONE"
+      ],
+      "counts": [
+        5,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B13.1:disabled",
+      "expected_failures": [
+        "TM-INSTALLED",
+        "TM-NOT-IN-TAB-BAR-LAPTOP",
+        "TM-NOT-IN-TAB-BAR-PHONE"
+      ],
+      "actual_failures": [
+        "TM-INSTALLED",
+        "TM-NOT-IN-TAB-BAR-LAPTOP",
+        "TM-NOT-IN-TAB-BAR-PHONE"
+      ],
+      "counts": [
+        9,
+        12
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": false
+}

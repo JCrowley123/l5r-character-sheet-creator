@@ -1,0 +1,23 @@
+  detail RF-INSTALLED: {"installed":false,"cls":false}
+  detail RF-PAGE-FITS-LAPTOP: 763
+  detail RF-FIVE-EQUAL-CARDS-LAPTOP: {"wrap":{"left":15,"right":688,"top":1324,"width":673,"height":225},"cards":[{"left":15,"right":160,"top":1324,"width":145,"height":225},{"left":174,"right":333,"top":1324,"width":158,"height":225},{"left":347,"right":442,"top":1324,"width":95,"height":225},{"left":456,"right":604,"top":1324,"width":149,"height":225},{"left":618,"right":763,"top":1324,"width":144,"height":225}]}
+  detail RF-TRAIT-VALUES-PRINT-LAPTOP: [{"v":"2","w":44},{"v":"2","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"2","w":44},{"v":"4","w":44}]
+  detail RF-CLASS-IS-THE-CHANGE: {"without":763,"with":763}
+  detail RF-PAGE-FITS-PHONE: 763
+  detail RF-FIVE-EQUAL-CARDS-PHONE: {"wrap":{"left":15,"right":688,"top":1324,"width":673,"height":225},"cards":[{"left":15,"right":160,"top":1324,"width":145,"height":225},{"left":174,"right":333,"top":1324,"width":158,"height":225},{"left":347,"right":442,"top":1324,"width":95,"height":225},{"left":456,"right":604,"top":1324,"width":149,"height":225},{"left":618,"right":763,"top":1324,"width":144,"height":225}]}
+  detail RF-TRAIT-VALUES-PRINT-PHONE: [{"v":"2","w":44},{"v":"2","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"3","w":44},{"v":"2","w":44},{"v":"4","w":44}]
+FAIL RF-INSTALLED
+PASS RF-SCREEN-UNCHANGED-LAPTOP
+FAIL RF-PAGE-FITS-LAPTOP
+FAIL RF-FIVE-EQUAL-CARDS-LAPTOP
+PASS RF-TRAIT-NAMES-WHOLE-LAPTOP
+FAIL RF-TRAIT-VALUES-PRINT-LAPTOP
+FAIL RF-CLASS-IS-THE-CHANGE
+PASS RF-NO-ERRORS-LAPTOP
+PASS RF-SCREEN-UNCHANGED-PHONE
+FAIL RF-PAGE-FITS-PHONE
+FAIL RF-FIVE-EQUAL-CARDS-PHONE
+PASS RF-TRAIT-NAMES-WHOLE-PHONE
+FAIL RF-TRAIT-VALUES-PRINT-PHONE
+PASS RF-NO-ERRORS-PHONE
+6/14 checks passed

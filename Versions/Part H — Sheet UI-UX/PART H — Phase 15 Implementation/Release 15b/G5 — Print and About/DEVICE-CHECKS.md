@@ -156,4 +156,4 @@ Anything that looks wrong, or a change you want on a Revise: write it here, in t
 
 ## The owner's results
 
-Not yet run.
+7 December 2026 (doc rev 88), after the "Which print to use" paragraph was added: **all 33 checks Pass on both the iPhone (Safari) and the laptop (Edge)**, the optional rows included, and the Decision is **Accept** for all nine units (B12, B12.1, B12.2, B12.3, B12.4, B12.5, B12.6, B13, B13.1). No comments. The owner's words: "All passes and I accept them", and "I am happy to move to the qualify part and then the go live".

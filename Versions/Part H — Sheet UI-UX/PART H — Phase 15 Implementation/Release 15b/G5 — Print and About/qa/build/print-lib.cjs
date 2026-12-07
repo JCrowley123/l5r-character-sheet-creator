@@ -65,10 +65,13 @@ async function pages(p) {
   const pdf = await p.pdf({format: 'A4'});
   return (pdf.toString('latin1').match(/\/Type\s*\/Page(?![s\w])/g) || []).length;
 }
-// The same reading with the unit's body class off and on (the class is the unit's whole effect).
+// The same reading with the unit's body class off and on (the class is the unit's whole effect). The class goes back
+// only if the sheet had it: a sheet with the unit's switch off must stay without it, or every later reading would test
+// the harness's class rather than the sheet's (found by qualification's variant discovery, 7 December 2026).
 async function withoutClass(p, cls, read) {
-  await p.evaluate(c => document.body.classList.remove(c), cls); await settle(p);
-  try { return await read(); } finally { await p.evaluate(c => document.body.classList.add(c), cls); await settle(p); }
+  const had = await p.evaluate(c => { const h = document.body.classList.contains(c); document.body.classList.remove(c); return h; }, cls);
+  await settle(p);
+  try { return await read(); } finally { if (had) { await p.evaluate(c => document.body.classList.add(c), cls); await settle(p); } }
 }
 
 let SHEET = null;

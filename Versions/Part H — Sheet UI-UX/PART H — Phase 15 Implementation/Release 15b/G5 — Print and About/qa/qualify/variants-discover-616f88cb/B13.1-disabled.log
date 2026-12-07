@@ -1,0 +1,16 @@
+  detail TM-INSTALLED: {"installed":false,"cls":false}
+  detail TM-NOT-IN-TAB-BAR-LAPTOP: [["Identity",true,1,false],["Clan & School",true,1,false],["Combat",true,1,false],["Background",true,1,false]]
+  detail TM-NOT-IN-TAB-BAR-PHONE: [["Identity",true,1,false],["Clan & School",true,1,false],["Combat",true,1,false],["Background",true,1,false]]
+FAIL TM-INSTALLED
+FAIL TM-NOT-IN-TAB-BAR-LAPTOP
+PASS TM-WATERMARK-STAYS-LAPTOP
+PASS TM-TABS-DO-NOT-MOVE-LAPTOP
+PASS TM-CLASS-IS-THE-CHANGE
+PASS TM-PAPER-UNCHANGED-LAPTOP
+PASS TM-NO-ERRORS-LAPTOP
+FAIL TM-NOT-IN-TAB-BAR-PHONE
+PASS TM-WATERMARK-STAYS-PHONE
+PASS TM-TABS-DO-NOT-MOVE-PHONE
+PASS TM-PAPER-UNCHANGED-PHONE
+PASS TM-NO-ERRORS-PHONE
+9/12 checks passed
