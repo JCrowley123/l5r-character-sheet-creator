@@ -1,6 +1,6 @@
 # Release 15b group 4: hand-over (6 December 2026)
 
-Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The owner answered the check-8 card (6 December: Approve, Approve, Keep the filters), and B19 revision 1 is built and light-checked; its short device check passed (6 December: 6/6 Pass on both devices, Accept). Qualification passed (6 December: the chain after one harness correction, then both full passes first time); go-live and the ledger wait on the owner's word.** The ledger is not touched yet.
+Branch `claude/affectionate-chebyshev-7353d2` (not on `main`). The owner's word: "Build here" (build through the preview stage, then stop for the device round). The parent session relayed the owner's word "Build group 4 in that session"; light checks, a device round, then qualify and go live, each only on the owner's word. **The build stage and the device round are done (all four units accepted). The removability double-check passed. The owner answered the check-8 card (6 December: Approve, Approve, Keep the filters), and B19 revision 1 is built and light-checked; its short device check passed (6 December: 6/6 Pass on both devices, Accept). Qualification passed (6 December: the chain after one harness correction, then both full passes first time). Live on 7 December, on the owner's word ("Go live"); the ledger, roadmap and CLAUDE.md are updated.**
 
 ## Built
 
@@ -67,9 +67,32 @@ The owner's word: "start qualification for group 4 now". Behaviour tier: the cha
 
 **Lesson for later groups:** a check that compares where something sits on a carousel page should measure it against that page, not the screen. Where the track comes to rest is not exact: it can stop 1 px off a page, and at 4× CPU the settle answer comes before it rests. An older harness that reads screen positions and has never run under a CPU throttle can meet this the first time it does.
 
+## Production
+
+**7 December 2026 · group 4 live (Claude).** On the owner's word ("Go live"), `main` was fast-forwarded from `c9e3e90b` to `42088236` at 00:01:17 UTC, with no merge commit and no force (25 commits).
+
+Production checks:
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`, 00:03 UTC; `qa/verify-live-files.log`).
+  - Deployed page `5d623ccc31feb35d673c05960df2abdb98f33259fd833e4967c401621c738a82`, 17,894,601 bytes (the same bytes as B19 revision 1's preview).
+  - Application `099e5041…24fb`.
+  - Service worker build `440dfa641c37c8a5`.
+- **Harnesses:** 194 application harnesses passed **7,080/7,080** on the downloaded production files (finished 00:31 UTC).
+  - Group 3's go-live set (186 harnesses, 6,929 checks; its lists read from group 3's folder), with B18.2's harness as corrected at qualification.
+  - Group 4 adds its four harnesses (B19 21, B07 17, B08 18, B08.1 21 checks), run as `qa/verify-preview.py` runs them, and the four leaves of its light set not already among them, through `qa/light-run.cjs`: Station and Shapeshifter Reference Entries (10), Characters Screen Top Bar (30), App Bar's dependency harness (14), and Gift of the Lady per School and Imperial Histories Volumes (20).
+- **Browser/offline smoke:** **22/22** (00:31 UTC).
+
+**Evidence:**
+- [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log) and [qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json);
+- `qa/verify-live.log`, `qa/browser-smoke.log`, and the files-only check before them.
+
+**How they ran:** on the downloaded production files, with `qa/verify-live.py` (group 3's script with the four units added) and the Older School Choices browser smoke.
+
+The ledger (MD and HTML: header, parts 1, 2, 3, 4 and one entry at the top of part 6), the roadmap and a CLAUDE.md line are updated. The ledger page is not republished; that waits for the owner.
+
 ## Next
 
-1. On the owner's word: go-live (to `main`, then the production check) and the ledger. Qualification passed on 6 December (above).
+1. ~~On the owner's word: go-live and the ledger~~: done (7 December; see [Production](#production)). Next: Release 15b group 5 (B12, B13), mock-ups first, on the owner's word.
 
 ## How to run things
 

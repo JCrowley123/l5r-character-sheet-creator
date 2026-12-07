@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **5 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
+Updated **7 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
 
 **Contents**
 
@@ -22,17 +22,18 @@ Updated **5 December 2026** (Claude). Reorganised on 23 November 2026 at the own
 
 ## 1. Now
 
-- **Live:** Release 15b group 3 (B06, B10, B11, B11.1, B16 and B06.1: reference text), on top of the B18 group, 15b groups 1 and 2 and all 26 units of Release 15a. It went live on 4 December 2026 (`main` `8cfd4c95`, application `598a70f0…a727`). On the live files, 186 harnesses passed 6,929/6,929 checks, and the browser and offline test passed 22/22.
-- **Waiting on you:** nothing at the moment. B19, Search's bar at the top, is paused on your word ("Not yet") until you say to resume it.
-- **Next:** Release 15b group 4 (B07 and B08, behaviour), mock-ups first. What is next has the rest of the order.
-- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group and at most about 61 for group 3, each from its mock-ups to its go-live. Other sessions ran in those windows, so the two groups' own shares are lower. The weekly meter read 31% while these records were written, and it resets on 9 December at 01:00 UTC.
+- **Live:** Release 15b group 4 (B19, B07, B08 and B08.1: Search's controls), on top of group 3, the B18 group, 15b groups 1 and 2 and all 26 units of Release 15a. It went live on 7 December 2026 (`main` `42088236`, application `099e5041…24fb`). On the live files, 194 harnesses passed 7,080/7,080 checks, and the browser and offline test passed 22/22.
+- **Waiting on you:** nothing at the moment.
+- **Next:** Release 15b group 5 (B12 and B13), mock-ups first. What is next has the rest of the order.
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3 and at most about 38 for group 4, each from its mock-ups to its go-live. Other sessions ran in those windows, so the three groups' own shares are lower. The weekly meter read 71% while these records were written, and it resets on 9 December at 01:00 UTC.
 
 ### Phase 15 so far
 
-Phase 15 is the UI consistency pass. Each finding is its own removable unit, and you accept it on your devices before it goes live. Release 15a is complete, and Release 15b's groups 1, 2 and 3 and the B18 group are live. Newest first; each group's name links to its handover.
+Phase 15 is the UI consistency pass. Each finding is its own removable unit, and you accept it on your devices before it goes live. Release 15a is complete, and Release 15b's groups 1 to 4 and the B18 group are live. Newest first; each group's name links to its handover.
 
 | Group | Units | Live | Full pass | Live checks | Points |
 |---|---|---|---|---|---:|
+| [15b group 4 · Search's controls](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G4 — Search Controls/HANDOVER.md>) | B19, B07, B08, B08.1 | 7 Dec | 7,797 / 7,647 ×2 | 7,080 + 22 | at most about 38 |
 | [15b group 3 · Reference text](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G3 — Reference Text/HANDOVER.md>) | B06, B10, B11, B11.1, B16, B06.1 | 4 Dec | 7,720 / 7,571 | 6,929 + 22 | at most about 61 |
 | [15b B18 group · One name per button job](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/HANDOVER.md>) | B18, B18.1, B18.2, B18.3, B18.4 | 29 Nov | 7,644 / 7,489 | 6,378 + 22 | at most about 54 |
 | [15b group 2 · Action labels and wording](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G2 — Action Labels and Wording/HANDOVER.md>) | B01, B03, B05, B09 | 24 Nov | 7,562 / 7,432 | 6,263 + 22 | about 30 |
@@ -49,7 +50,7 @@ Phase 15 is the UI consistency pass. Each finding is its own removable unit, and
 | [15a A01 · One reminder per School choice](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A01 — One Reminder per School Choice/HANDOVER.md>) | A01 | 4 Nov | 6,805 / 6,701 ×2 | 411 + 24 | 8 |
 | **Release 15a in all** | **26 units** | 4–19 Nov |  |  | **229** |
 
-*Full pass:* the checks with the group in place, then with it removed. ×2 means two full passes. Every qualifying pass passed on its first execution; A02, G2 and G5 each had an earlier failure or stop, the B18 group's chain stopped once at its dependencies stage, and group 3's first full pass failed on one older check, recorded in their entries in part 6. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. *Points:* the Claude weekly meter; G2's 12 is Claude's build, and Codex qualified it.
+*Full pass:* the checks with the group in place, then with it removed. ×2 means two full passes. Every qualifying pass passed on its first execution; A02, G2 and G5 each had an earlier failure or stop, the B18 group's chain stopped once at its dependencies stage, group 3's first full pass failed on one older check, and group 4's chain stopped once at its 4× CPU screen, also on an older check, recorded in their entries in part 6. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. *Points:* the Claude weekly meter; G2's 12 is Claude's build, and Codex qualified it.
 
 Left out on purpose: A12 was withdrawn into the resistance phase, A18 was closed, and B02 was dropped at group 1's mock-ups.
 
@@ -65,15 +66,14 @@ Release 15b follows the [work order of 19 November 2026](https://claude.ai/artif
 
 | Step | Units | State |
 |---|---|---|
-| **Group 4** | B07, B08 (behaviour) | Next, mock-ups first |
-| **Group 5** | B12, B13 | Waiting; takes A03's print note (B12) and the colophon's mon (B13) |
-| B19 · Search's bar at the top | B19 | Paused on your word ("Not yet"); approved at group 3's round 3 and built on its own branch, with one Search Focus timing failure open |
+| **Group 5** | B12, B13 | Next, mock-ups first; takes A03's print note (B12) and the colophon's mon (B13) |
+| Group 4 · Search's controls | B19, B07, B08, B08.1 | Live on 7 December; B19 resumed as B07's answer and revised once from your device-round note; B08.1 split from B08 at the build |
 | Group 3 · Reference text | B06, B10, B11, B11.1, B16, B06.1 | Live on 4 December; B11.1 added at the mock-ups, B06.1 from your device-round notes |
 | B18 group · One name per button job | B18, B18.1, B18.2, B18.3, B18.4 | Live on 29 November; B18.3 and B18.4 came from your device-round notes |
 | Group 2 | B01, B03, B05, B09 | Live on 24 November; B01 and B03 revised in a narrow round 2 |
 | Group 1 | A14, B04, B14, B17 | Live on 23 November; B02 dropped |
 
-15b was re-estimated on 19 November at about 120 weekly points (85–182), before B18 was added. Group 1 used about 25 and group 2 about 30; the B18 group used at most about 54, and group 3 at most about 61 against its 20 (14–30): it grew by B11.1, B06.1 and B19's boards and paused build, and ran its full pass twice.
+15b was re-estimated on 19 November at about 120 weekly points (85–182), before B18 was added. Group 1 used about 25 and group 2 about 30; the B18 group used at most about 54, and group 3 at most about 61 against its 20 (14–30): it grew by B11.1, B06.1 and B19's boards and paused build, and ran its full pass twice. Group 4 used at most about 38 against its 28 (20–42), with B19's finish and revision; its qualification needed one older check corrected before its two full passes.
 
 ### After Phase 15
 
@@ -94,6 +94,7 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 
 | Work | When | Points |
 |---|---|---:|
+| Release 15b group 4, mock-ups to go-live (with B19's finish and revision 1) | 5–7 Dec 2026 | at most about 38 |
 | Release 15b group 3, mock-ups to go-live (with B19's boards and paused build) | 30 Nov – 4 Dec 2026 | at most about 61 |
 | Release 15b B18 group, mock-ups to go-live | 25–29 Nov 2026 | at most about 54 |
 | Release 15b group 2 | 23–24 Nov 2026 | about 30 |
@@ -101,9 +102,9 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 | The review after Release 15a | 19 Nov 2026 | about 4 |
 | Release 15a, 26 units (by group in part 1) | 4–19 Nov 2026 | about 229 |
 | Everything before Phase 15: the phases, then Cycles 1 to 8 | 9 Sep – 4 Nov 2026 | about 830 |
-| **Planned:** the rest of Release 15b (groups 4 and 5) | from December 2026 | about 60 (42–92) |
+| **Planned:** the rest of Release 15b (group 5) | from December 2026 | about 32 (22–50) |
 
-15a was planned at 94 (58–150) and cost about 229. 15b was estimated on 19 November at about 120 (85–182) in all: groups 1 and 2 at 40 (29–60), group 3 at 20 (14–30), group 4 at 28 (20–42) and group 5 at 32 (22–50). Groups 1 and 2 used about 55. Group 3 used at most about 61, three times its estimate: it grew by B11.1 and B06.1 (revised once), took B19's boards and its paused build, and ran its full pass twice. Its figure is the weekly meter from 64% at its first board on 30 November to 94% on 1 December (30), then from the weekly reset on 2 December to 31% while these records were written (31), with other sessions' work in the same windows. The rest of 15b, groups 4 and 5, is estimated at about 60 (42–92). B18 was added to 15b after that estimate, at group 1's mock-ups, and is counted on its own: its inventory (about 12) is inside group 1's figure, and its build to go-live is at most about 54, with other sessions' work in the same window.
+15a was planned at 94 (58–150) and cost about 229. 15b was estimated on 19 November at about 120 (85–182) in all: groups 1 and 2 at 40 (29–60), group 3 at 20 (14–30), group 4 at 28 (20–42) and group 5 at 32 (22–50). Groups 1 and 2 used about 55. Group 3 used at most about 61, three times its estimate: it grew by B11.1 and B06.1 (revised once), took B19's boards and its paused build, and ran its full pass twice. Its figure is the weekly meter from 64% at its first board on 30 November to 94% on 1 December (30), then from the weekly reset on 2 December to 31% while these records were written (31), with other sessions' work in the same windows. Group 4 used at most about 38 against its 28 (20–42): it took in B19 (finished, then revised once from the device round), split B08.1 from B08, and needed one older check corrected, with two scoped proofs, before its two full passes. Its figure is the weekly meter from 33% before its first board on 5 December to 71% while these records were written, with no weekly reset between and other sessions' work in the same window. The rest of 15b, group 5, is estimated at about 32 (22–50). B18 was added to 15b after that estimate, at group 1's mock-ups, and is counted on its own: its inventory (about 12) is inside group 1's figure, and its build to go-live is at most about 54, with other sessions' work in the same window.
 
 Not counted in 15a: A12's resistance mock-ups (about 7) and Claude's share of the resistance rules read (about 13), which moved to the resistance phase. On 13 November the meter fell from about 99% to 58% with no weekly reset, so 15a's figures add the stretches on either side.
 
@@ -355,7 +356,7 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
-- **B19 · Search's bar at the top.** Approved at group 3's round 3: a bar at the top of Search that hides while you scroll down, with no gap above or beside it. Built on its own branch (`claude/release-15b-b19`), with one Search Focus timing failure open; when resumed it moves onto B06.1 revision 1. *Paused 3 Dec on your word ("Not yet") · when you say.*
+- **Left from group 4.** Two lessons for later groups: a check that compares where something sits on a carousel page measures it against that page, not the screen (the carousel can rest a pixel off a page, and on a slow processor reports it has settled before it rests); and a check of typing types key by key (B19's harness filled the box at once and missed both faults the device round found). *Raised 5–6 Dec (group 4) · from group 5.*
 - **Left from group 3.** A lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. (Its two checks to tidy were done on 5 December.) *Raised 1–4 Dec (group 3) · from group 4.*
 - **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · for your choice.*
 - **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · a unit of its own, from B18's inventory.*
@@ -1657,6 +1658,30 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 7 December 2026 — Claude: Release 15b group 4 (B19, B07, B08, B08.1) qualified and live
+
+**7 December 2026 · Release 15b group 4 live (Claude).** On the owner's word ("Go live", to the question "Shall I take group 4 live and update the ledger?"), `main` was fast-forwarded from `c9e3e90b` to `42088236` at 00:01 UTC without a merge commit or force (25 commits). Production: all seven deployed files match the qualified build (application `099e5041…24fb`, deployed page `5d623ccc31fe…`, service worker build `440dfa641c37c8a5`); 194 application harnesses passed 7,080/7,080 on the downloaded production files (group 3's go-live set, plus group 4's four harnesses and the four of its light set not already among them, each counted once); the browser/offline smoke passed 22/22. [Group 4 handover](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/G4 — Search Controls/HANDOVER.md>).
+
+**6 December 2026 · Release 15b group 4 qualified (Claude).** Release 15b's Search-controls group is four behaviour units on one branch, markers `PART H PHASE 15.2.15` to `15.2.17`, with `15.2.17.1`: B19 (Search's Bar at the Top: once Search is scrolled, one bar at the top holds "‹ Back", the search box and "Home"; it slides away while you scroll down and comes back when you scroll up; approved at group 3's round 3 and paused there, then resumed here as B07's answer), B07 (Filters in Search's Bar: in a list with filters the bar gets "Filters", which opens the list's own filters under it and shows how many are on), B08 (More Filters: Advantages' and Ancestors' Cost, Disadvantages' Value and Weapons' Type, renamed "Item type", move into a "More filters" box, so Skill is the one weapon filter in view) and B08.1 (Clans or Families: Search's Clans & Families list can show All, Clans or Families; split from B08 at the build, so either can come out alone). The board (5 December, eight cards) was answered as recommended, except that Skill's names stay as they are. At the device round on 5 December every check passed on both devices (36/36) and all four units were accepted; its one comment, on check 8, became B19's revision 1 (typed results open at their top; typing from an entry keeps every letter and the list's filters), approved on its card and accepted at a short device check (6/6 on both devices, 6 December). Before qualifying, at the owner's request, every combination of the four units was removed in every order (34 orders over 11 combinations): the order never mattered.
+
+Qualification ran at the behaviour tier, on the owner's word ("start qualification for group 4 now"). The chain (18:15 to 19:49 UTC) passed group removal 26/26, the 14 negative variants on their pins and dependencies 4/4, then **stopped** at the 4× CPU screen, 200/201: the failed leaf was not one of the group's but B18.2's harness, 10/11 on `IE-OTHERS-STAY-PHONE`, in its first run under a CPU throttle. The check compared screen positions, and at 4× CPU the carousel reports it has settled while its track is still a few pixels past the page; group 3 as live fails it the same way, and nothing a user sees changes. The chain was kept as it ran and not run again. A first correction (wait for the track to rest exactly on its page) failed its scoped proof 2/6, because the carousel can rest a pixel off a page even at normal speed; it was withdrawn and its proof kept. On the owner's word ("Yes, go ahead") the check now reads each i against its own page (test only, same ids and count, recorded in B18.2's README); its scoped proof passed 6/6, and a continuation checked that nothing else had changed. Both full passes then passed first time (21:41 to 23:42 UTC): candidate **7,797/7,797** (228 leaves) and retained **7,647/7,647** (222 leaves), the group removed rebuilding group 3 as live `598a70f0…a727` exactly each time.
+
+*What was next:*
+
+**7 December 2026 · after 15b group 4 (Claude).** Next: Release 15b group 5 (B12, B13), mock-ups first, on the owner's word. It is Release 15b's last group.
+
+*Cost:*
+
+**7 December 2026 · 15b group 4 (Claude).** From before the first board on 5 December to the go-live on 7 December, on a Pro plan, with no weekly reset between: weekly all models read 33% at 01:58 UTC on 5 December, before the board, and 71% while these records were written, so at most about 38 weekly points. That includes B19's finish and revision 1, the removability double-check, two scoped proofs, two full passes, and other sessions' work in the same window (group 3's check tidy-ups and the ledger's republishing on 5 December among it), which was not separated. The work order estimated 28 (20–42) for B07 and B08.
+
+*Parked or left open:*
+
+**7 December 2026 · left from 15b group 4 (Claude).** Nothing open from the group's own units: the code review's low findings stay as they are (its `qa/code-review.md`), and its finding 11 was settled by B19's revision 1. Two lessons for later groups: a check that compares where something sits on a carousel page measures it against that page, not the screen, because the carousel can rest a pixel off a page and, on a slow processor, reports it has settled before it rests; and a check of typing types key by key, because B19's harness filled the box at once and so missed both faults the device round found.
+
+*The summary at the top of the ledger then:*
+
+**7 December 2026 · Now (Claude).** Live: Release 15b group 4, on top of group 3, the B18 group, groups 1 and 2 and all 26 units of Release 15a (`main` `42088236`, application `099e5041…24fb`; 7,080/7,080 in 194 harnesses and 22/22 on the live files). Next: Release 15b group 5, mock-ups first. Phase 15 so far: about 288 weekly points, plus at most about 54 for B18, 61 for group 3 and 38 for group 4.
 
 ### 5 December 2026 — Claude: the two checks left from 15b group 3 tidied
 
