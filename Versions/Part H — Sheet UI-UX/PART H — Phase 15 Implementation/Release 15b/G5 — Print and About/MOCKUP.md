@@ -108,3 +108,9 @@ How it is read (Claude), with the two follow-up answers:
 - **Card 2.** The note agrees that no button prints, with pickers as the exception. Asked the same day, "Card 2 (buttons off the paper): you said no buttons print "unless it is a picker, for example Missing Limb". How should a picker print?", the owner chose **"Value only (Recommended)"**: a chosen value prints as plain text with no arrow; one not yet chosen (Missing Limb's "— choose —") prints as an empty line to write on. So card 2 is built as drawn.
 - **Cards 9, 10 and 11.** About is left out. Asked the same day, "You left About out (card 9) but approved card 10 (footer goes) and card 11 (mon leaves the tab bar and heads About). Without About, what should happen?", the owner chose **"Both just go (Recommended)"**: the mon leaves the tab bar and is shown nowhere else (the pages' faint mon watermark stays); the footer, its stale build line and its Export JSON advice go; no version or credits are shown on screen. The licence notices stay where they are today, in the build (the `src/vendor/licenses/` files and the PDF fragment's notices).
 - **What the approval covers.** On the board's terms it covers what the board shows, as amended above. The build, its device round, qualification and go-live each still need the owner's word.
+
+## Usage
+
+- Start of this session (00:42 UTC, 7 December): five-hour 24%, weekly 71% (Pro plan; the weekly meter resets at 01:00 UTC on 9 December).
+- At the board's publish and records (about 01:22 UTC): five-hour 63%, weekly 77%. The mock-up stage took about 6 weekly points of the group's estimated 32 (22–50).
+- After the answers were recorded (about 11:00 UTC, in a new five-hour window): five-hour 14%, weekly 80%. The mock-up stage took about 9 weekly points in all.
