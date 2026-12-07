@@ -8,7 +8,7 @@ Each check has Pass / Fail / Not run for the iPhone (Safari) and the laptop (Edg
 
 **Test character:** `G5 Kuni Shugenja (dense).json` (in `qa/device/`, and sent to the owner in the chat). It is Release 15a A03's dense character, the one every group 5 measurement was made on: a Crab Kuni Shugenja with many Skills, Advantages, Disadvantages, weapons, spells and equipment, including Seven Fortunes' Curse (Hotei), Lord Moon's Curse, a custom weapon and Missing Limb. Import it on each preview with Import JSON on the Characters screen, then open it.
 
-**How to print.** iPhone: Safari's Share button, then Print; the preview shows each page and the page count. Laptop: Edge, Ctrl+P, paper A4, scale Default, "Background graphics" as you normally print. Print to PDF or look at the preview; no paper is needed.
+**Which print to use** (added 7 December 2026, after the owner's first try produced the standard 4e sheet). B12 changes only the browser's own print, the one that prints the sheet as it looks on screen. The app's buttons no longer lead there: 🖨 Print / Export PDF, and Export to PDF in a character's ⋯ menu on the Characters screen, both make the standard 4e character sheet (the template export, since 25–27 October), which group 5 leaves alone. So a PDF made that way shows none of checks 1 to 32; only check 33 uses it. For every other "print", use the browser's own command. Laptop: Edge, Ctrl+P (or Edge's ⋯ menu, then Print), paper A4, scale Default. iPhone: open the link in Safari itself (an app opened from the Home Screen has no Print), then Safari's Share button (on newer iPhones it sits in Safari's ⋯ menu), then Print; the preview shows each page and the page count. No paper is needed.
 
 | Unit | Preview | Compared with | Checks |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Preview: [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-charact
 |---|---|
 | 31 | Print: 7 pages on A4 (the live app: 8), at full size |
 | 32 | Side by side with the live app's print, nothing of the character is missing: only the buttons, the six instructions, the ROLL heading, the two empty panels and the footer have gone |
-| 33 | Export to PDF (⋯ menu) makes the same template PDF as the live app |
+| 33 | Export to PDF (🖨 Print / Export PDF, or a character's ⋯ menu) makes the same standard 4e character sheet as the live app: same pages, same details filled in |
 
 No decision here: each unit has its own.
 
