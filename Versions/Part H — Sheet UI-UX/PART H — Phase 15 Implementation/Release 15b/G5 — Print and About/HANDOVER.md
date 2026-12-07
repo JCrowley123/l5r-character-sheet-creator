@@ -23,7 +23,7 @@
 
 ## Device round
 
-`DEVICE-CHECKS.md` (33 checks), test character `qa/device/G5 Kuni Shugenja (dense).json`.
+The owner's checklist: the Claude Doc [15b Group 5 Device Round Checklist](https://claude.ai/artifact/TCUR5jnPiodGy7rA2AMUM5) (group 4's structure, the owner's standard); mirror `DEVICE-CHECKS.md` (33 checks); test character `qa/device/G5 Kuni Shugenja (dense).json`.
 
 ## Tools (`qa/build/`)
 

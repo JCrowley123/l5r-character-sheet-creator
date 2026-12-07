@@ -2,7 +2,9 @@
 
 7 December 2026 (Claude). In the owner's default checklist style (1 December): one preview per unit, compared with the one before; each unit's preview link at the start of its section; a numbered table of checks (numbered across the group) with Pass / Fail / Not run per device and a Comments column after Laptop Edge; a decision per unit (Accept / Revise / Remove); Comments at the end.
 
-**The owner's checklist:** this file, until the Claude Doc is made; the owner's results are recorded here, verbatim, when they come.
+**The owner's checklist** is the Claude Doc [15b Group 5 Device Round Checklist](https://claude.ai/artifact/TCUR5jnPiodGy7rA2AMUM5), in the structure of group 4's (the owner's standard from 7 December 2026). This file mirrors it; the owner's results are recorded here, verbatim, when they come.
+
+Each check has Pass / Fail / Not run for the iPhone (Safari) and the laptop (Edge), and a Comments column; a **Decision** (Accept / Revise / Remove) follows each unit's table, and Comments end the doc.
 
 **Test character:** `G5 Kuni Shugenja (dense).json` (in `qa/device/`, and sent to the owner in the chat). It is Release 15a A03's dense character, the one every group 5 measurement was made on: a Crab Kuni Shugenja with many Skills, Advantages, Disadvantages, weapons, spells and equipment, including Seven Fortunes' Curse (Hotei), Lord Moon's Curse, a custom weapon and Missing Limb. Import it on each preview with Import JSON on the Characters screen, then open it.
 
@@ -19,7 +21,7 @@
 | B12.6 No empty panels on paper | [claude-release-15b-b12-6](https://claude-release-15b-b12-6.l5r-character-sheet-creator.pages.dev/) | B12.5 preview | 23–24 |
 | B13 The footer goes | [claude-release-15b-b13](https://claude-release-15b-b13.l5r-character-sheet-creator.pages.dev/) | B12.6 preview | 25–27 |
 | B13.1 The mon leaves the tab bar | [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/) | B13 preview | 28–30 |
-| The group together | [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/) | [the live app](https://l5r-character-sheet-creator.pages.dev/) | 31–33 |
+| The whole group | [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/) | [the live app](https://l5r-character-sheet-creator.pages.dev/) | 31–33 |
 
 Checked before sending: each preview serves its branch's build byte for byte, and on the last one every harness of the group and the light set pass on the deployed page (663/663; `qa/preview-checks/`). Each preview also contains every unit before it, so the last one shows the whole group. Rows marked (optional) can be left blank. A row that names one device: mark the other Not run.
 
@@ -136,7 +138,7 @@ Preview: [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-charact
 
 **Decision:** Accept / Revise / Remove
 
-### The group together
+### The whole group · 7 pages, nothing lost
 
 Preview: [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/), compared with [the live app](https://l5r-character-sheet-creator.pages.dev/). Test character open on both.
 
@@ -146,9 +148,11 @@ Preview: [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-charact
 | 32 | Side by side with the live app's print, nothing of the character is missing: only the buttons, the six instructions, the ROLL heading, the two empty panels and the footer have gone |
 | 33 | Export to PDF (⋯ menu) makes the same template PDF as the live app |
 
+No decision here: each unit has its own.
+
 ## Comments
 
-(For anything not tied to one check.)
+Anything that looks wrong, or a change you want on a Revise: write it here, in the Comments column, or comment on the row.
 
 ## The owner's results
 
