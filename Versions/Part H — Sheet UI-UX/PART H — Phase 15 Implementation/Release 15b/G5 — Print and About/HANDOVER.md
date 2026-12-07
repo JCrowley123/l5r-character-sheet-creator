@@ -19,6 +19,7 @@
 - `feature-dependencies.py`: exit 0 for all nine. Declared both ways: Phase 4.5.35 and Phase 4.5.36 (their removers refuse while B12.3 is present), Phase 9 (Part H) (B13.1), and two soft ones (the Hotei Where the Sheet Spends Void fix, B12.3; the Compact Characteristic Controls fix, B12.5).
 - Removal chain registry: nine entries after B08.1; `qa/test-chain.py` (`qa/test-chain-g5.log`).
 - Code review: `qa/code-review.md` (no correctness fault; two nits kept and guarded by harnesses).
+- Previews (`qa/build/verify-preview.py`, `verify-all.sh`; logs in `qa/preview-checks/`): every unit's preview serves its branch's build byte for byte (page, service worker, manifest, icons); on the whole group's preview (`claude-release-15b-b13-1`) the nine own harnesses and the light set pass on the deployed page, **663/663**.
 
 ## Device round
 

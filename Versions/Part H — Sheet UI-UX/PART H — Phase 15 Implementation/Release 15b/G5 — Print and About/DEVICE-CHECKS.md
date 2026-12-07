@@ -21,7 +21,7 @@
 | B13.1 The mon leaves the tab bar | [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/) | B13 preview | 28–30 |
 | The group together | [claude-release-15b-b13-1](https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/) | [the live app](https://l5r-character-sheet-creator.pages.dev/) | 31–33 |
 
-Each preview also contains every unit before it, so the last one shows the whole group. Rows marked (optional) can be left blank. A row that names one device: mark the other Not run.
+Checked before sending: each preview serves its branch's build byte for byte, and on the last one every harness of the group and the light set pass on the deployed page (663/663; `qa/preview-checks/`). Each preview also contains every unit before it, so the last one shows the whole group. Rows marked (optional) can be left blank. A row that names one device: mark the other Not run.
 
 ## The checks
 

@@ -1,0 +1,301 @@
+{
+  "commit": "30f46220aa89d4ea810bfacbf5aa93aaeb345e8f",
+  "ref": "claude/release-15b-b13-1",
+  "url": "https://claude-release-15b-b13-1.l5r-character-sheet-creator.pages.dev/",
+  "checked_utc": "2026-12-07T15:41:00.397665+00:00",
+  "source_sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
+  "page_sha256": "206c0a329aa01acee43b3aea1d94acd6396a487b84dff526858954aa8959c117",
+  "page_bytes": 17917216,
+  "service_worker_build": "536040cc14da90f7",
+  "units": [
+    "B12",
+    "B12.1",
+    "B12.2",
+    "B12.3",
+    "B12.4",
+    "B12.5",
+    "B12.6",
+    "B13",
+    "B13.1"
+  ],
+  "expected": {
+    "harnesses": 34,
+    "checks": 663
+  },
+  "harnesses": {
+    "B12 \u2014 The Rings Row Fits the Page/rings-fit-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "B12.1 \u2014 No Buttons on Paper/no-buttons-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "B12.2 \u2014 No Roll Column on Paper/no-roll-column-harness.js": {
+      "counts": [
+        "13",
+        "13"
+      ],
+      "expected": 13,
+      "passed": true
+    },
+    "B12.3 \u2014 Screen Instructions Stay on Screen/screen-hints-harness.js": {
+      "counts": [
+        "13",
+        "13"
+      ],
+      "expected": 13,
+      "passed": true
+    },
+    "B12.4 \u2014 Advantages Beside Disadvantages/advantages-top-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "B12.5 \u2014 Sections Run On/sections-run-on-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "B12.6 \u2014 No Empty Panels on Paper/no-empty-panels-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "B13 \u2014 The Footer Goes/no-footer-harness.js": {
+      "counts": [
+        "10",
+        "10"
+      ],
+      "expected": 10,
+      "passed": true
+    },
+    "B13.1 \u2014 The Mon Leaves the Tab Bar/no-tab-bar-mon-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B06 \u2014 The School in One Line/qa/school-line-harness.js": {
+      "counts": [
+        "14",
+        "14"
+      ],
+      "expected": 14,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B06.1 \u2014 The Clan Picker in Line and the Badges' Ring i/qa/line-ring-harness.js": {
+      "counts": [
+        "15",
+        "15"
+      ],
+      "expected": 15,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/A14 \u2014 One Net Wound Penalty/qa/net-wound-harness.js": {
+      "counts": [
+        "17",
+        "17"
+      ],
+      "expected": 17,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15b/B04 \u2014 One Armor TN Breakdown/qa/armor-tn-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/AE3 \u2014 No XP Box or Remove on Automatic Entries/qa/automatic-entry-controls-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A04 \u2014 One Information Pattern/qa/info-pattern-harness.js": {
+      "counts": [
+        "35",
+        "35"
+      ],
+      "expected": 35,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A03 \u2014 Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js": {
+      "counts": [
+        "37",
+        "37"
+      ],
+      "expected": 37,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 15 Implementation/Release 15a/A02 \u2014 Floating Controls Above the Tabs/qa/floating-strip-harness.js": {
+      "counts": [
+        "23",
+        "23"
+      ],
+      "expected": 23,
+      "passed": true
+    },
+    "BUGFIX \u2014 Hotei Where the Sheet Spends Void/qa/hotei-auto-harness.js": {
+      "counts": [
+        "16",
+        "16"
+      ],
+      "expected": 16,
+      "passed": true
+    },
+    "Part H \u2014 Sheet UI-UX/PART H \u2014 Phase 9 Clan-Themed Look/qa/clan-theming-harness.js": {
+      "counts": [
+        "17",
+        "17"
+      ],
+      "expected": 17,
+      "passed": true
+    },
+    "PART K \u2014 Phase 12.7 Play Mode Combat/qa/combat-harness.js": {
+      "counts": [
+        "55",
+        "55"
+      ],
+      "expected": 55,
+      "passed": true
+    },
+    "PART K \u2014 Phase 12.8 Play Mode Toolbar/qa/toolbar-harness.js": {
+      "counts": [
+        "37",
+        "37"
+      ],
+      "expected": 37,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.5.35 Initiative Score/qa/initiative-score-harness.js": {
+      "counts": [
+        "20",
+        "20"
+      ],
+      "expected": 20,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.3 App Bar/qa/appbar-harness.js": {
+      "counts": [
+        "25",
+        "25"
+      ],
+      "expected": 25,
+      "passed": true
+    },
+    "BUGFIX \u2014 Printed Sheet Ring Layers/qa/print-harness.js": {
+      "counts": [
+        "8",
+        "8"
+      ],
+      "expected": 8,
+      "passed": true
+    },
+    "PART K \u2014 Phase 11.1 Export to PDF/qa/pdf-harness.js": {
+      "counts": [
+        "33",
+        "33"
+      ],
+      "expected": 33,
+      "passed": true
+    },
+    "BUGFIX \u2014 Printed Weapon Text/qa/printed-weapons-harness.js": {
+      "counts": [
+        "15",
+        "15"
+      ],
+      "expected": 15,
+      "passed": true
+    },
+    "BUGFIX \u2014 Printed Weapon Text/qa/dependency-harness.js": {
+      "counts": [
+        "12",
+        "12"
+      ],
+      "expected": 12,
+      "passed": true
+    },
+    "BUGFIX \u2014 Print Copies Cleanup/qa/print-copies-harness.js": {
+      "counts": [
+        "6",
+        "6"
+      ],
+      "expected": 6,
+      "passed": true
+    },
+    "BUGFIX \u2014 Printed Weapon Columns/qa/printed-weapon-columns-harness.js": {
+      "counts": [
+        "17",
+        "17"
+      ],
+      "expected": 17,
+      "passed": true
+    },
+    "BUGFIX \u2014 Printed Skills and Equipment Tables/qa/printed-skills-equipment-harness.js": {
+      "counts": [
+        "18",
+        "18"
+      ],
+      "expected": 18,
+      "passed": true
+    },
+    "PART I \u2014 Phase 4.5.36 Weakness and the Curse of Hotei/qa/weakness-hotei-harness.js": {
+      "counts": [
+        "45",
+        "45"
+      ],
+      "expected": 45,
+      "passed": true
+    },
+    "BUGFIX \u2014 Typed Initiative Is the Dice/qa/typed-initiative-harness.js": {
+      "counts": [
+        "11",
+        "11"
+      ],
+      "expected": 11,
+      "passed": true
+    },
+    "BUGFIX \u2014 Template PDF Export/qa/template-pdf-harness.js": {
+      "counts": [
+        "22",
+        "22"
+      ],
+      "expected": 22,
+      "passed": true
+    },
+    "BUGFIX \u2014 PDF Field Fit and Rules/qa/pdf-fit-harness.js": {
+      "counts": [
+        "17",
+        "17"
+      ],
+      "expected": 17,
+      "passed": true
+    }
+  },
+  "files_only": false,
+  "passed": true
+}

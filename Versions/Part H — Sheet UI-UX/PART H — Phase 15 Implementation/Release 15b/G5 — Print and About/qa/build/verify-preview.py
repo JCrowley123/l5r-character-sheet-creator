@@ -33,7 +33,10 @@ UNITS = [('B12', 'PART H PHASE 15.2.18', R15B / 'B12 — The Rings Row Fits the 
          ('B13', 'PART H PHASE 15.2.25', R15B / 'B13 — The Footer Goes/qa/no-footer-harness.js'),
          ('B13.1', 'PART H PHASE 15.2.26', R15B / 'B13.1 — The Mon Leaves the Tab Bar/qa/no-tab-bar-mon-harness.js')]
 # Each unit's count is read from its own pinned list (a revision that changes the pins cannot leave a stale number).
-UNITS = [(u, m, h, len(json.load(open(h.parent / 'expected-checks.json', encoding='utf-8'))['checks'])) for u, m, h in UNITS]
+def pinned(h):
+    data = json.load(open(h.parent / 'expected-checks.json', encoding='utf-8'))
+    return len(data['checks'] if isinstance(data, dict) else data)
+UNITS = [(u, m, h, pinned(h)) for u, m, h in UNITS]
 # The light set and its counts as the group's own build gave them (qa/light-g5.out).
 LIGHT = [(m.group(3), int(m.group(2))) for m in re.finditer(r'^OK\s+(\d+)/(\d+)\s+(.+?)\s+\(\d+ s\)$',
          (QA.parent / 'light-g5.out').read_text(encoding='utf-8'), re.M)]
