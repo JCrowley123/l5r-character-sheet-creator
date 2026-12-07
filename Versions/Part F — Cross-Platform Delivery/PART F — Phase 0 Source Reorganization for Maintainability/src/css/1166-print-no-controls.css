@@ -1,0 +1,20 @@
+/* PART H PHASE 15.2.19 — Release 15b, B12.1: no buttons on paper (group 5's board, card "b12controls": the owner, 7
+   December 2026, "Change it": none of the buttons print, unless it is a picker, for example Missing Limb; then "Value
+   only"). Every button in the sheet's sections leaves the paper except the Void and spell-slot circles (kept for a pen)
+   and the Affinity and Deficiency badges (they show a value; only their i goes). A picker prints its value only, with
+   no arrow; a picker with nothing chosen ("— choose —", "— No Ancestor —") prints as an empty line, its underline kept.
+   Waits for body.pc19-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.pc19-on .section button:not(.void-pip):not(.spell-pip):not(.spell-bonus-pip):not(.school-affinity-badge),
+  html body.pc19-on .section .school-affinity-badge .badge-hint {
+    display: none !important;
+  }
+  html body.pc19-on .section select {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    background-image: none !important;
+  }
+  html body.pc19-on .section select:has(option:checked[value=""]) {
+    color: transparent !important;
+  }
+}

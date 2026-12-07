@@ -1,0 +1,16 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js "PART H PHASE 15.2.24" --also ep24-on
+fragment : src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js
+marker   : PART H PHASE 15.2.24
+surface  : 3 name(s) -- EP24, PRINT_WITHOUT_EMPTY_PANELS_ENABLED, ep24-on
+
+src\css\1171-print-no-empty-panels.css
+    own      4  [PART H PHASE 15.2.24 +3]  body holds nothing else; a panel that ever holds something that prints is kept. Waits for body.e
+    own      7  [PART H PHASE 15.2.24 +6]  html body.ep24-on #stanceDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden
+    own      8  [PART H PHASE 15.2.24 +7]  html body.ep24-on #voidDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden])
+
+src\sheet\210-test-seam-and-init.js
+    own   1110  [PART H PHASE 15.2.24 +1]  if(typeof EP24 === 'object' && EP24) Object.assign(window.__L5R_TEST__, {EP24, PRINT_WITHOUT_EMP
+    own   1111  [PART H PHASE 15.2.24 +2]  // END EP24 print-no-empty-panels-seam
+
+every reference is inside a block PART H PHASE 15.2.24 owns -- surgical removal covers all of them.
+exit 0

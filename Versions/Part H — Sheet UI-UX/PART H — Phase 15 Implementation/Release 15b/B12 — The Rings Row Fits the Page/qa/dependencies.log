@@ -1,0 +1,18 @@
+$ python qa/feature-dependencies.py src/sheet/209.999999999999999999998-feat-print-rings-fit.js "PART H PHASE 15.2.18" --also rf18-on
+fragment : src/sheet/209.999999999999999999998-feat-print-rings-fit.js
+marker   : PART H PHASE 15.2.18
+surface  : 3 name(s) -- PRINT_RINGS_FIT_ENABLED, RF18, rf18-on
+
+src\css\1165-print-rings-fit.css
+    own      5  [PART H PHASE 15.2.18 +4]  Waits for body.rf18-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+    own      7  [PART H PHASE 15.2.18 +6]  html body.rf18-on.car-active .car-page .rings {
+    own     11  [PART H PHASE 15.2.18 +10]  html body.rf18-on.car-active .car-page .rings > .ring-card {
+    own     16  [PART H PHASE 15.2.18 +15]  html body.rf18-on.car-active .car-page .rings .trait-row label {
+    own     20  [PART H PHASE 15.2.18 +19]  html body.rf18-on.car-active .car-page .rings .trait-row input {
+
+src\sheet\210-test-seam-and-init.js
+    own   1092  [PART H PHASE 15.2.18 +1]  if(typeof RF18 === 'object' && RF18) Object.assign(window.__L5R_TEST__, {RF18, PRINT_RINGS_FIT_E
+    own   1093  [PART H PHASE 15.2.18 +2]  // END RF18 print-rings-fit-seam
+
+every reference is inside a block PART H PHASE 15.2.18 owns -- surgical removal covers all of them.
+exit 0

@@ -1,0 +1,11 @@
+/* PART H PHASE 15.2.24 — Release 15b, B12.6: no empty panels on paper (group 5's board, card "b12empty", approved by
+   the owner on 7 December 2026). Everything in the Combat page's Stance and Void panels is a screen control the print
+   already leaves off (marked print-hide), so on paper each is a title over an empty box. Each leaves the paper while its
+   body holds nothing else; a panel that ever holds something that prints is kept. Waits for body.ep24-on, which this
+   unit's switch sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.ep24-on #stanceDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden]))),
+  html body.ep24-on #voidDetails:not(:has(> .combat-details-body > :not(.print-hide):not([hidden]))) {
+    display: none !important;
+  }
+}

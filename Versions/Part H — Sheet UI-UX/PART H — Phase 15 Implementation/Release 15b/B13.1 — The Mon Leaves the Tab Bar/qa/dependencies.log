@@ -1,0 +1,15 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js "PART H PHASE 15.2.26" --also tm26-on
+fragment : src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js
+marker   : PART H PHASE 15.2.26
+surface  : 3 name(s) -- TAB_BAR_MON_REMOVED_ENABLED, TM26, tm26-on
+
+src\css\1173-no-tab-bar-mon.css
+    own      5  [PART H PHASE 15.2.26 +4]  body.tm26-on, which this unit's switch sets. */
+    own      6  [PART H PHASE 15.2.26 +5]  html body.tm26-on #clanMonColophon {
+
+src\sheet\210-test-seam-and-init.js
+    own   1116  [PART H PHASE 15.2.26 +1]  if(typeof TM26 === 'object' && TM26) Object.assign(window.__L5R_TEST__, {TM26, TAB_BAR_MON_REMOV
+    own   1117  [PART H PHASE 15.2.26 +2]  // END TM26 no-tab-bar-mon-seam
+
+every reference is inside a block PART H PHASE 15.2.26 owns -- surgical removal covers all of them.
+exit 0

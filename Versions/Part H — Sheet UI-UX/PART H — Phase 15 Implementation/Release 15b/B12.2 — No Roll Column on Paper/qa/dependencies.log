@@ -1,0 +1,16 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999982-feat-print-no-roll-column.js "PART H PHASE 15.2.20" --also rc20-on
+fragment : src/sheet/209.9999999999999999999982-feat-print-no-roll-column.js
+marker   : PART H PHASE 15.2.20
+surface  : 3 name(s) -- PRINT_WITHOUT_ROLL_COLUMN_ENABLED, RC20, rc20-on
+
+src\css\1167-print-no-roll-column.css
+    own      4  [PART H PHASE 15.2.20 +3]  leave the paper; the other columns take the room. Waits for body.rc20-on, which this unit's swit
+    own      7  [PART H PHASE 15.2.20 +6]  html body.rc20-on #skillsTable > thead > tr > th:nth-last-child(2),
+    own      8  [PART H PHASE 15.2.20 +7]  html body.rc20-on #skillsTable > tbody > tr > td:has(> .sk-roll) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1098  [PART H PHASE 15.2.20 +1]  if(typeof RC20 === 'object' && RC20) Object.assign(window.__L5R_TEST__, {RC20, PRINT_WITHOUT_ROL
+    own   1099  [PART H PHASE 15.2.20 +2]  // END RC20 print-no-roll-column-seam
+
+every reference is inside a block PART H PHASE 15.2.20 owns -- surgical removal covers all of them.
+exit 0

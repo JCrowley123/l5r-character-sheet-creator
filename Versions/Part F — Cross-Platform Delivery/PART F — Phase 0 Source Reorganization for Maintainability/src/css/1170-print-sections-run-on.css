@@ -1,0 +1,37 @@
+/* PART H PHASE 15.2.23 — Release 15b, B12.5: sections run on (group 5's board, card "b12flow", approved by the owner on
+   7 December 2026). Today every section is kept whole on one page, so a long one jumps to a new page and leaves the one
+   before half empty. With this a section may run on to the next page, but one thing is never split: an entry or table
+   row, a Ring card or the Rings row, the Honour, Glory, Status and Taint boxes, a Combat panel, a spell-slot row, the Void
+   Points, a field; a heading is never left alone at a page's foot, nor a list's label away from its list. Waits for
+   body.ro23-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.ro23-on .section {
+    break-inside: auto !important;
+  }
+  html body.ro23-on .section h2,
+  html body.ro23-on .section h3,
+  html body.ro23-on .combat-summary {
+    break-after: avoid-page !important;
+  }
+  html body.ro23-on .entry,
+  html body.ro23-on tr,
+  html body.ro23-on .ring-card,
+  html body.ro23-on #ringsWrap,
+  html body.ro23-on .rank-block,
+  html body.ro23-on .cp7-card,
+  html body.ro23-on .field,
+  html body.ro23-on .combat-details,
+  html body.ro23-on .spell-slot-row,
+  html body.ro23-on .void-pts-block {
+    break-inside: avoid !important;
+  }
+  html body.ro23-on #advList,
+  html body.ro23-on #disadvList,
+  html body.ro23-on .entry-list {
+    break-before: avoid !important;
+  }
+  html body.ro23-on .grid.g-2 > div > label,
+  html body.ro23-on .grid.g-2 > div > .lbl {
+    break-after: avoid !important;
+  }
+}

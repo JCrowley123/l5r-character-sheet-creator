@@ -1,0 +1,15 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999987-feat-no-footer.js "PART H PHASE 15.2.25" --also ft25-on
+fragment : src/sheet/209.9999999999999999999987-feat-no-footer.js
+marker   : PART H PHASE 15.2.25
+surface  : 3 name(s) -- FOOTER_REMOVED_ENABLED, FT25, ft25-on
+
+src\css\1172-no-footer.css
+    own      4  [PART H PHASE 15.2.25 +3]  go: the Background page's own and the carousel's. Waits for body.ft25-on, which this unit's swit
+    own      5  [PART H PHASE 15.2.25 +4]  html body.ft25-on footer.note {
+
+src\sheet\210-test-seam-and-init.js
+    own   1113  [PART H PHASE 15.2.25 +1]  if(typeof FT25 === 'object' && FT25) Object.assign(window.__L5R_TEST__, {FT25, FOOTER_REMOVED_EN
+    own   1114  [PART H PHASE 15.2.25 +2]  // END FT25 no-footer-seam
+
+every reference is inside a block PART H PHASE 15.2.25 owns -- surgical removal covers all of them.
+exit 0

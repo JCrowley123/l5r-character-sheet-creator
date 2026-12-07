@@ -1,0 +1,23 @@
+/* PART H PHASE 15.2.18 — Release 15b, B12: the Rings row fits the page (group 5's board, card "b12rings", approved by
+   the owner on 7 December 2026). On paper the five Ring cards take five equal columns 8 px apart, each card 8 px in from
+   its sides, the trait names kept whole on one line (letter spacing .05em) and the trait boxes 30 px wide. Today the row
+   needs 763 px of a 703 px page: the browser shrinks the whole print to 93.5% and Earth is cut off at the paper's edge.
+   Waits for body.rf18-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.rf18-on.car-active .car-page .rings {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    column-gap: 8px !important;
+  }
+  html body.rf18-on.car-active .car-page .rings > .ring-card {
+    min-width: 0 !important;
+    padding: 12px 8px !important;
+    box-sizing: border-box !important;
+  }
+  html body.rf18-on.car-active .car-page .rings .trait-row label {
+    white-space: nowrap;
+    letter-spacing: .05em !important;
+  }
+  html body.rf18-on.car-active .car-page .rings .trait-row input {
+    width: 30px !important;
+  }
+}

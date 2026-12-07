@@ -1,0 +1,118 @@
+{
+ "B12": {
+  "sha256": "9515c87cf267f2b226700cfce300d07f071bb8f63e29a74139181f4c228f75d3",
+  "bytes": 17907918,
+  "summary": "6/14 checks passed",
+  "failed": [
+   "RF-INSTALLED",
+   "RF-PAGE-FITS-LAPTOP",
+   "RF-FIVE-EQUAL-CARDS-LAPTOP",
+   "RF-TRAIT-VALUES-PRINT-LAPTOP",
+   "RF-CLASS-IS-THE-CHANGE",
+   "RF-PAGE-FITS-PHONE",
+   "RF-FIVE-EQUAL-CARDS-PHONE",
+   "RF-TRAIT-VALUES-PRINT-PHONE"
+  ]
+ },
+ "B12.1": {
+  "sha256": "21ae180e136097dbadb75e53f4f47b2af14f337fe690f28dc7b56bc28ad7b8fd",
+  "bytes": 17907554,
+  "summary": "10/20 checks passed",
+  "failed": [
+   "PC-INSTALLED",
+   "PC-NO-BUTTONS-LAPTOP-PLAY",
+   "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-PLAY",
+   "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-PLAY",
+   "PC-NO-BUTTONS-LAPTOP-MANAGE",
+   "PC-CIRCLES-AND-BADGES-STAY-LAPTOP-MANAGE",
+   "PC-UNCHOSEN-EMPTY-LINE-LAPTOP-MANAGE",
+   "PC-NO-BUTTONS-PHONE-PLAY",
+   "PC-CIRCLES-AND-BADGES-STAY-PHONE-PLAY",
+   "PC-UNCHOSEN-EMPTY-LINE-PHONE-PLAY"
+  ]
+ },
+ "B12.2": {
+  "sha256": "238bd7f746723928adc426f5792730624de82fd2d0b829955ae952a78827f807",
+  "bytes": 17908360,
+  "summary": "6/13 checks passed",
+  "failed": [
+   "RC-INSTALLED",
+   "RC-NO-ROLL-HEADING-LAPTOP",
+   "RC-NO-DIE-CELLS-LAPTOP",
+   "RC-OTHER-CELLS-STAY-LAPTOP",
+   "RC-NO-ROLL-HEADING-PHONE",
+   "RC-NO-DIE-CELLS-PHONE",
+   "RC-OTHER-CELLS-STAY-PHONE"
+  ]
+ },
+ "B12.3": {
+  "sha256": "e54e144862ee7561f918ef764dd2bc7a5e5382c1882eca59f66a0d19abb3f378",
+  "bytes": 17906118,
+  "summary": "9/13 checks passed",
+  "failed": [
+   "SI-INSTALLED",
+   "SI-SIX-OFF-PAPER-LAPTOP",
+   "SI-ONLY-THE-INSTRUCTION-MARKED",
+   "SI-SIX-OFF-PAPER-PHONE"
+  ]
+ },
+ "B12.4": {
+  "sha256": "cb05580230008510a21a8950cba6f6dde56d0c0ca6765623e0b138edd0b83872",
+  "bytes": 17908628,
+  "summary": "7/11 checks passed",
+  "failed": [
+   "AT-INSTALLED",
+   "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-PLAY",
+   "AT-SIDE-BY-SIDE-AT-TOP-LAPTOP-MANAGE",
+   "AT-SIDE-BY-SIDE-AT-TOP-PHONE-PLAY"
+  ]
+ },
+ "B12.5": {
+  "sha256": "a2f38be979e64b1e8a8bbcba542b0da77979871da09f67ff7cbd5fd7f49e1ffc",
+  "bytes": 17907405,
+  "summary": "4/12 checks passed",
+  "failed": [
+   "RO-INSTALLED",
+   "RO-SECTIONS-MAY-BREAK-LAPTOP",
+   "RO-NOTHING-SPLIT-LAPTOP",
+   "RO-NO-HEADING-ALONE-LAPTOP",
+   "RO-FEWER-PAGES",
+   "RO-SECTIONS-MAY-BREAK-PHONE",
+   "RO-NOTHING-SPLIT-PHONE",
+   "RO-NO-HEADING-ALONE-PHONE"
+  ]
+ },
+ "B12.6": {
+  "sha256": "2eb402aa6f597cb12c526302b6e508c546ca4f891b354b841b12f934ded3a6a8",
+  "bytes": 17908234,
+  "summary": "7/11 checks passed",
+  "failed": [
+   "EP-INSTALLED",
+   "EP-EMPTY-PANELS-OFF-LAPTOP",
+   "EP-PANEL-WITH-CONTENT-KEPT",
+   "EP-EMPTY-PANELS-OFF-PHONE"
+  ]
+ },
+ "B13": {
+  "sha256": "910711d534eef6965aa11456c3f505ead45ad1a17bdee5fe2af5619f1467ab86",
+  "bytes": 17908585,
+  "summary": "5/10 checks passed",
+  "failed": [
+   "FT-INSTALLED",
+   "FT-NOT-ON-SCREEN-LAPTOP",
+   "FT-NOT-ON-PAPER-LAPTOP",
+   "FT-NOT-ON-SCREEN-PHONE",
+   "FT-NOT-ON-PAPER-PHONE"
+  ]
+ },
+ "B13.1": {
+  "sha256": "d62605f8de342ec9abd70790e17e363f01127bc8d353cbe42eab5a1a4378538e",
+  "bytes": 17908534,
+  "summary": "9/12 checks passed",
+  "failed": [
+   "TM-INSTALLED",
+   "TM-NOT-IN-TAB-BAR-LAPTOP",
+   "TM-NOT-IN-TAB-BAR-PHONE"
+  ]
+ }
+}

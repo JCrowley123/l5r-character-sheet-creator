@@ -1,0 +1,502 @@
+{
+ "buttons": [
+  {
+   "el": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity",
+   "text": "Affinity Earthⓘ",
+   "inSection": true,
+   "anc": "div#cfs_appliedAffinity.school-affinity-row < div#cfsSection.section < div.car-page-inner < section#car-panel-0.car-page"
+  },
+  {
+   "el": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency",
+   "text": "Deficiency Airⓘ",
+   "inSection": true,
+   "anc": "div#cfs_appliedAffinity.school-affinity-row < div#cfsSection.section < div.car-page-inner < section#car-panel-0.car-page"
+  },
+  {
+   "el": "button.void-pip.filled",
+   "text": "",
+   "inSection": true,
+   "anc": "div#voidPips.void-pips < div.void-pts-block < div.ring-card < div#ringsWrap.rings"
+  },
+  {
+   "el": "button.void-pip.filled",
+   "text": "",
+   "inSection": true,
+   "anc": "div#voidPips.void-pips < div.void-pts-block < div.ring-card < div#ringsWrap.rings"
+  },
+  {
+   "el": "button.void-pip.filled",
+   "text": "",
+   "inSection": true,
+   "anc": "div#voidPips.void-pips < div.void-pts-block < div.ring-card < div#ringsWrap.rings"
+  },
+  {
+   "el": "button.ghost.adv-config-btn",
+   "text": "Choose…",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.adv-config-info",
+   "text": "Wealthy information",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.ghost.adv-config-btn",
+   "text": "Choose…",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.adv-config-info",
+   "text": "Kharmic Tie information",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.ghost.adv-config-btn",
+   "text": "Choose…",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.adv-config-info",
+   "text": "Zakyo Toshi Citizen information",
+   "inSection": true,
+   "anc": "div.adv-config-row.unconfigured < div.entry < div#advList.entry-list < div"
+  },
+  {
+   "el": "button.ghost.supp4540-btn",
+   "text": "Add 1.5 koku",
+   "inSection": true,
+   "anc": "div.supp4540-koku < div.adv-config-row.unconfigured < div.entry < div#advList.entry-list"
+  },
+  {
+   "el": "button.ghost.supp4540-btn",
+   "text": "Already added",
+   "inSection": true,
+   "anc": "div.supp4540-koku < div.adv-config-row.unconfigured < div.entry < div#advList.entry-list"
+  },
+  {
+   "el": "button.ghost.adv-config-btn",
+   "text": "Change",
+   "inSection": true,
+   "anc": "div.adv-config-row.configured < div.entry < div#disadvList.entry-list < div"
+  },
+  {
+   "el": "button.ghost.lm7-roll",
+   "text": "Resist Lord Moon (TN 20)",
+   "inSection": true,
+   "anc": "div.lm7-moon < div.adv-config-row.configured < div.entry < div#disadvList.entry-list"
+  },
+  {
+   "el": "button.ghost.adv-config-btn",
+   "text": "Change",
+   "inSection": true,
+   "anc": "div.adv-config-row.d45-row.configured < div.entry < div#disadvList.entry-list < div"
+  },
+  {
+   "el": "button.ip15-hotei-info",
+   "text": "Hotei’s Curse information",
+   "inSection": true,
+   "anc": "div.adv-config-row.d45-row.configured < div.entry < div#disadvList.entry-list < div"
+  },
+  {
+   "el": "button.ghost.spell-cast-btn",
+   "text": "Cast",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.ghost.cast-why-btn.cwd-caution",
+   "text": "?",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.ghost.spell-cast-btn",
+   "text": "Cast",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.ghost.cast-why-btn.cwd-caution",
+   "text": "?",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.ghost.spell-cast-btn",
+   "text": "Cast",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.ghost.cast-why-btn.cwd-caution",
+   "text": "?",
+   "inSection": true,
+   "anc": "div.entry-top < div.entry.ax15-auto < div#techList.entry-list < div.section"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-air",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_air.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-air",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_air.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-air",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_air.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-air",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_air.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-air",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_air.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-earth",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_earth.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-earth",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_earth.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-earth",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_earth.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-earth",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_earth.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-earth",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_earth.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_fire.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_fire.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_fire.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_fire.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_fire.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-fire",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_fire.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_water.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_water.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_water.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_water.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_water.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-water",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_water.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_void.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_void.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-pip.spell-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellPips_void.spell-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_void.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_void.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.spell-bonus-pip.spell-bonus-pip-void",
+   "text": "",
+   "inSection": true,
+   "anc": "div#spellBonusPips_void.spell-bonus-pips < div.spell-pips-row < div.spell-slot-row < div#spellSlotsWrap.spell-slots-list"
+  },
+  {
+   "el": "button.wp-info-btn.bn15-i",
+   "text": "👁",
+   "inSection": true,
+   "anc": "div.wp-name-row < td < tr < tbody#weaponsBody"
+  }
+ ],
+ "badgeHints": [
+  {
+   "el": "span.badge-hint.lr15-ring",
+   "anc": "button#cfs_affinityBadgeBtn.school-affinity-badge.is-affinity < div#cfs_appliedAffinity.school-affinity-row < div#cfsSection.section < div.car-page-inner"
+  },
+  {
+   "el": "span.badge-hint.lr15-ring",
+   "anc": "button#cfs_deficiencyBadgeBtn.school-affinity-badge.is-deficiency < div#cfs_appliedAffinity.school-affinity-row < div#cfsSection.section < div.car-page-inner"
+  }
+ ],
+ "selects": [
+  {
+   "el": "select#anc48Pick.field.anc48-pick",
+   "value": "",
+   "checkedHasValueAttr": true,
+   "text": "— No Ancestor —",
+   "inSection": true
+  },
+  {
+   "el": "select.sk-emph-select",
+   "value": "Cipher",
+   "checkedHasValueAttr": true,
+   "text": "Cipher",
+   "inSection": true
+  },
+  {
+   "el": "select.sk-emph-select",
+   "value": "Control",
+   "checkedHasValueAttr": true,
+   "text": "Control",
+   "inSection": true
+  },
+  {
+   "el": "select.chk4531-limb",
+   "value": "",
+   "checkedHasValueAttr": true,
+   "text": "— choose —",
+   "inSection": true
+  }
+ ],
+ "rollTh": [
+  "Skill",
+  "Trait",
+  "Rank",
+  "Emphases",
+  "School",
+  "XP",
+  "Roll",
+  ""
+ ],
+ "rollTd": [
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  },
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  },
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  },
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  },
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  },
+  {
+   "cells": 8,
+   "roll": true,
+   "cls": ""
+  }
+ ],
+ "voidNotes": [
+  {
+   "text": "Ring = lower of its two traits (auto)",
+   "vis": true,
+   "prev": "div.trait-row"
+  },
+  {
+   "text": "Ring = lower of its two traits (auto)",
+   "vis": true,
+   "prev": "div.trait-row"
+  },
+  {
+   "text": "Click a filled circle to spend a Void Point. Click",
+   "vis": true,
+   "prev": "div.void-pts-block"
+  },
+  {
+   "text": "Ring = lower of its two traits (auto)",
+   "vis": true,
+   "prev": "div.trait-row"
+  },
+  {
+   "text": "Ring = lower of its two traits (auto)",
+   "vis": true,
+   "prev": "div.trait-row"
+  }
+ ],
+ "hints": [
+  [
+   {
+    "s": "#addSchoolHint",
+    "text": "Purchase the Multiple Schools Advantage to enable this.",
+    "vis": true,
+    "anc": "div < div.field < div.section < div.car-page-inner"
+   }
+  ],
+  [
+   {
+    "s": ".is4535-detail",
+    "text": "Roll Initiative, or type the total you rolled.",
+    "vis": true,
+    "anc": "div#is4535Line.is4535-line < div.field < div.grid.g-4 < div.combat-details-body"
+   }
+  ],
+  [
+   {
+    "s": ".wp-note-custom",
+    "text": "Custom weapon — rolls whatever you type in the Attack and Damage boxes",
+    "vis": true,
+    "anc": "div.wp-link-note < td < tr < tbody#weaponsBody"
+   }
+  ],
+  [
+   {
+    "s": ".hotei4536-note",
+    "text": "Void card: “For a Technique or Advantage” takes 2 points at once; tap ",
+    "vis": true,
+    "anc": "div.adv-config-row.d45-row.configured < div.entry < div#disadvList.entry-list < div"
+   }
+  ],
+  [
+   {
+    "s": ".ht7-note",
+    "text": "Where the sheet spends the Void Point itself (Dark Paragon, your Ances",
+    "vis": true,
+    "anc": "div.adv-config-row.d45-row.configured < div.entry < div#disadvList.entry-list < div"
+   }
+  ]
+ ],
+ "panels": [
+  {
+   "id": "stanceDetails",
+   "vis": true,
+   "text": "Stance",
+   "visibleBodyChildren": []
+  },
+  {
+   "id": "voidDetails",
+   "vis": true,
+   "text": "Void",
+   "visibleBodyChildren": []
+  }
+ ],
+ "advGrid": "div < div.grid.g-2 < div.section < div.car-page-inner",
+ "footers": [
+  {
+   "el": "footer.note",
+   "vis": false,
+   "anc": "div.car-page-inner < section.car-page < div#carTrack.car-track < div#carViewport.car-viewport"
+  },
+  {
+   "el": "footer.note",
+   "vis": true,
+   "anc": "div.car-page-inner < section#car-panel-8.car-page < div#carTrack.car-track < div#carViewport.car-viewport"
+  }
+ ],
+ "colophon": {
+  "el": "span#clanMonColophon.clan-mon-colophon.print-hide",
+  "hidden": false,
+  "anc": "nav#carTabbar.car-tabbar < div#carShell.car-shell < body.car-active.pm125-enabled.pm127-enabled.manage-toggle-fixed.ancfix-info.cl11-topbar-fixed.ab113-on.ab113-top.fc15-on.cs15-on.ip15-on.cb15-on.bi15-on.sm15-on.lp15-on.ga15-on.mr15-on.te15-on.ir15-on.sr15-on.sn15-on.sx15-on.tx15-on.cp15-on.kr15-on.ax15-on.dr15-on.wp15-on.at15-on.kt15-on.cn15-on.bn15-on.rs15-on.ie15-on.rw15-on.sl15-on.fn15-on.ib15-on.rq15-on.pr15-on.lr15-on.sb15-on.pm128-enabled < html.printrings-enabled.pdf111-enabled.pw-enabled.pwc-enabled.pse-enabled"
+ },
+ "tags": {
+  "advList": true
+ }
+}

@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+  "expect_sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -209,6 +209,15 @@
     { "file": "src/css/1162-search-bar-filters.css", "note": "PART H PHASE 15.2.16 - Release 15b B07, Filters in Search's bar: the button and the row the list's filters open on" },
     { "file": "src/css/1163-more-filters.css", "note": "PART H PHASE 15.2.17 - Release 15b B08, More filters: the button drawn like a select and the box under the filters' row" },
     { "file": "src/css/1164-clans-or-families.css", "note": "PART H PHASE 15.2.17.1 - Release 15b B08.1, Clans or Families: the three buttons above the Clan filter" },
+    { "file": "src/css/1165-print-rings-fit.css", "note": "PART H PHASE 15.2.18 - Release 15b B12, the Rings row fits the page" },
+    { "file": "src/css/1166-print-no-controls.css", "note": "PART H PHASE 15.2.19 - Release 15b B12.1, no buttons on paper, pickers print their value only" },
+    { "file": "src/css/1167-print-no-roll-column.css", "note": "PART H PHASE 15.2.20 - Release 15b B12.2, the Skills table's empty Roll column leaves the paper" },
+    { "file": "src/css/1168-print-no-screen-hints.css", "note": "PART H PHASE 15.2.21 - Release 15b B12.3, six sentences that only say how to use the screen leave the paper" },
+    { "file": "src/css/1169-print-advantages-top.css", "note": "PART H PHASE 15.2.22 - Release 15b B12.4, Advantages start at the top, beside Disadvantages" },
+    { "file": "src/css/1170-print-sections-run-on.css", "note": "PART H PHASE 15.2.23 - Release 15b B12.5, sections run on to the next page, never splitting one thing" },
+    { "file": "src/css/1171-print-no-empty-panels.css", "note": "PART H PHASE 15.2.24 - Release 15b B12.6, Combat's empty Stance and Void panels leave the paper" },
+    { "file": "src/css/1172-no-footer.css", "note": "PART H PHASE 15.2.25 - Release 15b B13, the footer leaves the Background page and the paper" },
+    { "file": "src/css/1173-no-tab-bar-mon.css", "note": "PART H PHASE 15.2.26 - Release 15b B13.1, the Clan mon leaves the tab bar" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -581,6 +590,15 @@
     { "file": "src/sheet/209.999999999999999999995-feat-search-bar-filters.js", "note": "PART H PHASE 15.2.16 - Release 15b B07, Filters in Search's bar: opens the list's own filters under the bar" },
     { "file": "src/sheet/209.999999999999999999996-feat-more-filters.js", "note": "PART H PHASE 15.2.17 - Release 15b B08, More filters: Cost, Value and Item type in a box under the filters' row" },
     { "file": "src/sheet/209.999999999999999999997-feat-clans-or-families.js", "note": "PART H PHASE 15.2.17.1 - Release 15b B08.1, Clans or Families: All, Clans or Families in Search's Clans & Families list" },
+    { "file": "src/sheet/209.999999999999999999998-feat-print-rings-fit.js", "note": "PART H PHASE 15.2.18 - Release 15b B12, the Rings row fits the page" },
+    { "file": "src/sheet/209.9999999999999999999981-feat-print-no-controls.js", "note": "PART H PHASE 15.2.19 - Release 15b B12.1, no buttons on paper, pickers print their value only" },
+    { "file": "src/sheet/209.9999999999999999999982-feat-print-no-roll-column.js", "note": "PART H PHASE 15.2.20 - Release 15b B12.2, the Skills table's empty Roll column leaves the paper" },
+    { "file": "src/sheet/209.9999999999999999999983-feat-print-no-screen-hints.js", "note": "PART H PHASE 15.2.21 - Release 15b B12.3, six sentences that only say how to use the screen leave the paper" },
+    { "file": "src/sheet/209.9999999999999999999984-feat-print-advantages-top.js", "note": "PART H PHASE 15.2.22 - Release 15b B12.4, Advantages start at the top, beside Disadvantages" },
+    { "file": "src/sheet/209.9999999999999999999985-feat-print-sections-run-on.js", "note": "PART H PHASE 15.2.23 - Release 15b B12.5, sections run on to the next page, never splitting one thing" },
+    { "file": "src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js", "note": "PART H PHASE 15.2.24 - Release 15b B12.6, Combat's empty Stance and Void panels leave the paper" },
+    { "file": "src/sheet/209.9999999999999999999987-feat-no-footer.js", "note": "PART H PHASE 15.2.25 - Release 15b B13, the footer leaves the Background page and the paper" },
+    { "file": "src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js", "note": "PART H PHASE 15.2.26 - Release 15b B13.1, the Clan mon leaves the tab bar" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

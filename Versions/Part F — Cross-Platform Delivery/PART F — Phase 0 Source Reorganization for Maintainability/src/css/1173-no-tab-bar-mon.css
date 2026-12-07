@@ -1,0 +1,8 @@
+/* PART H PHASE 15.2.26 — Release 15b, B13.1: the mon leaves the tab bar (group 5's board, card "b13mon", approved by
+   the owner on 7 December 2026, with "Both just go" when About was left out). The small Clan mon in the middle of the tab
+   bar (#clanMonColophon, Phase 9 (Part H)) leaves the screen and is shown nowhere else; the pages' large mon watermark
+   stays, and the paper already left it off. Its own show and hide (the hidden attribute) is untouched. Waits for
+   body.tm26-on, which this unit's switch sets. */
+html body.tm26-on #clanMonColophon {
+  display: none !important;
+}

@@ -1,0 +1,15 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999984-feat-print-advantages-top.js "PART H PHASE 15.2.22" --also at22-on
+fragment : src/sheet/209.9999999999999999999984-feat-print-advantages-top.js
+marker   : PART H PHASE 15.2.22
+surface  : 3 name(s) -- AT22, PRINT_ADVANTAGES_AT_TOP_ENABLED, at22-on
+
+src\css\1169-print-advantages-top.css
+    own      3  [PART H PHASE 15.2.22 +2]  Advantages begin beside Disadvantages instead of far below them. Waits for body.at22-on, which t
+    own      6  [PART H PHASE 15.2.22 +5]  html body.at22-on .section .grid.g-2:has(> div > #advList) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1104  [PART H PHASE 15.2.22 +1]  if(typeof AT22 === 'object' && AT22) Object.assign(window.__L5R_TEST__, {AT22, PRINT_ADVANTAGES_
+    own   1105  [PART H PHASE 15.2.22 +2]  // END AT22 print-advantages-top-seam
+
+every reference is inside a block PART H PHASE 15.2.22 owns -- surgical removal covers all of them.
+exit 0

@@ -1,0 +1,19 @@
+# B12.3 harness on the group build with B12.3 alone removed: sha256 e54e144862ee7561f918ef764dd2bc7a5e5382c1882eca59f66a0d19abb3f378, 17906118 bytes
+  detail SI-INSTALLED: {"installed":false,"cls":false}
+  detail SI-SIX-OFF-PAPER-LAPTOP: [1,1,1,1,1,1]
+  detail SI-ONLY-THE-INSTRUCTION-MARKED: "exception: page.evaluate: TypeError: Cannot read properties of undefined (reading 'mark')\n    at eval (eval at evaluate (:311:30), <anonymous>:3:15)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  detail SI-SIX-OFF-PAPER-PHONE: [1,1,1,1,1,1]
+FAIL SI-INSTALLED
+PASS SI-SCREEN-UNCHANGED-LAPTOP
+FAIL SI-SIX-OFF-PAPER-LAPTOP
+PASS SI-RULES-TEXT-STAYS-LAPTOP
+PASS SI-CLASS-IS-THE-CHANGE
+PASS SI-MARKS-CLEARED-AFTER-PRINT-LAPTOP
+FAIL SI-ONLY-THE-INSTRUCTION-MARKED
+PASS SI-NO-ERRORS-LAPTOP
+PASS SI-SCREEN-UNCHANGED-PHONE
+FAIL SI-SIX-OFF-PAPER-PHONE
+PASS SI-RULES-TEXT-STAYS-PHONE
+PASS SI-MARKS-CLEARED-AFTER-PRINT-PHONE
+PASS SI-NO-ERRORS-PHONE
+9/13 checks passed

@@ -1,0 +1,26 @@
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B06 — The School in One Line/qa/school-line-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B06.1 — The Clan Picker in Line and the Badges' Ring i/qa/line-ring-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/A14 — One Net Wound Penalty/qa/net-wound-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B04 — One Armor TN Breakdown/qa/armor-tn-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/AE3 — No XP Box or Remove on Automatic Entries/qa/automatic-entry-controls-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A04 — One Information Pattern/qa/info-pattern-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A02 — Floating Controls Above the Tabs/qa/floating-strip-harness.js
+# BUGFIX — Hotei Where the Sheet Spends Void/qa/hotei-auto-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 9 Clan-Themed Look/qa/clan-theming-harness.js
+# PART K — Phase 12.7 Play Mode Combat/qa/combat-harness.js
+# PART K — Phase 12.8 Play Mode Toolbar/qa/toolbar-harness.js
+# PART I — Phase 4.5.35 Initiative Score/qa/initiative-score-harness.js
+# PART K — Phase 11.3 App Bar/qa/appbar-harness.js
+# BUGFIX — Printed Sheet Ring Layers/qa/print-harness.js
+# PART K — Phase 11.1 Export to PDF/qa/pdf-harness.js
+# BUGFIX — Printed Weapon Text/qa/printed-weapons-harness.js
+# BUGFIX — Printed Weapon Text/qa/dependency-harness.js
+# BUGFIX — Print Copies Cleanup/qa/print-copies-harness.js
+# BUGFIX — Printed Weapon Columns/qa/printed-weapon-columns-harness.js
+# BUGFIX — Printed Skills and Equipment Tables/qa/printed-skills-equipment-harness.js
+# PART I — Phase 4.5.36 Weakness and the Curse of Hotei/qa/weakness-hotei-harness.js
+# BUGFIX — Typed Initiative Is the Dice/qa/typed-initiative-harness.js
+# BUGFIX — Template PDF Export/qa/template-pdf-harness.js
+# BUGFIX — PDF Field Fit and Rules/qa/pdf-fit-harness.js
+# Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js

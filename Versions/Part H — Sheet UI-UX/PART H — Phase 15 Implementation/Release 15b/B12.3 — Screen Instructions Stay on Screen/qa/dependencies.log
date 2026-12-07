@@ -1,0 +1,20 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999983-feat-print-no-screen-hints.js "PART H PHASE 15.2.21" --also si21-on si21-hint
+fragment : src/sheet/209.9999999999999999999983-feat-print-no-screen-hints.js
+marker   : PART H PHASE 15.2.21
+surface  : 4 name(s) -- PRINT_WITHOUT_SCREEN_HINTS_ENABLED, SI21, si21-hint, si21-on
+
+src\css\1168-print-no-screen-hints.css
+    own      7  [PART H PHASE 15.2.21 +6]  text stays: each Ring's "Ring = lower of its two traits (auto)" and Hotei's own line. Waits for 
+    own     10  [PART H PHASE 15.2.21 +9]  html body.si21-on .void-pts-block + .void-note,
+    own     11  [PART H PHASE 15.2.21 +10]  html body.si21-on #addSchoolHint,
+    own     12  [PART H PHASE 15.2.21 +11]  html body.si21-on .is4535-detail.si21-hint,
+    own     13  [PART H PHASE 15.2.21 +12]  html body.si21-on .wp-note-custom,
+    own     14  [PART H PHASE 15.2.21 +13]  html body.si21-on .hotei4536-note,
+    own     15  [PART H PHASE 15.2.21 +14]  html body.si21-on .ht7-note {
+
+src\sheet\210-test-seam-and-init.js
+    own   1101  [PART H PHASE 15.2.21 +1]  if(typeof SI21 === 'object' && SI21) Object.assign(window.__L5R_TEST__, {SI21, PRINT_WITHOUT_SCR
+    own   1102  [PART H PHASE 15.2.21 +2]  // END SI21 print-no-screen-hints-seam
+
+every reference is inside a block PART H PHASE 15.2.21 owns -- surgical removal covers all of them.
+exit 0

@@ -1,0 +1,17 @@
+# B13.1 harness on the group build with B13.1 alone removed: sha256 d62605f8de342ec9abd70790e17e363f01127bc8d353cbe42eab5a1a4378538e, 17908534 bytes
+  detail TM-INSTALLED: {"installed":false,"cls":false}
+  detail TM-NOT-IN-TAB-BAR-LAPTOP: [["Identity",true,1,false],["Clan & School",true,1,false],["Combat",true,1,false],["Background",true,1,false]]
+  detail TM-NOT-IN-TAB-BAR-PHONE: [["Identity",true,1,false],["Clan & School",true,1,false],["Combat",true,1,false],["Background",true,1,false]]
+FAIL TM-INSTALLED
+FAIL TM-NOT-IN-TAB-BAR-LAPTOP
+PASS TM-WATERMARK-STAYS-LAPTOP
+PASS TM-TABS-DO-NOT-MOVE-LAPTOP
+PASS TM-CLASS-IS-THE-CHANGE
+PASS TM-PAPER-UNCHANGED-LAPTOP
+PASS TM-NO-ERRORS-LAPTOP
+FAIL TM-NOT-IN-TAB-BAR-PHONE
+PASS TM-WATERMARK-STAYS-PHONE
+PASS TM-TABS-DO-NOT-MOVE-PHONE
+PASS TM-PAPER-UNCHANGED-PHONE
+PASS TM-NO-ERRORS-PHONE
+9/12 checks passed

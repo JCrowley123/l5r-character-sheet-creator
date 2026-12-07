@@ -1,0 +1,18 @@
+/* PART H PHASE 15.2.21 — Release 15b, B12.3: screen instructions stay on screen (group 5's board, card "b12hints",
+   approved by the owner on 7 December 2026). Six sentences that only say how to use the screen leave the paper: the
+   Void card's "Click a filled circle…" (the note right after its Void Points), Identity's "Purchase the Multiple Schools
+   Advantage to enable this.", the Initiative line's "Roll Initiative, or type the total you rolled." (marked for the
+   print by this unit's fragment, since the same line holds the score's arithmetic once a score is set), a custom
+   weapon's "Custom weapon — rolls whatever you type…", and the two notes on Hotei's Curse about its Void button. Rules
+   text stays: each Ring's "Ring = lower of its two traits (auto)" and Hotei's own line. Waits for body.si21-on, which
+   this unit's switch sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.si21-on .void-pts-block + .void-note,
+  html body.si21-on #addSchoolHint,
+  html body.si21-on .is4535-detail.si21-hint,
+  html body.si21-on .wp-note-custom,
+  html body.si21-on .hotei4536-note,
+  html body.si21-on .ht7-note {
+    display: none !important;
+  }
+}

@@ -1088,6 +1088,33 @@
   // PART H PHASE 15.2.17.1 BEGIN clans-or-families-seam
   if(typeof CF171 === 'object' && CF171) Object.assign(window.__L5R_TEST__, {CF171, CLANS_OR_FAMILIES_ENABLED});
   // END CF171 clans-or-families-seam
+  // PART H PHASE 15.2.18 BEGIN print-rings-fit-seam
+  if(typeof RF18 === 'object' && RF18) Object.assign(window.__L5R_TEST__, {RF18, PRINT_RINGS_FIT_ENABLED});
+  // END RF18 print-rings-fit-seam
+  // PART H PHASE 15.2.19 BEGIN print-no-controls-seam
+  if(typeof PC19 === 'object' && PC19) Object.assign(window.__L5R_TEST__, {PC19, PRINT_WITHOUT_CONTROLS_ENABLED});
+  // END PC19 print-no-controls-seam
+  // PART H PHASE 15.2.20 BEGIN print-no-roll-column-seam
+  if(typeof RC20 === 'object' && RC20) Object.assign(window.__L5R_TEST__, {RC20, PRINT_WITHOUT_ROLL_COLUMN_ENABLED});
+  // END RC20 print-no-roll-column-seam
+  // PART H PHASE 15.2.21 BEGIN print-no-screen-hints-seam
+  if(typeof SI21 === 'object' && SI21) Object.assign(window.__L5R_TEST__, {SI21, PRINT_WITHOUT_SCREEN_HINTS_ENABLED});
+  // END SI21 print-no-screen-hints-seam
+  // PART H PHASE 15.2.22 BEGIN print-advantages-top-seam
+  if(typeof AT22 === 'object' && AT22) Object.assign(window.__L5R_TEST__, {AT22, PRINT_ADVANTAGES_AT_TOP_ENABLED});
+  // END AT22 print-advantages-top-seam
+  // PART H PHASE 15.2.23 BEGIN print-sections-run-on-seam
+  if(typeof RO23 === 'object' && RO23) Object.assign(window.__L5R_TEST__, {RO23, PRINT_SECTIONS_RUN_ON_ENABLED});
+  // END RO23 print-sections-run-on-seam
+  // PART H PHASE 15.2.24 BEGIN print-no-empty-panels-seam
+  if(typeof EP24 === 'object' && EP24) Object.assign(window.__L5R_TEST__, {EP24, PRINT_WITHOUT_EMPTY_PANELS_ENABLED});
+  // END EP24 print-no-empty-panels-seam
+  // PART H PHASE 15.2.25 BEGIN no-footer-seam
+  if(typeof FT25 === 'object' && FT25) Object.assign(window.__L5R_TEST__, {FT25, FOOTER_REMOVED_ENABLED});
+  // END FT25 no-footer-seam
+  // PART H PHASE 15.2.26 BEGIN no-tab-bar-mon-seam
+  if(typeof TM26 === 'object' && TM26) Object.assign(window.__L5R_TEST__, {TM26, TAB_BAR_MON_REMOVED_ENABLED});
+  // END TM26 no-tab-bar-mon-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

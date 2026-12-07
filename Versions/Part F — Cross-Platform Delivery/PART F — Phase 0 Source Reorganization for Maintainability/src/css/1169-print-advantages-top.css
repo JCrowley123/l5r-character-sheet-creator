@@ -1,0 +1,9 @@
+/* PART H PHASE 15.2.22 — Release 15b, B12.4: Advantages beside Disadvantages (group 5's board, card "b12adv", approved
+   by the owner on 7 December 2026). On paper the two columns of Advantages & Disadvantages both start at the top, so
+   Advantages begin beside Disadvantages instead of far below them. Waits for body.at22-on, which this unit's switch
+   sets. Paper only: the screen is unchanged. */
+@media print {
+  html body.at22-on .section .grid.g-2:has(> div > #advList) {
+    align-items: start !important;
+  }
+}

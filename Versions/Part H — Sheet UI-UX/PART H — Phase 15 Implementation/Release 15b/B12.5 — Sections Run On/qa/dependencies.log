@@ -1,0 +1,33 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999985-feat-print-sections-run-on.js "PART H PHASE 15.2.23" --also ro23-on
+fragment : src/sheet/209.9999999999999999999985-feat-print-sections-run-on.js
+marker   : PART H PHASE 15.2.23
+surface  : 3 name(s) -- PRINT_SECTIONS_RUN_ON_ENABLED, RO23, ro23-on
+
+src\css\1170-print-sections-run-on.css
+    own      6  [PART H PHASE 15.2.23 +5]  body.ro23-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+    own      8  [PART H PHASE 15.2.23 +7]  html body.ro23-on .section {
+    own     11  [PART H PHASE 15.2.23 +10]  html body.ro23-on .section h2,
+    own     12  [PART H PHASE 15.2.23 +11]  html body.ro23-on .section h3,
+    own     13  [PART H PHASE 15.2.23 +12]  html body.ro23-on .combat-summary {
+    own     16  [PART H PHASE 15.2.23 +15]  html body.ro23-on .entry,
+    own     17  [PART H PHASE 15.2.23 +16]  html body.ro23-on tr,
+    own     18  [PART H PHASE 15.2.23 +17]  html body.ro23-on .ring-card,
+    own     19  [PART H PHASE 15.2.23 +18]  html body.ro23-on #ringsWrap,
+    own     20  [PART H PHASE 15.2.23 +19]  html body.ro23-on .rank-block,
+    own     21  [PART H PHASE 15.2.23 +20]  html body.ro23-on .cp7-card,
+    own     22  [PART H PHASE 15.2.23 +21]  html body.ro23-on .field,
+    own     23  [PART H PHASE 15.2.23 +22]  html body.ro23-on .combat-details,
+    own     24  [PART H PHASE 15.2.23 +23]  html body.ro23-on .spell-slot-row,
+    own     25  [PART H PHASE 15.2.23 +24]  html body.ro23-on .void-pts-block {
+    own     28  [PART H PHASE 15.2.23 +27]  html body.ro23-on #advList,
+    own     29  [PART H PHASE 15.2.23 +28]  html body.ro23-on #disadvList,
+    own     30  [PART H PHASE 15.2.23 +29]  html body.ro23-on .entry-list {
+    own     33  [PART H PHASE 15.2.23 +32]  html body.ro23-on .grid.g-2 > div > label,
+    own     34  [PART H PHASE 15.2.23 +33]  html body.ro23-on .grid.g-2 > div > .lbl {
+
+src\sheet\210-test-seam-and-init.js
+    own   1107  [PART H PHASE 15.2.23 +1]  if(typeof RO23 === 'object' && RO23) Object.assign(window.__L5R_TEST__, {RO23, PRINT_SECTIONS_RU
+    own   1108  [PART H PHASE 15.2.23 +2]  // END RO23 print-sections-run-on-seam
+
+every reference is inside a block PART H PHASE 15.2.23 owns -- surgical removal covers all of them.
+exit 0

@@ -40,3 +40,7 @@ The removal chain registry gained one entry, at its end.
 
 - **BUGFIX — Typed Initiative Is the Dice:** replaces `IS4535.set`, wraps `IS4535UI.line` and labels `#is4535Input`
   (guarded). Remove it first.
+
+## Release 15b B12.3 — screen instructions stay on screen (7 December 2026)
+
+**A later unit now keeps one of this release's sentences off the paper.** Release 15b B12.3 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B12.3 — Screen Instructions Stay on Screen/`), on the owner's approval of group 5's card "b12hints", takes the Initiative line's "Roll Initiative, or type the total you rolled." off the printed sheet. Its fragment marks `.is4535-detail` with `si21-hint` between the browser's beforeprint and afterprint, only while the element's words are exactly that sentence (with a score set, the same element holds the score's arithmetic, which prints); its stylesheet hides the mark on paper under `body.si21-on`. It calls nothing here; the screen is unchanged. This release's remover finds `is4535-detail` in B12.3's fragment and stylesheet, so it refuses while B12.3 is present: **remove B12.3 first**; the removal chain does this in order. This release's harness needed no change.

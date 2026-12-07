@@ -1,0 +1,7 @@
+/* PART H PHASE 15.2.25 — Release 15b, B13: the footer goes (group 5's board, card "b13footer", approved by the owner
+   on 7 December 2026, with "Both just go" when About was left out). The footer at the end of the Background page (the
+   advice to use Export JSON, and an old build line) leaves the screen and the paper; nothing takes its place. Both copies
+   go: the Background page's own and the carousel's. Waits for body.ft25-on, which this unit's switch sets. */
+html body.ft25-on footer.note {
+  display: none !important;
+}

@@ -1,0 +1,11 @@
+/* PART H PHASE 15.2.20 — Release 15b, B12.2: no Roll column on paper (group 5's board, card "b12roll", approved by the
+   owner on 7 December 2026). The Skills table's Roll column holds only the die, a screen button the print leaves off, so
+   on paper it is a heading over empty cells. Its heading (the table's second-last, "Roll") and each row's die cell
+   leave the paper; the other columns take the room. Waits for body.rc20-on, which this unit's switch sets. Paper only:
+   the screen is unchanged. */
+@media print {
+  html body.rc20-on #skillsTable > thead > tr > th:nth-last-child(2),
+  html body.rc20-on #skillsTable > tbody > tr > td:has(> .sk-roll) {
+    display: none !important;
+  }
+}

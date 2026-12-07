@@ -1,0 +1,18 @@
+$ python qa/feature-dependencies.py src/sheet/209.9999999999999999999981-feat-print-no-controls.js "PART H PHASE 15.2.19" --also pc19-on
+fragment : src/sheet/209.9999999999999999999981-feat-print-no-controls.js
+marker   : PART H PHASE 15.2.19
+surface  : 3 name(s) -- PC19, PRINT_WITHOUT_CONTROLS_ENABLED, pc19-on
+
+src\css\1166-print-no-controls.css
+    own      6  [PART H PHASE 15.2.19 +5]  Waits for body.pc19-on, which this unit's switch sets. Paper only: the screen is unchanged. */
+    own      8  [PART H PHASE 15.2.19 +7]  html body.pc19-on .section button:not(.void-pip):not(.spell-pip):not(.spell-bonus-pip):not(.scho
+    own      9  [PART H PHASE 15.2.19 +8]  html body.pc19-on .section .school-affinity-badge .badge-hint {
+    own     12  [PART H PHASE 15.2.19 +11]  html body.pc19-on .section select {
+    own     17  [PART H PHASE 15.2.19 +16]  html body.pc19-on .section select:has(option:checked[value=""]) {
+
+src\sheet\210-test-seam-and-init.js
+    own   1095  [PART H PHASE 15.2.19 +1]  if(typeof PC19 === 'object' && PC19) Object.assign(window.__L5R_TEST__, {PC19, PRINT_WITHOUT_CON
+    own   1096  [PART H PHASE 15.2.19 +2]  // END PC19 print-no-controls-seam
+
+every reference is inside a block PART H PHASE 15.2.19 owns -- surgical removal covers all of them.
+exit 0

@@ -1,0 +1,22 @@
+# B12.2 harness on the group build with B12.2 alone removed: sha256 238bd7f746723928adc426f5792730624de82fd2d0b829955ae952a78827f807, 17908360 bytes
+  detail RC-INSTALLED: {"installed":false,"cls":false}
+  detail RC-NO-ROLL-HEADING-LAPTOP: ["Skill","Trait","Rank","Emphases","School","XP","Roll"]
+  detail RC-NO-DIE-CELLS-LAPTOP: {"heads":["Skill","Trait","Rank","Emphases","School","XP","Roll"],"dice":6,"rows":6,"cells":[7,7,7,7,7,7],"names":["Calligraphy","Defense","Lore: Shadowlands","Lore: Theology","Spellcraft","Intimidation"],"right":688,"page":703}
+  detail RC-OTHER-CELLS-STAY-LAPTOP: {"with":[7,7,7,7,7,7],"without":[7,7,7,7,7,7]}
+  detail RC-NO-ROLL-HEADING-PHONE: ["Skill","Trait","Rank","Emphases","School","XP","Roll"]
+  detail RC-NO-DIE-CELLS-PHONE: {"heads":["Skill","Trait","Rank","Emphases","School","XP","Roll"],"dice":6,"rows":6,"cells":[7,7,7,7,7,7],"names":["Calligraphy","Defense","Lore: Shadowlands","Lore: Theology","Spellcraft","Intimidation"],"right":688,"page":703}
+  detail RC-OTHER-CELLS-STAY-PHONE: {"with":[7,7,7,7,7,7],"without":[7,7,7,7,7,7]}
+FAIL RC-INSTALLED
+PASS RC-SCREEN-UNCHANGED-LAPTOP
+FAIL RC-NO-ROLL-HEADING-LAPTOP
+FAIL RC-NO-DIE-CELLS-LAPTOP
+FAIL RC-OTHER-CELLS-STAY-LAPTOP
+PASS RC-TABLE-ON-PAGE-LAPTOP
+PASS RC-NO-ERRORS-LAPTOP
+PASS RC-SCREEN-UNCHANGED-PHONE
+FAIL RC-NO-ROLL-HEADING-PHONE
+FAIL RC-NO-DIE-CELLS-PHONE
+FAIL RC-OTHER-CELLS-STAY-PHONE
+PASS RC-TABLE-ON-PAGE-PHONE
+PASS RC-NO-ERRORS-PHONE
+6/13 checks passed

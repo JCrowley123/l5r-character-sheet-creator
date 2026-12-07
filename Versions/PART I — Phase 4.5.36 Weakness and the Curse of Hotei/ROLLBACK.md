@@ -42,3 +42,7 @@ without this layer they assert the original expectations. Their pre-change copie
 ## Release 15b B04 — one Armor TN breakdown (20 November 2026)
 
 **A later unit now reads this release.** Release 15b B04 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B04 — One Armor TN Breakdown/`) calls `weakness4536Reflexes` (guarded) to say in its Armor TN breakdown that Weakness lowered Reflexes. This release's remover matches `weakness4536…` as its surface, so it refuses while B04 is present: **remove B04 first**; the removal chain does this in order.
+
+## Release 15b B12.3 — screen instructions stay on screen (7 December 2026)
+
+**A later unit now keeps one of this release's notes off the paper.** Release 15b B12.3 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B12.3 — Screen Instructions Stay on Screen/`), on the owner's approval of group 5's card "b12hints", takes Hotei's row note about its Void button (`.hotei4536-note`, "Void card: … takes 2 points at once; tap a blank pip to give both back.") off the printed sheet, from its stylesheet under `body.si21-on`. It calls nothing here; the screen is unchanged, and Hotei's own line still prints. This release's remover finds `hotei4536-` in B12.3's stylesheet, so it refuses while B12.3 is present: **remove B12.3 first**; the removal chain does this in order. This release's harness needed no change.

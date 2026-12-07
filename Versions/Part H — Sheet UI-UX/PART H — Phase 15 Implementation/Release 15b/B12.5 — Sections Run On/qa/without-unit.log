@@ -1,0 +1,22 @@
+# B12.5 harness on the group build with B12.5 alone removed: sha256 a2f38be979e64b1e8a8bbcba542b0da77979871da09f67ff7cbd5fd7f49e1ffc, 17907405 bytes
+  detail RO-INSTALLED: {"installed":false,"cls":false}
+  detail RO-SECTIONS-MAY-BREAK-LAPTOP: ["avoid-page"]
+  detail RO-NOTHING-SPLIT-LAPTOP: [[".entry",["avoid"]],["tr",["avoid"]],[".ring-card",["auto"]],["#ringsWrap",["auto"]],[".rank-block",[]],[".cp7-card",["auto"]],[".field",["auto","avoid"]],[".combat-details",["avoid-page"]],[".spell-slot-row",["avoid"]],[".void-pts-block",["avoid"]]]
+  detail RO-NO-HEADING-ALONE-LAPTOP: {"sections":["avoid-page"],"whole":[[".entry",["avoid"]],["tr",["avoid"]],[".ring-card",["auto"]],["#ringsWrap",["auto"]],[".rank-block",[]],[".cp7-card",["auto"]],[".field",["auto","avoid"]],[".combat-details",["avoid-page"]],[".spell-slot-row",["avoid"]],[".void-pts-block",["avoid"]]],"headings":["auto"],"lists":["auto"],"labels":["auto"]}
+  detail RO-FEWER-PAGES: {"with":8,"without":8}
+  detail RO-SECTIONS-MAY-BREAK-PHONE: ["avoid-page"]
+  detail RO-NOTHING-SPLIT-PHONE: [[".entry",["avoid"]],["tr",["avoid"]],[".ring-card",["auto"]],["#ringsWrap",["auto"]],[".rank-block",[]],[".cp7-card",["auto"]],[".field",["auto","avoid"]],[".combat-details",["avoid-page"]],[".spell-slot-row",["avoid"]],[".void-pts-block",["avoid"]]]
+  detail RO-NO-HEADING-ALONE-PHONE: {"sections":["avoid-page"],"whole":[[".entry",["avoid"]],["tr",["avoid"]],[".ring-card",["auto"]],["#ringsWrap",["auto"]],[".rank-block",[]],[".cp7-card",["auto"]],[".field",["auto","avoid"]],[".combat-details",["avoid-page"]],[".spell-slot-row",["avoid"]],[".void-pts-block",["avoid"]]],"headings":["auto"],"lists":["auto"],"labels":["auto"]}
+FAIL RO-INSTALLED
+PASS RO-SCREEN-UNCHANGED-LAPTOP
+FAIL RO-SECTIONS-MAY-BREAK-LAPTOP
+FAIL RO-NOTHING-SPLIT-LAPTOP
+FAIL RO-NO-HEADING-ALONE-LAPTOP
+FAIL RO-FEWER-PAGES
+PASS RO-NO-ERRORS-LAPTOP
+PASS RO-SCREEN-UNCHANGED-PHONE
+FAIL RO-SECTIONS-MAY-BREAK-PHONE
+FAIL RO-NOTHING-SPLIT-PHONE
+FAIL RO-NO-HEADING-ALONE-PHONE
+PASS RO-NO-ERRORS-PHONE
+4/12 checks passed

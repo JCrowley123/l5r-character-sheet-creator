@@ -291,3 +291,7 @@ procedure above.
 ## Read by a later unit (comment-level, 7 November 2026)
 
 Release 15a A15 — Court Badges (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A15 — Court Badges/`) fills an in-session court badge with the trunk token `--shu-dark`, which this phase recolours per Clan. A15 names nothing of this phase's, so removing either is unaffected. Without this phase, the badge is the sheet's red. A15's own harness checks each Clan's shade against its own copy of this phase's `CLAN_THEME_PALETTE` while the theme is applied (`getAppliedClanKey()`), and expects the red otherwise, so it passes with this phase removed. It needs that copy updated if the palette ever changes.
+
+## Hidden by a later unit (Release 15b B13.1, 7 December 2026)
+
+Release 15b B13.1 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B13.1 — The Mon Leaves the Tab Bar/`), on the owner's approval of group 5's cards "b13mon" and "b13about" ("Both just go"), keeps this phase's tab-bar colophon (`#clanMonColophon`) from showing: its stylesheet sets it to `display: none` under `body.tm26-on`. It calls nothing here and leaves this phase's own show and hide (the `hidden` attribute) as it is; the mon watermark is untouched, and this phase's harness, which reads the attribute, needed no change. Removing this phase while B13.1 is present leaves B13.1's rule naming an element that no longer exists (harmless to the sheet), but B13.1's harness reads `#clanMonColophon` and would fail: **remove B13.1 first**, or both together. Declared in B13.1's ROLLBACK.md.

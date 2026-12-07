@@ -406,6 +406,25 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.999999999999999999996-feat-more-filters.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B08.1 — Clans or Families",
             fragment="src/sheet/209.999999999999999999997-feat-clans-or-families.js"),
+    # Release 15b, group 5: the browser print (B12, seven units) and the colophon (B13, two units).
+    Release("PART H — Phase 15 Implementation/Release 15b/B12 — The Rings Row Fits the Page",
+            fragment="src/sheet/209.999999999999999999998-feat-print-rings-fit.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.1 — No Buttons on Paper",
+            fragment="src/sheet/209.9999999999999999999981-feat-print-no-controls.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.2 — No Roll Column on Paper",
+            fragment="src/sheet/209.9999999999999999999982-feat-print-no-roll-column.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.3 — Screen Instructions Stay on Screen",
+            fragment="src/sheet/209.9999999999999999999983-feat-print-no-screen-hints.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.4 — Advantages Beside Disadvantages",
+            fragment="src/sheet/209.9999999999999999999984-feat-print-advantages-top.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.5 — Sections Run On",
+            fragment="src/sheet/209.9999999999999999999985-feat-print-sections-run-on.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B12.6 — No Empty Panels on Paper",
+            fragment="src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B13 — The Footer Goes",
+            fragment="src/sheet/209.9999999999999999999987-feat-no-footer.js"),
+    Release("PART H — Phase 15 Implementation/Release 15b/B13.1 — The Mon Leaves the Tab Bar",
+            fragment="src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js"),
 )
 
 
