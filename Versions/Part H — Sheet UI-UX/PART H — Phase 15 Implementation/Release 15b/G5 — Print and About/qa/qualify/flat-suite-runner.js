@@ -152,6 +152,8 @@ function createRunner({launch = spawnSync, listOnly = false, progress = () => {}
       leaf.status = result.status;
       leaf.elapsedMs = Date.now() - started;
       leaf.pass = result.status === 0 && !result.error && !!count && count.total > 0 && count.passed === count.total;
+      leaf.failIds = [...output.matchAll(/^FAIL (\S+)/gm)].map(m => m[1]);
+      leaf.error = !!result.error;
       if (!leaf.pass) leafFailures++;
       progress({event: 'end', index: leaves.length, ...leaf, error: result.error && String(result.error)});
       return result;
@@ -185,6 +187,21 @@ function createRunner({launch = spawnSync, listOnly = false, progress = () => {}
   return {execute, leaves, wrappers, wrapperErrors, get leafFailures() { return leafFailures; }};
 }
 
+// The owner's ruling of 8 December 2026 ("Go with your recommendation"): Phase 14.1's (Part K) keystroke-timing check
+// F141-UI-KEYSTROKE-UNDER-50MS may fail in these full passes, because group 4 as live fails it too and group 5 does not
+// slow it (KEYSTROKE-UNDER-LOAD-INVESTIGATION.md). Only that check, only in that harness, at exactly 43/44, with the
+// harness's own exit 1 and no other failure anywhere: every other check in the suite must pass. The check is unchanged,
+// and a pass that includes it passes as before.
+const ALLOWED_FAILURE = {file: path.resolve(VERSIONS, 'PART K — Phase 14.1 Search Facets/qa/facets-harness.js'),
+  id: 'F141-UI-KEYSTROKE-UNDER-50MS', passed: 43, total: 44};
+function allowedFailureOnly(leaves) {
+  const failed = leaves.filter(leaf => !leaf.pass);
+  if (failed.length !== 1) return null;
+  const [leaf] = failed;
+  return leaf.file === ALLOWED_FAILURE.file && leaf.status === 1 && !leaf.error && leaf.passed === ALLOWED_FAILURE.passed &&
+    leaf.total === ALLOWED_FAILURE.total && JSON.stringify(leaf.failIds) === JSON.stringify([ALLOWED_FAILURE.id]) ? leaf : null;
+}
+
 function runSuite({entry, sheet, expected, cwd = process.cwd(), env = process.env,
   launch = spawnSync, listOnly = false, progress} = {}) {
   if (!Number.isInteger(expected) || expected <= 0) throw new Error('A positive expected total is required');
@@ -194,14 +211,19 @@ function runSuite({entry, sheet, expected, cwd = process.cwd(), env = process.en
   const count = lastCount(output);
   const leafTotal = runner.leaves.reduce((total, leaf) => total + (leaf.total || 0), 0);
   const changed = run.exports?.changedHarnesses || {};
+  const allowed = listOnly ? null : allowedFailureOnly(runner.leaves);
   const changedPass = Object.entries(changed).every(([file, expectedCount]) => {
     const matches = runner.leaves.filter(leaf => leaf.file === path.resolve(VERSIONS, file));
-    return matches.length === 1 && matches[0].total === expectedCount && matches[0].pass;
+    return matches.length === 1 && matches[0].total === expectedCount && (matches[0].pass || matches[0] === allowed);
   });
-  const pass = changedPass && !listOnly && run.status === 0 && runner.leafFailures === 0 && !runner.wrapperErrors.length && !!count &&
+  const strictPass = changedPass && !listOnly && run.status === 0 && runner.leafFailures === 0 && !runner.wrapperErrors.length && !!count &&
     count.total === expected && count.passed === expected && leafTotal === expected;
-  return {run, output, count, leafTotal, pass, leaves: runner.leaves, wrappers: runner.wrappers,
-    leafFailures: runner.leafFailures, wrapperErrors: runner.wrapperErrors};
+  // With the one allowed failure the wrappers above it exit 1, as they must; everything else is held to the same rules.
+  const allowedPass = !!allowed && changedPass && run.status === 1 && runner.leafFailures === 1 && !runner.wrapperErrors.length &&
+    !!count && count.total === expected && count.passed === expected - 1 && leafTotal === expected;
+  return {run, output, count, leafTotal, pass: strictPass || allowedPass, leaves: runner.leaves, wrappers: runner.wrappers,
+    leafFailures: runner.leafFailures, wrapperErrors: runner.wrapperErrors,
+    allowedFailure: !strictPass && allowedPass ? {file: path.relative(VERSIONS, allowed.file).split(path.sep).join('/'), id: ALLOWED_FAILURE.id} : null};
 }
 
 function reusableResult(saved, fingerprint, invocation) {
@@ -277,9 +299,10 @@ function main(argv) {
   process.stdout.write(result.output);
   console.log('FLAT_SUITE_RESULT=' + JSON.stringify({expected, ...result.count, leafTotal: result.leafTotal,
     wrapperCount: result.wrappers.length, leafCount: result.leaves.length,
-    leafFailures: result.leafFailures, reused, executed, fingerprint, navigationTimeoutMs:60000, pass: result.pass}));
+    leafFailures: result.leafFailures, reused, executed, fingerprint, navigationTimeoutMs:60000, pass: result.pass,
+    allowedFailure: result.allowedFailure}));
   return result.pass ? 0 : 1;
 }
 
-module.exports = {createRunner, lastCount, runSuite, reusableResult, main};
+module.exports = {createRunner, lastCount, runSuite, reusableResult, main, allowedFailureOnly, ALLOWED_FAILURE};
 if (require.main === module) process.exitCode = main(process.argv.slice(2));

@@ -1,0 +1,14 @@
+{
+  "ruling_utc_date": "2026-12-08",
+  "owner": "Go with your recommendation",
+  "recommendation": "Qualify with Phase 14.1's (Part K) F141-UI-KEYSTROKE-UNDER-50MS recorded as a known failure shared with the live build: only that check, in that harness, may fail; every other check must pass; the check is not changed. A keystroke-speed fix is its own later work.",
+  "allowed_failure": {
+    "file": "PART K — Phase 14.1 Search Facets/qa/facets-harness.js",
+    "id": "F141-UI-KEYSTROKE-UNDER-50MS",
+    "passed": 43,
+    "total": 44
+  },
+  "evidence": "KEYSTROKE-UNDER-LOAD-INVESTIGATION.md; keystroke-investigation/",
+  "under_load_screen": "qualification-616f88cb-unchosen.json, stage under-load-final (exit 1): 209/210 leaves, the one failed leaf the facets harness at 43/44 with only the allowed check failed; accepted under this ruling, not run again",
+  "full_passes": "flat-suite-runner.js (ALLOWED_FAILURE) and final-qa.py accept 7,912/7,913 and 7,723/7,724 only with exactly that failure, and 7,913 and 7,724 as before"
+}

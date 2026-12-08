@@ -1,5 +1,6 @@
 """Release 15b group 5 (B12 to B12.6, B13, B13.1): candidate 7,913; remove the nine to group 4 as live exactly
-(099e5041); retained 7,724. Group 4's final-qa.py with this group's constants. Fresh run folders only; no retry."""
+(099e5041); retained 7,724. Group 4's final-qa.py with this group's constants. Fresh run folders only; no retry.
+The owner's ruling of 8 December 2026 allows one failure, F141-UI-KEYSTROKE-UNDER-50MS (flat-suite-runner.js)."""
 from pathlib import Path
 import datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
 
@@ -36,13 +37,20 @@ def suite(tree, expected, label):
         args.append('--retained')
     output = command(args, label)
     matches = re.findall(r'COMBINED (\d+)/(\d+) checks passed', output)
-    assert matches and tuple(map(int, matches[-1])) == (expected, expected), (label, matches[-1:] )
-    assert not re.search(r'^FAIL ', output, re.M), label
     details = json.loads(re.findall(r'^FLAT_SUITE_RESULT=(.+)$', output, re.M)[-1])
-    summary['cases'].append({'label': label, 'passed': expected, 'total': expected, 'orchestration': details,
-                             'minutes': round((time.time()-started)/60, 2)})
+    fails = re.findall(r'^FAIL (\S+)', output, re.M)
+    # The owner's ruling of 8 December 2026 (flat-suite-runner.js, ALLOWED_FAILURE): Phase 14.1's (Part K)
+    # F141-UI-KEYSTROKE-UNDER-50MS may be the one failed check; nothing else may fail.
+    allowed = details.get('allowedFailure')
+    passed = expected - 1 if allowed else expected
+    assert details.get('pass') is True, label
+    assert not allowed or allowed == {'file': 'PART K — Phase 14.1 Search Facets/qa/facets-harness.js', 'id': 'F141-UI-KEYSTROKE-UNDER-50MS'}, (label, allowed)
+    assert matches and tuple(map(int, matches[-1])) == (passed, expected), (label, matches[-1:] )
+    assert fails == (['F141-UI-KEYSTROKE-UNDER-50MS'] if allowed else []), (label, fails)
+    summary['cases'].append({'label': label, 'passed': passed, 'total': expected, 'allowed_failure': allowed,
+                             'orchestration': details, 'minutes': round((time.time()-started)/60, 2)})
     save()
-    print(label + ': ' + str(expected) + '/' + str(expected) + ' passed', flush=True)
+    print(label + ': ' + str(passed) + '/' + str(expected) + ' passed' + (' (the one allowed failure: ' + allowed['id'] + ')' if allowed else ''), flush=True)
 
 def main():
     assert 'splash-fast' not in os.environ.get('NODE_OPTIONS', ''), 'Splash bypass must be leaf-only, not inherited by splash/notice children'

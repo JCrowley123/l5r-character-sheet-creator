@@ -1,0 +1,18 @@
+PASS runner allowed: the one failure
+PASS runner refused: no failure (the strict path covers it)
+PASS runner refused: another check failed in the facets harness
+PASS runner refused: two checks failed in the facets harness
+PASS runner refused: the same id from another harness
+PASS runner refused: a second failed leaf
+PASS runner refused: the facets harness crashed
+PASS runner refused: the facets harness short of checks
+PASS final-qa strict pass accepted
+PASS final-qa the one allowed failure accepted
+PASS final-qa refused: runner did not pass
+PASS final-qa refused: another allowed id
+PASS final-qa refused: a second FAIL line
+PASS final-qa refused: count short by two
+PASS final-qa refused: a FAIL line in a strict pass
+PASS launcher accepts the kept records under the ruling
+PASS launcher did not take the lock
+17/17 checks passed

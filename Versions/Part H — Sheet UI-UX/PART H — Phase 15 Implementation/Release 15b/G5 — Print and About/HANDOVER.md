@@ -1,6 +1,6 @@
 # Release 15b group 5: hand-over
 
-7 December 2026 (Claude). Group 5 is built and passed the device round. Qualification has stopped at the continuation's 4x CPU screen, on a keystroke-timing check that the live build fails too; a quiet-machine trial did not settle it, and the next step awaits the owner's decision (see Qualification). Nothing is on `main`; the ledger is not edited until go-live.
+7 December 2026 (Claude). Group 5 is built and passed the device round. Qualification has stopped at the continuation's 4x CPU screen, on a keystroke-timing check that the live build fails too; the owner ruled it a known failure shared with the live build (8 December), and the two full passes run under that ruling (see Qualification). Nothing is on `main`; the ledger is not edited until go-live.
 
 ## Where it is
 
@@ -53,7 +53,8 @@ The owner's word: "I am happy to move to the qualify part and then the go live".
   The full passes did not launch. Kept as it ran, not run again.
   - The failure: Phase 14.1's (Part K) facets harness 43/44 at 4x, on `F141-UI-KEYSTROKE-UNDER-50MS` (the slowest of ten filtered keystrokes must be under 50 ms; the harness throttles itself to 4x, so every full pass takes the same measurement). All nine group 5 harnesses passed.
   - **Cause** (`KEYSTROKE-UNDER-LOAD-INVESTIGATION.md`): not group 5's, which adds no Search code. Three runs each at 4x: group 4 as live failed the check **2 of 3**, the candidate **1 of 3**, and it was the only failure in each run. The check sits close to its limit on this machine today, with the owner's Chrome (24 processes) and the Codex app open. No check or limit was changed (the standing rule since 14 October).
-  - **Quiet machine, 8 December** (the owner closed Edge, Chrome and Codex: "Please rerun"): the trial did not pass (candidate 3 of 3 failed, live 1 of 3), so no stage was started. Timed in milliseconds on a fresh page, the candidate is as fast as the live build (median slowest keystroke 25.1 against 27.5 ms; 0 of 25 over 50 ms each), and taking out its print `:has()` rules changes nothing. The check measures late in its harness, where both builds sit at about 50 ms. Not group 5's; no check changed. **Awaiting the owner's decision** on how to go on.
+  - **Quiet machine, 8 December** (the owner closed Edge, Chrome and Codex: "Please rerun"): the trial did not pass (candidate 3 of 3 failed, live 1 of 3), so no stage was started. Timed in milliseconds on a fresh page, the candidate is as fast as the live build (median slowest keystroke 25.1 against 27.5 ms; 0 of 25 over 50 ms each), and taking out its print `:has()` rules changes nothing. The check measures late in its harness, where both builds sit at about 50 ms. Not group 5's; no check changed.
+  - **The owner's ruling, 8 December** ("Go with your recommendation"; `qa/qualify/keystroke-ruling.json`): `F141-UI-KEYSTROKE-UNDER-50MS` is a known failure shared with the live build. Only that check, in Phase 14.1's facets harness at exactly 43/44, may fail; every other check must pass; the check is unchanged. The kept 4x screen (209/210, that one failure) is accepted under the ruling, not run again. The full passes accept 7,912/7,913 and 7,723/7,724 only with exactly that failure, and 7,913 and 7,724 as before (`flat-suite-runner.js` `ALLOWED_FAILURE`, `final-qa.py`, `run-final-twice.py`). Proof that the allowance is that narrow: `allowance-proof.log`, 17/17, opening no browser. A keystroke-speed fix is its own later work.
 
 ## Tools (`qa/build/`)
 

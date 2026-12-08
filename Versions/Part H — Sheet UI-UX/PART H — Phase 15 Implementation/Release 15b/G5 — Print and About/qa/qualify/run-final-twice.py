@@ -12,8 +12,20 @@ first = int(sys.argv[1])
 assert first == 1, 'Group 5 has one full qualification: runs 1 and 2 only'
 prefix=(Q/'qualified-sha256.txt').read_text().strip()[:8]
 qualified = json.loads((Q / ('qualification-'+prefix+'-unchosen.json')).read_bytes())  # the continuation after the kept failure
-assert qualified.get('passed') is True and all(s['exit'] == 0 for s in qualified['stages'])
-assert [s['label'] for s in qualified['stages']] == ['removal-final', 'variants-final', 'dependencies', 'under-load-final']
+assert [(s['label'], s['exit']) for s in qualified['stages']] == [('removal-final', 0), ('variants-final', 0), ('dependencies', 0), ('under-load-final', 1)]
+# The owner's ruling of 8 December 2026 ("Go with your recommendation"; keystroke-ruling.json): the 4x CPU screen's one
+# failure, Phase 14.1's (Part K) F141-UI-KEYSTROKE-UNDER-50MS, is a known failure shared with the live build. The screen
+# is accepted only if that is its one failure: 209 of 210 leaves passed, the one failed leaf the facets harness at 43/44,
+# exit 1, and its one FAIL line that check.
+ruling = json.loads((Q / 'keystroke-ruling.json').read_bytes())
+assert ruling['owner'] == 'Go with your recommendation' and ruling['allowed_failure']['id'] == 'F141-UI-KEYSTROKE-UNDER-50MS'
+screen = json.loads((Q / ('under-load-final-'+prefix) / 'results.json').read_bytes())
+failed = [r for r in screen if not r['passed']]
+assert len(screen) == 210 and len(failed) == 1, (len(screen), len(failed))
+assert Path(failed[0]['file']).as_posix().endswith('/PART K — Phase 14.1 Search Facets/qa/facets-harness.js')
+assert failed[0]['exit'] == 1 and failed[0]['counts'] == [43, 44]
+log = next((Q / ('under-load-final-'+prefix)).glob('*-facets-harness.cpu4.log')).read_text(encoding='utf-8')
+assert [l.split()[1] for l in log.splitlines() if l.startswith('FAIL ')] == ['F141-UI-KEYSTROKE-UNDER-50MS']
 source = next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file()) / 'Part F — Cross-Platform Delivery/PART F — Phase 0 Source Reorganization for Maintainability/l5r-character-sheet.html'
 assert qualified['sha256'] == (Q / 'qualified-sha256.txt').read_text().strip() == hashlib.sha256(source.read_bytes()).hexdigest()
 power = (ctypes.c_byte * 12)()
