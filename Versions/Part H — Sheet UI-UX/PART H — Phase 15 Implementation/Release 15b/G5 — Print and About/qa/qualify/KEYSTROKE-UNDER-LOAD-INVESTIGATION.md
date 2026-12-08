@@ -90,3 +90,48 @@ The alternatives are the owner's to choose:
 
 - record the check as a known failure shared with the live build for this qualification, without changing it;
 - make the keystroke speed its own bugfix before the go-live.
+
+## On a quiet machine (8 December 2026)
+
+The owner closed Edge, Chrome and Codex and asked for the re-run. The machine's state was recorded first in
+`keystroke-investigation/quiet-machine.txt`: no browsers, no Codex, processor load 6%, on mains power.
+
+**The trial did not pass, so no qualification stage was started.** The trial was the facets harness at 4x, three
+times on each build, run the same way as before (`quiet-*.log`). The gate was that all three candidate runs pass. The
+two launchers prepared for a `-keystroke` continuation were never run and have been put back as they were.
+
+| Run | Group 5 candidate | Group 4 as live |
+|---|---|---|
+| 1 | **43/44, failed** | 44/44 (passed) |
+| 2 | **43/44, failed** | 44/44 (passed) |
+| 3 | **43/44, failed** | **43/44, failed** |
+
+Across both days the candidate failed 4 of 6 runs and the live build 3 of 6. To find out whether group 5 costs typing
+time, the same ten keystrokes were timed in milliseconds with `keystroke-investigation/keystroke-probe.js`:
+
+- on a fresh page, with the same viewport and the same 4x throttle as the check;
+- one browser at a time, the builds taken in turn.
+
+The results are in `probe-1.log` (20 sequences a build) and `probe-2.log` (25 a build):
+
+| Build | Run | Median slowest keystroke | Median total of 10 | Sequences over 50 ms |
+|---|---|---|---|---|
+| Group 4 as live | probe 1 | 36.9 ms | – | 0 of 20 |
+| Group 5 candidate | probe 1 | 36.7 ms | – | 2 of 20 |
+| Group 4 as live | probe 2 | 27.5 ms | 200.6 ms | 0 of 25 |
+| B12 alone (stage 1) | probe 2 | 26.0 ms | 186.9 ms | 0 of 25 |
+| Group 5 candidate | probe 2 | 25.1 ms | 178.0 ms | 0 of 25 |
+| Candidate, its six print `:has()` rules taken out in the page | probe 2 | 26.3 ms | 180.7 ms | 0 of 25 |
+
+**There is no measurable group 5 cost.**
+
+- The candidate is as fast as the live build, and in probe 2 it was faster.
+- Taking out its print rules that use `:has()` changes nothing. Those rules are only suspects because Search rebuilds
+  its filter options on every keystroke, and B12.1's rule reads `select:has(option:checked…)`.
+- The same build varies by about 10 ms from one session to the next (36.9 against 27.5 ms).
+
+The check fails inside the harness because it measures late. It runs after forty earlier checks on the same
+page, and there both builds sit at about 50 ms. A quiet machine does not change that.
+
+**The check is not reliable on this machine for either build, and the cause is not group 5.** No check, limit or code
+has been changed. How to go on is the owner's decision.
