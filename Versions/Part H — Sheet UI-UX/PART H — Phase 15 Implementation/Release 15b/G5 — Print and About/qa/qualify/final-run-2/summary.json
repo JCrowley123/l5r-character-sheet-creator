@@ -1,0 +1,70 @@
+{
+  "started_utc": "2026-12-08T02:28:49.686224+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 7913,
+      "total": 7913,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 7913,
+        "passed": 7913,
+        "total": 7913,
+        "leafTotal": 7913,
+        "wrapperCount": 125,
+        "leafCount": 237,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 237,
+        "fingerprint": "7f31819043eea7af3db37b6abc971ea717e6ba60c25a36ebc2f40650bccc92f2",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 32.32
+    },
+    {
+      "label": "04-retained",
+      "passed": 7724,
+      "total": 7724,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 7724,
+        "passed": 7724,
+        "total": 7724,
+        "leafTotal": 7724,
+        "wrapperCount": 110,
+        "leafCount": 226,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 226,
+        "fingerprint": "6047f841732922cb111e21a4cf6b213ecb9f0f48ed554969082591e87b851f30",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 29.53
+    }
+  ],
+  "source_sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
+  "source_bytes": 17910439,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B13.1 \u2014 The Mon Leaves the Tab Bar",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B13 \u2014 The Footer Goes",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.6 \u2014 No Empty Panels on Paper",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.5 \u2014 Sections Run On",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.4 \u2014 Advantages Beside Disadvantages",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.3 \u2014 Screen Instructions Stay on Screen",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.2 \u2014 No Roll Column on Paper",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12.1 \u2014 No Buttons on Paper",
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B12 \u2014 The Rings Row Fits the Page"
+  ],
+  "restoration": {
+    "sha256": "099e504170b56f6c1d93fd021069e7188d846213a9fe8fb121cee127ce1424fb",
+    "bytes": 17887824,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-08T03:31:13.443926+00:00"
+}
