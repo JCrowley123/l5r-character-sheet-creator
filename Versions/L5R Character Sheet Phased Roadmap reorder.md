@@ -1,5 +1,21 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- step1-after-p15-roadmap -->
+## Step 1 after Phase 15, the combat groundwork — 9 December 2026
+
+**9 December 2026 · B19.1 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from `d562107f` to `960bb922` at 21:08 UTC without a merge commit or force (3 commits). Production: all seven deployed files match the qualified build (application `33ac9cd3…110ea`, service worker build `3fc65a6a0816e110`; the deploy was current about four minutes after the push); 212 application harnesses passed 7,346/7,346 on the downloaded production files (group 5's go-live set, 211 harnesses and 7,330 checks, plus B19.1's own 16; the rest of its light set was already among them); the browser/offline smoke passed 22/22. [B19.1's README](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing/README.md>).
+
+**9 December 2026 · B19.1 built and qualified (Claude).** B19.1, Search keeps up with typing, is one removable unit after B19 (marker `PART H PHASE 15.2.15.1`). Phase 14.1's (Part K) facets check `F141-UI-KEYSTROKE-UNDER-50MS`, unchanged, had sat at its 50 ms limit on the live build. Search's page drew each row twice per key, and its bar measured the layout during the key; with B19.1 each row is drawn once and no layout or style work happens during a key. At 4× CPU on a phone-sized page, the slowest key's work fell from 34.2 and 25.9 ms (two rounds, live) to 14.4 and 12.7 ms. Nothing on screen changes, so there was no device round. Qualification ran at the behaviour tier on the owner's word ("Yes run B19.1's two full qualification passes"), every stage first time: removal 11/11, the removal chain's own test 11 OK, both negative variants failing exactly their three pinned checks, dependencies exactly the six hand-back lines, and the 4× CPU screen 211/211 with the keystroke check strict. The owner's 8 December allowance for that check was carried to the runs with B19.1 removed only, and was not needed. Both full passes (18:57 to 21:04 UTC): candidate **7,929/7,929** (238 leaves) and retained **7,840/7,840** (235 leaves), the unit removed rebuilding group 5 as live `616f88cb…47fb` exactly each time.
+
+**9 December 2026 · the combat rules read and audit (Claude).** The agreed plan had Codex read and Claude audit; the owner had no Codex usage left that week, so Claude did both. Read: the Core Rulebook pp.75–90 in full, every book by search for what changes Initiative or puts a condition on someone, and Core's combat Advantages and Disadvantages (Quick and Leadership in full). Not read: mass battles, the supplements' optional duel and grapple chapters, and the Techniques that change attacks or damage, which step 6 reads. 71 rules checked against the live sheet: 23 correct, 5 partly, 5 wrong, 38 missing. Four discrepancies and nine questions, none fixed and none yet put (part 4). [The audit](<AUDIT — Combat Groundwork 2026-12-09/README.md>).
+
+**9 December 2026 · resistance questions 5, 6, 8, 9 and 10 answered (owner).** 5: leave the eight optional and unusual rules out of the first build; later, perhaps, switches off by default in a GM or campaign settings section. 6: each recovery roll (Dazed, Stunned, staying awake when Fatigued) with its condition on the Combat tab, step 4; drowning out. 8: broad bonuses (Rank 5 masteries on contests, Heart of Vengeance) stay with the roll, not the list of things you can resist, so nothing counts twice. 9: leave out all 40 effects others put on a character; the player types the bonus into "Something else…". 10: decide each case when that ability is built, leaning to each rule's wording ("instead" uses the larger and says which; two separate rules both add; a penalty printed twice counts once). [The answers](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md>).
+
+Question 9's five options, with their pros and cons, are in the build ledger's 9 December entry on step 1 and in the answers file.
+
+**9 December 2026 · after step 1 (Claude).** Step 2, the stats header, on the owner's word.
+<!-- end-step1-after-p15-roadmap -->
+
 <!-- g5-15b-roadmap -->
 ## Release 15b group 5 — 9 December 2026
 

@@ -22,10 +22,20 @@ Updated **9 December 2026** (Claude). Reorganised on 23 November 2026 at the own
 
 ## 1. Now
 
-- **Live:** Release 15b group 5 (B12 to B12.6, B13 and B13.1: the browser print and the colophon), on top of group 4, group 3, the B18 group, 15b groups 1 and 2 and all 26 units of Release 15a. It went live on 9 December 2026 (`main` `e7d8f06b`, application `616f88cb…47fb`). On the live files, 211 harnesses passed 7,330/7,330 checks, and the browser and offline test passed 22/22. **Release 15b is complete.**
-- **Waiting on you:** your word to start step 1 of the order after Phase 15, agreed on 9 December (part 2).
-- **Next:** the combat groundwork: Codex reads the combat rules and Claude audits them, the Search keystroke-speed fix, and your answers to resistance questions 5, 6, 8, 9 and 10. Then the stats header and the Combat tab.
-- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. The weekly meter read 3% after the 9 December reset and 8% once the order after Phase 15 was recorded (about 5 points, outside Phase 15); it resets on 16 December at 01:00 UTC.
+- **Live:** B19.1 (Search keeps up with typing), step 1's keystroke-speed fix, on top of Release 15b group 5 and everything before it. It went live on 9 December 2026 (`main` `960bb922`, application `33ac9cd3…110ea`). On the live files, 212 harnesses passed 7,346/7,346 checks, and the browser and offline test passed 22/22. Release 15b is complete, and **step 1 of the order after Phase 15 is done.**
+- **Waiting on you:** your word to start step 2, the stats header (part 2).
+- **Next:** step 2, the stats header, designed with the Combat tab's status header; then the Combat tab (steps 3 and 4). The combat audit's nine questions are put to you one at a time, each when its step is designed (part 4).
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. After Phase 15, the work order and its records used at most about 5 weekly points and step 1 at most about 16 (part 3). The weekly meter read 24% while these records were written; it resets on 16 December at 01:00 UTC.
+
+### After Phase 15 so far
+
+The order agreed on 9 December 2026 (part 2). Each step starts on your word.
+
+| Step | What | Done | Full pass | Live checks | Points |
+|---|---|---|---|---|---:|
+| [1 · Combat groundwork](<AUDIT — Combat Groundwork 2026-12-09/README.md>) | The combat rules read and audit; [B19.1, Search keeps up with typing](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing/README.md>); resistance questions 5, 6, 8, 9 and 10 answered | 9 Dec | 7,929 / 7,840 ×2 | 7,346 + 22 | at most about 16 |
+
+*Full pass* and *live checks* are B19.1's: its chain and both full passes passed first time. The read and audit changed no app code.
 
 ### Phase 15 so far
 
@@ -82,11 +92,11 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 
 | Step | What | Points |
 |---|---|---:|
-| 1 | Combat groundwork: Codex reads combat's rules and Claude audits them; the Search keystroke-speed fix; your answers to resistance questions 5, 6, 8, 9 and 10 | 25 (14–43) |
-| 2 | The stats header, designed with the Combat tab's status header (with the Combat page's i's) | 35 (25–50) |
-| 3 | The Combat tab: actions and wounds | 75 (50–110) |
-| 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls | 60 (40–90) |
-| 5 | The resistance phase (its rules read is complete, 245 rows) | 55 (40–85) |
+| 1 | **Done 9 December.** Combat groundwork: Claude read combat's rules and audited them (your change: Codex had no usage left that week); the Search keystroke-speed fix, B19.1, live; your answers to resistance questions 5, 6, 8, 9 and 10 | 25 (14–43); about 55 (35–80) once Claude took the read too; used at most about 16 |
+| 2 | The stats header, designed with the Combat tab's status header (with the Combat page's i's); the audit's questions on wounds and Initiative, and on what changes Initiative | 35 (25–50) |
+| 3 | The Combat tab: actions and wounds; the audit's questions on Rest during combat, the wound log, armour and Move Actions | 75 (50–110) |
+| 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls; the audit's questions on turn order, Center Stance, how a condition ends and Dazed's recovery roll | 60 (40–90) |
+| 5 | The resistance phase (its rules read is complete, 245 rows; questions 5, 6, 8, 9 and 10 answered on 9 December) | 55 (40–85) |
 | 6 | School Techniques, Kata and Kiho as modifiers, with Phase 6's SynergyEngine and Hotei's full scope | 100 (60–160) |
 | 7 | Roll odds in the roll preview | 30 (20–45) |
 | 8 | The PDF export fixes and Sync stage A (Save all and Merge) | 50 (34–75) |
@@ -100,7 +110,18 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 
 Steps 1 to 4 come to about 195 points, roughly two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Claude also suggested one group per stage, the 4 November combat mock-ups as the starting point and Codex for reading passes; those are for each step's kickoff, not agreed rules.
 
+**Resistance question 9, if you change your mind.** You chose to leave out all 40 effects others put on a character (allies' spells, curses, a commander's help); the player types the bonus into "Something else…". The four options not chosen, with their pros and cons, are in the 9 December entry on step 1 in part 6 and in [the answers file](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md#question-9-the-options-weighed-and-the-owners-choice-9-december-2026>). The one worth its cost if players find themselves typing the same effect again and again: switch that effect on once, like a condition, on the Combat tab (step 4).
+
 ## 3. What it has cost
+
+### After Phase 15
+
+| Work | When | Points |
+|---|---|---:|
+| Step 1, combat groundwork: the read and audit (about 3), B19.1 from build to go-live, the resistance answers and these records | 9 Dec 2026 | at most about 16 |
+| The work order after Phase 15 and the order agreed, with the ledger page's republish and the branch deletion | 9 Dec 2026 | at most about 5 |
+
+Step 1 was estimated at 25 (14–43) with Codex reading, and at about 55 (35–80) once Claude took the read too. Its figure is the weekly meter from 8% when it began on 9 December to 24% while these records were written, with no weekly reset between and other sessions' work in the same window.
 
 ### Phase 15
 
@@ -118,7 +139,7 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 | Release 15a, 26 units (by group in part 1) | 4–19 Nov 2026 | about 229 |
 | Everything before Phase 15: the phases, then Cycles 1 to 8 | 9 Sep – 4 Nov 2026 | about 830 |
 
-15a was planned at 94 (58–150) and cost about 229. 15b was estimated on 19 November at about 120 (85–182) in all: groups 1 and 2 at 40 (29–60), group 3 at 20 (14–30), group 4 at 28 (20–42) and group 5 at 32 (22–50). Groups 1 and 2 used about 55. Group 3 used at most about 61, three times its estimate: it grew by B11.1 and B06.1 (revised once), took B19's boards and its paused build, and ran its full pass twice. Its figure is the weekly meter from 64% at its first board on 30 November to 94% on 1 December (30), then from the weekly reset on 2 December to 31% while these records were written (31), with other sessions' work in the same windows. Group 4 used at most about 38 against its 28 (20–42): it took in B19 (finished, then revised once from the device round), split B08.1 from B08, and needed one older check corrected, with two scoped proofs, before its two full passes. Its figure is the weekly meter from 33% before its first board on 5 December to 71% while these records were written, with no weekly reset between and other sessions' work in the same window. Group 5 used at most about 32 against its 32 (22–50): the weekly meter read 71% at the start of its mock-ups on 7 December and 99% after its two full passes on 8 December, then 3% after the 9 December reset while these records were written, with other sessions' work in the same windows. Release 15b is complete; nothing further is planned until you choose what follows it. B18 was added to 15b after that estimate, at group 1's mock-ups, and is counted on its own: its inventory (about 12) is inside group 1's figure, and its build to go-live is at most about 54, with other sessions' work in the same window.
+15a was planned at 94 (58–150) and cost about 229. 15b was estimated on 19 November at about 120 (85–182) in all: groups 1 and 2 at 40 (29–60), group 3 at 20 (14–30), group 4 at 28 (20–42) and group 5 at 32 (22–50). Groups 1 and 2 used about 55. Group 3 used at most about 61, three times its estimate: it grew by B11.1 and B06.1 (revised once), took B19's boards and its paused build, and ran its full pass twice. Its figure is the weekly meter from 64% at its first board on 30 November to 94% on 1 December (30), then from the weekly reset on 2 December to 31% while these records were written (31), with other sessions' work in the same windows. Group 4 used at most about 38 against its 28 (20–42): it took in B19 (finished, then revised once from the device round), split B08.1 from B08, and needed one older check corrected, with two scoped proofs, before its two full passes. Its figure is the weekly meter from 33% before its first board on 5 December to 71% while these records were written, with no weekly reset between and other sessions' work in the same window. Group 5 used at most about 32 against its 32 (22–50): the weekly meter read 71% at the start of its mock-ups on 7 December and 99% after its two full passes on 8 December, then 3% after the 9 December reset while these records were written, with other sessions' work in the same windows. Release 15b is complete; what follows it is costed under After Phase 15. B18 was added to 15b after that estimate, at group 1's mock-ups, and is counted on its own: its inventory (about 12) is inside group 1's figure, and its build to go-live is at most about 54, with other sessions' work in the same window.
 
 Not counted in 15a: A12's resistance mock-ups (about 7) and Claude's share of the resistance rules read (about 13), which moved to the resistance phase. On 13 November the meter fell from about 99% to 58% with no weekly reset, so 15a's figures add the stretches on either side.
 
@@ -370,12 +391,12 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
-- **Left from group 5.** Phase 14.1's (Part K) facets check `F141-UI-KEYSTROKE-UNDER-50MS` sits at its 50 ms limit late in its own harness on this machine, on the live build as on group 5's; your ruling of 8 December let group 5 qualify with it as a known shared failure (it then passed in all four full suites). A Search keystroke-speed fix is its own piece of work. A lesson for later groups: the browser print and the app's Print / Export PDF button are two routes to paper, and a print check names which one it means. *Raised 7–8 Dec (group 5) · step 1 after Phase 15.*
+- **Left from group 5.** A lesson for later groups: the browser print and the app's Print / Export PDF button are two routes to paper, and a print check names which one it means. (Phase 14.1's (Part K) facets keystroke check, which sat at its 50 ms limit on the live build too, is settled: B19.1 went live on 9 December, and the check passed in every suite it ran in, with no allowance.) *Raised 7–8 Dec (group 5); the keystroke check settled 9 Dec (B19.1) · for later groups.*
 - **Left from group 4.** Two lessons for later groups: a check that compares where something sits on a carousel page measures it against that page, not the screen (the carousel can rest a pixel off a page, and on a slow processor reports it has settled before it rests); and a check of typing types key by key (B19's harness filled the box at once and missed both faults the device round found). *Raised 5–6 Dec (group 4) · from group 5.*
 - **Left from group 3.** A lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. (Its two checks to tidy were done on 5 December.) *Raised 1–4 Dec (group 3) · from group 4.*
 - **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · step 10 after Phase 15.*
 - **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · step 10 after Phase 15.*
-- **Combat: a rules read and audit first.** Before anything in the combat overhaul is built, a complete read of how combat works (initiative, Quick and Leadership among it), then an audit; status conditions such as Dazed tracked and automated by the sheet. *Raised 24 Nov (15b group 2, comments 6, 7 and 9) · step 1 after Phase 15.*
+- **Combat: what the rules read and audit found.** The read and audit are done ([its README](<AUDIT — Combat Groundwork 2026-12-09/README.md>)): 71 rules checked against the live sheet, 23 correct, 5 partly, 5 wrong and 38 missing, the missing almost all what steps 2 to 4 build. Four discrepancies stay as they are until their step: wound penalties lower Initiative rolls, which the book's do not (step 2); Center Stance's bonus is offered on attacks only, where the book allows any one roll in the next Turn (step 4); Quick's and Leadership's descriptions in the Library and Search are short, though their buttons work (a text fix, no step yet); and undoing a Void spend still says to tell the GM if Touch of the Void left you Dazed (gone when step 4 tracks Dazed). Nine questions wait, each to be put when its step is designed. Status conditions such as Dazed are tracked and applied in step 4. *Raised 24 Nov (15b group 2, comments 6, 7 and 9); read and audited 9 Dec · steps 2 to 4 after Phase 15.*
 - **The Combat page's information buttons.** The formula i's beside Armor & TN and Weapons are a gold ⓘ in a gold ring, and each stance tile has a small grey ⓘ. Neither matches the sheet's standard ink ring. *Raised 23 Nov (15b group 1, P1) · step 2 after Phase 15.*
 - **Touch of the Spirit Realms' dashed badge.** The realm is drawn as the dashed badge. When that is fixed, check the whole sheet for missing or mismatched badges. *Raised 23 Nov (15b group 1, P2) · step 10 after Phase 15.*
 - **A Taint phase.** Jigoku's "Lost" tick reads like "lost your way", and it can be ticked with no Taint. It should follow the Taint Rank (Core Rulebook p.278). *Raised 23 Nov (15b group 1, P3) · step 9 after Phase 15.*
@@ -1673,6 +1694,44 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 9 December 2026 — Claude: Step 1 after Phase 15 (the combat groundwork) done; B19.1 qualified and live
+
+**9 December 2026 · B19.1 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from `d562107f` to `960bb922` at 21:08 UTC without a merge commit or force (3 commits). Production: all seven deployed files match the qualified build (application `33ac9cd3…110ea`, service worker build `3fc65a6a0816e110`; the deploy was current about four minutes after the push); 212 application harnesses passed 7,346/7,346 on the downloaded production files (group 5's go-live set, 211 harnesses and 7,330 checks, plus B19.1's own 16; the rest of its light set was already among them); the browser/offline smoke passed 22/22. [B19.1's README](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing/README.md>).
+
+**9 December 2026 · B19.1 built and qualified (Claude).** B19.1, Search keeps up with typing, is one removable unit after B19 (marker `PART H PHASE 15.2.15.1`). Phase 14.1's (Part K) facets check `F141-UI-KEYSTROKE-UNDER-50MS`, unchanged, had sat at its 50 ms limit on the live build. Search's page drew each row twice per key, and its bar measured the layout during the key; with B19.1 each row is drawn once and no layout or style work happens during a key. At 4× CPU on a phone-sized page, the slowest key's work fell from 34.2 and 25.9 ms (two rounds, live) to 14.4 and 12.7 ms. Nothing on screen changes, so there was no device round. Qualification ran at the behaviour tier on the owner's word ("Yes run B19.1's two full qualification passes"), every stage first time: removal 11/11, the removal chain's own test 11 OK, both negative variants failing exactly their three pinned checks, dependencies exactly the six hand-back lines, and the 4× CPU screen 211/211 with the keystroke check strict. The owner's 8 December allowance for that check was carried to the runs with B19.1 removed only, and was not needed. Both full passes (18:57 to 21:04 UTC): candidate **7,929/7,929** (238 leaves) and retained **7,840/7,840** (235 leaves), the unit removed rebuilding group 5 as live `616f88cb…47fb` exactly each time.
+
+**9 December 2026 · the combat rules read and audit (Claude).** The agreed plan had Codex read and Claude audit; the owner had no Codex usage left that week, so Claude did both. Read: the Core Rulebook pp.75–90 in full, every book by search for what changes Initiative or puts a condition on someone, and Core's combat Advantages and Disadvantages (Quick and Leadership in full). Not read: mass battles, the supplements' optional duel and grapple chapters, and the Techniques that change attacks or damage, which step 6 reads. 71 rules checked against the live sheet: 23 correct, 5 partly, 5 wrong, 38 missing. Four discrepancies and nine questions, none fixed and none yet put (part 4). [The audit](<AUDIT — Combat Groundwork 2026-12-09/README.md>).
+
+**9 December 2026 · resistance questions 5, 6, 8, 9 and 10 answered (owner).** 5: leave the eight optional and unusual rules out of the first build; later, perhaps, switches off by default in a GM or campaign settings section. 6: each recovery roll (Dazed, Stunned, staying awake when Fatigued) with its condition on the Combat tab, step 4; drowning out. 8: broad bonuses (Rank 5 masteries on contests, Heart of Vengeance) stay with the roll, not the list of things you can resist, so nothing counts twice. 9: leave out all 40 effects others put on a character; the player types the bonus into "Something else…". 10: decide each case when that ability is built, leaning to each rule's wording ("instead" uses the larger and says which; two separate rules both add; a penalty printed twice counts once). [The answers](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md>).
+
+**9 December 2026 · question 9's options, kept for a change of mind (owner and Claude).** The owner judged 40 effects too many to look through for a one-time bonus, and asked for at least three alternatives with pros and cons. About a third (13) would not change a roll at all.
+
+| Option | For | Against |
+|---|---|---|
+| 1 · Leave all 40 out; the player types the bonus into "Something else…" (**chosen**) | The resisting list stays short, the character's own abilities only; nothing to build or keep correct; the caster says the bonus at the table; as D&D Beyond's dice tray | The player remembers the effect and types the number; the sheet neither reminds nor notices when it ends |
+| 2 · Only the Core Rulebook's 9 effects that change a roll | Under the owner's limit of ten; the book most tables use | An arbitrary line, nothing for other books; nine entries shown at every resist for effects only occasionally on |
+| 3 · Switch an effect on once, like a condition, on the Combat tab (step 4); Claude's first recommendation | The resisting list shows only effects on the character now; "remind, not remember" | The biggest job (27 effects from the books); waits on the Combat tab; still switched off by hand |
+| 4 · Suggestions while typing in "Something else…" | No list to scroll; help only when asked for | Helps only a player who knows the name; still 27 entries from the books; extra work to build |
+| 5 · A reminder on the caster's sheet | The knowledge sits with the person casting | The target still types the bonus; no help for curses, creatures or drugs |
+
+Claude's final recommendation was option 1: every count is over the owner's limit, even the Core Rulebook's 15; a third would not change a roll; the bonuses are occasional and announced at the table; the list keeps to what the character has, the line drawn in question 8. Option 3 is the one worth its cost if players find themselves typing the same effect again and again, and nothing is lost by waiting. The owner's answer: "Let's go with option 1", with this note kept.
+
+*What was next:*
+
+**9 December 2026 · after step 1 (Claude).** Step 2, the stats header, on the owner's word.
+
+*Cost:*
+
+**9 December 2026 · step 1 (Claude).** On a Pro plan, the weekly meter read 8% when step 1 began and 24% while these records were written, with no reset between: at most about 16 weekly points for the read and audit (about 3), B19.1 from build to go-live, the resistance answers and these records, with other sessions' work in the same window. Estimated at 25 (14–43) with Codex reading, and about 55 (35–80) once Claude took the read too.
+
+*Parked or left open:*
+
+**9 December 2026 · left from step 1 (Claude).** The audit's four discrepancies and nine questions (part 4), each for its step. The keystroke check is settled. B19.1's per-leaf logs from its full passes stay uncommitted, as group 5's did.
+
+*The summary at the top of the ledger then:*
+
+**9 December 2026 · Now (Claude).** Live: B19.1 on top of Release 15b group 5 and everything before it (`main` `960bb922`, application `33ac9cd3…110ea`; 7,346/7,346 in 212 harnesses and 22/22 on the live files). Step 1 of the order after Phase 15 is done. Next: step 2, the stats header, on the owner's word.
 
 ### 9 December 2026 — Claude: the work order after Phase 15, and the order agreed
 

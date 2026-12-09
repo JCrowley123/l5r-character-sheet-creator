@@ -89,4 +89,4 @@ Nothing on screen. Same results, same order, same count line, same bar, same pla
 
 **How they ran:** `qa/verify-live.py` (group 5's script with B19.1 added) and the Older School Choices browser smoke.
 
-The ledger is not yet updated: that waits for the owner's word that records go to `main`.
+The ledger, the roadmap and CLAUDE.md were updated when these records reached `main`, on the owner's word ("Yes, records to main"), with step 1's combat audit and resistance answers.
