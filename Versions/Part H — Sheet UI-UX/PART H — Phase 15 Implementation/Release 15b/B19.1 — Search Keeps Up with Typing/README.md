@@ -4,7 +4,7 @@ Step 1 of the order agreed after Phase 15 (9 December 2026, the ledger's "order 
 
 - **Asked for:** step 1's brief (9 December 2026): make Search's work per keystroke genuinely faster; never relax or loosen Phase 14.1's (Part K) check `F141-UI-KEYSTROKE-UNDER-50MS`. The check is unchanged.
 - **Built:** 9 December 2026 (Claude), on branch `claude/release-15b-b19-1`, from `main` `d562107f` (B13.1 live).
-- **Not live.** Nothing on screen changes, so there is no device round (Phase 15's delivery rules). Qualification (two full passes) waits for the owner's OK; going live waits for the owner's word.
+- **Qualified, not live.** Nothing on screen changes, so there is no device round (Phase 15's delivery rules). Qualified 9 December 2026 on the owner's OK ("Yes run B19.1's two full qualification passes"): every stage and both full passes passed first time ([qa/qualify/README.md](qa/qualify/README.md#results)). Going live waits for the owner's word.
 
 ## Why
 

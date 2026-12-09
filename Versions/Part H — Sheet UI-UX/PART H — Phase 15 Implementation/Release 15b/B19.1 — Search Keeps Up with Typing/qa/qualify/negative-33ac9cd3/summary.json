@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-12-09T17:47:16.025677+00:00",
+  "cases": [
+    {
+      "id": "B19.1:baseline",
+      "expected_failures": [
+        "KP-EACH-ROW-DRAWN-ONCE",
+        "KP-NO-LAYOUT-WHILE-TYPING",
+        "KP-SEAM"
+      ],
+      "actual_failures": [
+        "KP-EACH-ROW-DRAWN-ONCE",
+        "KP-NO-LAYOUT-WHILE-TYPING",
+        "KP-SEAM"
+      ],
+      "counts": [
+        13,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "B19.1:disabled",
+      "expected_failures": [
+        "KP-EACH-ROW-DRAWN-ONCE",
+        "KP-NO-LAYOUT-WHILE-TYPING",
+        "KP-SEAM"
+      ],
+      "actual_failures": [
+        "KP-EACH-ROW-DRAWN-ONCE",
+        "KP-NO-LAYOUT-WHILE-TYPING",
+        "KP-SEAM"
+      ],
+      "counts": [
+        13,
+        16
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": true
+}

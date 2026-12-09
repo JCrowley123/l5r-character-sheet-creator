@@ -1,0 +1,62 @@
+{
+  "started_utc": "2026-12-09T18:57:27.337239+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 7929,
+      "total": 7929,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 7929,
+        "passed": 7929,
+        "total": 7929,
+        "leafTotal": 7929,
+        "wrapperCount": 126,
+        "leafCount": 238,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 238,
+        "fingerprint": "0b1b0dbbbc609e166e7c9bb32292a4acccda2192dadde9fccd287629cea71992",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 32.75
+    },
+    {
+      "label": "04-retained",
+      "passed": 7840,
+      "total": 7840,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 7840,
+        "passed": 7840,
+        "total": 7840,
+        "leafTotal": 7840,
+        "wrapperCount": 111,
+        "leafCount": 235,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 235,
+        "fingerprint": "4ef13fd22a3be8a3c2f03855764ba4779d492535bf7eb384744ad73a7ece891d",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 30.25
+    }
+  ],
+  "source_sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
+  "source_bytes": 17918876,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 15 Implementation/Release 15b/B19.1 \u2014 Search Keeps Up with Typing"
+  ],
+  "restoration": {
+    "sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
+    "bytes": 17910439,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-09T20:00:47.357670+00:00"
+}
