@@ -23,9 +23,9 @@ Updated **9 December 2026** (Claude). Reorganised on 23 November 2026 at the own
 ## 1. Now
 
 - **Live:** Release 15b group 5 (B12 to B12.6, B13 and B13.1: the browser print and the colophon), on top of group 4, group 3, the B18 group, 15b groups 1 and 2 and all 26 units of Release 15a. It went live on 9 December 2026 (`main` `e7d8f06b`, application `616f88cb…47fb`). On the live files, 211 harnesses passed 7,330/7,330 checks, and the browser and offline test passed 22/22. **Release 15b is complete.**
-- **Waiting on you:** what comes after Release 15b. After Phase 15, in part 2, has the order agreed after G6; nothing starts without your word.
-- **Next:** your choice; the resistance phase is first in the agreed order.
-- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. The weekly meter read 3% (after the 9 December reset) while these records were written, and it resets on 16 December at 01:00 UTC.
+- **Waiting on you:** your word to start step 1 of the order after Phase 15, agreed on 9 December (part 2).
+- **Next:** the combat groundwork: Codex reads the combat rules and Claude audits them, the Search keystroke-speed fix, and your answers to resistance questions 5, 6, 8, 9 and 10. Then the stats header and the Combat tab.
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. The weekly meter read 3% after the 9 December reset and 8% once the order after Phase 15 was recorded (about 5 points, outside Phase 15); it resets on 16 December at 01:00 UTC.
 
 ### Phase 15 so far
 
@@ -78,14 +78,27 @@ Release 15b follows the [work order of 19 November 2026](https://claude.ai/artif
 
 ### After Phase 15
 
-In the order agreed after G6, each starting only on your word:
+The order agreed on 9 December 2026, from Claude's [work order after Phase 15](https://claude.ai/artifact/EqCKRZwGM5sfJfDYaQatpn), with your one change: roll odds after Techniques, Kata and Kiho. Each step starts only on your word. Points are weekly points, the central figure first; they are about double the 4 November rough figures, because Releases 15a and 15b each cost about twice their plan.
 
-1. **The resistance phase:** each resist shows its own bonus. You lean to versions 1 and 2, resumed as one whole-row design. The rules read is complete (245 rows); its question 5 is still open.
-2. **School Techniques, Kata and Kiho as modifiers,** applied the way Advantages are.
+| Step | What | Points |
+|---|---|---:|
+| 1 | Combat groundwork: Codex reads combat's rules and Claude audits them; the Search keystroke-speed fix; your answers to resistance questions 5, 6, 8, 9 and 10 | 25 (14–43) |
+| 2 | The stats header, designed with the Combat tab's status header (with the Combat page's i's) | 35 (25–50) |
+| 3 | The Combat tab: actions and wounds | 75 (50–110) |
+| 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls | 60 (40–90) |
+| 5 | The resistance phase (its rules read is complete, 245 rows) | 55 (40–85) |
+| 6 | School Techniques, Kata and Kiho as modifiers, with Phase 6's SynergyEngine and Hotei's full scope | 100 (60–160) |
+| 7 | Roll odds in the roll preview | 30 (20–45) |
+| 8 | The PDF export fixes and Sync stage A (Save all and Merge) | 50 (34–75) |
+| 9 | The Taint phase: "Lost" follows the Taint Rank (Core Rulebook p.278) | 30 (20–45) |
+| 10 | A small-fixes pack: FU-15a-1, "Needs a choice", badges and ticks, A04.2, A11's offsets, B18's leftovers, the Void pip, the free-choice note | 71 (47–109) |
+| 11 | Ronin | 65 (45–100) |
+| 12 | Tattoos | 60 (40–90) |
+| 13 | Combat extensions: the end-of-combat summary, Honor reminders, Iaijutsu duels | 67 (43–105) |
+| 14 | The career planner with future options | 55 (40–70) |
+| 15 | Everything else in the work order, when you choose | about 610 |
 
-**Raised since, not yet placed:** a Taint phase, in which "Lost" follows the Taint Rank (5, or 7 when a Ring reached 6 first; Core Rulebook p.278). It came from group 1's device round. From group 2's device round: a full rules read and audit of combat before anything in the combat overhaul is built (initiative, Quick and Leadership), with status conditions such as Dazed tracked by the sheet; and a consistency unit for badges, ticks and how an entry shows its choice (part 4).
-
-**Placed on 4 November as candidates after Phase 15, not approved:** the Combat tab, which will also take the stats header and the Combat page's i's; ronin; tattoos; sync stages A and B; the career planner; the PDF fixes and the core-book-style redraw; and FT-16, fuller Search descriptions. Their estimates are in Claude's review of 4 November (the 4 November entries in part 6).
+Steps 1 to 4 come to about 195 points, roughly two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Claude also suggested one group per stage, the 4 November combat mock-ups as the starting point and Codex for reading passes; those are for each step's kickoff, not agreed rules.
 
 ## 3. What it has cost
 
@@ -357,23 +370,23 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
-- **Left from group 5.** Phase 14.1's (Part K) facets check `F141-UI-KEYSTROKE-UNDER-50MS` sits at its 50 ms limit late in its own harness on this machine, on the live build as on group 5's; your ruling of 8 December let group 5 qualify with it as a known shared failure (it then passed in all four full suites). A Search keystroke-speed fix is its own piece of work. A lesson for later groups: the browser print and the app's Print / Export PDF button are two routes to paper, and a print check names which one it means. *Raised 7–8 Dec (group 5) · when you say.*
+- **Left from group 5.** Phase 14.1's (Part K) facets check `F141-UI-KEYSTROKE-UNDER-50MS` sits at its 50 ms limit late in its own harness on this machine, on the live build as on group 5's; your ruling of 8 December let group 5 qualify with it as a known shared failure (it then passed in all four full suites). A Search keystroke-speed fix is its own piece of work. A lesson for later groups: the browser print and the app's Print / Export PDF button are two routes to paper, and a print check names which one it means. *Raised 7–8 Dec (group 5) · step 1 after Phase 15.*
 - **Left from group 4.** Two lessons for later groups: a check that compares where something sits on a carousel page measures it against that page, not the screen (the carousel can rest a pixel off a page, and on a slow processor reports it has settled before it rests); and a check of typing types key by key (B19's harness filled the box at once and missed both faults the device round found). *Raised 5–6 Dec (group 4) · from group 5.*
 - **Left from group 3.** A lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. (Its two checks to tidy were done on 5 December.) *Raised 1–4 Dec (group 3) · from group 4.*
-- **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · for your choice.*
-- **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · a unit of its own, from B18's inventory.*
-- **Combat: a rules read and audit first.** Before anything in the combat overhaul is built, a complete read of how combat works (initiative, Quick and Leadership among it), then an audit; status conditions such as Dazed tracked and automated by the sheet. *Raised 24 Nov (15b group 2, comments 6, 7 and 9) · before the combat overhaul.*
-- **The Combat page's information buttons.** The formula i's beside Armor & TN and Weapons are a gold ⓘ in a gold ring, and each stance tile has a small grey ⓘ. Neither matches the sheet's standard ink ring. *Raised 23 Nov (15b group 1, P1) · with the Combat tab.*
-- **Touch of the Spirit Realms' dashed badge.** The realm is drawn as the dashed badge. When that is fixed, check the whole sheet for missing or mismatched badges. *Raised 23 Nov (15b group 1, P2) · not placed.*
-- **A Taint phase.** Jigoku's "Lost" tick reads like "lost your way", and it can be ticked with no Taint. It should follow the Taint Rank (Core Rulebook p.278). *Raised 23 Nov (15b group 1, P3) · its own phase after Phase 15.*
-- **FU-15a-1 · learnt Kiho, Kata and spells offered again.** The wizard's Kiho step and the sheet's Add Technique picker offer a Kiho already learnt, so Air Fist could be taken twice. Learnt entries should leave the lists, as Skills do. *Raised 4 Nov (A01 device round) · unscheduled.*
-- **Key stats always on view.** A stats header, like D&D Beyond's. The floating strip's Rest then needs a new home. *Parked 5 Nov (A02) · with the Combat tab.*
-- **FT-59 · a mon and a colour theme for every Clan.** About 12 themes, with each Minor Clan keeping its own mon. In full in the 6–7 November entry in part 6. *Parked 7 Nov · when you choose.*
-- **A04.2 · one pattern for a configured row.** A filled choice badge, Change in Manage only, then the i. B17 is its first use; Unlucky and the other Reset rows wait for it (B18 renamed "Reset session" to "Reset", and B18.3 took away Luck's i). *Parked 9 Nov (G2) · after the rules read pass.*
-- **A "Needs a choice" character check.** List every Advantage or Disadvantage still at Needs a choice, as missing free Skill choices are listed today. *Your idea, 9 Nov · a small later unit.*
-- **A11's later layout notes.** On a laptop, the Rings note sits 12 px right of its label. The Armor & TN information heading in Play has its bonus note 3 px below the field. The Wounds table's first column is 8 px right of its caption. *9 Nov (G2) · later layout work.*
+- **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · step 10 after Phase 15.*
+- **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · step 10 after Phase 15.*
+- **Combat: a rules read and audit first.** Before anything in the combat overhaul is built, a complete read of how combat works (initiative, Quick and Leadership among it), then an audit; status conditions such as Dazed tracked and automated by the sheet. *Raised 24 Nov (15b group 2, comments 6, 7 and 9) · step 1 after Phase 15.*
+- **The Combat page's information buttons.** The formula i's beside Armor & TN and Weapons are a gold ⓘ in a gold ring, and each stance tile has a small grey ⓘ. Neither matches the sheet's standard ink ring. *Raised 23 Nov (15b group 1, P1) · step 2 after Phase 15.*
+- **Touch of the Spirit Realms' dashed badge.** The realm is drawn as the dashed badge. When that is fixed, check the whole sheet for missing or mismatched badges. *Raised 23 Nov (15b group 1, P2) · step 10 after Phase 15.*
+- **A Taint phase.** Jigoku's "Lost" tick reads like "lost your way", and it can be ticked with no Taint. It should follow the Taint Rank (Core Rulebook p.278). *Raised 23 Nov (15b group 1, P3) · step 9 after Phase 15.*
+- **FU-15a-1 · learnt Kiho, Kata and spells offered again.** The wizard's Kiho step and the sheet's Add Technique picker offer a Kiho already learnt, so Air Fist could be taken twice. Learnt entries should leave the lists, as Skills do. *Raised 4 Nov (A01 device round) · step 10 after Phase 15.*
+- **Key stats always on view.** A stats header, like D&D Beyond's. The floating strip's Rest then needs a new home. *Parked 5 Nov (A02) · step 2 after Phase 15.*
+- **FT-59 · a mon and a colour theme for every Clan.** About 12 themes, with each Minor Clan keeping its own mon. In full in the 6–7 November entry in part 6. *Parked 7 Nov · step 15 after Phase 15, when you choose.*
+- **A04.2 · one pattern for a configured row.** A filled choice badge, Change in Manage only, then the i. B17 is its first use; Unlucky and the other Reset rows wait for it (B18 renamed "Reset session" to "Reset", and B18.3 took away Luck's i). *Parked 9 Nov (G2) · step 10 after Phase 15.*
+- **A "Needs a choice" character check.** List every Advantage or Disadvantage still at Needs a choice, as missing free Skill choices are listed today. *Your idea, 9 Nov · step 10 after Phase 15.*
+- **A11's later layout notes.** On a laptop, the Rings note sits 12 px right of its label. The Armor & TN information heading in Play has its bonus note 3 px below the field. The Wounds table's first column is 8 px right of its caption. *9 Nov (G2) · step 10 after Phase 15.*
 - **Into Release 15b.** A03's print note (on paper, Advantages start 836 px lower) goes to B12, and the colophon's mon over the tab bar goes to B13. *19 Nov (review after 15a) · 15b group 5.*
-- **Recorded only.** A Void pip tap does not redraw the Void card's note (G6). A19's Undo covers card spends only. AE2 and A08 have review edges. Still untested: the app bar at the bottom, screen readers, and the Fold's narrow outer screen. *19 Nov (review after 15a).*
+- **Recorded only.** A Void pip tap does not redraw the Void card's note (G6). A19's Undo covers card spends only. AE2 and A08 have review edges. Still untested: the app bar at the bottom, screen readers, and the Fold's narrow outer screen. *19 Nov (review after 15a) · the Void pip in step 10 after Phase 15, the rest in step 15.*
 
 ### Parked before Phase 15, as recorded
 
@@ -1660,6 +1673,26 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 9 December 2026 — Claude: the work order after Phase 15, and the order agreed
+
+**9 December 2026 · the work order after Phase 15 (Claude).** At the owner's request, Claude read the ledger, the roadmap, the 4 November and 19 November work orders and its saved notes, and listed every idea recorded but not built: 46, leaving out those the owner declined. Each has an estimate in weekly points, about double the 4 November rough figure where one existed, because Releases 15a and 15b each cost about twice their plan; in all about 1,400 (920–2,100). It is published as a Claude Doc with a Decision drop-down on each step: [Work Order — After Phase 15 (9 December 2026)](https://claude.ai/artifact/EqCKRZwGM5sfJfDYaQatpn). The owner had leaned to the Combat tab and the stats header after four weeks of Phase 15 polish, and asked for an independent view. Claude reached the same first choice, with the header first, the combat rules read done by Codex, and the Search keystroke-speed fix before the combat build.
+
+**9 December 2026 · the order agreed (owner).** The owner moved roll odds from fifth to seventh, after Techniques, Kata and Kiho, so that its odds use complete dice pools and the right Free Raises; Claude agreed and updated the doc. On the owner's word ("Yes, record it"), the order is now part 2's After Phase 15. It replaces the order agreed after G6 (resistance, then Techniques), so resistance becomes step 5, and it places the items part 2 listed as raised since or as 4 November candidates; part 4's placements now name their steps. Claude's other suggestions (one group per stage, the 4 November combat mock-ups as the starting point, Codex for reading passes) are for each step's kickoff, not agreed rules. Nothing is built.
+
+**9 December 2026 · the ledger page and the preview branches (Claude).** After group 5's records reached `main`, the ledger page was republished from them (version 117), and on the owner's word all 35 Release 15b preview branches were deleted, with their tips kept in Claude's hand-over notes.
+
+*What was next:*
+
+**9 December 2026 · next (Claude).** Step 1 of the order after Phase 15, the combat groundwork, on the owner's word.
+
+*Cost:*
+
+**9 December 2026 · after group 5's go-live (Claude).** On a Pro plan, the weekly meter read 3% while group 5's records were written and 8% after these, so at most about 5 weekly points for the page's republish, the branch deletion, the work order and these records, with any other sessions' work in the same window.
+
+*The summary at the top of the ledger then:*
+
+**9 December 2026 · Now (Claude).** Live: Release 15b group 5 and everything before it (`main` `e7d8f06b`, application `616f88cb…47fb`). Release 15b is complete. Next: step 1 of the order after Phase 15, the combat groundwork, on the owner's word.
 
 ### 9 December 2026 — Claude: Release 15b group 5 (B12 to B12.6, B13, B13.1) qualified and live; Release 15b complete
 
