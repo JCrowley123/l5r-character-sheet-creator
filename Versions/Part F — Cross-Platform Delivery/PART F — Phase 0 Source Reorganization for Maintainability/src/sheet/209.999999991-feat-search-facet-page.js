@@ -103,6 +103,14 @@
       more.hidden = res.results.length >= res.total;
     }
 
+    // PART H PHASE 15.2.15.1 BEGIN keeps-pace-drawn
+    // Release 15b B19.1: whether this page drew the list during the current draw of Search.
+    let drewList151 = false;
+    (function(){
+      const draw = drawList;
+      drawList = function(){ drewList151 = true; return draw.apply(this, arguments); };
+    })();
+    // END KP151 keeps-pace-drawn // PART K PHASE 14.1 (continued)
     function refresh(){
       const v = SEARCHPAGE14.state();
       if(v.category !== category){ category = v.category; filters = {}; }
@@ -128,8 +136,25 @@
       // UI hook: every render of Search's page redraws the filters and, while they apply, the list.
       const baseRender = SEARCHPAGE14.render;
       SEARCHPAGE14.render = function(){
+        // PART H PHASE 15.2.15.1 BEGIN keeps-pace-plan
+        // Release 15b B19.1: with a filter chosen, refresh() below draws the list from the filtered results, so Search's
+        // page is asked to leave it. The test is refresh()'s own, made before the draw: a new category clears the
+        // filters, and only a shown filters bar draws.
+        const v151 = SEARCHPAGE14.state(), f151 = v151.category === category ? filters : {};
+        const leave151 = typeof KP151 === 'object' && !!KP151 && KP151.on() && !!v151.category && !v151.detailId &&
+          !!bar && bar.isConnected && FACETS141.has(v151.category) && Object.keys(f151).length > 0;
+        drewList151 = false;
+        if(typeof KP151 === 'object' && KP151) KP151.leaveList(leave151);
+        // END KP151 keeps-pace-plan // PART K PHASE 14.1 (continued)
         const out = baseRender.apply(this, arguments);
         refresh();
+        // PART H PHASE 15.2.15.1 BEGIN keeps-pace-check
+        // Release 15b B19.1: if the list was left to refresh() and it did not draw it, Search's page draws it as before.
+        if(typeof KP151 === 'object' && KP151){
+          KP151.leaveList(false);
+          if(leave151 && !drewList151){ KP151.drewAgain(); baseRender.apply(this, arguments); refresh(); }
+        }
+        // END KP151 keeps-pace-check // PART K PHASE 14.1 (continued)
         return out;
       };
       // UI hook: open() with options starts afresh, so the filters clear; open() alone keeps them.

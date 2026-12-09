@@ -43392,6 +43392,10 @@ html body.tm26-on #clanMonColophon {
       });
     }
     function renderList(list, more, count){
+      // PART H PHASE 15.2.15.1 BEGIN keeps-pace-list
+      // Release 15b B19.1: the filters page draws this list itself during this draw, so it is not drawn twice.
+      if(typeof KP151 === 'object' && KP151 && KP151.takeList()) return;
+      // END KP151 keeps-pace-list // PART K PHASE 14 (continued)
       const res = SEARCH14.query({ text: view.text, category: view.category, limit: view.limit });
       list.textContent = '';
       res.results.forEach(function(r){
@@ -44528,6 +44532,14 @@ html body.tm26-on #clanMonColophon {
       more.hidden = res.results.length >= res.total;
     }
 
+    // PART H PHASE 15.2.15.1 BEGIN keeps-pace-drawn
+    // Release 15b B19.1: whether this page drew the list during the current draw of Search.
+    let drewList151 = false;
+    (function(){
+      const draw = drawList;
+      drawList = function(){ drewList151 = true; return draw.apply(this, arguments); };
+    })();
+    // END KP151 keeps-pace-drawn // PART K PHASE 14.1 (continued)
     function refresh(){
       const v = SEARCHPAGE14.state();
       if(v.category !== category){ category = v.category; filters = {}; }
@@ -44553,8 +44565,25 @@ html body.tm26-on #clanMonColophon {
       // UI hook: every render of Search's page redraws the filters and, while they apply, the list.
       const baseRender = SEARCHPAGE14.render;
       SEARCHPAGE14.render = function(){
+        // PART H PHASE 15.2.15.1 BEGIN keeps-pace-plan
+        // Release 15b B19.1: with a filter chosen, refresh() below draws the list from the filtered results, so Search's
+        // page is asked to leave it. The test is refresh()'s own, made before the draw: a new category clears the
+        // filters, and only a shown filters bar draws.
+        const v151 = SEARCHPAGE14.state(), f151 = v151.category === category ? filters : {};
+        const leave151 = typeof KP151 === 'object' && !!KP151 && KP151.on() && !!v151.category && !v151.detailId &&
+          !!bar && bar.isConnected && FACETS141.has(v151.category) && Object.keys(f151).length > 0;
+        drewList151 = false;
+        if(typeof KP151 === 'object' && KP151) KP151.leaveList(leave151);
+        // END KP151 keeps-pace-plan // PART K PHASE 14.1 (continued)
         const out = baseRender.apply(this, arguments);
         refresh();
+        // PART H PHASE 15.2.15.1 BEGIN keeps-pace-check
+        // Release 15b B19.1: if the list was left to refresh() and it did not draw it, Search's page draws it as before.
+        if(typeof KP151 === 'object' && KP151){
+          KP151.leaveList(false);
+          if(leave151 && !drewList151){ KP151.drewAgain(); baseRender.apply(this, arguments); refresh(); }
+        }
+        // END KP151 keeps-pace-check // PART K PHASE 14.1 (continued)
         return out;
       };
       // UI hook: open() with options starts afresh, so the filters clear; open() alone keeps them.
@@ -60977,6 +61006,10 @@ return fontkitCache=module.exports;}
           const st = SEARCHPAGE14.state();
           const top = function(){ if(scroller) scroller.scrollTop = 0; };
           if(st.detailId) Promise.resolve(SEARCHPAGE14.open({category: st.category, text: input.value})).then(top);
+          // PART H PHASE 15.2.15.1 BEGIN keeps-pace-top
+          // Release 15b B19.1: the results are moved to their top only when they are not there already.
+          if(!st.detailId && typeof KP151 === 'object' && KP151 && KP151.toTop(scroller)) return;
+          // END KP151 keeps-pace-top // PART H PHASE 15.2.15 (continued)
           top();
         });
       } else if(input.parentNode !== bar){
@@ -61012,6 +61045,33 @@ return fontkitCache=module.exports;}
       fit();
       return true;
     };
+    // PART H PHASE 15.2.15.1 BEGIN keeps-pace-measure
+    // Release 15b B19.1: the panel found is kept while it is still in the page and still holds Search's page, and
+    // during a draw the bar is measured at the next frame unless the bar, Search's page or the panel is new. Measuring
+    // outside a draw (the panel resized, hidden or shown) is at once, as before, and the next draw then measures at once
+    // too and looks for the panel again.
+    (function(){
+      const walk = findScroller, measure = fit, draw = api.sync;
+      let walkedFor = null, measured = [], drawing = false;
+      const on = function(){ return typeof KP151 === 'object' && !!KP151 && KP151.on(); };
+      findScroller = function(){
+        if(on() && scroller && root && root === walkedFor && scroller.isConnected && scroller.contains(root)) return scroller;
+        walkedFor = root;
+        return walk();
+      };
+      fit = function(){
+        const now = [bar, root, scroller];
+        if(drawing && on() && now.every(function(x, i){ return x === measured[i]; })){ KP151.deferFit(measure); return; }
+        if(!drawing) walkedFor = null;
+        measured = drawing ? now : [];
+        return measure();
+      };
+      api.sync = function(){
+        drawing = true;
+        try { return draw.apply(this, arguments); } finally { drawing = false; }
+      };
+    })();
+    // END KP151 keeps-pace-measure // PART H PHASE 15.2.15 (continued)
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       // UI hook: outermost, so the bar is put right after every earlier layer has drawn Search's page.
@@ -61644,6 +61704,79 @@ return fontkitCache=module.exports;}
   })();
   if(TAB_BAR_MON_REMOVED_ENABLED) TM26.install();
   // ============ END PART H PHASE 15.2.26 TM26 ============
+
+  // ============ PART H PHASE 15.2.15.1 — SEARCH KEEPS UP WITH TYPING ============
+  // Phase 15, Release 15b, unit B19.1: the Search keystroke-speed fix, step 1 of the order agreed after Phase 15
+  // (9 December 2026). Phase 14.1's (Part K) check that the slowest filtered keystroke takes under 50 ms at 4x CPU sat
+  // at its limit late in its harness; the check is unchanged. Search does less work for each letter typed, and nothing
+  // on screen changes:
+  // - Search's bar (B19) stops making the browser lay the page out in the middle of each letter. After every draw it
+  //   looked for its scrolling panel again, measured the panel's padding and colour, and moved the results to their
+  //   top even when they were there already; each of those made the browser lay the page out there and then. Now the
+  //   panel found is kept while it still holds Search's page; during a draw, the measuring waits for the next frame
+  //   (once per frame, however many letters arrive) unless the bar, the page or the panel is new; and the results are
+  //   moved to their top only when they are not there already, which is checked again at the next frame.
+  // - With a filter chosen, the results are drawn once, not twice. Search's page (Phase 14, Part K) drew its list, and
+  //   the filters page (Phase 14.1, Part K) at once cleared it and drew it again from the filtered results. Search's
+  //   page now leaves the list to the filters page whenever a filter is chosen; if the filters page then does not draw
+  //   it after all, Search's page draws it as before.
+  // The unit's code is this fragment and marked blocks in those three fragments, which load before it. KP151 is
+  // declared with var: their blocks ask for it by typeof, and a const declared later in the same script throws when
+  // asked before it has run, where a var reads as absent (before this loads, each block does what it did before).
+  // Interface: KP151.on(), .atFrame(key, job), .deferFit(measure), .leaveList(yes), .takeList(), .drewAgain(),
+  // .toTop(panel), and counters. Nothing is saved.
+  const SEARCH_KEEPS_PACE_ENABLED = true;
+
+  var KP151 = (function(){
+    const api = {listsLeft: 0, listsDrawnAgain: 0, framesRun: 0, fitsDeferred: 0, topsMoved: 0, topsKept: 0, topsChecked: 0};
+    const jobs = new Map();
+    const known = typeof WeakMap === 'function' ? new WeakMap() : null;
+    let frame = 0, leave = false;
+    api.on = function(){ return SEARCH_KEEPS_PACE_ENABLED === true; };
+    // Work for the next frame: each job asked for since the last frame runs once, just before the frame is drawn, when
+    // the browser lays the page out anyway.
+    api.atFrame = function(key, job){
+      jobs.set(key, job);
+      if(frame) return;
+      const next = typeof requestAnimationFrame === 'function' ? requestAnimationFrame : function(f){ return setTimeout(f, 16); };
+      frame = next(function(){
+        frame = 0;
+        api.framesRun++;
+        const run = Array.from(jobs.values());
+        jobs.clear();
+        run.forEach(function(j){ try { j(); } catch(e){} });
+      });
+    };
+    // The bar's measuring, put off to the next frame.
+    api.deferFit = function(measure){ api.fitsDeferred++; api.atFrame('fit', measure); };
+    // Search's list, left to the filters page for one draw: set before the draw, taken (and cleared) by Search's page.
+    api.leaveList = function(yes){ leave = !!yes; };
+    api.takeList = function(){ const was = leave; leave = false; if(was) api.listsLeft++; return was; };
+    api.drewAgain = function(){ api.listsDrawnAgain++; };
+    // Search's results to their top. Where the panel is already there, as its own scroll events last reported, nothing
+    // is moved now and the next frame checks it; otherwise it is moved now, as before. True when handled here.
+    api.toTop = function(panel){
+      if(!api.on() || !panel || !known) return false;
+      if(!known.has(panel)){
+        known.set(panel, null);
+        panel.addEventListener('scroll', function(){ known.set(panel, panel.scrollTop); }, {passive: true});
+      }
+      if(known.get(panel) === 0){
+        api.topsKept++;
+        api.atFrame('top', function(){
+          api.topsChecked++;
+          if(panel.scrollTop !== 0){ panel.scrollTop = 0; known.set(panel, 0); }
+        });
+        return true;
+      }
+      api.topsMoved++;
+      panel.scrollTop = 0;
+      known.set(panel, 0);
+      return true;
+    };
+    return api;
+  })();
+  // ============ END PART H PHASE 15.2.15.1 KP151 ============
 
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
@@ -62762,6 +62895,9 @@ return fontkitCache=module.exports;}
   // PART H PHASE 15.2.26 BEGIN no-tab-bar-mon-seam
   if(typeof TM26 === 'object' && TM26) Object.assign(window.__L5R_TEST__, {TM26, TAB_BAR_MON_REMOVED_ENABLED});
   // END TM26 no-tab-bar-mon-seam
+  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-seam
+  if(typeof KP151 === 'object' && KP151) Object.assign(window.__L5R_TEST__, {KP151, SEARCH_KEEPS_PACE_ENABLED});
+  // END KP151 keeps-pace-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

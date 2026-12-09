@@ -1,0 +1,23 @@
+{
+ "unit": "Release 15b B19.1 (PART H PHASE 15.2.15.1)",
+ "pinned": "9 December 2026, before the first run",
+ "pinned_addition": "9 December 2026, before its first run (after two development runs of the others): KP-BAR-COLOUR-FOLLOWS, so that a bar measure put off to the next frame and never run is caught",
+ "checks": [
+  "KP-SEAM",
+  "KP-FILTERED-RESULTS-AS-THE-DATA",
+  "KP-EACH-ROW-DRAWN-ONCE",
+  "KP-NO-LAYOUT-WHILE-TYPING",
+  "KP-BAR-FLUSH-AFTER-TYPING",
+  "KP-BAR-COLOUR-FOLLOWS",
+  "KP-UNFILTERED-RESULTS-AS-THE-DATA",
+  "KP-GROUPED-LIST-AS-THE-DATA",
+  "KP-UNKNOWN-FILTER-LIST-STILL-DRAWN",
+  "KP-TOP-WHEN-SCROLLED",
+  "KP-TOP-STAYS-AT-TOP",
+  "KP-TOP-SCROLLED-IN-THE-SAME-MOMENT",
+  "KP-FLUSH-AFTER-RESIZE-LAPTOP",
+  "KP-FLUSH-AFTER-RESIZE-PHONE",
+  "KP-NOTHING-SAVED",
+  "KP-NO-ERRORS"
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step1-combat-groundwork-d86d90\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+ "pattern": "/Versions/(Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B19\\ —\\ Search's\\ Bar\\ at\\ the\\ Top/qa/search\\-bar\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B07\\ —\\ Filters\\ in\\ Search's\\ Bar/qa/filters\\-bar\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B08\\ —\\ More\\ Filters/qa/more\\-filters\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B08\\.1\\ —\\ Clans\\ or\\ Families/qa/clans\\-families\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B10\\ —\\ Old\\ Spell\\ Names\\ Kept\\ for\\ Search\\ Only/qa/old\\-names\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B11\\ —\\ Blackmail\\ on\\ Four\\ Different\\ People/qa/blackmail\\-words\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B11\\.1\\ —\\ Every\\ Counted\\ Requirement\\ in\\ Search/qa/counted\\-requirements\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15b/B16\\ —\\ One\\ Link\\ for\\ a\\ Page\\ Range/qa/page\\-range\\-harness\\.js|BUGFIX\\ —\\ Station\\ and\\ Shapeshifter\\ Reference\\ Entries/qa/station\\-reference\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 11\\ Characters\\ List\\ and\\ Save\\ Model/qa/characters\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\ Search/qa/search\\-harness\\.js|BUGFIX\\ —\\ Characters\\ Screen\\ Top\\ Bar/qa/topbar\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 11\\.3\\ App\\ Bar/qa/appbar\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 11\\.3\\ App\\ Bar/qa/dependency\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\.1\\ Search\\ Facets/qa/facets\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\.1\\ Search\\ Facets/qa/dependency\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\.2\\ Kata\\ and\\ Kiho\\ References/qa/references\\-harness\\.js|BUGFIX\\ —\\ Search\\ Focus\\ on\\ Close/qa/search\\-focus\\-harness\\.js|BUGFIX\\ —\\ Search\\ Focus\\ on\\ Close/qa/dependency\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\.3a\\ Skill,\\ Weapon\\ and\\ Spell\\ References/qa/references\\-harness\\.js|BUGFIX\\ —\\ Screen\\ Focus\\ from\\ the\\ App\\ Bar/qa/screen\\-focus\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 14\\.3b\\ School,\\ Technique,\\ Clan\\ and\\ Family\\ References/qa/references\\-harness\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 9\\.1\\ School\\ Flavour\\ Text/qa/flavour\\-harness\\.js|BUGFIX\\ —\\ Spell\\ Names\\ Match\\ the\\ Books/qa/spell\\-names\\-harness\\.js|BUGFIX\\ —\\ Gift\\ of\\ the\\ Lady\\ per\\ School\\ and\\ Imperial\\ Histories\\ Volumes/qa/gift\\-ih\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 13\\ Library/qa/library\\-harness\\.js|PART\\ K\\ —\\ Phase\\ 13\\ Library/qa/library\\-dependency\\.js|Part\\ H\\ —\\ Sheet\\ UI\\-UX/PART\\ H\\ —\\ Phase\\ 15\\ Implementation/Release\\ 15a/A03\\ —\\ Top\\-Aligned\\ Columns\\ and\\ Compact\\ Skill\\ Cards/qa/compact\\-skills\\-harness\\.js)$",
+ "rows": [
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B19 — Search's Bar at the Top/qa/search-bar-harness.js",
+   "passed": 21,
+   "total": 21,
+   "status": 0,
+   "seconds": 28,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B07 — Filters in Search's Bar/qa/filters-bar-harness.js",
+   "passed": 17,
+   "total": 17,
+   "status": 0,
+   "seconds": 16,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B08 — More Filters/qa/more-filters-harness.js",
+   "passed": 18,
+   "total": 18,
+   "status": 0,
+   "seconds": 19,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B08.1 — Clans or Families/qa/clans-families-harness.js",
+   "passed": 21,
+   "total": 21,
+   "status": 0,
+   "seconds": 12,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B10 — Old Spell Names Kept for Search Only/qa/old-names-harness.js",
+   "passed": 11,
+   "total": 11,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11 — Blackmail on Four Different People/qa/blackmail-words-harness.js",
+   "passed": 10,
+   "total": 10,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B11.1 — Every Counted Requirement in Search/qa/counted-requirements-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B16 — One Link for a Page Range/qa/page-range-harness.js",
+   "passed": 12,
+   "total": 12,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15a/A03 — Top-Aligned Columns and Compact Skill Cards/qa/compact-skills-harness.js",
+   "passed": 37,
+   "total": 37,
+   "status": 0,
+   "seconds": 46,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Station and Shapeshifter Reference Entries/qa/station-reference-harness.js",
+   "passed": 10,
+   "total": 10,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 11 Characters List and Save Model/qa/characters-harness.js",
+   "passed": 70,
+   "total": 70,
+   "status": 0,
+   "seconds": 82,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14 Search/qa/search-harness.js",
+   "passed": 62,
+   "total": 62,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js",
+   "passed": 29,
+   "total": 30,
+   "status": 1,
+   "seconds": 2,
+   "ok": false
+  },
+  {
+   "harness": "PART K — Phase 11.3 App Bar/qa/appbar-harness.js",
+   "passed": 25,
+   "total": 25,
+   "status": 0,
+   "seconds": 3,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 11.3 App Bar/qa/dependency-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 5,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/facets-harness.js",
+   "passed": 44,
+   "total": 44,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.1 Search Facets/qa/dependency-harness.js",
+   "passed": 14,
+   "total": 14,
+   "status": 0,
+   "seconds": 5,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.2 Kata and Kiho References/qa/references-harness.js",
+   "passed": 30,
+   "total": 30,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Search Focus on Close/qa/search-focus-harness.js",
+   "passed": 12,
+   "total": 12,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Search Focus on Close/qa/dependency-harness.js",
+   "passed": 15,
+   "total": 15,
+   "status": 0,
+   "seconds": 4,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3a Skill, Weapon and Spell References/qa/references-harness.js",
+   "passed": 32,
+   "total": 32,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Screen Focus from the App Bar/qa/screen-focus-harness.js",
+   "passed": 11,
+   "total": 11,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 14.3b School, Technique, Clan and Family References/qa/references-harness.js",
+   "passed": 40,
+   "total": 40,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "Part H — Sheet UI-UX/PART H — Phase 9.1 School Flavour Text/qa/flavour-harness.js",
+   "passed": 19,
+   "total": 19,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Spell Names Match the Books/qa/spell-names-harness.js",
+   "passed": 16,
+   "total": 16,
+   "status": 0,
+   "seconds": 1,
+   "ok": true
+  },
+  {
+   "harness": "BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js",
+   "passed": 20,
+   "total": 20,
+   "status": 0,
+   "seconds": 2,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 13 Library/qa/library-harness.js",
+   "passed": 187,
+   "total": 187,
+   "status": 0,
+   "seconds": 75,
+   "ok": true
+  },
+  {
+   "harness": "PART K — Phase 13 Library/qa/library-dependency.js",
+   "passed": 7,
+   "total": 7,
+   "status": 0,
+   "seconds": 9,
+   "ok": true
+  }
+ ]
+}

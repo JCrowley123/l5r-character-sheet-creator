@@ -1,0 +1,21 @@
+  detail KP-EACH-ROW-DRAWN-ONCE: [{"text":"t","filters":{"element":["Fire"]},"added":0,"shown":46,"expectedRows":46,"shownRows":46,"firstDiff":-1,"count":"46 matches","expectedCount":"46 matches"},{"text":"th","filters":{"element":["Fire"]},"added":0,"shown":38,"expectedRows":38,"shownRows":38,"firstDiff":-1,"count":"38 matches","expectedCount":"38 matches"},{"text":"the","filters":{"element":["Fire"]},"added":0,"shown":28,"expectedRows":28,"shownRows":28,"firstDiff":-1,"count":"28 matches","expectedCount":"28 matches"},{"text":"th","filters":{"element":["Fire"]},"added":0,"shown":38,"expectedRows":38,"shownRows":38,"firstDiff":-1,"count":"38 matches","expectedCount":"38 matches"},{"text":"t","filters":{"element":["Fire"]},"added":0,"shown":46,"expectedRows":46,"shownRows":46,"firstDiff":-1,"count":"46 matches","expectedCount":"46 matches"},{"text":"","filters":{"element":["Fire"]},"added":0,"shown":46,"expectedRows":53,"shownRows":53,"firstDiff":-1,"count":"46 entries","expectedCount":"46 entries"},{"text":"t","filters":{"rank":["2"]},"added":0,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"84 matches","expectedCount":"84 matches"},{"text":"th","filters":{"rank":["2"]},"added":0,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"81 matches","expectedCount":"81 matches"}]
+  detail KP-UNFILTERED-RESULTS-AS-THE-DATA: [{"text":"t","filters":{},"added":0,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"260 matches","expectedCount":"260 matches"},{"text":"th","filters":{},"added":0,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"217 matches","expectedCount":"217 matches"},{"text":"the","filters":{},"added":0,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"167 matches","expectedCount":"167 matches"}]
+  detail KP-FLUSH-AFTER-RESIZE-PHONE: {"view":{"state":{"category":"schools","text":"b","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},"scrollTop":0,"scrollHeight":4916,"clientHeight":330,"scroller":{"top":45,"left":0,"right":812},"bar":{"top":107,"bottom":168,"left":0,"right":812,"away":false},"box":"b","boxFocused":true},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]}
+  detail KP-BAR-FLUSH-AFTER-TYPING: [{"text":"t","bar":{"top":107,"bottom":168,"left":0,"right":1440,"away":false},"scroller":{"top":45,"left":0,"right":1440},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]},{"text":"th","bar":{"top":107,"bottom":168,"left":0,"right":1440,"away":false},"scroller":{"top":45,"left":0,"right":1440},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]},{"text":"the","bar":{"top":107,"bottom":168,"left":0,"right":1440,"away":false},"scroller":{"top":45,"left":0,"right":1440},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]},{"text":"thez","bar":{"top":107,"bottom":168,"left":0,"right":1440,"away":false},"scroller":{"top":45,"left":0,"right":1440},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]},{"text":"thezz","bar":{"top":107,"bottom":168,"left":0,"right":1440,"away":false},"scroller":{"top":45,"left":0,"right":1440},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]}]
+  detail KP-FLUSH-AFTER-RESIZE-LAPTOP: {"view":{"state":{"category":"schools","text":"c","detailId":null,"limit":50,"listScroll":0,"detailScroll":0},"scrollTop":0,"scrollHeight":4916,"clientHeight":755,"scroller":{"top":45,"left":0,"right":1000},"bar":{"top":107,"bottom":168,"left":0,"right":1000,"away":false},"box":"c","boxFocused":true},"under":["section.cl11-panel","section.cl11-panel","section.cl11-panel"]}
+PASS KP-SEAM
+PASS KP-FILTERED-RESULTS-AS-THE-DATA
+FAIL KP-EACH-ROW-DRAWN-ONCE
+PASS KP-NO-LAYOUT-WHILE-TYPING
+FAIL KP-BAR-FLUSH-AFTER-TYPING
+FAIL KP-UNFILTERED-RESULTS-AS-THE-DATA
+PASS KP-GROUPED-LIST-AS-THE-DATA
+PASS KP-UNKNOWN-FILTER-LIST-STILL-DRAWN
+PASS KP-TOP-WHEN-SCROLLED
+PASS KP-TOP-STAYS-AT-TOP
+PASS KP-TOP-SCROLLED-IN-THE-SAME-MOMENT
+FAIL KP-FLUSH-AFTER-RESIZE-LAPTOP
+FAIL KP-FLUSH-AFTER-RESIZE-PHONE
+PASS KP-NOTHING-SAVED
+PASS KP-NO-ERRORS
+10/15 checks passed

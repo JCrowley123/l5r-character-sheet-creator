@@ -157,6 +157,10 @@
       });
     }
     function renderList(list, more, count){
+      // PART H PHASE 15.2.15.1 BEGIN keeps-pace-list
+      // Release 15b B19.1: the filters page draws this list itself during this draw, so it is not drawn twice.
+      if(typeof KP151 === 'object' && KP151 && KP151.takeList()) return;
+      // END KP151 keeps-pace-list // PART K PHASE 14 (continued)
       const res = SEARCH14.query({ text: view.text, category: view.category, limit: view.limit });
       list.textContent = '';
       res.results.forEach(function(r){

@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "616f88cbb8e499f62d67b57ccb2a238993a52d7c64026e13a88a61516fc547fb",
+  "expect_sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -599,6 +599,7 @@
     { "file": "src/sheet/209.9999999999999999999986-feat-print-no-empty-panels.js", "note": "PART H PHASE 15.2.24 - Release 15b B12.6, Combat's empty Stance and Void panels leave the paper" },
     { "file": "src/sheet/209.9999999999999999999987-feat-no-footer.js", "note": "PART H PHASE 15.2.25 - Release 15b B13, the footer leaves the Background page and the paper" },
     { "file": "src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js", "note": "PART H PHASE 15.2.26 - Release 15b B13.1, the Clan mon leaves the tab bar" },
+    { "file": "src/sheet/209.9999999999999999999989-feat-search-keeps-pace.js", "note": "PART H PHASE 15.2.15.1 - Release 15b B19.1, Search keeps up with typing (step 1 after Phase 15); marked blocks in Search's page, the filters page and B19's fragment ask it" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

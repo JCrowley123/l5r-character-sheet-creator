@@ -1,0 +1,11 @@
+OK   no-fallback          15/16 checks passed  failed: KP-UNKNOWN-FILTER-LIST-STILL-DRAWN
+OK   drawn-twice          15/16 checks passed  failed: KP-EACH-ROW-DRAWN-ONCE
+OK   no-top               15/16 checks passed  failed: KP-TOP-WHEN-SCROLLED
+OK   no-top-check         14/16 checks passed  failed: KP-NO-LAYOUT-WHILE-TYPING, KP-TOP-SCROLLED-IN-THE-SAME-MOMENT
+OK   no-deferred-measure  15/16 checks passed  failed: KP-BAR-COLOUR-FOLLOWS
+OK   measure-at-once      15/16 checks passed  failed: KP-NO-LAYOUT-WHILE-TYPING
+OK   walk-every-draw      15/16 checks passed  failed: KP-NO-LAYOUT-WHILE-TYPING
+OK   top-every-key        15/16 checks passed  failed: KP-NO-LAYOUT-WHILE-TYPING
+OK   no-resize-reset      LIGHT 0/1 harnesses, 29/30 checks  failed: TB-NO-SIDEWAYS-SCROLL-320
+OK   switch-off           13/16 checks passed  failed: KP-EACH-ROW-DRAWN-ONCE, KP-NO-LAYOUT-WHILE-TYPING, KP-SEAM
+10/10 breakages caught as expected

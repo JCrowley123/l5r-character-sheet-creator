@@ -1,0 +1,21 @@
+  detail KP-SEAM: {"unit":false,"bar":true}
+  detail KP-EACH-ROW-DRAWN-ONCE: [{"text":"t","filters":{"element":["Fire"]},"added":96,"shown":46,"expectedRows":46,"shownRows":46,"firstDiff":-1,"count":"46 matches","expectedCount":"46 matches"},{"text":"th","filters":{"element":["Fire"]},"added":88,"shown":38,"expectedRows":38,"shownRows":38,"firstDiff":-1,"count":"38 matches","expectedCount":"38 matches"},{"text":"the","filters":{"element":["Fire"]},"added":78,"shown":28,"expectedRows":28,"shownRows":28,"firstDiff":-1,"count":"28 matches","expectedCount":"28 matches"},{"text":"th","filters":{"element":["Fire"]},"added":88,"shown":38,"expectedRows":38,"shownRows":38,"firstDiff":-1,"count":"38 matches","expectedCount":"38 matches"},{"text":"t","filters":{"element":["Fire"]},"added":96,"shown":46,"expectedRows":46,"shownRows":46,"firstDiff":-1,"count":"46 matches","expectedCount":"46 matches"},{"text":"","filters":{"element":["Fire"]},"added":96,"shown":46,"expectedRows":53,"shownRows":53,"firstDiff":-1,"count":"46 entries","expectedCount":"46 entries"},{"text":"t","filters":{"rank":["2"]},"added":100,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"84 matches","expectedCount":"84 matches"},{"text":"th","filters":{"rank":["2"]},"added":100,"shown":50,"expectedRows":50,"shownRows":50,"firstDiff":-1,"count":"81 matches","expectedCount":"81 matches"}]
+  info timeline inside the four keys input events: {"inputs":4,"layouts":8,"styleRecalcs":8}
+  detail KP-NO-LAYOUT-WHILE-TYPING: {"inputs":4,"layouts":8,"styleRecalcs":8}
+FAIL KP-SEAM
+PASS KP-FILTERED-RESULTS-AS-THE-DATA
+FAIL KP-EACH-ROW-DRAWN-ONCE
+FAIL KP-NO-LAYOUT-WHILE-TYPING
+PASS KP-BAR-FLUSH-AFTER-TYPING
+PASS KP-BAR-COLOUR-FOLLOWS
+PASS KP-UNFILTERED-RESULTS-AS-THE-DATA
+PASS KP-GROUPED-LIST-AS-THE-DATA
+PASS KP-UNKNOWN-FILTER-LIST-STILL-DRAWN
+PASS KP-TOP-WHEN-SCROLLED
+PASS KP-TOP-STAYS-AT-TOP
+PASS KP-TOP-SCROLLED-IN-THE-SAME-MOMENT
+PASS KP-FLUSH-AFTER-RESIZE-LAPTOP
+PASS KP-FLUSH-AFTER-RESIZE-PHONE
+PASS KP-NOTHING-SAVED
+PASS KP-NO-ERRORS
+13/16 checks passed

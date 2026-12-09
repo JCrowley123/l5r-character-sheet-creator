@@ -1115,6 +1115,9 @@
   // PART H PHASE 15.2.26 BEGIN no-tab-bar-mon-seam
   if(typeof TM26 === 'object' && TM26) Object.assign(window.__L5R_TEST__, {TM26, TAB_BAR_MON_REMOVED_ENABLED});
   // END TM26 no-tab-bar-mon-seam
+  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-seam
+  if(typeof KP151 === 'object' && KP151) Object.assign(window.__L5R_TEST__, {KP151, SEARCH_KEEPS_PACE_ENABLED});
+  // END KP151 keeps-pace-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

@@ -1,0 +1,140 @@
+{
+ "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step1-combat-groundwork-d86d90\\Versions\\Part F \u2014 Cross-Platform Delivery\\PART F \u2014 Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+ "rows": [
+  {
+   "breakage": "no-fallback",
+   "what": "the filters page leaves the list undrawn and Search's page does not draw it after all",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-UNKNOWN-FILTER-LIST-STILL-DRAWN"
+   ],
+   "failed": [
+    "KP-UNKNOWN-FILTER-LIST-STILL-DRAWN"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "drawn-twice",
+   "what": "Search's page draws the list even when the filters page draws it",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-EACH-ROW-DRAWN-ONCE"
+   ],
+   "failed": [
+    "KP-EACH-ROW-DRAWN-ONCE"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "no-top",
+   "what": "the results are not moved to their top when scrolled down",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-TOP-WHEN-SCROLLED"
+   ],
+   "failed": [
+    "KP-TOP-WHEN-SCROLLED"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "no-top-check",
+   "what": "the next frame does not check the results are still at their top",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-TOP-SCROLLED-IN-THE-SAME-MOMENT"
+   ],
+   "failed": [
+    "KP-NO-LAYOUT-WHILE-TYPING",
+    "KP-TOP-SCROLLED-IN-THE-SAME-MOMENT"
+   ],
+   "count": "14/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "no-deferred-measure",
+   "what": "the bar's measuring put off to the next frame never runs",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-BAR-COLOUR-FOLLOWS"
+   ],
+   "failed": [
+    "KP-BAR-COLOUR-FOLLOWS"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "measure-at-once",
+   "what": "the bar is measured during every keystroke, as before",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "failed": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "walk-every-draw",
+   "what": "the panel is looked for again during every keystroke, as before",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "failed": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "top-every-key",
+   "what": "the results are moved to their top during every keystroke, as before",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "failed": [
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "count": "15/16 checks passed",
+   "ok": true
+  },
+  {
+   "breakage": "no-resize-reset",
+   "what": "a draw just after the panel was hidden, resized or shown puts the measuring off too",
+   "harness": "Characters Screen Top Bar/qa/topbar-harness",
+   "must_fail": [
+    "TB-NO-SIDEWAYS-SCROLL-320"
+   ],
+   "failed": [
+    "TB-NO-SIDEWAYS-SCROLL-320"
+   ],
+   "count": "LIGHT 0/1 harnesses, 29/30 checks",
+   "ok": true
+  },
+  {
+   "breakage": "switch-off",
+   "what": "the switch turned off",
+   "harness": "keeps-pace-harness.js",
+   "must_fail": [
+    "KP-SEAM",
+    "KP-EACH-ROW-DRAWN-ONCE",
+    "KP-NO-LAYOUT-WHILE-TYPING"
+   ],
+   "failed": [
+    "KP-EACH-ROW-DRAWN-ONCE",
+    "KP-NO-LAYOUT-WHILE-TYPING",
+    "KP-SEAM"
+   ],
+   "count": "13/16 checks passed",
+   "ok": true
+  }
+ ]
+}

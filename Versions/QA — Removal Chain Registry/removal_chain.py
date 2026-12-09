@@ -425,6 +425,9 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999987-feat-no-footer.js"),
     Release("PART H — Phase 15 Implementation/Release 15b/B13.1 — The Mon Leaves the Tab Bar",
             fragment="src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js"),
+    # Step 1 after Phase 15: the Search keystroke-speed fix.
+    Release("PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing",
+            fragment="src/sheet/209.9999999999999999999989-feat-search-keeps-pace.js"),
 )
 
 

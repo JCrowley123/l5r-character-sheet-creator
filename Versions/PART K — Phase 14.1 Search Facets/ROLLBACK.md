@@ -62,6 +62,12 @@ in full with the page switched off, and Search is Phase 14's page exactly.
   stylesheet starts each rule with `.s141-bar >`. This release keeps a filter it has no select for as it keeps the
   others. Its remover names `FACETS141`, `FACETPAGE141` and `s141…`, so it refuses while B08.1 is present: remove
   B08.1 first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B19.1 — Search Keeps Up with Typing (Part H, Phase 15, 9 December 2026):** it owns
+  three marked blocks in this release's filters page (`keeps-pace-drawn` before `refresh()`, `keeps-pace-plan` and
+  `keeps-pace-check` in the `render` wrapper, each handing back with `// PART K PHASE 14.1 (continued)`): with a known
+  filter chosen, Search's page leaves the list to `refresh()`, and draws it as before if `refresh()` did not. The plan
+  block repeats `refresh()`'s own test, so a change to that test is a change to both. This release's remover refuses
+  while that marker is in its fragment: remove B19.1 first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared, test-only)
 

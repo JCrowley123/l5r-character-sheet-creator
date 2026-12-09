@@ -140,6 +140,10 @@
           const st = SEARCHPAGE14.state();
           const top = function(){ if(scroller) scroller.scrollTop = 0; };
           if(st.detailId) Promise.resolve(SEARCHPAGE14.open({category: st.category, text: input.value})).then(top);
+          // PART H PHASE 15.2.15.1 BEGIN keeps-pace-top
+          // Release 15b B19.1: the results are moved to their top only when they are not there already.
+          if(!st.detailId && typeof KP151 === 'object' && KP151 && KP151.toTop(scroller)) return;
+          // END KP151 keeps-pace-top // PART H PHASE 15.2.15 (continued)
           top();
         });
       } else if(input.parentNode !== bar){
@@ -175,6 +179,33 @@
       fit();
       return true;
     };
+    // PART H PHASE 15.2.15.1 BEGIN keeps-pace-measure
+    // Release 15b B19.1: the panel found is kept while it is still in the page and still holds Search's page, and
+    // during a draw the bar is measured at the next frame unless the bar, Search's page or the panel is new. Measuring
+    // outside a draw (the panel resized, hidden or shown) is at once, as before, and the next draw then measures at once
+    // too and looks for the panel again.
+    (function(){
+      const walk = findScroller, measure = fit, draw = api.sync;
+      let walkedFor = null, measured = [], drawing = false;
+      const on = function(){ return typeof KP151 === 'object' && !!KP151 && KP151.on(); };
+      findScroller = function(){
+        if(on() && scroller && root && root === walkedFor && scroller.isConnected && scroller.contains(root)) return scroller;
+        walkedFor = root;
+        return walk();
+      };
+      fit = function(){
+        const now = [bar, root, scroller];
+        if(drawing && on() && now.every(function(x, i){ return x === measured[i]; })){ KP151.deferFit(measure); return; }
+        if(!drawing) walkedFor = null;
+        measured = drawing ? now : [];
+        return measure();
+      };
+      api.sync = function(){
+        drawing = true;
+        try { return draw.apply(this, arguments); } finally { drawing = false; }
+      };
+    })();
+    // END KP151 keeps-pace-measure // PART H PHASE 15.2.15 (continued)
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       // UI hook: outermost, so the bar is put right after every earlier layer has drawn Search's page.

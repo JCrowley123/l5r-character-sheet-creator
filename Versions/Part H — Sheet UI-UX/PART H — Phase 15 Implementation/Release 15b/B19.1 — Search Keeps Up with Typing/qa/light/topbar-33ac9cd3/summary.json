@@ -1,0 +1,14 @@
+{
+ "sheet": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step1-combat-groundwork-d86d90\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html",
+ "pattern": "Characters Screen Top Bar/qa/topbar-harness",
+ "rows": [
+  {
+   "harness": "BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js",
+   "passed": 30,
+   "total": 30,
+   "status": 0,
+   "seconds": 5,
+   "ok": true
+  }
+ ]
+}

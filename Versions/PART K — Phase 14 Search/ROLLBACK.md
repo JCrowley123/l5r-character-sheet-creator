@@ -102,6 +102,10 @@ placeholder.
   `SEARCHPAGE14.render` (outermost) and calls `.enabled` and `.state`, and keeps only the Clans or only the Families of
   this release's Clans & Families list by its records' `type`. This release's remover names `SEARCHPAGE14`, so it
   refuses while B08.1 is present: remove it first (its own `ROLLBACK.md`).
+- **Depended on by Release 15b B19.1 — Search Keeps Up with Typing (Part H, Phase 15, 9 December 2026):** it owns
+  a marked block at the top of this release's `renderList` (`keeps-pace-list`, handing back with
+  `// PART K PHASE 14 (continued)`): the list is left undrawn when Phase 14.1's filters page draws it in the same draw.
+  This release's remover refuses while that marker is in its fragment: remove B19.1 first (its own `ROLLBACK.md`).
 
 ## Cross-phase fixture corrections (declared)
 

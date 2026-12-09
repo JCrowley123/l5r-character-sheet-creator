@@ -1,0 +1,19 @@
+  detail KP-UNKNOWN-FILTER-LIST-STILL-DRAWN: {"step":{"text":"a","filters":{"no-such-filter":["x"]},"added":0,"shown":50,"expectedRows":50,"shownRows":54,"firstDiff":0,"count":"260 entries","expectedCount":"260 matches"},"unitBefore":{"on":true,"listsDrawnAgain":0},"unitAfter":{"on":true,"listsDrawnAgain":1}}
+  info timeline inside the four keys input events: {"inputs":4,"layouts":0,"styleRecalcs":0}
+PASS KP-SEAM
+PASS KP-FILTERED-RESULTS-AS-THE-DATA
+PASS KP-EACH-ROW-DRAWN-ONCE
+PASS KP-NO-LAYOUT-WHILE-TYPING
+PASS KP-BAR-FLUSH-AFTER-TYPING
+PASS KP-BAR-COLOUR-FOLLOWS
+PASS KP-UNFILTERED-RESULTS-AS-THE-DATA
+PASS KP-GROUPED-LIST-AS-THE-DATA
+FAIL KP-UNKNOWN-FILTER-LIST-STILL-DRAWN
+PASS KP-TOP-WHEN-SCROLLED
+PASS KP-TOP-STAYS-AT-TOP
+PASS KP-TOP-SCROLLED-IN-THE-SAME-MOMENT
+PASS KP-FLUSH-AFTER-RESIZE-LAPTOP
+PASS KP-FLUSH-AFTER-RESIZE-PHONE
+PASS KP-NOTHING-SAVED
+PASS KP-NO-ERRORS
+15/16 checks passed

@@ -1,0 +1,19 @@
+  detail KP-TOP-WHEN-SCROLLED: {"deep":900,"after":{"state":{"category":"schools","text":"a","detailId":null,"limit":50,"listScroll":900,"detailScroll":0},"scrollTop":900,"scrollHeight":4916,"clientHeight":767,"scroller":{"top":45,"left":0,"right":375},"bar":{"top":45,"bottom":106,"left":0,"right":375,"away":false},"box":"a","boxFocused":true}}
+  info timeline inside the four keys input events: {"inputs":4,"layouts":0,"styleRecalcs":0}
+PASS KP-SEAM
+PASS KP-FILTERED-RESULTS-AS-THE-DATA
+PASS KP-EACH-ROW-DRAWN-ONCE
+PASS KP-NO-LAYOUT-WHILE-TYPING
+PASS KP-BAR-FLUSH-AFTER-TYPING
+PASS KP-BAR-COLOUR-FOLLOWS
+PASS KP-UNFILTERED-RESULTS-AS-THE-DATA
+PASS KP-GROUPED-LIST-AS-THE-DATA
+PASS KP-UNKNOWN-FILTER-LIST-STILL-DRAWN
+FAIL KP-TOP-WHEN-SCROLLED
+PASS KP-TOP-STAYS-AT-TOP
+PASS KP-TOP-SCROLLED-IN-THE-SAME-MOMENT
+PASS KP-FLUSH-AFTER-RESIZE-LAPTOP
+PASS KP-FLUSH-AFTER-RESIZE-PHONE
+PASS KP-NOTHING-SAVED
+PASS KP-NO-ERRORS
+15/16 checks passed
