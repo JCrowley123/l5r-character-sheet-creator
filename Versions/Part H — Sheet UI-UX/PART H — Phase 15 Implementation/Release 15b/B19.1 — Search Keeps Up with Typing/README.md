@@ -4,7 +4,7 @@ Step 1 of the order agreed after Phase 15 (9 December 2026, the ledger's "order 
 
 - **Asked for:** step 1's brief (9 December 2026): make Search's work per keystroke genuinely faster; never relax or loosen Phase 14.1's (Part K) check `F141-UI-KEYSTROKE-UNDER-50MS`. The check is unchanged.
 - **Built:** 9 December 2026 (Claude), on branch `claude/release-15b-b19-1`, from `main` `d562107f` (B13.1 live).
-- **Qualified, not live.** Nothing on screen changes, so there is no device round (Phase 15's delivery rules). Qualified 9 December 2026 on the owner's OK ("Yes run B19.1's two full qualification passes"): every stage and both full passes passed first time ([qa/qualify/README.md](qa/qualify/README.md#results)). Going live waits for the owner's word.
+- **Live, 9 December 2026.** Nothing on screen changes, so there is no device round (Phase 15's delivery rules). Qualified 9 December 2026 on the owner's OK ("Yes run B19.1's two full qualification passes"): every stage and both full passes passed first time ([qa/qualify/README.md](qa/qualify/README.md#results)). Live on the owner's word ("Yes, go live"); see [Production](#production).
 
 ## Why
 
@@ -68,3 +68,25 @@ Nothing on screen. Same results, same order, same count line, same bar, same pla
   | Key to screen, all ten keys | 403.4 ms | 265.3 ms | 285.7 ms | 265.9 ms |
 
   The live build varied more between the two rounds than B19.1 did.
+
+## Production
+
+**9 December 2026 · B19.1 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from
+`d562107f` to `960bb922` at 21:08:18 UTC (3 commits, no merge commit, no force).
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`).
+  The deploy was current at 21:12:27 UTC, about four minutes after the push; the check's first four fetches still found
+  the old page (four "waiting" lines).
+  - Application `33ac9cd3…110ea`; deployed page `32413765…e1e7`, 17,925,653 bytes; service worker build
+    `3fc65a6a0816e110`.
+- **Harnesses:** 212 application harnesses passed **7,346/7,346** on the downloaded production files: group 5's go-live
+  set (211 harnesses, 7,330 checks; its lists read from group 5's folder) and B19.1's own harness (16/16). The 27 other
+  harnesses of B19.1's light set were already among group 5's 211. The three keystroke checks passed.
+- **Browser/offline smoke:** **22/22**.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
+[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+
+**How they ran:** `qa/verify-live.py` (group 5's script with B19.1 added) and the Older School Choices browser smoke.
+
+The ledger is not yet updated: that waits for the owner's word that records go to `main`.
