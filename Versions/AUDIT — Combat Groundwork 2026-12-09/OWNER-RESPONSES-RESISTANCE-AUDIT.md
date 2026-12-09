@@ -75,7 +75,7 @@ branch is left untouched. Put together, in plain words, each with Claude's recom
 | 5 · Optional and unusual rules (Counterspelling, Meditation for Etiquette, Void overload; Spirit Realms and Yumeji, the Nothing, returned spirits, non-humans, unique artifacts) | leave all eight out / add the three GM options as switches / add all eight | 1: leave all eight out of the first build; "Something else…" covers a GM's call | **1, leave all eight out of the first build** (9 December). Later, look at adding all eight as switches, off by default, perhaps in the planned Management page under a "GM settings" or "Campaign settings" section, or in the campaign section when it is added; the same place could hold other table rules, such as allowing more than one Cursed by the Realm, opposing Advantages and Disadvantages, and the rule on base modifiers for health |
 | 6 · Recovery and dangers (Dazed, Stunned, staying awake when Fatigued, drowning) | each recovery roll with its condition on the Combat tab (step 4), drowning out / all four under resisting / none | 1: with its condition in step 4; drowning out | **1, each recovery roll with its condition on the Combat tab (step 4)** (9 December) |
 | 8 · Broad bonuses (Rank 5 masteries on contests, Heart of Vengeance) | keep them with the roll, not the resisting list / list them under resisting too | 1: keep them with the roll, so nothing counts twice | **1, keep them with the roll, not in the list of things you can resist** (9 December): they show whenever that Skill is rolled or that person is faced, resisting or not, so nothing counts twice; the list holds only bonuses whose rule names the thing resisted, such as Fear or poison |
-| 9 · Effects others put on you (allies' spells, curses, a commander's help) | switch on once like a condition (step 4's list) / choose each time / leave out | 1: switch on once, starting with the Core Rulebook's | *waiting*: the owner first asked how many separate effects this would add (9 December), because ten or more would be too many to scroll through for a one-time bonus; then they would leave them out and type the bonus into "Something else…", as a player remembers a one-off bonus in D&D Beyond and adds it in the dice tray. Count given the same day: see below |
+| 9 · Effects others put on you (allies' spells, curses, a commander's help) | switch on once like a condition (step 4's list) / choose each time / leave out | 1: switch on once, starting with the Core Rulebook's | **Leave all 40 out; the player types the bonus into "Something else…"** (9 December, after the count). The owner first asked how many separate effects this would add, because ten or more would be too many to scroll through for a one-time bonus; a player remembers such a bonus, as in D&D Beyond's dice tray. The count (40, Core alone 15) and the five options weighed, with their pros and cons, are below, so the choice can be revisited |
 | 10 · Two abilities doing one job (Tetsuken and Paragon (Honor); Miya Herald R2 and Honour; one Shadow Brand and Shadow Rank 1) | follow each rule's wording / never two Honour bonuses / decide each case later | 1: "instead" uses the larger and says which; separate rules both add; a penalty printed twice counts once | **Decide each case when that ability is built, leaning to each rule's wording** (9 December): where a rule says "instead", the sheet uses whichever is larger and says which it used; where two separate rules each add, both add (matching the rules-as-written ruling on question 1); the same penalty printed twice counts once |
 
 ### Question 9: the count the owner asked for (9 December 2026)
@@ -93,5 +93,46 @@ Dreams, Suck the Marrow and Curse of the Kansen), 5 creature or drug effects (Fu
 Takesasu poison, Buruburu, Shadowed Powder), 2 allies' abilities (Toturi Armor's rally, Yasuki Taskmaster) and Gift of the Maker.
 Either way it is more than the ten the owner set as the limit.
 
-**Status:** 5, 6, 8 and 10 answered 9 December; 9 waits on the owner's word after the count. Nothing in the app is
-changed. The resistance build is step 5.
+### Question 9: the options weighed, and the owner's choice (9 December 2026)
+
+The owner agreed that 40 is too many for a player to look through for a one-time bonus, and asked for at least three
+alternatives with pros and cons and a final recommendation. Kept here so that the choice can be revisited later.
+About a third of the 40 (13) would not change a roll at all (an immunity, or the caster's TN raised).
+
+1. **Leave all 40 out; the player types the bonus into "Something else…".** *Chosen.*
+   - Pros: the list of things you can resist stays short and holds only the character's own abilities; nothing to
+     build or keep correct; whoever casts the spell says the bonus at the table, at the moment it is needed; it is how
+     the owner already uses D&D Beyond's dice tray.
+   - Cons: the player remembers that the effect is on them and types the number; the sheet neither reminds them nor
+     notices when the effect ends.
+2. **Only the 9 Core Rulebook effects that change a roll, in the list.**
+   - Pros: under the owner's limit of ten; covers the book most tables use.
+   - Cons: an arbitrary line (a player with other books gets nothing for theirs); nine entries showing every time the
+     player resists, for effects that are only occasionally on them.
+3. **Switch an effect on once, like a condition** (found by name on the Combat tab's conditions list, step 4; its
+   bonus then shows on the matching rolls until switched off). Claude's first recommendation, before the count.
+   - Pros: the list seen when resisting only ever shows effects on the character now, so nothing to scroll through;
+     fits the owner's "remind, not remember" principle.
+   - Cons: the biggest job (27 effects entered correctly from the books); waits on the Combat tab; the player still
+     has to remember to switch it off.
+4. **Suggestions while typing in "Something else…"** (typing "Courage" offers Courage of the Seven Thunders and fills
+   in its bonus).
+   - Pros: no list to scroll; help appears only when asked for.
+   - Cons: helps only a player who already knows the effect's name; still needs all 27 entered from the books; extra
+     work to build.
+5. **The reminder on the caster's sheet** (the spell's card says what bonus the target gets).
+   - Pros: the knowledge sits with the person casting.
+   - Cons: the target still types the bonus in; no help for curses, creatures or drugs, which nobody at the table
+     casts.
+
+**Claude's final recommendation: option 1**, for these reasons: every count is over the owner's limit, even Core alone;
+a third of the effects would not change a roll; the bonuses are occasional and announced at the table, so remembering
+them is a small ask; it keeps the list to what the character has, the line drawn in question 8. Option 3 is the only
+alternative that would earn its cost: if players find themselves typing the same effect again and again, that one
+effect could be added to the Combat tab's conditions then, and nothing is lost by waiting.
+
+**The owner's answer:** "Let's go with option 1" (9 December), and keep this note of the other options so that the
+choice is easy to find if they change their mind. It is to be carried into the ledger when the ledger is next
+republished.
+
+**Status:** 5, 6, 8, 9 and 10 answered 9 December. Nothing in the app is changed. The resistance build is step 5.
