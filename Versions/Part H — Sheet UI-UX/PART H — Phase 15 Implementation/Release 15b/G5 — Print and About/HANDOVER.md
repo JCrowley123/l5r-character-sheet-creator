@@ -1,6 +1,6 @@
 # Release 15b group 5: hand-over
 
-7 December 2026 (Claude). Group 5 is built and passed the device round. Qualification has stopped at the continuation's 4x CPU screen, on a keystroke-timing check that the live build fails too; the owner ruled it a known failure shared with the live build (8 December), and both full passes then passed in full: **group 5 is qualified** (see Qualification). Nothing is on `main`; the ledger is not edited until go-live.
+9 December 2026 (Claude). Group 5 is built, passed the device round, is qualified and is **live**. Qualification stopped twice, each kept: once on B12.1's own picker count (corrected on the owner's word), then at the continuation's 4x CPU screen on a keystroke-timing check the live build fails too, which the owner ruled a known failure shared with the live build (8 December). Both full passes then passed in full, and group 5 went live on 9 December (see Production). **Release 15b is complete.**
 
 ## Where it is
 
@@ -61,6 +61,25 @@ The owner's word: "I am happy to move to the qualify part and then the go live".
   - run 2: candidate **7,913/7,913** (32.3 min); the same exact restoration; retained **7,724/7,724** (29.5 min).
 
   The ruling's allowance was not needed: `F141-UI-KEYSTROKE-UNDER-50MS` passed in all four suites. **Group 5 is qualified**; go-live next.
+
+## Production
+
+**9 December 2026 · group 5 live (Claude).** On the owner's word ("Go live now", then "Try again"), `main` was fast-forwarded from `7629b938` to `e7d8f06b` at 01:16:50 UTC, with no merge commit and no force (16 commits).
+
+Production checks:
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`). The first files-only check found the page current but the service worker not yet (`qa/verify-live-files-1-sw-not-yet.log`, kept); a fetch soon after showed the expected build, and the second check matched.
+  - Application `616f88cb…47fb`; service worker build `536040cc14da90f7`.
+- **Harnesses:** 211 application harnesses passed **7,330/7,330** on the downloaded production files: group 4's go-live set (194 harnesses, 7,080 checks; its lists read from group 4's folder), group 5's nine harnesses (116), and the eight leaves of its light set not already among them (134), through `qa/build/light-run.cjs`.
+  - **A first full run was kept** (`qa/verify-live-1-python-missing.log`, `qa/live/live-verification-1-python-missing.json`, `qa/live/live-qa-1-python-missing.log`). Phase 13's (Part K) Library harness stopped at 0/187 before any check: it starts `python` to make its test PDF, and on this machine `python` had become the Windows Store alias ("Python was not found"). The other 210 harnesses passed in that run. The re-run put Python 3.14 first on the path; nothing else changed.
+  - Not kept: an attempt before that never started, because the script itself was launched with the same `python` alias. Its one-line log had the same name and was overwritten by mistake when the first full run's log was renamed.
+- **Browser/offline smoke:** **22/22**.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log), [qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+
+**How they ran:** `qa/verify-live.py` (group 4's script with the nine units added) and the Older School Choices browser smoke.
+
+The ledger (MD and HTML: header, parts 1, 2, 3, 4 and one entry at the top of part 6), the roadmap and a CLAUDE.md line are updated. **Release 15b is complete.**
 
 ## Tools (`qa/build/`)
 
