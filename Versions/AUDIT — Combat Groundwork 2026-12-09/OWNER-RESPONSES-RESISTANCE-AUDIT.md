@@ -72,10 +72,26 @@ branch is left untouched. Put together, in plain words, each with Claude's recom
 
 | Question | Put as | Claude's recommendation | The owner's answer |
 |---|---|---|---|
-| 5 · Optional and unusual rules (Counterspelling, Meditation for Etiquette, Void overload; Spirit Realms and Yumeji, the Nothing, returned spirits, non-humans, unique artifacts) | leave all eight out / add the three GM options as switches / add all eight | 1: leave all eight out of the first build; "Something else…" covers a GM's call | *waiting* |
-| 6 · Recovery and dangers (Dazed, Stunned, staying awake when Fatigued, drowning) | each recovery roll with its condition on the Combat tab (step 4), drowning out / all four under resisting / none | 1: with its condition in step 4; drowning out | *waiting* |
-| 8 · Broad bonuses (Rank 5 masteries on contests, Heart of Vengeance) | keep them with the roll, not the resisting list / list them under resisting too | 1: keep them with the roll, so nothing counts twice | *waiting* |
-| 9 · Effects others put on you (allies' spells, curses, a commander's help) | switch on once like a condition (step 4's list) / choose each time / leave out | 1: switch on once, starting with the Core Rulebook's | *waiting* |
-| 10 · Two abilities doing one job (Tetsuken and Paragon (Honor); Miya Herald R2 and Honour; one Shadow Brand and Shadow Rank 1) | follow each rule's wording / never two Honour bonuses / decide each case later | 1: "instead" uses the larger and says which; separate rules both add; a penalty printed twice counts once | *waiting* |
+| 5 · Optional and unusual rules (Counterspelling, Meditation for Etiquette, Void overload; Spirit Realms and Yumeji, the Nothing, returned spirits, non-humans, unique artifacts) | leave all eight out / add the three GM options as switches / add all eight | 1: leave all eight out of the first build; "Something else…" covers a GM's call | **1, leave all eight out of the first build** (9 December). Later, look at adding all eight as switches, off by default, perhaps in the planned Management page under a "GM settings" or "Campaign settings" section, or in the campaign section when it is added; the same place could hold other table rules, such as allowing more than one Cursed by the Realm, opposing Advantages and Disadvantages, and the rule on base modifiers for health |
+| 6 · Recovery and dangers (Dazed, Stunned, staying awake when Fatigued, drowning) | each recovery roll with its condition on the Combat tab (step 4), drowning out / all four under resisting / none | 1: with its condition in step 4; drowning out | **1, each recovery roll with its condition on the Combat tab (step 4)** (9 December) |
+| 8 · Broad bonuses (Rank 5 masteries on contests, Heart of Vengeance) | keep them with the roll, not the resisting list / list them under resisting too | 1: keep them with the roll, so nothing counts twice | **1, keep them with the roll, not in the list of things you can resist** (9 December): they show whenever that Skill is rolled or that person is faced, resisting or not, so nothing counts twice; the list holds only bonuses whose rule names the thing resisted, such as Fear or poison |
+| 9 · Effects others put on you (allies' spells, curses, a commander's help) | switch on once like a condition (step 4's list) / choose each time / leave out | 1: switch on once, starting with the Core Rulebook's | *waiting*: the owner first asked how many separate effects this would add (9 December), because ten or more would be too many to scroll through for a one-time bonus; then they would leave them out and type the bonus into "Something else…", as a player remembers a one-off bonus in D&D Beyond and adds it in the dice tray. Count given the same day: see below |
+| 10 · Two abilities doing one job (Tetsuken and Paragon (Honor); Miya Herald R2 and Honour; one Shadow Brand and Shadow Rank 1) | follow each rule's wording / never two Honour bonuses / decide each case later | 1: "instead" uses the larger and says which; separate rules both add; a penalty printed twice counts once | **Decide each case when that ability is built, leaning to each rule's wording** (9 December): where a rule says "instead", the sheet uses whichever is larger and says which it used; where two separate rules each add, both add (matching the rules-as-written ruling on question 1); the same penalty printed twice counts once |
 
-**Status:** put; waiting for the owner. Nothing in the app is changed. The resistance build is step 5.
+### Question 9: the count the owner asked for (9 December 2026)
+
+Counted from Codex's audit (`resistance-rules.json` on `claude/release-15a-a12`, read, not changed): the rows whose
+effect comes from someone else (a spell cast on the character, a curse, a creature or drug, an ally's ability).
+
+| | Separate effects | Of which change a resisting roll | The rest (an immunity, or the caster's TN raised: nothing to tick) |
+|---|---|---|---|
+| All books in the audit | 40 (42 rows) | 27 | 13 |
+| Core Rulebook alone | 15 | 9 | 6 |
+
+The 40 are 32 spells (helpful ones such as Courage of the Seven Thunders and Cleansing the Body; curses such as Sinful
+Dreams, Suck the Marrow and Curse of the Kansen), 5 creature or drug effects (Furiribi, Aka-name infection,
+Takesasu poison, Buruburu, Shadowed Powder), 2 allies' abilities (Toturi Armor's rally, Yasuki Taskmaster) and Gift of the Maker.
+Either way it is more than the ten the owner set as the limit.
+
+**Status:** 5, 6, 8 and 10 answered 9 December; 9 waits on the owner's word after the count. Nothing in the app is
+changed. The resistance build is step 5.
