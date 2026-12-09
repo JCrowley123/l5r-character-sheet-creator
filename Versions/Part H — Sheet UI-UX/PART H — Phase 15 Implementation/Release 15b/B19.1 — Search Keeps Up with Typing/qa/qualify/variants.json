@@ -1,0 +1,12 @@
+{
+  "B19.1:baseline": [
+    "KP-EACH-ROW-DRAWN-ONCE",
+    "KP-NO-LAYOUT-WHILE-TYPING",
+    "KP-SEAM"
+  ],
+  "B19.1:disabled": [
+    "KP-EACH-ROW-DRAWN-ONCE",
+    "KP-NO-LAYOUT-WHILE-TYPING",
+    "KP-SEAM"
+  ]
+}

@@ -1,0 +1,53 @@
+fragment : src/sheet/209.9999999999999999999989-feat-search-keeps-pace.js
+marker   : PART H PHASE 15.2.15.1
+surface  : 13 name(s) -- KP151, SEARCH_KEEPS_PACE_ENABLED, drewList151, f151, keeps-pace-check, keeps-pace-drawn, keeps-pace-list, keeps-pace-measure, keeps-pace-plan, keeps-pace-seam, keeps-pace-top, leave151, v151
+
+src\sheet\209.99999992-feat-search-page.js
+    own    160  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-list
+    own    162  [PART H PHASE 15.2.15.1 +2]  if(typeof KP151 === 'object' && KP151 && KP151.takeList()) return;
+  >>NOT    163  [PART K PHASE 14 +0]  // END KP151 keeps-pace-list // PART K PHASE 14 (continued)
+
+src\sheet\209.999999991-feat-search-facet-page.js
+    own    106  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-drawn
+    own    108  [PART H PHASE 15.2.15.1 +2]  let drewList151 = false;
+    own    111  [PART H PHASE 15.2.15.1 +5]  drawList = function(){ drewList151 = true; return draw.apply(this, arguments); };
+  >>NOT    113  [PART K PHASE 14.1 +0]  // END KP151 keeps-pace-drawn // PART K PHASE 14.1 (continued)
+    own    139  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-plan
+    own    143  [PART H PHASE 15.2.15.1 +4]  const v151 = SEARCHPAGE14.state(), f151 = v151.category === category ? filters : {};
+    own    144  [PART H PHASE 15.2.15.1 +5]  const leave151 = typeof KP151 === 'object' && !!KP151 && KP151.on() && !!v151.category && !v151.
+    own    145  [PART H PHASE 15.2.15.1 +6]  !!bar && bar.isConnected && FACETS141.has(v151.category) && Object.keys(f151).length > 0;
+    own    146  [PART H PHASE 15.2.15.1 +7]  drewList151 = false;
+    own    147  [PART H PHASE 15.2.15.1 +8]  if(typeof KP151 === 'object' && KP151) KP151.leaveList(leave151);
+  >>NOT    148  [PART K PHASE 14.1 +0]  // END KP151 keeps-pace-plan // PART K PHASE 14.1 (continued)
+    own    151  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-check
+    own    153  [PART H PHASE 15.2.15.1 +2]  if(typeof KP151 === 'object' && KP151){
+    own    154  [PART H PHASE 15.2.15.1 +3]  KP151.leaveList(false);
+    own    155  [PART H PHASE 15.2.15.1 +4]  if(leave151 && !drewList151){ KP151.drewAgain(); baseRender.apply(this, arguments); refresh(); }
+  >>NOT    157  [PART K PHASE 14.1 +0]  // END KP151 keeps-pace-check // PART K PHASE 14.1 (continued)
+
+src\sheet\209.999999999999999999994-feat-search-bar.js
+    own    143  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-top
+    own    145  [PART H PHASE 15.2.15.1 +2]  if(!st.detailId && typeof KP151 === 'object' && KP151 && KP151.toTop(scroller)) return;
+  >>NOT    146  [PART H PHASE 15.2.15 +0]  // END KP151 keeps-pace-top // PART H PHASE 15.2.15 (continued)
+    own    182  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-measure
+    own    190  [PART H PHASE 15.2.15.1 +8]  const on = function(){ return typeof KP151 === 'object' && !!KP151 && KP151.on(); };
+    own    198  [PART H PHASE 15.2.15.1 +16]  if(drawing && on() && now.every(function(x, i){ return x === measured[i]; })){ KP151.deferFit(me
+  >>NOT    208  [PART H PHASE 15.2.15 +0]  // END KP151 keeps-pace-measure // PART H PHASE 15.2.15 (continued)
+
+src\sheet\210-test-seam-and-init.js
+    own   1118  [PART H PHASE 15.2.15.1 +0]  // PART H PHASE 15.2.15.1 BEGIN keeps-pace-seam
+    own   1119  [PART H PHASE 15.2.15.1 +1]  if(typeof KP151 === 'object' && KP151) Object.assign(window.__L5R_TEST__, {KP151, SEARCH_KEEPS_P
+    own   1120  [PART H PHASE 15.2.15.1 +2]  // END KP151 keeps-pace-seam
+
+6 reference(s) NOT owned by PART H PHASE 15.2.15.1:
+  src\sheet\209.99999992-feat-search-page.js:163  (PART K PHASE 14 +0)
+  src\sheet\209.999999991-feat-search-facet-page.js:113  (PART K PHASE 14.1 +0)
+  src\sheet\209.999999991-feat-search-facet-page.js:148  (PART K PHASE 14.1 +0)
+  src\sheet\209.999999991-feat-search-facet-page.js:157  (PART K PHASE 14.1 +0)
+  src\sheet\209.999999999999999999994-feat-search-bar.js:146  (PART H PHASE 15.2.15 +0)
+  src\sheet\209.999999999999999999994-feat-search-bar.js:208  (PART H PHASE 15.2.15 +0)
+
+Each one is either a block that needs this phase's marker added, or a real
+dependency -- declare it in both phases' ROLLBACK.md before shipping.
+exit 1
+DEPENDENCIES PASSED: 6 lines outside the blocks, exactly the six hand-back END lines

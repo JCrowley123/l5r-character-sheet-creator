@@ -1,0 +1,26 @@
+PASS runner allowedFailureOnly allowed: the one failure
+PASS runner allowedFailureOnly refused: no failure (the strict path covers it)
+PASS runner allowedFailureOnly refused: another check failed in the facets harness
+PASS runner allowedFailureOnly refused: two checks failed in the facets harness
+PASS runner allowedFailureOnly refused: the same id from another harness
+PASS runner allowedFailureOnly refused: a second failed leaf
+PASS runner allowedFailureOnly refused: the facets harness crashed
+PASS runner allowedFailureOnly refused: the facets harness short of checks
+PASS runner runSuite candidate (no allowance) refuses the keystroke failure
+PASS runner runSuite retained (allowance) accepts the keystroke failure alone
+PASS runner runSuite candidate strict pass accepted
+PASS runner runSuite retained strict pass accepted, no allowance recorded
+PASS runner runSuite retained refuses a second failure
+PASS runner runSuite retained refuses another failure alone
+PASS runner runSuite candidate refuses another failure
+PASS runner main() passes allowFailure for --retained only
+PASS final-qa candidate strict pass accepted
+PASS final-qa candidate refuses the keystroke failure
+PASS final-qa retained strict pass accepted
+PASS final-qa retained accepts the one allowed failure
+PASS final-qa retained refused: runner did not pass
+PASS final-qa retained refused: another allowed id
+PASS final-qa retained refused: a second FAIL line
+PASS final-qa retained refused: count short by two
+PASS final-qa retained refused: a FAIL line in a strict pass
+25/25 checks passed
