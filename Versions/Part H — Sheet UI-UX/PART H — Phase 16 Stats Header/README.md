@@ -35,7 +35,7 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 | [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
 | [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each saying why (question 7 option 1); after the fixes, under the Initiative row, one per line | 16 |
 | [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 23 |
-| [16.9](16.9%20—%20The%20Character%20Picture/) The character picture | Release 16b: a picture of your character in the header, shown only once you choose one. In Manage a dashed "Add picture" frame takes its place (phone: left of the stats; laptop: before the name); tap to choose, × to remove. Saved small with the character; Export JSON carries it | 36 |
+| [16.9](16.9%20—%20The%20Character%20Picture/) The character picture | Release 16b: a picture of your character in the header, shown only once you choose one. In Manage a dashed "Add picture" frame takes its place (phone: left of the stats; laptop: before the name, in the room of the subtitle, which gives way while the picture or frame shows); tap to choose, × to remove. Saved small with the character; Export JSON carries it | 53 |
 
 **Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
 hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.10 depends on Phase 12.8 (Part K)'s ⋯
@@ -53,6 +53,7 @@ pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at se
 | Laptop top bar with the header | 96 px (97 px before the header) | 85 px in the mock-up; the header adds no height |
 | With the fight line, phone / laptop | 189 px / 127 px | 169 px / 112 px; about 20 px of the difference is the sheet's own "Round 2." status message in the toolbar, not the header |
 | With the picture (16.9; after the fixes, status line cleared), phone / laptop | 142 px / 100.61 px in Play with none, Manage with the frame, and Manage and Play with a picture | The picture adds no height (16.9's `HEADER-HEIGHT-SAME` holds all four to 0.01 px) |
+| With the picture, every laptop-layout width (16.9, final build) | 821, 844, 926, 1,024, 1,100, 1,180, 1,280 and 1,440 px; blank sheet, dense character, dense character with a 42-letter name | Height the same in Play and Manage, with the frame and with a picture, and every other part of the header in the same place (16.9's `SAME-HEIGHT-ALL-WIDTHS-*`, `OTHERS-STAY-PUT-*`). The first build (picture before the name's block, subtitle shown) made the header up to 54 px taller between about 820 and 1,210 px: see Release 16b below |
 
 ## Removal
 
@@ -75,7 +76,7 @@ byte:
 | 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
 | 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
 | 9 | 16.10 (release 16a, the fixes round's build) | `b8a059a85d46` | 17,980,778 |
-| 10 | 16.9 (the build) | `441dcd96d78d` | 17,994,497 |
+| 10 | 16.9 (the build) | `852e4cdf29ab` | 17,999,897 |
 
 `qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes; 16.9 on 10 December): 16.2 to 16.8, 16.10 and 16.9
 exit 0; 16.1 exits 1 with every hit inside 16.2's,
@@ -95,6 +96,12 @@ BUGFIX — Dependant Inline Typing, Release 15a A08 and Release 15b B18. Harness
 change. The first full-suite run with 16.10 found two more that list the menu's items, Phase 14's (Part K) Search
 and Phase 11.3's (Part K) app bar: both now expect the list to start with Save while 16.10 is installed (declared in
 their `ROLLBACK.md` files and 16.10's).
+
+The character picture (16.9) changes one more, listed in 16.9's `ROLLBACK.md` and the fix's own: BUGFIX — Manage Button
+Clipping's 1024 px scenario compares every part of the header between Play and Manage, and by 16.9's design the frame
+shows in Manage only. Where 16.9 has put its picture in the name's block, a test-only style sets the picture aside and
+puts the subtitle and the name back as they are without 16.9; everything else is held exactly as before (36 of 36 with
+16.9 and without it).
 
 ## Previews for the device round
 
@@ -205,3 +212,48 @@ the checklist Doc (https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij, mirrored i
 passed on both devices; the two optional checks (33 and 37) were not run; no comments. All four fixes accepted. The
 owner: "They all passed and I am happy to accept and proceed." Release 16a (16.1 to 16.8 and 16.10) is complete as
 built; next is release 16b, the character picture (16.9), then qualification. Nothing is on `main`.
+
+## Release 16b: the character picture (16.9, 10 December 2026)
+
+Built on the owner's word after the fixes round ("They all passed and I am happy to accept and proceed"), to the agreed
+design (board round 2, card 3, with the owner's two points: ring-fenced, shown only once chosen). First build commit
+`a593bcc4` (build `441dcd96`, 17,994,497 bytes); its own harness 36 of 36, the nine other units' harnesses all passing,
+removal byte-identical, preview `claude/p16-9` made.
+
+**Full suite 3, on `441dcd96` (kept, not re-run): 7,926 of 7,929, two leaves failing**, both caused by 16.9:
+
+- Release 15a A02, `LANDSCAPE-CLEAR` (22 of 23): on a phone held sideways (844 × 390) the header was a different height in
+  Play and Manage (152.2 px and 155 px), so switching modes resized the carousel's track and it re-laid itself 60 ms
+  later; for that moment the page sat 18 px to the side and the check found no page on screen.
+- BUGFIX — Manage Button Clipping, `MT-W1024-SAME-BOX` and `MT-W1024-NOTHING-MOVES` (34 of 36): at 1,024 px the frame,
+  45 px and before the name's block, pushed the header onto a second line in Manage and moved the toggle.
+
+A sweep of widths found the cause: the board drew only 390 px and 1,440 px, and between about 820 and 1,210 px wide (a
+phone held sideways, a small laptop or tablet) the picture or frame next to the subtitle made the laptop header up to
+54 px taller. The owner was shown the header at 1,180 px and 1,440 px, now and with the subtitle giving way, and chose
+**Hide the subtitle** (options not chosen, with their pros and cons, are in 16.9's `ROLLBACK.md`, "Narrower laptop screens").
+
+Built as the picture taking the subtitle's room. Hiding the subtitle outright was tried first: it freed more room than
+the picture took, so the header could break onto lines differently, and the titlebar spreads a line's items to both
+ends, which pulled the picture and the name apart at 844 px. Final design: the laptop picture is 42 px, inside the
+name's block over its left edge; the subtitle is hidden but keeps its height and width; the name keeps exactly the room
+it has without the picture (54 px left padding, -54 px right margin) and moves down to sit level with the picture's
+middle; a name too long for the room beside the picture fades out at its usual end. The header is then identical in Play
+and Manage at every width measured, with any name.
+
+QA on the final build (`852e4cdf`, 17,999,897 bytes, recombine BYTE-IDENTICAL):
+
+| Check | Result |
+|---|---|
+| 16.9's harness, pinned | 53 of 53 (width sweep on a blank sheet, the dense character and a 42-letter name; name level with the picture; print keeps the subtitle; a long name fades, a short one never) |
+| The checks bite | two broken copies of the build: without the name's -54 px margin, 50 of 53; with the subtitle removed instead of hidden, 45 of 53 |
+| The nine other units' harnesses | all pass: 16.1 34/34, 16.10 23/23, 16.2 16/16, 16.3 10/10, 16.4 13/13, 16.5 8/8, 16.6 12/12, 16.7 7/7, 16.8 16/16 |
+| Release 15a A02 / BUGFIX — Manage Button Clipping | 23 of 23 / 36 of 36 (the Manage-button harness with its declared term; 36 of 36 on the build without 16.9 too). A first run on this build found the term did not undo the name's -54 px margin (35 of 36); the term now puts the name back whole |
+| Removal chain (`qa/build/chain.py`) | 16.9 off gives `b8a059a8` (the fixes round's build) byte for byte; all ten off gives B19.1 as live, `33ac9cd3`, byte-identical |
+| `qa/feature-dependencies.py`, 16.9 with its ids, classes, custom properties and save key | exit 0: every reference inside 16.9's own blocks |
+| A save with a picture once 16.9 is gone (`qa/build/picture-removed.cjs`) | 6 of 6 on the build without 16.9 (`b8a059a8`) and 6 of 6 with it switched off (`CHARACTER_PICTURE_ENABLED = false` in the final build: `08fb23d049ed`, 17,999,898 bytes) |
+| Full suite 4 (B19.1's flat runner) | FULLSUITELINE |
+
+Preview: `claude/p16-9`, PREVIEWLINE. The device checklist is the Claude Doc
+https://claude.ai/artifact/Kv7vFQd5hLnvm1bm6GUX4y (checks 40 to 49), mirrored in `PICTURE-CHECKS.md`. Nothing is on
+`main`.

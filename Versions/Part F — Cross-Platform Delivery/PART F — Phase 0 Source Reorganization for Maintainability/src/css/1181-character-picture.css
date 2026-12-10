@@ -1,22 +1,56 @@
 /* PART H PHASE 16.9 — Phase 16, unit 16.9: the character picture (the step 2 board, round 2 card 3, with the owner's
    two points of 10 December 2026: its own removable part, shown only once chosen). A square framed in the 記 seal's
-   colour: 54 px on a phone, at the left of the stats; 45 px on a laptop, before the name (the board drew 46; the laptop's
-   stats are 45.5 px tall, so 46 made the header half a pixel taller). With no picture it shows only
-   in Manage, as a dashed "Add picture" frame; in Play nothing shows. Every rule waits for body.cp169-on, which the
-   unit's fragment sets. Screen only. */
+   colour: 54 px on a phone, at the left of the stats; 42 px on a laptop, before the name. With no picture it shows only
+   in Manage, as a dashed "Add picture" frame; in Play nothing shows. On a laptop-width screen the picture takes the
+   room of the sheet's fixed subtitle under the name, which gives way while the picture or the frame shows (it is
+   already hidden on a phone): the header keeps the same height and breaks onto lines in the same places with or
+   without the picture, at every width, and only the name moves. (The board drew 46 px beside the subtitle; between
+   about 820 and 1,210 px wide that pushed the header onto a second line. The owner chose "Hide the subtitle", 10
+   December 2026.) Every rule waits for body.cp169-on, which the unit's fragment sets. Screen only. */
 html body.cp169-on .cp169 {
   position: relative;
   flex: 0 0 auto;
-  width: 45px;
-  height: 45px;
+  width: 42px;
+  height: 42px;
 }
 html body.cp169-on .cp169.cp169-phone {
   width: 54px;
   height: 54px;
 }
-html body.cp169-on .cp169.cp169-laptop {
-  margin-right: 12px;
-  align-self: center;
+/* Laptop layout: the picture sits inside the name's block, at its left edge and level with its middle, in the room of
+   the subtitle, which gives way: hidden, but keeping its height and width. The name moves right by the picture and a
+   12 px space (54 px), and down by half the room the subtitle keeps (--cp169-name-shift, measured by the fragment,
+   because the subtitle's height depends on the font), so it sits level with the picture's middle; a relative move.
+   The name keeps exactly the room it has without the picture (a 54 px padding on its left, a -54 px margin on its
+   right), so the block is the same size with or without the picture, whatever the name: the header keeps its height
+   and its lines at every width and nothing else in it moves. A name longer than the room beside the picture runs to
+   the block's edge and fades out there (--cp169-name-fade, set by the fragment only when the name is cut), and is cut
+   at the edge, which also keeps taps beyond it for what is underneath. */
+@media screen {
+  html body.cp169-on .car-topbar .titlebar > div:has(> .cp169-laptop) {
+    position: relative;
+  }
+  html body.cp169-on .car-topbar .titlebar > div > .cp169.cp169-laptop {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    z-index: 1;
+    transform: translateY(-50%);
+  }
+  html body.cp169-on .car-topbar .titlebar > div > .cp169-laptop.cp169-has ~ .sub,
+  html body.cp169-on:not(.pm12-play) .car-topbar .titlebar > div > .cp169-laptop ~ .sub {
+    visibility: hidden;
+  }
+  html body.cp169-on .car-topbar .titlebar > div > .cp169-laptop.cp169-has ~ #headerName,
+  html body.cp169-on:not(.pm12-play) .car-topbar .titlebar > div > .cp169-laptop ~ #headerName {
+    position: relative;
+    top: var(--cp169-name-shift, 0px);
+    padding-left: 54px;
+    margin-right: -54px;
+    clip-path: inset(-12px 54px -12px -12px);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 54px - var(--cp169-name-fade, 0px)), transparent calc(100% - 54px));
+    mask-image: linear-gradient(to right, #000 calc(100% - 54px - var(--cp169-name-fade, 0px)), transparent calc(100% - 54px));
+  }
 }
 html body.cp169-on.pm12-play .cp169:not(.cp169-has) {
   display: none;
@@ -70,6 +104,10 @@ html body.cp169-on .cp169-add {
 html body.cp169-on .cp169-add svg {
   width: 20px;
   height: 20px;
+}
+html body.cp169-on .cp169-laptop .cp169-add {
+  font-size: 7.5px;
+  letter-spacing: .02em;
 }
 html body.cp169-on .cp169-laptop .cp169-add svg {
   width: 16px;

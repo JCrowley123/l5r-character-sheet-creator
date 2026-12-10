@@ -3,8 +3,9 @@
   // own fragment, stylesheet, switch and save key; the header knows nothing about it) and SHOWN ONLY ONCE CHOSEN. With
   // no picture, Play shows 16.1's header exactly as approved; Manage shows a dashed "Add picture" frame in the place the
   // picture takes: on a phone at the left of the stats (54 px square, beside the two stat lines, so the header is no
-  // taller), on a laptop before the name (45 px, so it is no taller than the stats beside it). The frame is drawn in the
-  // 記 seal's colour.
+  // taller), on a laptop inside the name's block, before the name (42 px, in the room of the sheet's fixed subtitle under the name, which gives way
+  // while the picture or the frame shows, so the header keeps its height and its lines at every width: the owner's
+  // answer of 10 December 2026). The frame is drawn in the 記 seal's colour.
   // Manage: tap the frame to choose a picture, tap the picture to choose another, or its × to remove it. The picture is
   // cut to a square (a tall picture keeps its upper part, where a face usually is) and saved small, 160 px as a JPEG,
   // under its own key in the character's save, `characterPicture`, written only when a picture is chosen. A save with no
@@ -78,8 +79,9 @@
         const band = SH161.band;
         if(band.firstElementChild !== el) band.insertBefore(el, band.firstElementChild);
       } else {
+        // Inside the name's block, just before the name (this unit's stylesheet lays it over the block's left edge).
         const n = document.getElementById('headerName'), name = n && n.parentElement;
-        if(name && name.previousElementSibling !== el) name.before(el);
+        if(name && n.previousElementSibling !== el) name.insertBefore(el, n);
       }
       el.classList.toggle('cp169-phone', phone);
       el.classList.toggle('cp169-laptop', !phone);
@@ -94,6 +96,29 @@
         : 'Add a picture of your character');
       api.frame.tabIndex = play ? -1 : 0;
       api.place();
+      api.centreName();
+    };
+    // ---- The name beside the picture (laptop layout) ----
+    // While the picture or the frame shows, this unit's stylesheet hides the subtitle under the name but keeps its room,
+    // lays the picture over the block's left edge, and moves the name right to clear it and down by --cp169-name-shift:
+    // half the room the subtitle keeps (its height and top margin), so the name sits level with the picture's middle.
+    // Measured here because the subtitle's height depends on the font; set on the name's block and read only by this
+    // unit's stylesheet. A name longer than the room beside the picture is cut at the block's edge; --cp169-name-fade
+    // then fades its last 18 px (and is 0 otherwise, so a name that fits is never faded). Neither changes any size, so
+    // the observers below cannot feed each other.
+    api.FADE = 18;
+    api.centreName = function(){
+      const n = document.getElementById('headerName'), block = n && n.parentElement;
+      if(!block) return;
+      const set = function(name, value){ if(block.style.getPropertyValue(name) !== value) block.style.setProperty(name, value); };
+      const shift = Math.max(0, (block.getBoundingClientRect().height - n.getBoundingClientRect().height) / 2);
+      set('--cp169-name-shift', (Math.round(shift * 100) / 100) + 'px');
+      let cut = false;
+      if(api.el && api.el.parentElement === block && n.firstChild){
+        const range = document.createRange(); range.selectNodeContents(n);
+        cut = range.getBoundingClientRect().right > block.getBoundingClientRect().right + 0.5;
+      }
+      set('--cp169-name-fade', cut ? api.FADE + 'px' : '0px');
     };
 
     // ---- Choosing and removing ----
@@ -200,6 +225,19 @@
         if(typeof mq.addEventListener === 'function') mq.addEventListener('change', api.place);
         else if(typeof mq.addListener === 'function') mq.addListener(api.place);
       }
+      // The name's size changes when it is renamed or refitted, and the subtitle's when the fonts arrive; a rename can
+      // also change whether the name is cut beside the picture without changing any size.
+      const name = document.getElementById('headerName');
+      if(typeof ResizeObserver === 'function' && name){
+        api.nameWatch = new ResizeObserver(function(){ api.centreName(); });
+        api.nameWatch.observe(name);
+        api.nameWatch.observe(name.parentElement);
+      }
+      if(typeof MutationObserver === 'function' && name){
+        api.nameText = new MutationObserver(function(){ api.centreName(); });
+        api.nameText.observe(name, {childList: true, characterData: true, subtree: true});
+      }
+      if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ api.centreName(); }).catch(function(){});
       api.render();
       return true;
     };

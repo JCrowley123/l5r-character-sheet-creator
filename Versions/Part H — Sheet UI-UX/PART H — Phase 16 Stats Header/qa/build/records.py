@@ -41,8 +41,8 @@ R['16.1'] = dict(
     dependents=['**Units 16.2, 16.3 and 16.4 depend on this unit** (hard): each installs only while `SH161.installed`. '
                 'Remove them first (the removal chain does). 16.3 then brings Quick Access back by itself.',
                 '**Unit 16.8** soft: it fixes `#f_initiative` before the header reads it; without the header it still works.',
-                '**Unit 16.9 depends on this unit** (hard): the picture goes into the header (`SH161.band` on a phone, before '
-                'the name on a laptop) and installs only while `SH161.installed`. Remove it first (the removal chain does).'],
+                '**Unit 16.9 depends on this unit** (hard): the picture goes into the header (`SH161.band` on a phone, inside '
+                'the name\'s block on a laptop) and installs only while `SH161.installed`. Remove it first (the removal chain does).'],
     extra='## Device-round fixes (owner\'s board, 10 December 2026)\n\n'
           'Asked for after the device round (all checks passed; the owner commented on the shield and on long names) and '
           'built on the owner\'s word the same day.\n\n'
@@ -289,7 +289,11 @@ R['16.9'] = dict(
     what='A picture of your character in the header, shown only once you choose one. With no picture, Play shows the '
          'header exactly as before. In Manage a dashed "Add picture" frame takes the picture\'s place: on a phone at '
          'the left of the stats (54 px square, beside the two stat lines, so the header is no taller), on a laptop '
-         'before the name (45 px, the height of the stats beside it). The frame is drawn in the 記 seal\'s colour. In '
+         'before the name (42 px), in the room of the sheet\'s fixed subtitle under the name ("Legend of the Five Rings — '
+         '4th Edition Character Sheet"), which gives way while the picture or the frame shows, as it already does on a '
+         'phone. The header keeps its height and its lines at every width and nothing else in it moves; only the name '
+         'moves over, and a name too long for the room left beside the picture fades out at its usual end. The frame is '
+         'drawn in the 記 seal\'s colour. In '
          'Manage, tap the frame to choose a picture, tap the picture to choose another, or tap its × to remove it (the '
          'sheet asks first). The picture is cut to a square, keeping the upper part of a tall picture, and saved small '
          '(160 px) with the character; Export JSON carries it. Loading another character, starting a new one or '
@@ -300,7 +304,15 @@ R['16.9'] = dict(
     how='One element (`#cp169Picture`): a frame button holding the picture (`img`) or the "Add picture" drawing, a '
         'remove button (×), and a file input (`#cp169File`, `accept="image/*"`, hidden by the stylesheet, not '
         '`display:none`, which some phones will not open). It is placed first in 16.1\'s `SH161.band` on a phone and '
-        'before the name\'s block on a laptop, and moves when the screen changes width (16.1\'s own media query). '
+        'inside the name\'s block, just before `#headerName`, on a laptop, and moves when the screen changes width '
+        '(16.1\'s own media query). On the laptop layout, while the picture or the frame shows, its stylesheet lays it '
+        'over the block\'s left edge (absolute, level with the block\'s middle), hides the `.sub` line with '
+        '`visibility:hidden` (so it keeps its height and width), and gives `#headerName` a 54 px left padding and a -54 px '
+        'right margin (so the name keeps exactly the room it has without the picture, and the block keeps its size), a '
+        'clip at the block\'s edge, and a relative move down by `--cp169-name-shift`: half the room the subtitle keeps, '
+        'measured by the fragment because it depends on the font. A name cut at the edge fades over its last 18 px '
+        '(`--cp169-name-fade`, set only then). Both properties are set on the name\'s block and kept current by a '
+        'ResizeObserver on the name and its block, a MutationObserver on the name\'s text, and the fonts\' arrival. '
         'Choosing: the file is drawn on a 160 px canvas, cut to a square (a tall picture a quarter of the way down), on '
         'white, and kept as a JPEG data URL (quality 0.85; a picture over 200,000 characters is refused). Saving: '
         '`collectData()` is wrapped to add `characterPicture` only when there is a picture, so a save without one is '
@@ -312,7 +324,8 @@ R['16.9'] = dict(
         'read leaves the picture as it was and says so on the status line.',
     owns_extra='It adds one save key, `characterPicture`, written only when a picture is chosen, and no storage key.',
     names='`CHARACTER_PICTURE_ENABLED`, `CP169`, `cp169-on`, `#cp169Picture`, `#cp169File`, `cp169`, `cp169-frame`, '
-          '`cp169-img`, `cp169-add`, `cp169-remove`, `cp169-has`, `cp169-phone`, `cp169-laptop`, `characterPicture`',
+          '`cp169-img`, `cp169-add`, `cp169-remove`, `cp169-has`, `cp169-phone`, `cp169-laptop`, `--cp169-name-shift`, '
+          '`--cp169-name-fade`, `characterPicture`',
     depends=['**Hard, on unit 16.1** (`SH161.installed`, `SH161.band`, `SH161.phone()`, `SH161.PHONE`): the picture goes into '
              'the header; without it this unit installs nothing. Declared in 16.1\'s ROLLBACK.md.',
              '**Soft, on Phase 12 (Part K)** (`MODES12.set`, the `pm12-play` body class): without it the sheet is always in '
@@ -322,7 +335,9 @@ R['16.9'] = dict(
              '**Soft, on unit 16.10** (`SV1610.installed`, `fresh`, `timer`, `check`): a picture chosen on a first blank sheet '
              'arms that unit\'s first save. Declared in 16.10\'s ROLLBACK.md.',
              '**Trunk:** `collectData()`, `applyData()`, `resetToBaseline()`, `appConfirm()`, `setStatus()`, `currentId`, '
-             '`#headerName`, `#seal` (its colour, through `--shu`).'],
+             '`#headerName` and its block (the picture is placed inside the block; two custom properties are set on it), '
+             'the subtitle `.titlebar .sub` (hidden while the picture or frame shows on the laptop layout), `#seal` (its '
+             'colour, through `--shu`).'],
     dependents=['None.'],
     extra='## A save with a picture, once this unit is removed\n\n'
           'Measured at build (10 December 2026) with `qa/build/picture-removed.cjs`, phone, A03\'s dense character imported '
@@ -331,10 +346,36 @@ R['16.9'] = dict(
           'and the next save of that character (Save, or an autosave) writes it without the key, so the picture is '
           'dropped then. 6 of 6 checks on the build without this unit (removal-chain stage 9, `b8a059a8`, 17,980,778 '
           'bytes, the fixes round\'s build) and 6 of 6 with the unit switched off (`CHARACTER_PICTURE_ENABLED = false` in '
-          'the live build, `711ba289`, 17,994,498 bytes).\n\n'
-          '## Sizes\n\n'
-          'The board drew the laptop picture at 46 px. The laptop\'s stats are 45.5 px tall, so 46 px made the header half '
-          'a pixel taller; it is 45 px, and the header is the same height with or without it (checked on both devices).',
+          'the final build `852e4cdf`: `08fb23d049ed`, 17,999,898 bytes), re-run on the final build.\n\n'
+          '## Narrower laptop screens (the owner\'s answer, 10 December 2026)\n\n'
+          'The board drew the header at 390 px and 1,440 px only. The first full suite with this unit (10 December 2026, '
+          '7,926 of 7,929 on `441dcd96`; log kept, not re-run) found that between about 820 and 1,210 px wide (a phone '
+          'held sideways, a small laptop or tablet) the picture, then 45 px and placed before the name\'s block, and the '
+          'frame pushed the laptop header onto a second line, up to 54 px taller, and that a header whose height changed '
+          'with the mode moved the page sideways for a moment as the carousel re-laid itself (A02\'s sideways-phone check, '
+          'Phase 15). The owner was shown the header at 1,180 px and 1,440 px, now and with the subtitle giving way, and '
+          'chose **Hide the subtitle**.\n\n'
+          'Built as the picture taking the subtitle\'s room: hiding the subtitle outright freed more room than the picture '
+          'took, so the header could also break onto lines differently, and the titlebar spreads a line\'s items to both '
+          'ends, which pulled the picture and the name apart at 844 px. With the picture inside the name\'s block and the '
+          'subtitle keeping its room, the header is the same at every width: the harness holds its height and every other '
+          'part\'s place at 821, 844, 926, 1,024, 1,100, 1,180, 1,280 and 1,440 px, in Play and Manage with the frame and '
+          'with a picture, on a blank sheet, the dense character and the dense character renamed "Doji Hotaru, Emerald '
+          'Champion of the Crane" (`CP169-SAME-HEIGHT-ALL-WIDTHS-*`, `CP169-OTHERS-STAY-PUT-*`). Two broken copies of '
+          'the build prove the checks bite: without the name\'s -54 px margin, 50 of 53 (the long-name checks fail); with '
+          'the subtitle removed instead of hidden, 45 of 53.\n\n'
+          'Options not chosen: **Let the header grow** (keep the subtitle; the header goes onto a second line at those '
+          'widths in Manage or with a picture, up to 54 px taller; two older checks would need exceptions; it breaks the '
+          'board\'s "adds no height"). **No picture there** (below about 1,280 px on the laptop layout, hide the picture '
+          'and the frame; wide laptops and upright phones unchanged, but a phone held sideways shows no picture).\n\n'
+          '## Checks in other phases\' harnesses made conditional on this unit (declared)\n\n'
+          '| Harness | Checks | With this unit installed, the check requires |\n|---|---|---|\n'
+          '| BUGFIX — Manage Button Clipping, `manage-toggle-harness.js` | the 1024 px scenario (`MT-W1024-*`) | where '
+          'this unit has put its picture in the name\'s block, a test-only style sets the picture aside and puts the '
+          'subtitle and the name back as they are without this unit; every other element of the header is held exactly '
+          'as before |\n\n'
+          'By this unit\'s agreed design the frame shows in Manage only, so the header\'s contents change with the mode on '
+          'purpose; this unit\'s own harness holds that exactly. Declared in that fix\'s ROLLBACK.md too.'
 )
 
 def owns_table(u):

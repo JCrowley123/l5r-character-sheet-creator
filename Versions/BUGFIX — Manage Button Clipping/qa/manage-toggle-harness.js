@@ -48,6 +48,15 @@ async function scenario(prefix, names, run) {
 
 const NATURAL = 'html body .titlebar #pm12Toggle.pm12-toggle::after{content:none !important;display:none !important;}';
 const INKLESS = 'html body .titlebar #pm12Toggle.pm12-toggle::after{color:transparent !important;}';
+// Phase 16 (Part H), unit 16.9 (the character picture), test-only: by its agreed design the picture's "Add picture" frame
+// shows in Manage only, before the name at laptop widths, and the sheet's subtitle gives way while it shows, so the
+// header's contents change with the mode on purpose (16.9's own harness holds that exactly, and that nothing else in
+// the header moves). These checks are about the toggle's label, so where 16.9 has put its picture in the name row the
+// scenario sets it aside and puts the subtitle and the name back as they are without 16.9. Everything else in the
+// header is held exactly as before; without 16.9 the style is never added.
+const CP169_ASIDE = '#cp169Picture{display:none !important;}'
+  + ' html body.cp169-on .car-topbar .titlebar > div > .cp169-laptop ~ .sub{visibility:visible !important;}'
+  + ' html body.cp169-on .car-topbar .titlebar > div > .cp169-laptop ~ #headerName{top:0 !important; padding-left:0 !important; margin-right:0 !important; clip-path:none !important; -webkit-mask-image:none !important; mask-image:none !important;}';
 const TOLERANCE = 0.5;
 const close = (a, b) => Math.abs(a - b) <= TOLERANCE;
 const sameBox = (a, b) => ['left', 'top', 'width', 'height'].every(k => close(a[k], b[k]));
@@ -123,6 +132,8 @@ const labelDrop = r => Math.round((r.label.top - r.box.top) * 10) / 10;
           const { context, page } = await fresh(browser, width);
           await page.evaluate(() => window.__L5R_TEST__.MODES12.set('play'));
           await page.waitForTimeout(150);
+          if (await page.evaluate(() => !!window.__L5R_TEST__.CP169?.installed && !!document.querySelector('#carTopbar .titlebar #cp169Picture')))
+            await style(page, 'mt-cp169', CP169_ASIDE);
           // Without the fix: the second line switched off on this same page.
           await style(page, 'mt-natural', NATURAL);
           const natPlay = await read(page);

@@ -464,9 +464,15 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     const n = document.getElementById('headerName'), st = document.querySelector('.sh161-stats');
     return {shown: getComputedStyle(el).display !== 'none' && el.getClientRects().length > 0, box: r(el), parent: String(el.parentElement.className),
       first: el.parentElement.firstElementChild === el, beforeName: !!el.nextElementSibling && el.nextElementSibling.contains(n),
+      host: !!n && el.parentElement === n.parentElement && el.parentElement.parentElement.classList.contains('titlebar'),
+      words: n && n.textContent.trim() ? (rg => { rg.selectNodeContents(n); return r(rg); })(document.createRange()) : null,
       stats: st ? r(st) : null, name: n ? r(n) : null, border: getComputedStyle(f).borderTopStyle, colour: getComputedStyle(f).borderTopColor,
       seal: getComputedStyle(document.getElementById('seal')).borderTopColor, label: f.getAttribute('aria-label'), tab: f.tabIndex,
       text: f.innerText.replace(/\s+/g, ' ').trim(), img: getComputedStyle(img).display !== 'none' && img.complete && img.naturalWidth > 0,
+      sub: (s => getComputedStyle(s).display + '/' + getComputedStyle(s).visibility)(document.querySelector('#carTopbar .titlebar .sub')),
+      level: n ? +Math.abs((n.getBoundingClientRect().top + n.getBoundingClientRect().bottom) / 2 - (el.getBoundingClientRect().top + el.getBoundingClientRect().bottom) / 2).toFixed(2) : null,
+      wordsFit: (() => { const w = f.querySelector('.cp169-add span'); if (!w || !w.getClientRects().length) return null; const a = w.getBoundingClientRect(), q = f.getBoundingClientRect();
+        return a.left >= q.left + 2 - 0.5 && a.right <= q.right - 2 + 0.5 && a.top >= q.top + 2 - 0.5 && a.bottom <= q.bottom - 2 + 0.5; })(),
       src: img.getAttribute('src') || '', removeShown: getComputedStyle(x).display !== 'none'};
   });
   const H = p => p.evaluate(() => +document.getElementById('carTopbar').getBoundingClientRect().height.toFixed(2));
@@ -492,7 +498,7 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     await wait(800); return asked;
   };
   for (const dev of ['phone', 'laptop']) {
-    const D = dev.toUpperCase(), phone = dev === 'phone', size = phone ? 54 : 45;
+    const D = dev.toUpperCase(), phone = dev === 'phone', size = phone ? 54 : 42;
     const {c, p} = await open(b, phone, sheet, 'dense'); await clearStatus(p);
     check(`CP169-${D}-INSTALLED`, await p.evaluate(() => !!(window.__L5R_TEST__.CP169 && window.__L5R_TEST__.CP169.installed) && document.body.classList.contains('cp169-on')));
     await mode(p, 'play'); const m0 = await pic(p), h0 = await H(p);
@@ -501,7 +507,9 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     // innerText is what shows: the frame's words are set in small capitals.
     check(`CP169-${D}-MANAGE-ADD-FRAME`, m1.shown && m1.border === 'dashed' && m1.text === 'ADD PICTURE' && m1.label === 'Add a picture of your character' &&
       m1.box.w === size && m1.box.h === size && m1.colour === m1.seal && !m1.removeShown, m1);
-    check(`CP169-${D}-PLACE`, phone ? (m1.parent === 'sh161-band' && m1.first && m1.box.right <= m1.stats.x) : (/titlebar/.test(m1.parent) && m1.beforeName && m1.box.right <= m1.name.x), m1);
+    check(`CP169-${D}-FRAME-WORDS-FIT`, m1.wordsFit === true, m1.wordsFit);
+    // Laptop: inside the name's block, just before the name, and clear of the name's words by at least 12 px.
+    check(`CP169-${D}-PLACE`, phone ? (m1.parent === 'sh161-band' && m1.first && m1.box.right <= m1.stats.x) : (m1.host && m1.beforeName && !!m1.words && m1.box.right + 12 <= m1.words.x + 0.5), m1);
     check(`CP169-${D}-TAP-OPENS-PICKER`, await picker(p, '.cp169-frame'));
     await choose(p, await tall(p)); const s2 = await P(p), m2 = await pic(p), h2 = await H(p);
     check(`CP169-${D}-CHOSEN`, jpeg(s2.data) && s2.chosen === 1 && m2.img && m2.src === s2.data && m2.border === 'solid' && m2.text === '' &&
@@ -515,18 +523,74 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
       // Turned sideways (laptop width) and back: the picture moves before the name, then back beside the stats.
       await p.setViewportSize({width: 1000, height: 600}); await wait(300); const wide = await pic(p);
       await p.setViewportSize({width: 390, height: 844}); await wait(300); const narrow = await pic(p);
-      check('CP169-PHONE-TURNS', /titlebar/.test(wide.parent) && wide.beforeName && wide.box.w === 45 && narrow.parent === 'sh161-band' && narrow.first && narrow.box.w === 54, {wide, narrow});
+      check('CP169-PHONE-TURNS', wide.host && wide.beforeName && wide.box.w === 42 && narrow.parent === 'sh161-band' && narrow.first && narrow.box.w === 54, {wide, narrow});
     }
     await mode(p, 'play'); const m3 = await pic(p), h3 = await H(p);
     check(`CP169-${D}-PLAY-SHOWS-PICTURE`, m3.shown && m3.img && !m3.removeShown && m3.tab === -1 && m3.label === 'Picture of your character', {...m3, src: m3.src.length});
     check(`CP169-${D}-PLAY-TAP-NO-PICKER`, !(await picker(p, '.cp169-frame')));
     check(`CP169-${D}-HEADER-HEIGHT-SAME`, h0 === h1 && h1 === h2 && h2 === h3, [h0, h1, h2, h3]);
+    // The owner's answer of 10 December 2026 ("Hide the subtitle"): on a laptop-width screen the sheet's fixed subtitle
+    // gives way while the picture or the frame shows, and only then, keeping its room for the picture (the width sweep
+    // below holds the room). On a phone it is not shown at all, as before.
+    check(`CP169-${D}-SUBTITLE-GIVES-WAY`, phone ? [m0.sub, m1.sub, m2.sub, m3.sub].every(s => /^none\//.test(s))
+      : m0.sub === 'block/visible' && [m1.sub, m2.sub, m3.sub].every(s => s === 'block/hidden'), [m0.sub, m1.sub, m2.sub, m3.sub]);
+    // Beside the picture, the name sits level with its middle (within a pixel).
+    if (!phone) check('CP169-LAPTOP-NAME-LEVEL', m1.level <= 1 && m2.level <= 1 && m3.level <= 1, [m1.level, m2.level, m3.level]);
     if (!phone) {
-      await p.emulateMedia({media: 'print'}); const pr = await pic(p); await p.emulateMedia({media: 'screen'});
+      await p.emulateMedia({media: 'print'}); const pr = await pic(p);
+      const prName = await p.evaluate(() => getComputedStyle(document.getElementById('headerName')).top);
+      await p.emulateMedia({media: 'screen'});
       check('CP169-PRINT-HIDDEN', !pr.shown, pr.shown);
+      // On paper the subtitle prints as it always has, and the name is not moved.
+      check('CP169-PRINT-SUBTITLE-SHOWS', /\/visible$/.test(pr.sub) && !/^none/.test(pr.sub) && (prName === 'auto' || prName === '0px'), [pr.sub, prName]);
     }
     check(`CP169-${D}-NO-ERRORS`, p.errors.length === 0, p.errors); // guard
     await c.close();
+  }
+  // Every laptop-layout width from just above the phone's (821 px) to 1440 px, on a blank sheet and on the dense
+  // character: with the frame (Manage) or a chosen picture (Play and Manage) the header is exactly as tall as in Play
+  // without a picture, and every other part of the header stays exactly where it was (only the picture and the name's
+  // block differ), with a name that fits beside the picture and with one too long for it (a long name keeps the room it
+  // has without the picture, and only a name cut at the block's edge fades). Found by the full suite on 10 December 2026: 45 px and the subtitle pushed the header onto a second
+  // line between about 820 and 1,210 px, and a header whose height changed with the mode moved the page sideways for a
+  // moment (A02's sideways-phone check, Phase 15).
+  {
+    const W = [821, 844, 926, 1024, 1100, 1180, 1280, 1440], seen = {};
+    const LONG = 'Doji Hotaru, Emerald Champion of the Crane';
+    for (const fixture of [null, 'dense', 'long']) {
+      const {c, p} = await open(b, false, sheet, fixture === 'long' ? 'dense' : fixture); if (!fixture) await p.evaluate(() => window.__L5R_TEST__.CL11?.close?.());
+      // Renamed as a person would, in the Name box.
+      if (fixture === 'long') { await mode(p, 'management'); await p.evaluate(n => { const f = document.getElementById('f_name'); f.value = n; f.dispatchEvent(new Event('input', {bubbles: true})); }, LONG); await wait(300); }
+      const others = () => p.evaluate(() => { const n = document.getElementById('headerName');
+        return [...document.querySelectorAll('#carTopbar .titlebar > *')].filter(k => k.id !== 'cp169Picture' && !k.contains(n) && k.getClientRects().length)
+          // Where each part is laid out (unaffected by a tilt: the seal tilts when it stamps a save, unit 16.10).
+          .map(k => { const q = k.getBoundingClientRect(), x = q.left + q.width / 2 - k.offsetWidth / 2, y = q.top + q.height / 2 - k.offsetHeight / 2;
+            return [k.id || k.className, ...[x, y, k.offsetWidth, k.offsetHeight].map(v => +v.toFixed(2))]; }); });
+      // Within half a pixel, as BUGFIX — Manage Button Clipping compares boxes (a tilted seal's outline rounds).
+      const same = (a, b) => a.length === b.length && a.every((q, i) => q[0] === b[i][0] && q.slice(1).every((v, j) => Math.abs(v - b[i][j + 1]) <= 0.5));
+      const at = async w => { await p.setViewportSize({width: w, height: 900}); await wait(250); await clearStatus(p); return {h: await H(p), o: await others()}; };
+      const rows = {};
+      for (const w of W) { await mode(p, 'play'); const none = await at(w); await mode(p, 'management'); rows[w] = {none, frame: await at(w)}; }
+      await choose(p, await tall(p));
+      for (const w of W) { await mode(p, 'management'); rows[w].manage = await at(w); await mode(p, 'play'); rows[w].play = await at(w); }
+      seen[fixture || 'blank'] = rows;
+      const F = (fixture || 'blank').toUpperCase(), states = ['frame', 'manage', 'play'];
+      check(`CP169-SAME-HEIGHT-ALL-WIDTHS-${F}`, W.every(w => states.every(s => rows[w][s].h === rows[w].none.h)), W.map(w => [w, rows[w].none.h, ...states.map(s => rows[w][s].h)]));
+      const moved = W.flatMap(w => states.filter(s => !same(rows[w][s].o, rows[w].none.o)).map(s => ({w, s, none: rows[w].none.o, now: rows[w][s].o})));
+      check(`CP169-OTHERS-STAY-PUT-${F}`, moved.length === 0, moved.slice(0, 3));
+      // At 1440 px in Manage with the picture: the long name is cut at its block's edge and fades there; a name that fits
+      // is never faded.
+      if (fixture) {
+        await p.setViewportSize({width: 1440, height: 900}); await mode(p, 'management'); await wait(250);
+        const cut = await p.evaluate(() => { const n = document.getElementById('headerName'), blk = n.parentElement, rg = document.createRange(); rg.selectNodeContents(n);
+          return {text: n.textContent, fade: getComputedStyle(blk).getPropertyValue('--cp169-name-fade').trim(), over: +(rg.getBoundingClientRect().right - blk.getBoundingClientRect().right).toFixed(1),
+            clip: getComputedStyle(n).clipPath}; });
+        check(fixture === 'long' ? 'CP169-LONG-NAME-FADES' : 'CP169-SHORT-NAME-NOT-FADED', fixture === 'long'
+          ? cut.text === LONG && cut.over > 0 && cut.fade === '18px' && /inset/.test(cut.clip) : cut.over <= 0 && cut.fade === '0px', cut);
+      }
+      check(`CP169-WIDTHS-${(fixture || 'blank').toUpperCase()}-NO-ERRORS`, p.errors.length === 0, p.errors); // guard
+      await c.close();
+    }
   }
   // Saved with the character, carried by Export JSON, removed, reloaded, and gone for another character or a new sheet.
   {
