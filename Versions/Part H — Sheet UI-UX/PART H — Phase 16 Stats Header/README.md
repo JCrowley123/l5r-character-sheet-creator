@@ -8,6 +8,8 @@ here is on `main` until the owner says so.
   https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1
 - Device round checklist (the owner fills it in): https://claude.ai/artifact/H8frFNmfyV5kexwXGEFa1f, mirrored in
   `DEVICE-CHECKS.md`.
+- Fixes board (after the device round): https://claude.ai/artifact/2vnsrCfsDyveSuPZvyBWZD. Fixes round checklist:
+  mirrored in `FIXES-CHECKS.md`.
 
 ## The owner's answers (10 December 2026)
 
@@ -24,18 +26,20 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 
 | Unit | What the player sees | Own checks |
 |---|---|---|
-| [16.1](16.1%20—%20Your%20Stats%20Under%20Your%20Name/) Your stats under your name | Wounds, Armor TN, Initiative, Void and Spell slots under the name (phone: two rows under it; laptop: in the name row) | 24 |
+| [16.1](16.1%20—%20Your%20Stats%20Under%20Your%20Name/) Your stats under your name | Wounds, Armor TN, Initiative, Void and Spell slots under the name (phone: two rows under it; laptop: in the name row); after the fixes, a larger shield and long names that shrink to fit | 34 |
 | [16.2](16.2%20—%20Tap%20a%20Stat%20to%20Reach%20Its%20Card/) Tap a stat | Each stat opens its card: Void → Rings & Traits, Wounds → Combat's Wounds, Armor TN and Initiative → Armor & TN (opened), Spell slots → Spell Slots | 16 |
 | [16.3](16.3%20—%20Quick%20Access%20Goes/) Quick Access goes | The Quick Access button and panel leave; the dice stays | 10 |
 | [16.4](16.4%20—%20In%20a%20Fight/) In a fight | "In a fight · Round N · {Stance} stance" under the stats while Combat active is ticked | 13 |
 | [16.5](16.5%20—%20The%20Combat%20i's%20at%20the%20End%20of%20Their%20Headings/) Combat i's at the end | Armor & TN's and Weapons' i at the right end of their headings | 8 |
 | [16.6](16.6%20—%20One%20Stance%20i/) One Stance i | One i on the Stance heading: one window with all five stances, yours marked | 12 |
 | [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
-| [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each with a line saying why (question 7 option 1) | 14 |
+| [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each saying why (question 7 option 1); after the fixes, under the Initiative row, one per line | 16 |
+| [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 22 |
 | 16.9 The character picture | Release 16b; not built yet | — |
 
 **Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
-hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.8 routes through Feature 4.5.15's
+hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.10 depends on Phase 12.8 (Part K)'s ⋯
+menu and Phase 11 (Part K)'s autosave, declared in both phases' `ROLLBACK.md`. 16.8 routes through Feature 4.5.15's
 pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at seven seats. Details in each unit's
 `ROLLBACK.md`.
 
@@ -51,22 +55,24 @@ pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at se
 
 `qa/build/chain.py` copies the Phase 0 tree to a scratch folder and takes the units off newest first, each with its own
 `qa/remove-phase.py` (generated from Release 15b B13's by `qa/build/make_removers.py`), rebuilding after each. With
-16.1 to 16.8 in, taking all eight off rebuilds **byte-identical to B19.1 as live** (`33ac9cd3`, 17,918,876 bytes).
-The stages, as measured on that run:
+16.1 to 16.8 and 16.10 in (after the fixes), taking all nine off rebuilds **byte-identical to B19.1 as live**
+(`33ac9cd3`, 17,918,876 bytes). The stages, as measured on that run (10 December, after the fixes; the device round's
+own stages are in git history, commit `5580b57f`):
 
 | Stage | Units in, up to | SHA-256 | Bytes |
 |---|---|---|---|
 | 0 | none (B19.1 as live) | `33ac9cd3b2fb` | 17,918,876 |
-| 1 | 16.1 | `deb19addf026` | 17,937,109 |
-| 2 | 16.2 | `316274788345` | 17,943,566 |
-| 3 | 16.3 | `c6848d3975f8` | 17,946,288 |
-| 4 | 16.4 | `1fc7105fa068` | 17,950,460 |
-| 5 | 16.5 | `95e0c862eedb` | 17,952,222 |
-| 6 | 16.6 | `4fdcdd90f0e4` | 17,958,225 |
-| 7 | 16.7 | `0f6a4b7cc633` | 17,960,660 |
-| 8 | 16.8 (the build) | `7c8c1d1e21bc` | 17,970,994 |
+| 1 | 16.1 | `1e8848dc06a0` | 17,939,509 |
+| 2 | 16.2 | `e9bed7a6aaa5` | 17,945,966 |
+| 3 | 16.3 | `350b8caffbd7` | 17,948,688 |
+| 4 | 16.4 | `ccda1de9cda6` | 17,952,860 |
+| 5 | 16.5 | `5095d495bedd` | 17,954,622 |
+| 6 | 16.6 | `c4c85dfaf562` | 17,960,625 |
+| 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
+| 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
+| 9 | 16.10 (the build) | `a7184da9002a` | 17,980,291 |
 
-`qa/feature-dependencies.py` (Phase 0) per unit: 16.2 to 16.8 exit 0; 16.1 exits 1 with every hit inside 16.2's,
+`qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes): 16.2 to 16.8 and 16.10 exit 0; 16.1 exits 1 with every hit inside 16.2's,
 16.3's or 16.4's own blocks (the declared dependency). The units are entered in `QA — Removal Chain Registry`.
 
 ## Checks in other phases' harnesses (declared)
@@ -76,6 +82,11 @@ whether the unit is installed and, if so, holds the new state exactly; otherwise
 They are listed in 16.3's and 16.6's `ROLLBACK.md`: Release 15a A02, Release 15b A14, B04 and B18, and Phase 11.3's
 (Part K) app bar. Release 15b B12.6 needed no change: 16.6's i carries no text, so the Stance heading still reads
 "Stance".
+
+Save moving into the ⋯ menu (16.10) changes four more, listed in 16.10's `ROLLBACK.md`: Phase 12.8's (Part K) toolbar
+harness (each Save press opens ⋯ first; the row holds Characters and ⋯; the menu lists Save first), and the Save press in
+BUGFIX — Dependant Inline Typing, Release 15a A08 and Release 15b B18. Harnesses that press Save from a script needed no
+change.
 
 ## Previews for the device round
 

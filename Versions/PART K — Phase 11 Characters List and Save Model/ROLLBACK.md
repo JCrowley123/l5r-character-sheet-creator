@@ -145,3 +145,7 @@ The independently removable layer in `Versions/PART K — Phase 11.2.5 School Ch
 ## Release 15b B18 — one name per button job (26 November 2026)
 
 **Declared fixture correction.** `qa/characters-harness.js` follows B18: while `BN15` is on the seam, `CL-MENU-OPENS` expects the PDF item to read "Export PDF" (the item is Phase 11.1's; B18 renames it). B18 names nothing of this release's. It keeps its ids and count, and with B18 removed every line runs as before.
+
+## Phase 16 (Part H) unit 16.10 — Save in the ⋯ Menu (10 December 2026)
+
+**Depended on by 16.10 (hard).** It installs from `CL11.addToolbarButton` (wrapped by property, guarded), and reads `CL11.ready`, `CL11.blank`, `CL11.snapshot()`, `CL11.view` and `CL11.AUTOSAVE_DELAY`. A first blank sheet with no characters saved saves itself at its first change (through the trunk's `saveCharacter(true)`); from then on this phase's autosave follows it unchanged. It also wraps `CL11.write` (by property) so that each successful autosave write stamps the seal. Nothing here calls it. Remove 16.10 first (the removal chain registry does). No check in this phase's `qa/characters-harness.js` needed a change: it presses Save from a script, which still works with Save in the closed menu.

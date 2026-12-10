@@ -16,7 +16,8 @@ R = {}
 R['16.1'] = dict(
     what='Your key stats sit under your name on every page, drawn in the sheet\'s own materials (its small capitals and '
          'hairlines, the Void card\'s dots, an ink shield round Armor TN, a small copy of the Combat page\'s wound track). '
-         'Phone: the name and its buttons share one line (a long name ends in "…") and two lines of stats sit under it. '
+         'Phone: the name and its buttons share one line (a long name shrinks to fit, down to three-quarters of its size, and '
+         'only then ends in "…") and two lines of stats sit under it. '
          'Laptop: the same stats in the name row\'s empty middle. Wounds turn red once hurt. Initiative shows the '
          'Initiative Score once one is set, otherwise the dice. Spell slots show for casters only (every slot left, the '
          'shared Bonus slots included). While the moon is full (Lord Moon\'s Curse) Void adds "+ the moon’s", as Quick '
@@ -33,10 +34,27 @@ R['16.1'] = dict(
              '`#void_current`, `#ring_void`, `characterCasterLock()`, `SPELL_ELEMENTS`, the spell slot fields, the top bar.',
              '**Soft, on Feature 4.5.35 (Part I)** (`IS4535.score()`): without it Initiative shows the dice only.',
              '**Soft, on the Lord Moon\'s Curse fix** (`LM7.full()`): without it Void never adds "+ the moon’s".',
-             '**Soft, on Phase 12.8 (Part K)\'s action row:** the phone rules keep the name and `#pm128Actions` on one line.'],
+             '**Soft, on Phase 12.8 (Part K)\'s action row:** the phone rules keep the name and `#pm128Actions` on one line.',
+             '**Soft, on unit 16.10** (Save in the ⋯ menu): with Save out of the row a phone name has about 214 px instead of '
+             '162. This unit\'s harness measures the name\'s row against Manage/Done, which stays either way, and picks the '
+             'name its shrink check uses by whether 16.10 is installed (declared there too).'],
     dependents=['**Units 16.2, 16.3 and 16.4 depend on this unit** (hard): each installs only while `SH161.installed`. '
                 'Remove them first (the removal chain does). 16.3 then brings Quick Access back by itself.',
                 '**Unit 16.8** soft: it fixes `#f_initiative` before the header reads it; without the header it still works.'],
+    extra='## Device-round fixes (owner\'s board, 10 December 2026)\n\n'
+          'Asked for after the device round (all checks passed; the owner commented on the shield and on long names) and '
+          'built on the owner\'s word the same day.\n\n'
+          '- **The shield (card 1, approved):** 26 × 29 px for a one-digit Armor TN (was 20 × 22), 33 px wide for two digits, '
+          'the number at 14.5 px with about 15 px of room either way. The outline stretches to the box '
+          '(`preserveAspectRatio="none"`) and keeps its line weight (`vector-effect: non-scaling-stroke`); the class '
+          '`sh161-two` is set on each refresh. The header\'s height is unchanged (142 px phone, 96 px laptop).\n'
+          '- **Long names (card 2, "C. Both" chosen):** the name shrinks in half-pixel steps until it fits, never below 75% '
+          '(`SH161.NAME_FLOOR`), and only then ends in "…". It is refitted when its text changes (a MutationObserver on '
+          '`#headerName`) and when its place changes width (a ResizeObserver; turning the phone, or Save leaving the row). '
+          'Only the name\'s own inline font size is written. With unit 16.10 (Save in the ⋯ menu) a phone fits about 26 '
+          'letters; this unit alone, about 19.\n\n'
+          'Options not chosen for long names, kept with their pros and cons in the phase README: A (shrink only), B (Save '
+          'into ⋯ only), D (wrap to two lines), E (the name on its own line).',
 )
 R['16.2'] = dict(
     what='Each stat in the header is a button to the card it comes from: Wounds → the Combat page\'s Wounds; Armor TN and '
@@ -156,8 +174,8 @@ R['16.7'] = dict(
 )
 R['16.8'] = dict(
     what='The Initiative roll, the Combat card\'s Initiative and the header add the always-on Initiative bonuses the sheet '
-         'can see, each with a line saying why (its name, what it adds, its book and page), in the roll preview and under '
-         'the Combat card\'s Initiative: Kakita Bushi (twice Iaijutsu Rank, Core p.109), Bayushi Bushi (+1k1, p.126), '
+         'can see, each saying why (its name, what it adds, its book and page), in the roll preview and under the Combat '
+         'card\'s Initiative row (a small "Always on" label, then one bonus per line, the name and amount in bold): Kakita Bushi (twice Iaijutsu Rank, Core p.109), Bayushi Bushi (+1k1, p.126), '
          'Tsuruchi Archer (+3, p.122), Battle mastery at Rank 5 (Battle Rank in a skirmish, p.139), Hiruma Scout (Stealth '
          'Rank, not when surprised, Imperial Histories p.147), Utaku Mounted Infantry (+1k0, Imperial Histories 2 p.169), '
          'Polearms mastery at Rank 3 (+5 in Round 1 with a polearm in the Weapons list, p.142).',
@@ -183,7 +201,68 @@ R['16.8'] = dict(
           '"Striking as Void is on"). Pro: all ten bonuses at once. Con: new controls not on the board, so a mock-up first; '
           'step 6 would likely replace them.\n\n'
           'Interpretations, stated on the lines: Hiruma Scout\'s bonus applies unless the player is surprised, which the '
-          'sheet cannot see; Polearms counts while a Polearms weapon is in the Weapons list (no "held" state).',
+          'sheet cannot see; Polearms counts while a Polearms weapon is in the Weapons list (no "held" state).\n\n'
+          '## Device-round fix (owner\'s board, 10 December 2026, card 4, approved)\n\n'
+          'On the device round the line looked cramped. Cause: it was placed inside the Initiative row, which is a flex row, '
+          'and squeezed the box to an empty 20 px square on a phone. Now the line goes after the row (`row.after(line)`), so '
+          'the box keeps its full width (270 px phone, 231 px laptop), and reads as a small "Always on" label followed by one '
+          'bonus per line: the name and amount in bold, then shorter words (for example "Kakita Bushi Technique +6: twice '
+          'your Iaijutsu Rank (3), Core p.109"; "Polearms mastery +5: Round 1, with a polearm listed, Core p.142"). The '
+          'labels drop "(Rank 3)" and "(Rank 5)"; the notes no longer repeat the amount. The roll preview shows the same '
+          'words. Not chosen: leave it for the Combat tab overhaul (step 3) - it is a bug, not a design choice.',
+)
+R['16.10'] = dict(
+    what='Save leaves the header for the top of the ⋯ menu, on phones and laptops alike: the name\'s row keeps Characters, '
+         '⋯, Manage/Done and the 記 seal, so a long name has room (with 16.1\'s shrink to fit, about 26 letters on a phone). '
+         'A brand-new blank sheet, with no characters saved yet, saves itself the first time the player changes it, one '
+         'autosave pause later (1.2 seconds), as "Create New Character" would; from then on the sheet\'s autosave follows it. '
+         'The seal stamps on every save, a pressed Save and an autosave alike, so the player can see the sheet has saved.',
+    board='the device-round fixes board, cards 2 and 3, answered 10 December 2026',
+    how='Installed from Phase 11 (Part K)\'s toolbar hook, once Phase 12.8 (Part K) has built its ⋯ menu. `#btnSave` itself '
+        'is moved (not copied) to the top of `#pm128Menu` and given the menu items\' role and classes, so its listeners, '
+        'the trunk\'s `saveCharacter()` and every wrapper on it keep working; the menu\'s own click handler closes the '
+        'menu. The first save: a capture listener on input, change, click and contextmenu notes a person\'s own change '
+        '(`event.isTrusted`; a change made by code never counts) while the sheet is fresh and no character is open. Fresh '
+        'means nothing loaded or imported over it since it opened (`applyData` is wrapped to clear the flag; '
+        '`resetToBaseline` to set it again). 1.2 seconds later, if the sheet differs from the untouched one and the '
+        'characters list is empty, it calls `saveCharacter(true)` and clears the "Saved" line (the seal says it). The '
+        'seal: `CL11.write` is wrapped so each successful autosave write calls the trunk\'s `stampSeal()`.',
+    owns_extra='It adds no save field and no storage key; the characters it saves are ordinary saves. No stylesheet, '
+               'deliberately: the ⋯ menu\'s own rules style Save once it carries their classes.',
+    names='`SAVE_IN_MENU_ENABLED`, `SV1610`, `sv1610-on`, `sv1610-item`',
+    depends=['**Hard, on Phase 12.8 (Part K)** (`MODES128.menu()`, `#pm128Menu`, `#pm128More`): without the menu this unit '
+             'installs nothing and Save stays where it was. Declared in that phase\'s ROLLBACK.md.',
+             '**Hard, on Phase 11 (Part K)** (`CL11.addToolbarButton`, `ready`, `blank`, `snapshot()`, `view`, `write`, '
+             '`AUTOSAVE_DELAY`): without it this unit installs nothing. Declared in that phase\'s ROLLBACK.md.',
+             '**Trunk:** `saveCharacter()`, `getIndex()`, `applyData()`, `resetToBaseline()`, `stampSeal()`, `setStatus()`, '
+             '`currentId`, `#btnSave`, `#seal`.'],
+    dependents=['None. Unit 16.1\'s harness picks the long name its shrink check uses by whether this unit is installed '
+                '(declared in 16.1\'s ROLLBACK.md).'],
+    extra='## It revises Phase 12.8 (Part K)\n\n'
+          'Phase 12.8 put Save in the header on the owner\'s choice of 30 September 2026. After the Phase 16 device round '
+          'the owner chose to move it into the ⋯ menu (fixes board card 3, "Approve: a blank sheet saves itself"), so '
+          'that long names have room. Phase 12.8\'s code is untouched: this unit moves the button after that phase has '
+          'placed it, and removing this unit puts it back.\n\n'
+          'Options not chosen (kept in the phase README with their pros and cons): keeping Save in the header (long '
+          'names keep less room); opening Create New Character when there are no characters, instead of the blank '
+          'sheet saving itself (the blank sheet stays reachable from the Sheet tab, so it closes the gap less surely).\n\n'
+          '## Checks in other phases\' harnesses made conditional on this unit (declared)\n\n'
+          'Each check below pressed Save on screen, or looked for it in the header. Each now asks the seam whether this '
+          'unit is installed (`window.__L5R_TEST__.SV1610.installed`). If it is, a Save press opens the ⋯ menu first, as a '
+          'person would, and the check holds the new place exactly. If it is not, the check runs exactly as before. None '
+          'is relaxed, and each passes both with this unit in the build and with it removed. Harnesses that press Save '
+          'from a script (`element.click()`) needed no change: a button in a closed menu still answers. Phase 11\'s '
+          '(Part K) `CL-AUTOSAVE-SKIPS-UNSAVED` also runs unchanged and still passes: it changes a blank sheet from a '
+          'script, which this unit never counts as a person\'s change (a person\'s first change is what now saves).\n\n'
+          '| Harness | Checks | With this unit installed, the check requires |\n|---|---|---|\n'
+          '| Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-ROW-ORDER` | the row holds Characters and ⋯ only |\n'
+          '| Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-MENU-ITEMS`, `PM128-PLAY-ITEMS` | Save listed first in the menu |\n'
+          '| Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-PLAY-SAVE-SHOWN` | Save shown in the opened menu in Play |\n'
+          '| Phase 12.8 (Part K), `toolbar-harness.js` | every Save press (`SAVE`, `MENU` and `PLAY` scenarios) | ⋯ opened first |\n'
+          '| BUGFIX — Dependant Inline Typing, `dependant-typing-harness.js` | the "Saved immediately" press | ⋯ opened first |\n'
+          '| Release 15a A08, `quick-tap-undo-harness.js` | `QT-SAVE-ENDS-GROUP-DESKTOP` | ⋯ opened first |\n'
+          '| Release 15b B18, `button-names-harness.js` | `BN-PDF-PHONE` | ⋯ opened first |\n'
+          '| Phase 16 (Part H) 16.1, `stats-header-harness.cjs` | `SH161-PHONE-LONG-NAME-SHRINKS`, `SH161-PHONE-NAME-REFITS-ON-RESIZE` | the long name is "Hida Yakamo no Kazuhiro" (else "Kakita Toshimoko") |',
 )
 
 

@@ -43,27 +43,28 @@
         return skill.toLowerCase() === 'polearms';
       });
     };
-    // Each bonus: when it applies, what it adds, and its line.
+    // Each bonus: when it applies, what it adds, and its line. The words are the device-round fix's shorter ones (owner's
+    // board, 10 December 2026, card 4): the amount is shown beside the name, so the note does not repeat it.
     api.BONUSES = [
       {id: 'kakita', label: 'Kakita Bushi Technique', applies: function(){ return hasSchool(/\bKakita Bushi\b/i) && rank('Iaijutsu') > 0; },
         add: function(){ return {total: 2 * rank('Iaijutsu')}; },
         note: function(){ return 'twice your Iaijutsu Rank (' + rank('Iaijutsu') + '), Core p.109'; }},
       {id: 'bayushi', label: 'Bayushi Bushi Technique', applies: function(){ return hasSchool(/\bBayushi Bushi\b/i); },
-        add: function(){ return {rolled: 1, kept: 1}; }, note: function(){ return '+1k1, Core p.126'; }},
+        add: function(){ return {rolled: 1, kept: 1}; }, note: function(){ return 'Core p.126'; }},
       {id: 'tsuruchi', label: 'Tsuruchi Archer Technique', applies: function(){ return hasSchool(/\bTsuruchi Archer\b/i); },
-        add: function(){ return {total: 3}; }, note: function(){ return '+3 to your Initiative Score, Core p.122'; }},
-      {id: 'battle', label: 'Battle mastery (Rank 5)', applies: function(){ return rank('Battle') >= 5; },
+        add: function(){ return {total: 3}; }, note: function(){ return 'to your Initiative Score, Core p.122'; }},
+      {id: 'battle', label: 'Battle mastery', applies: function(){ return rank('Battle') >= 5; },
         add: function(){ return {total: rank('Battle')}; },
-        note: function(){ return 'your Battle Rank (' + rank('Battle') + ') in a skirmish, Core p.139'; }},
+        note: function(){ return 'your Battle Rank (' + rank('Battle') + '), in a skirmish, Core p.139'; }},
       {id: 'hiruma', label: 'Hiruma Scout Technique', applies: function(){ return hasSchool(/\bHiruma Scout\b/i) && rank('Stealth') > 0; },
         add: function(){ return {total: rank('Stealth')}; },
-        note: function(){ return 'your Stealth Rank (' + rank('Stealth') + '); not when you are surprised, Imperial Histories p.147'; }},
+        note: function(){ return 'your Stealth Rank (' + rank('Stealth') + '), not when surprised, Imperial Histories p.147'; }},
       {id: 'utaku', label: 'Utaku Mounted Infantry Technique', applies: function(){ return hasSchool(/\bUtaku Mounted Infantry\b/i); },
-        add: function(){ return {rolled: 1, kept: 0}; }, note: function(){ return '+1k0, Imperial Histories 2 p.169'; }},
-      {id: 'polearms', source: 'polearms', label: 'Polearms mastery (Rank 3)',
+        add: function(){ return {rolled: 1, kept: 0}; }, note: function(){ return 'Imperial Histories 2 p.169'; }},
+      {id: 'polearms', source: 'polearms', label: 'Polearms mastery',
         applies: function(){ return rank('Polearms') >= 3 && api.polearmListed() && round() === 1; },
         add: function(){ return {total: 5}; },
-        note: function(){ return '+5 to your Initiative Score in Round 1, with a polearm in your Weapons list, Core p.142'; }}
+        note: function(){ return 'Round 1, with a polearm listed, Core p.142'; }}
     ];
     api.enabled = function(){
       return INITIATIVE_BONUSES_ENABLED === true && typeof ROLL_KINDS === 'object' && !!ROLL_KINDS &&
@@ -108,15 +109,34 @@
       mods.forEach(function(m){ rolled += m.rolledDelta; kept += m.keptDelta; flat += m.totalDelta; });
       const text = formatRollNotation(rolled, kept) + (flat ? ' +' + flat : '');
       if(field.value !== text) field.value = text;
+      // Under the row that holds the box and its die, never inside it: inside, the line squeezed the box to an empty
+      // square on a phone (device-round fix, card 4).
+      const row = field.parentElement;
       if(!line){
         line = document.createElement('div');
         line.id = 'ib168Line';
         line.className = 'ib168-line';
-        field.after(line);
       }
+      if(line.previousElementSibling !== row) row.after(line);
       line.hidden = false;
-      const words = 'Always on: ' + mods.map(function(m){ return m.label + ' ' + api.signed(m) + ' (' + m.note + ')'; }).join('; ');
-      if(line.textContent !== words) line.textContent = words;
+      // A small "Always on" label, then one bonus per line: its name and amount in bold, then its note.
+      const key = JSON.stringify(mods.map(function(m){ return [m.label, api.signed(m), m.note]; }));
+      if(line.dataset.ib168 !== key){
+        line.dataset.ib168 = key;
+        line.textContent = '';
+        const label = document.createElement('span');
+        label.className = 'ib168-k';
+        label.textContent = 'Always on';
+        const list = document.createElement('ul');
+        mods.forEach(function(m){
+          const li = document.createElement('li');
+          const b = document.createElement('b');
+          b.textContent = m.label + ' ' + api.signed(m);
+          li.append(b, ': ' + m.note);
+          list.appendChild(li);
+        });
+        line.append(label, list);
+      }
     };
     api.install = function(){
       if(api.installed || !api.enabled()) return false;

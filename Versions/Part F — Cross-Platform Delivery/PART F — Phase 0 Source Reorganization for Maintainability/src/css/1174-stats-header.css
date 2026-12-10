@@ -83,13 +83,19 @@ html body.sh161-on .sh161-seg.sev-danger { background: rgba(163,51,42,.18); }
 html body.sh161-on .sh161-seg.sev-danger.current { background: #a3332a; }
 html body.sh161-on .sh161-seg.sev-out { background: rgba(42,36,32,.16); }
 html body.sh161-on .sh161-seg.sev-out.current { background: var(--ink); }
+/* Device-round fix (owner's board, 10 December 2026, card 1): larger, and wider for a two-digit number. */
 html body.sh161-on .sh161-shield {
   position: relative;
-  width: 20px;
-  height: 22px;
+  box-sizing: border-box;
+  width: 26px;
+  height: 29px;
+  padding-bottom: 2px;
   display: grid;
   place-items: center;
-  font-size: 13.5px;
+  font-size: 14.5px;
+}
+html body.sh161-on .sh161-shield.sh161-two {
+  width: 33px;
 }
 html body.sh161-on .sh161-shield svg {
   position: absolute;

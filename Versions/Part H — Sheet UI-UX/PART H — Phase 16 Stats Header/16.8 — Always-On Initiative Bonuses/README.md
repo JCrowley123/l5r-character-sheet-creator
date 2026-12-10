@@ -5,7 +5,7 @@ Release: 16a (the header). Marker `PART H PHASE 16.8`, switch `INITIATIVE_BONUSE
 
 ## What the player sees
 
-The Initiative roll, the Combat card's Initiative and the header add the always-on Initiative bonuses the sheet can see, each with a line saying why (its name, what it adds, its book and page), in the roll preview and under the Combat card's Initiative: Kakita Bushi (twice Iaijutsu Rank, Core p.109), Bayushi Bushi (+1k1, p.126), Tsuruchi Archer (+3, p.122), Battle mastery at Rank 5 (Battle Rank in a skirmish, p.139), Hiruma Scout (Stealth Rank, not when surprised, Imperial Histories p.147), Utaku Mounted Infantry (+1k0, Imperial Histories 2 p.169), Polearms mastery at Rank 3 (+5 in Round 1 with a polearm in the Weapons list, p.142).
+The Initiative roll, the Combat card's Initiative and the header add the always-on Initiative bonuses the sheet can see, each saying why (its name, what it adds, its book and page), in the roll preview and under the Combat card's Initiative row (a small "Always on" label, then one bonus per line, the name and amount in bold): Kakita Bushi (twice Iaijutsu Rank, Core p.109), Bayushi Bushi (+1k1, p.126), Tsuruchi Archer (+3, p.122), Battle mastery at Rank 5 (Battle Rank in a skirmish, p.139), Hiruma Scout (Stealth Rank, not when surprised, Imperial Histories p.147), Utaku Mounted Infantry (+1k0, Imperial Histories 2 p.169), Polearms mastery at Rank 3 (+5 in Round 1 with a polearm in the Weapons list, p.142).
 
 ## How it is built
 
@@ -13,7 +13,7 @@ The bonuses reach the dice through the adv-config seat by wrapping `advConfigExt
 
 ## Checks
 
-`qa/initiative-bonuses-harness.cjs` (14 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and
+`qa/initiative-bonuses-harness.cjs` (16 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and
 laptop 1440 × 1000 on Release 15a A03's dense test character. Run with the QA environment (Versions/CLAUDE.md):
 `node "qa/initiative-bonuses-harness.cjs" [sheet.html]`. The phase's light check (`../qa/build/light.cjs`) covers units 16.1-16.7 together.
 

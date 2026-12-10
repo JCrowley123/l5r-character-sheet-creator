@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "7c8c1d1e21bc0b3424fd6aaf8929889e4a202c688ee156931e5c5bd5e2576e71",
+  "expect_sha256": "a7184da9002af41febfb3144d4ee1e502ba4452bc02145c092bf1e0aca4b6a4e",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -615,6 +615,7 @@
     { "file": "src/sheet/209.9999999999999999999996-feat-one-stance-i.js", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
     { "file": "src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js", "note": "PART H PHASE 16.7 - Phase 16 (stats header) 16.7, wound penalties no longer lower Initiative rolls (audit question 2, option 1)" },
     { "file": "src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
+    { "file": "src/sheet/209.9999999999999999999999-feat-save-in-menu.js", "note": "PART H PHASE 16.10 - Phase 16 (stats header) 16.10, Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save (device-round fixes board)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

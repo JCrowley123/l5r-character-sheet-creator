@@ -3,7 +3,9 @@ a temporary git worktree is cut from this branch's HEAD, units after 16.n are ta
 first), the build is checked against stages.json's stage n, and the result is committed on that branch. Pushing is a
 separate, explicit step (--push), and only these preview branches are pushed, never main.
    python -X utf8 previews.py            make the branches (local only)
-   python -X utf8 previews.py --push     push them to origin (Cloudflare Pages builds each one)"""
+   python -X utf8 previews.py --push     push them to origin (Cloudflare Pages builds each one)
+   --only 16.10[,16.x]                   make or push only those units' branches (the fixes round, 10 December 2026,
+                                         added 16.10's and left the device round's eight as they were)"""
 import json, subprocess, sys, tempfile, shutil, hashlib
 from pathlib import Path
 from units import U, PHASE_DIR, STAGES, V
@@ -13,6 +15,10 @@ P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — P
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
 units = [u for u in U if u['release'] == '16a']
 branches = ['claude/p16-' + u['id'].split('.')[1] for u in units]
+only = None
+if '--only' in sys.argv:
+    only = set(sys.argv[sys.argv.index('--only') + 1].split(','))
+    assert only <= {u['id'] for u in units}, only
 
 
 def git(*a, cwd=REPO, check=True):
@@ -27,7 +33,9 @@ def alias(branch):
 
 
 if '--push' in sys.argv:
-    for b in branches:
+    for u, b in zip(units, branches):
+        if only and u['id'] not in only:
+            continue
         print(git('push', '-u', 'origin', b + ':refs/heads/' + b))
         print('pushed', b, '-> https://' + alias(b) + '.l5r-character-sheet-creator.pages.dev/')
     sys.exit(0)
@@ -35,6 +43,8 @@ if '--push' in sys.argv:
 head = git('rev-parse', 'HEAD')
 tmp = Path(tempfile.mkdtemp(prefix='p16-previews-'))
 for n, (u, b) in enumerate(zip(units, branches), 1):
+    if only and u['id'] not in only:
+        continue
     wt = tmp / ('wt' + str(n))
     git('worktree', 'add', '--force', '-B', b, str(wt), head)
     try:

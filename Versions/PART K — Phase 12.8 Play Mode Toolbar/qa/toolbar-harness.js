@@ -99,6 +99,11 @@ async function setName(p, value) {
   await p.locator('#f_name').fill(value);
 }
 async function tap(p, sel) { if (await p.evaluate(() => matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window)) await p.locator(sel).tap(); else await p.locator(sel).click(); }
+// Test-only term for Phase 16 (Part H) unit 16.10, 10 December 2026: while it is present Save sits at the top of the
+// ⋯ menu, so a person opens the menu and taps it there; the row holds Characters and ⋯, and the menu lists Save first.
+// Declared in that unit's ROLLBACK.md and in this phase's.
+const saveInMenu = p => p.evaluate(() => !!window.__L5R_TEST__.SV1610?.installed);
+async function tapSave(p) { if (await saveInMenu(p)) await tap(p, '#pm128More'); await tap(p, '#btnSave'); }
 
 async function main() {
   if (!sheet || !fs.existsSync(sheet)) throw new Error('usage: node toolbar-harness.js <sheet.html> [--absent] [--modes-off]');
@@ -125,7 +130,7 @@ async function main() {
         check('OLD-ROW-HIDDEN', await visible(p, '.car-toolbar-rail'), false);
         check('IDS-KEPT', await p.evaluate(ids => ids.every(id => document.querySelectorAll('#' + id).length === 1), OLD_IDS));
         const h = await header(p);
-        check('ORDER', h.order, ['cl11Toolbar', 'btnSave', 'pm128-more-wrap']);
+        check('ORDER', h.order, (await saveInMenu(p)) ? ['cl11Toolbar', 'pm128-more-wrap'] : ['cl11Toolbar', 'btnSave', 'pm128-more-wrap']);
         check('IN-VIEW', h.inView);
         check('ONE-ROW', h.oneRow);
         check('NEW-BLANK-GONE', await visible(p, '#btnNew'), false);
@@ -135,12 +140,12 @@ async function main() {
       await scenario('SAVE', ['CREATES', 'STATUS', 'UPDATES-SAME', 'STORED-NAME', 'NO-ERRORS'], async check => {
         const p = await fresh(browser);
         await setName(p, 'Toolbar acceptance');
-        await tap(p, '#btnSave'); await p.waitForTimeout(250);
+        await tapSave(p); await p.waitForTimeout(250);
         const keys = await saved(p); const id = await current(p);
         check('CREATES', [keys.length, keys[0] === 'l5r-sheet:local:l5r-char:' + id], [1, true]);
         check('STATUS', [await visible(p, '#statusMsg'), /Saved/.test(await p.locator('#statusMsg').textContent())], [true, true]);
         await setName(p, 'Toolbar acceptance, renamed');
-        await tap(p, '#btnSave'); await p.waitForTimeout(250);
+        await tapSave(p); await p.waitForTimeout(250);
         check('UPDATES-SAME', [(await saved(p)).length, await current(p)], [1, id]);
         check('STORED-NAME', (await stored(p, id)).fields.f_name, 'Toolbar acceptance, renamed');
         check('NO-ERRORS', p.errors, []);
@@ -150,18 +155,18 @@ async function main() {
         'CLOSES-OUTSIDE', 'CLOSES-ESCAPE', 'FOCUS-BACK', 'PRINT', 'NO-ERRORS'], async check => {
         const p = await fresh(browser);
         await setName(p, 'Menu original');
-        await tap(p, '#btnSave'); await p.waitForTimeout(250);
+        await tapSave(p); await p.waitForTimeout(250);
         const original = await current(p); const before = await stored(p, original);
         check('CLOSED', await menuOpen(p), false);
         await tap(p, '#pm128More');
         check('OPENS', [await menuOpen(p), await p.locator('#pm128More').getAttribute('aria-expanded')], [true, 'true']);
-        check('ITEMS', await shownItems(p), (modesOff ? ['Save As a copy', 'Print', 'Export JSON'] : ['Save As a copy', 'Print', 'Export JSON'])
+        check('ITEMS', await shownItems(p), ((await saveInMenu(p)) ? ['Save'] : []).concat(modesOff ? ['Save As a copy', 'Print', 'Export JSON'] : ['Save As a copy', 'Print', 'Export JSON'])
           .concat(await p.evaluate(() => (!!window.__L5R_TEST__.AL71 && window.__L5R_TEST__.AL71.enabled())) ? ['History'] : []));
         check('REACHABLE', await itemsReachable(p));
         await tap(p, '#btnSaveAs'); await p.waitForTimeout(250);
         const copy = await current(p);
         check('COPY-NEW', [copy !== original, (await saved(p)).length], [true, 2]);
-        await setName(p, 'Menu copy, edited'); await tap(p, '#btnSave'); await p.waitForTimeout(250);
+        await setName(p, 'Menu copy, edited'); await tapSave(p); await p.waitForTimeout(250);
         check('COPY-ORIGINAL-KEPT', await stored(p, original), before);
         check('CLOSES-ON-CHOICE', await menuOpen(p), false);
         await tap(p, '#pm128More'); await p.locator('#headerName').click();
@@ -179,13 +184,14 @@ async function main() {
       await scenario('PLAY', ['SAVE-SHOWN', 'ONE-ROW', 'ITEMS', 'SAVEAS-INERT', 'CHARACTERS', 'NO-ERRORS'], async check => {
         const p = await fresh(browser);
         await setName(p, 'Play menu');
-        await tap(p, '#btnSave'); await p.waitForTimeout(250);
+        await tapSave(p); await p.waitForTimeout(250);
         await mode(p, 'play');
-        check('SAVE-SHOWN', await visible(p, '#btnSave'), true);
+        if (await saveInMenu(p)) { await tap(p, '#pm128More'); check('SAVE-SHOWN', await visible(p, '#btnSave'), true); await p.keyboard.press('Escape'); }
+        else check('SAVE-SHOWN', await visible(p, '#btnSave'), true);
         // Play's toggle reads the longer "Manage"; the row must still fit beside the seal.
         check('ONE-ROW', [(await header(p)).oneRow, (await header(p)).inView], [true, true]);
         await tap(p, '#pm128More');
-        check('ITEMS', await shownItems(p), (modesOff ? ['Save As a copy', 'Print', 'Export JSON'] : ['Print', 'Export JSON'])
+        check('ITEMS', await shownItems(p), ((await saveInMenu(p)) ? ['Save'] : []).concat(modesOff ? ['Save As a copy', 'Print', 'Export JSON'] : ['Print', 'Export JSON'])
           .concat(await p.evaluate(() => (!!window.__L5R_TEST__.AL71 && window.__L5R_TEST__.AL71.enabled())) ? ['History'] : []));
         await p.keyboard.press('Escape');
         const count = (await saved(p)).length;

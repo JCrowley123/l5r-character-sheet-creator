@@ -1,5 +1,5 @@
 'use strict';
-// Phase 16 (Part H), the stats header: the checks of units 16.1-16.8, one section per unit. Each unit's own harness
+// Phase 16 (Part H), the stats header: the checks of units 16.1-16.8 and 16.10, one section per unit. Each unit's own harness
 // (<unit>/qa/*-harness.cjs) runs its section and pins its check ids (<unit>/qa/expected-checks.json).
 //   node <unit harness> [sheet.html]     default: the Phase 0 build
 // Opens the sheet from disk with the dense test character (Release 15a A03's fixture, a Kuni Shugenja) through the
@@ -44,7 +44,8 @@ SECTIONS['16.1'] = async (b, sheet, check) => {
     check(`SH161-${D}-VALUES`, vals.wounds === vals.level && vals.armor === vals.tn && vals.ini === vals.fi && vals.voidNum.indexOf(vals.voidPts) === 0 &&
       vals.pips === vals.cardPips && /^\d+ \/ \d+$/.test(vals.slots || ''), vals);
     if (dev === 'phone') {
-      const nb = await box(p, '#headerName'), sv = await box(p, '#btnSave'), hd = await box(p, '#sh161Header'), tb = await box(p, '#carTopbar .titlebar');
+      // Measured against Manage/Done, which stays in the name's row whether or not 16.10 has moved Save into the menu.
+      const nb = await box(p, '#headerName'), sv = await box(p, '#pm12Toggle'), hd = await box(p, '#sh161Header'), tb = await box(p, '#carTopbar .titlebar');
       const ell = await p.evaluate(() => { const h = document.getElementById('headerName'); const s = getComputedStyle(h); return s.whiteSpace === 'nowrap' && s.textOverflow === 'ellipsis'; });
       check('SH161-PHONE-NAME-ONE-LINE', ell && Math.abs((nb.y + nb.h / 2) - (sv.y + sv.h / 2)) <= 8 && nb.h <= 30, {nb, sv});
       check('SH161-PHONE-UNDER-NAME-ROW', hd && tb && hd.y >= tb.bottom - 1, {hd, tb});
@@ -52,6 +53,30 @@ SECTIONS['16.1'] = async (b, sheet, check) => {
       check('SH161-PHONE-TWO-ROWS', rows.length === 2 && cells.slice(0, 3).every(x => x.y === cells[0].y) && cells[3].y === cells[4].y && cells[3].y > cells[0].y, cells);
       const h = await topbarH(p);
       check('SH161-PHONE-HEIGHT', h <= 144, h);
+      // Device-round fix (card 2): a long name shrinks in half-pixel steps, never below 75%, and is cut only after that.
+      // Which name needs shrinking depends on the room: 16.10 moves Save out of the row and widens it.
+      const fitName = (name) => p.evaluate(async name => {
+        const n = document.getElementById('headerName'); n.textContent = name;
+        await new Promise(r => setTimeout(r, 150));
+        const T = window.__L5R_TEST__.SH161, size = parseFloat(getComputedStyle(n).fontSize);
+        const cut = n.scrollWidth > n.clientWidth + 0.5;
+        const was = n.style.fontSize; n.style.fontSize = ''; const full = parseFloat(getComputedStyle(n).fontSize);
+        n.style.fontSize = (size + 0.5) + 'px'; const biggerCut = n.scrollWidth > n.clientWidth + 0.5; n.style.fontSize = was;
+        return {name, size, full, floor: full * T.NAME_FLOOR, cut, biggerCut, width: n.clientWidth, ell: getComputedStyle(n).textOverflow}; }, name);
+      const roomy = await p.evaluate(() => !!(window.__L5R_TEST__.SV1610 && window.__L5R_TEST__.SV1610.installed));
+      const short = await fitName('Doji Ayame');
+      check('SH161-PHONE-SHORT-NAME-FULL-SIZE', short.size === short.full && !short.cut, short);
+      const mid = await fitName(roomy ? 'Hida Yakamo no Kazuhiro' : 'Kakita Toshimoko');
+      check('SH161-PHONE-LONG-NAME-SHRINKS', mid.size < mid.full && mid.size >= mid.floor - 0.01 && !mid.cut && mid.biggerCut, mid);
+      const huge = await fitName('Kakita Toshimoko no Doji Hayaku Yasurugi Hiroshi');
+      check('SH161-PHONE-LONGEST-NAME-CUT-AT-75', Math.abs(huge.size - huge.floor) <= 0.5 && huge.size >= huge.floor - 0.01 && huge.cut && huge.ell === 'ellipsis', huge);
+      // Refitted when its place changes width: a narrower phone shrinks the same name again.
+      await fitName(roomy ? 'Hida Yakamo no Kazuhiro' : 'Kakita Toshimoko');
+      await p.setViewportSize({width: 340, height: 844}); await wait(300);
+      const narrow = await p.evaluate(() => ({size: parseFloat(getComputedStyle(document.getElementById('headerName')).fontSize)}));
+      check('SH161-PHONE-NAME-REFITS-ON-RESIZE', narrow.size < mid.size, {mid: mid.size, narrow});
+      await p.setViewportSize({width: 390, height: 844}); await wait(300);
+      await p.evaluate(() => { document.getElementById('headerName').textContent = document.getElementById('f_name').value; });
     } else {
       const inRow = await p.evaluate(() => { const w = document.getElementById('sh161Header'); const tb = document.querySelector('#carTopbar .titlebar');
         return w.parentElement === tb && w.previousElementSibling === document.getElementById('headerName').parentElement; });
@@ -60,6 +85,20 @@ SECTIONS['16.1'] = async (b, sheet, check) => {
       const h = await topbarH(p);
       check('SH161-LAPTOP-HEIGHT', h <= 98, h);
     }
+    // Device-round fix (card 1): a larger shield, wider for a two-digit Armor TN, the number with room on each side.
+    const shield = () => p.evaluate(() => { const s = document.querySelector('.sh161-s[data-stat="armor"] .sh161-shield'), n = s.querySelector('.sh161-tn');
+      const b = s.getBoundingClientRect(), g = s.querySelector('svg').getBoundingClientRect(), d = n.getBoundingClientRect();
+      return {tn: n.textContent, w: Math.round(b.width), h: Math.round(b.height), svg: [Math.round(g.width), Math.round(g.height)], room: Math.round((b.width - d.width) * 10) / 10}; });
+    const one = await shield();
+    await p.evaluate(() => { const a = document.getElementById('f_armorTN'); a.dataset.was = a.value; a.value = '10'; a.dispatchEvent(new Event('input', {bubbles: true})); });
+    await wait(250);
+    const two = await shield();
+    await p.evaluate(() => { const a = document.getElementById('f_armorTN'); a.value = a.dataset.was; a.dispatchEvent(new Event('input', {bubbles: true})); });
+    await wait(250);
+    const back = await shield();
+    check(`SH161-${D}-SHIELD-ONE-DIGIT`, one.tn.length === 1 && one.w === 26 && one.h === 29 && one.svg.join() === '26,29' && one.room >= 12, one);
+    check(`SH161-${D}-SHIELD-TWO-DIGITS`, two.tn.length === 2 && two.w === 33 && two.h === 29 && two.svg.join() === '33,29' && two.room >= 12, two);
+    check(`SH161-${D}-SHIELD-NARROWS-AGAIN`, back.tn === one.tn && back.w === 26, back);
     await setWounds(p, 20); await wait(250);
     const hurt = await p.evaluate(() => { const v = document.querySelector('.sh161-s[data-stat="wounds"] .sh161-v');
       const segs = [...document.querySelectorAll('.sh161-track .sh161-seg')].map(s => s.className.replace('sh161-seg ', ''));
@@ -264,16 +303,25 @@ SECTIONS['16.8'] = async (b, sheet, check) => {
   await setup(['Kakita Bushi'], {Iaijutsu: 3});
   let m = await ini();
   check('IB168-KAKITA', m.length === 1 && m[0].s === 'ib168-kakita' && m[0].t === 6 && /twice your Iaijutsu Rank \(3\), Core p\.109/.test(m[0].note), m);
-  const disp = await p.evaluate(() => ({fi: document.getElementById('f_initiative').value, line: (document.getElementById('ib168Line') || {}).textContent || '',
-    hdr: (document.querySelector('.sh161-s[data-stat="initiative"] .sh161-v') || {}).textContent}));
-  check('IB168-COMBAT-CARD-AND-LINE', /\+\d+$/.test(disp.fi) && disp.fi !== base.fi && /^Always on: Kakita Bushi Technique \+6 \(/.test(disp.line), disp);
+  // Measured where the player sees it: Play, the Combat page, Armor & TN opened. (Right after an import in Management the
+  // Combat page is not laid out, so every box there measures 0.)
+  await mode(p, 'play'); await tab(p, 'Combat'); await p.evaluate(() => { document.getElementById('armorTnDetails').open = true; }); await wait(150);
+  const disp = await p.evaluate(() => { const l = document.getElementById('ib168Line'), f = document.getElementById('f_initiative');
+    return {fi: f.value, label: l ? (l.querySelector('.ib168-k') || {}).textContent : '', items: l ? [...l.querySelectorAll('li')].map(li => li.textContent) : [],
+      bold: l ? [...l.querySelectorAll('li b')].map(x => x.textContent) : [], underRow: !!l && l.previousElementSibling === f.parentElement && !f.parentElement.contains(l),
+      box: Math.round(f.getBoundingClientRect().width), hdr: (document.querySelector('.sh161-s[data-stat="initiative"] .sh161-v') || {}).textContent}; });
+  check('IB168-COMBAT-CARD-AND-LINE', /\+\d+$/.test(disp.fi) && disp.fi !== base.fi && disp.label === 'Always on' &&
+    disp.items.join('|') === 'Kakita Bushi Technique +6: twice your Iaijutsu Rank (3), Core p.109' && disp.bold.join('|') === 'Kakita Bushi Technique +6', disp);
+  // Device-round fix (card 4): the line sits under the box's row, so the box keeps its width.
+  check('IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH', disp.underRow && disp.box > 150, disp);
+  await mode(p, 'management');
   check('IB168-HEADER-SHOWS-IT', disp.hdr === disp.fi, disp);
   await setup(['Bayushi Bushi'], {});
   m = await ini(); check('IB168-BAYUSHI', m.length === 1 && m[0].r === 1 && m[0].k === 1 && m[0].t === 0, m);
   await setup(['Tsuruchi Archer [Bushi]'], {});
   m = await ini(); check('IB168-TSURUCHI', m.length === 1 && m[0].t === 3 && /Core p\.122/.test(m[0].note), m);
   await setup(['Hiruma Scout [Bushi]'], {Stealth: 2});
-  m = await ini(); check('IB168-HIRUMA-SCOUT', m.length === 1 && m[0].t === 2 && /not when you are surprised/.test(m[0].note), m);
+  m = await ini(); check('IB168-HIRUMA-SCOUT', m.length === 1 && m[0].t === 2 && /not when surprised/.test(m[0].note), m);
   await setup(['Utaku Mounted Infantry [Bushi]'], {});
   m = await ini(); check('IB168-UTAKU', m.length === 1 && m[0].r === 1 && m[0].k === 0, m);
   await setup(['Kuni Shugenja'], {Battle: 4});
@@ -289,6 +337,17 @@ SECTIONS['16.8'] = async (b, sheet, check) => {
     window.__L5R_TEST__.recalcAll(); return [...document.querySelectorAll('#weaponsBody tr .wp-skill')].some(e => e.value === 'Polearms'); });
   m = await ini();
   check('IB168-POLEARMS-ROUND-1', noPole === 0 && added && m.length === 1 && m[0].s === 'polearms' && m[0].t === 5, {noPole, added, m});
+  // Two bonuses at once: one line each, in the order they apply.
+  await p.evaluate(() => { const rows = [...document.querySelectorAll('#skillsBody tr')].filter(tr => tr.querySelector('.sk-name') && tr.querySelector('.sk-rank'));
+    const tr = rows.reverse().find(tr => tr.querySelector('.sk-name').value !== 'Polearms');
+    tr.querySelector('.sk-name').value = 'Iaijutsu'; tr.querySelector('.sk-rank').value = '3';
+    document.getElementById('f_schoolsData').value = JSON.stringify([{name: 'Kakita Bushi', frozen: false, frozenRank: null, floorRank: 1, anchorInsightRank: 0}]);
+    window.__L5R_TEST__.recalcAll(); });
+  await wait(150);
+  const both = await p.evaluate(() => [...document.querySelectorAll('#ib168Line li')].map(li => li.textContent));
+  check('IB168-ONE-BONUS-PER-LINE', both.length === 2 && both[0] === 'Kakita Bushi Technique +6: twice your Iaijutsu Rank (3), Core p.109' &&
+    both[1] === 'Polearms mastery +5: Round 1, with a polearm listed, Core p.142', both);
+  await setup(['Kuni Shugenja'], {Polearms: 3});
   const src = await p.evaluate(() => window.__L5R_TEST__.IS4535 ? window.__L5R_TEST__.IS4535.SOURCES.polearms : null);
   await p.evaluate(() => document.getElementById('btnNextRound').click()); await wait(200);
   m = await ini();
@@ -302,6 +361,88 @@ SECTIONS['16.8'] = async (b, sheet, check) => {
   check('IB168-SEVEN-SEATS', await p.evaluate(() => window.__L5R_TEST__.PREROLL_MODIFIER_REGISTRY.length === 7)); // guard
   check('IB168-NO-ERRORS', p.errors.length === 0, p.errors); // guard
   await c.close();
+};
+
+// ---------------- 16.10 — Save in the ⋯ menu ----------------
+// The owner's answers on the device-round fixes board (10 December 2026): Save at the top of the ⋯ menu; a first blank
+// sheet saves itself at its first change; the seal stamps on every save, autosave included.
+SECTIONS['16.10'] = async (b, sheet, check) => {
+  const chars = p => p.evaluate(() => Object.keys(localStorage).filter(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0).length);
+  const watchSeal = p => p.evaluate(() => { window.__sv1610Stamps = 0; const s = document.getElementById('seal');
+    new MutationObserver(() => { if (s.classList.contains('stamped')) window.__sv1610Stamps++; }).observe(s, {attributes: true, attributeFilter: ['class']}); });
+  const stamps = p => p.evaluate(() => window.__sv1610Stamps);
+  const S = p => p.evaluate(() => { const T = window.__L5R_TEST__.SV1610; return {firstSaves: T.firstSaves, stamps: T.stamps, fresh: T.fresh}; });
+  const storedName = (p, id) => p.evaluate(id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id); return s ? JSON.parse(s).fields.f_name : null; }, id);
+  for (const dev of ['phone', 'laptop']) {
+    const D = dev.toUpperCase();
+    const {c, p} = await open(b, dev === 'phone', sheet, 'dense'); await mode(p, 'play'); await clearStatus(p); await tab(p, 'Skills');
+    check(`SV1610-${D}-INSTALLED`, await p.evaluate(() => !!(window.__L5R_TEST__.SV1610 && window.__L5R_TEST__.SV1610.installed) && document.body.classList.contains('sv1610-on')));
+    const where = await p.evaluate(() => { const s = document.getElementById('btnSave'), m = document.getElementById('pm128Menu');
+      return {first: m.firstElementChild === s, role: s.getAttribute('role'), item: s.classList.contains('pm128-item'),
+        row: [...document.getElementById('pm128Actions').children].map(e => e.id || e.className)}; });
+    check(`SV1610-${D}-SAVE-FIRST-IN-MENU`, where.first && where.role === 'menuitem' && where.item && where.row.indexOf('btnSave') === -1, where);
+    // On a phone the name gains the room Save had (162 px before; 214 px measured for the board).
+    if (dev === 'phone') { const nb = await box(p, '#headerName'); check('SV1610-PHONE-NAME-ROOM', nb.w >= 205, nb); }
+    // Save from the menu, in Play: one character saved, the menu closed, the seal stamped.
+    await watchSeal(p);
+    await p.locator('#pm128More').click();
+    const items = await p.evaluate(() => [...document.querySelectorAll('#pm128Menu > *')].filter(e => e.getClientRects().length).map(e => e.textContent.trim()));
+    check(`SV1610-${D}-PLAY-MENU-SAVE-FIRST`, items[0] === 'Save' && items.indexOf('Print') > 0, items);
+    await p.locator('#btnSave').click(); await wait(400);
+    const after = await p.evaluate(() => ({open: !document.getElementById('pm128Menu').hidden, id: document.getElementById('charSelect').value,
+      status: document.getElementById('statusMsg').textContent}));
+    const n = await chars(p), st = await stamps(p);
+    check(`SV1610-${D}-MENU-SAVE-SAVES`, n === 1 && !!after.id && !after.open && /^Saved/.test(after.status) && st === 1, {after, n, st});
+    await clearStatus(p);
+    const h = await topbarH(p);
+    check(`SV1610-${D}-HEADER-HEIGHT`, h <= (dev === 'phone' ? 144 : 98), h);
+    if (dev === 'phone') {
+      // Autosave's writes stamp the seal as well.
+      await mode(p, 'management'); await tab(p, 'Identity'); await wait(1500);
+      const w0 = await p.evaluate(() => window.__L5R_TEST__.CL11.writes), st0 = await stamps(p);
+      await p.locator('#f_name').fill('Kuni Autosaved'); await wait(2000);
+      const w1 = await p.evaluate(() => window.__L5R_TEST__.CL11.writes), st1 = await stamps(p);
+      check('SV1610-AUTOSAVE-STAMPS-SEAL', w1 === w0 + 1 && st1 === st0 + 1 && (await storedName(p, after.id)) === 'Kuni Autosaved', {w0, w1, st0, st1});
+    }
+    check(`SV1610-${D}-NO-ERRORS`, p.errors.length === 0, p.errors);
+    await c.close();
+  }
+  // A first blank sheet, with nothing saved yet.
+  {
+    const {c, p} = await open(b, true, sheet, null); await mode(p, 'management'); await tab(p, 'Identity'); await watchSeal(p);
+    await wait(1600);
+    check('SV1610-BLANK-UNTOUCHED-NOT-SAVED', (await chars(p)) === 0, await chars(p));
+    // A change made by code is not a person's change.
+    await p.evaluate(() => { const f = document.getElementById('f_name'); f.value = 'Scripted'; f.dispatchEvent(new Event('input', {bubbles: true})); });
+    await wait(1600);
+    check('SV1610-SCRIPTED-CHANGE-NOT-SAVED', (await chars(p)) === 0, await chars(p));
+    await p.locator('#f_name').fill('Doji Ayame'); await wait(2000);
+    const first = await p.evaluate(() => ({id: document.getElementById('charSelect').value, status: document.getElementById('statusMsg').textContent}));
+    const s1 = await S(p), n1 = await chars(p), st1 = await stamps(p);
+    check('SV1610-FIRST-BLANK-SAVES', n1 === 1 && !!first.id && s1.firstSaves === 1 && first.status === '' && st1 >= 1, {first, s1, n1, st1});
+    check('SV1610-FIRST-SAVE-HAS-NAME', (await storedName(p, first.id)) === 'Doji Ayame', await storedName(p, first.id));
+    // From then on Phase 11's (Part K) autosave follows it: the same character, never a second.
+    await p.locator('#f_name').fill('Doji Ayame the Second'); await wait(2000);
+    const later = await storedName(p, first.id), n2 = await chars(p), s2 = await S(p);
+    check('SV1610-THEN-AUTOSAVE-FOLLOWS', n2 === 1 && later === 'Doji Ayame the Second' && s2.firstSaves === 1, {later, n2, s2});
+    // Opened again with a character saved: the blank sheet behind the Characters screen does not save itself.
+    await p.reload({waitUntil: 'domcontentloaded'});
+    await p.waitForFunction(() => window.__L5R_TEST__?.CL11?.ready, null, {timeout: 60000});
+    await p.waitForFunction(() => !document.getElementById('l5rSplash'), null, {timeout: 30000}); await wait(400);
+    await p.evaluate(() => window.__L5R_TEST__.CL11.close()); await wait(250);
+    await mode(p, 'management'); await tab(p, 'Identity');
+    await p.locator('#f_name').fill('Not saved by itself'); await wait(2000);
+    check('SV1610-NOT-WHEN-CHARACTERS-SAVED', (await chars(p)) === 1 && (await S(p)).firstSaves === 0, await chars(p));
+    check('SV1610-BLANK-NO-ERRORS', p.errors.length === 0, p.errors);
+    await c.close();
+  }
+  // A character imported over the blank sheet is not a first blank sheet.
+  {
+    const {c, p} = await open(b, true, sheet, 'dense'); await mode(p, 'management'); await tab(p, 'Identity');
+    await p.locator('#f_name').fill('Imported, then renamed'); await wait(2000);
+    check('SV1610-NOT-AFTER-IMPORT', (await chars(p)) === 0 && (await S(p)).firstSaves === 0, await chars(p));
+    await c.close();
+  }
 };
 
 async function run(unitId, expectedFile, sheet) {

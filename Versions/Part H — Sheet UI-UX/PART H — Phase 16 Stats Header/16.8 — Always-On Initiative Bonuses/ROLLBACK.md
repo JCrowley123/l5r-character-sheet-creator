@@ -45,3 +45,7 @@ Asked 10 December 2026: three bonuses need something the sheet cannot see (Inner
 - **Not chosen: "Add small ticks now"** (three ticks: "I have Foresight", "I'm holding a Swift weapon", "Striking as Void is on"). Pro: all ten bonuses at once. Con: new controls not on the board, so a mock-up first; step 6 would likely replace them.
 
 Interpretations, stated on the lines: Hiruma Scout's bonus applies unless the player is surprised, which the sheet cannot see; Polearms counts while a Polearms weapon is in the Weapons list (no "held" state).
+
+## Device-round fix (owner's board, 10 December 2026, card 4, approved)
+
+On the device round the line looked cramped. Cause: it was placed inside the Initiative row, which is a flex row, and squeezed the box to an empty 20 px square on a phone. Now the line goes after the row (`row.after(line)`), so the box keeps its full width (270 px phone, 231 px laptop), and reads as a small "Always on" label followed by one bonus per line: the name and amount in bold, then shorter words (for example "Kakita Bushi Technique +6: twice your Iaijutsu Rank (3), Core p.109"; "Polearms mastery +5: Round 1, with a polearm listed, Core p.142"). The labels drop "(Rank 3)" and "(Rank 5)"; the notes no longer repeat the amount. The roll preview shows the same words. Not chosen: leave it for the Combat tab overhaul (step 3) - it is a bug, not a design choice.

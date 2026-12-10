@@ -260,7 +260,11 @@ async function main() {
         const w1 = await writeCount(p);
         await replace(p, 1, 'Autosaved support'); await autosaved(p, w1 + 1, await pageNow(p));
         check('AUTOSAVE-ARRANGEMENT', (await saved()).disadv[0].config.arrangement, 'Autosaved support');
-        await replace(p, 0, 'Saved immediately'); await p.locator('#btnSave').click();
+        // Test-only term for Phase 16 (Part H) unit 16.10, 10 December 2026: while it is present Save sits at the top of the
+        // ⋯ menu, so the menu is opened first, as a person would. Declared in that unit's ROLLBACK.md.
+        await replace(p, 0, 'Saved immediately');
+        if (await p.evaluate(() => !!window.__L5R_TEST__.SV1610?.installed)) await p.locator('#pm128More').click();
+        await p.locator('#btnSave').click();
         await p.waitForTimeout(80);
         const pair = d => [d.disadv[0].config.dependant, d.disadv[0].config.arrangement];
         const expected = ['Saved immediately', 'Autosaved support'];

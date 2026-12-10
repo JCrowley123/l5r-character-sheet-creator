@@ -1,10 +1,30 @@
 /* PART H PHASE 16.8 — Phase 16, unit 16.8: the line under the Combat card's Initiative naming the always-on bonuses
    in it. Every rule waits for body.ib168-on. */
+/* Device-round fix (owner's board, 10 December 2026, card 4): under the row, a small label, one bonus per line. */
 html body.ib168-on .ib168-line {
-  margin-top: 4px;
-  font-size: .8rem;
+  margin: 6px 0 2px;
+  font-size: .82rem;
   line-height: 1.35;
   color: var(--ink-soft);
+}
+html body.ib168-on .ib168-line .ib168-k {
+  display: block;
+  margin-bottom: 2px;
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+html body.ib168-on .ib168-line ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html body.ib168-on .ib168-line li {
+  margin: 0 0 2px;
+}
+html body.ib168-on .ib168-line b {
+  font-weight: 600;
+  color: var(--ink);
 }
 html body.ib168-on .ib168-line[hidden] {
   display: none;

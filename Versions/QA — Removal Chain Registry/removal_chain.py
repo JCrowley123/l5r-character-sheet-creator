@@ -445,6 +445,8 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js"),
     Release("PART H — Phase 16 Stats Header/16.8 — Always-On Initiative Bonuses",
             fragment="src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js"),
+    Release("PART H — Phase 16 Stats Header/16.10 — Save in the Menu",
+            fragment="src/sheet/209.9999999999999999999999-feat-save-in-menu.js"),
 )
 
 

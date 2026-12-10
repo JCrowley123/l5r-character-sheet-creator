@@ -73,6 +73,10 @@ unit(id='16.8', folder='16.8 — Always-On Initiative Bonuses', tag='IB168', swi
      short='initiative-bonuses', js='src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js',
      css='src/css/1180-initiative-bonuses.css',
      note='the always-on Initiative bonuses the sheet can see (audit question 7, option 1)', release='16a')
+unit(id='16.10', folder='16.10 — Save in the Menu', tag='SV1610', switch='SAVE_IN_MENU_ENABLED', short='save-in-menu',
+     js='src/sheet/209.9999999999999999999999-feat-save-in-menu.js', css=None,
+     note='Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save (device-round fixes board)',
+     release='16a')
 unit(id='16.9', folder='16.9 — The Character Picture', tag='CP169', switch='CHARACTER_PICTURE_ENABLED',
      short='character-picture', js='src/sheet/209.99999999999999999999991-feat-character-picture.js',
      css='src/css/1181-character-picture.css',

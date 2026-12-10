@@ -1142,6 +1142,9 @@
   // PART H PHASE 16.8 BEGIN initiative-bonuses-seam
   if(typeof IB168 === 'object' && IB168) Object.assign(window.__L5R_TEST__, {IB168, INITIATIVE_BONUSES_ENABLED});
   // END IB168 initiative-bonuses-seam
+  // PART H PHASE 16.10 BEGIN save-in-menu-seam
+  if(typeof SV1610 === 'object' && SV1610) Object.assign(window.__L5R_TEST__, {SV1610, SAVE_IN_MENU_ENABLED});
+  // END SV1610 save-in-menu-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

@@ -267,6 +267,9 @@ const fresh = async (page, seeds) => { await page.evaluate(s => { window.QTH.fre
         await fresh(page, [['honor', 4, 7]]);
         const n0 = await page.evaluate(() => window.QTH.mark());
         await plus(page, P); await plus(page, P);
+        // Test-only term for Phase 16 (Part H) unit 16.10, 10 December 2026: while it is present Save sits at the top of the
+        // ⋯ menu, so the menu is opened first, as a person would. Declared in that unit's ROLLBACK.md.
+        if (await page.evaluate(() => !!window.__L5R_TEST__.SV1610?.installed)) await page.locator('#pm128More').click();
         await page.locator('#btnSave').click();
         await page.waitForFunction(() => !!document.getElementById('charSelect').value);
         await page.waitForFunction(id => !!localStorage.getItem('l5r-sheet:local:l5r-char:' + id), await page.evaluate(() => document.getElementById('charSelect').value));

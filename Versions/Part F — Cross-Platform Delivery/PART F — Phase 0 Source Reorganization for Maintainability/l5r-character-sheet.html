@@ -8747,13 +8747,19 @@ html body.sh161-on .sh161-seg.sev-danger { background: rgba(163,51,42,.18); }
 html body.sh161-on .sh161-seg.sev-danger.current { background: #a3332a; }
 html body.sh161-on .sh161-seg.sev-out { background: rgba(42,36,32,.16); }
 html body.sh161-on .sh161-seg.sev-out.current { background: var(--ink); }
+/* Device-round fix (owner's board, 10 December 2026, card 1): larger, and wider for a two-digit number. */
 html body.sh161-on .sh161-shield {
   position: relative;
-  width: 20px;
-  height: 22px;
+  box-sizing: border-box;
+  width: 26px;
+  height: 29px;
+  padding-bottom: 2px;
   display: grid;
   place-items: center;
-  font-size: 13.5px;
+  font-size: 14.5px;
+}
+html body.sh161-on .sh161-shield.sh161-two {
+  width: 33px;
 }
 html body.sh161-on .sh161-shield svg {
   position: absolute;
@@ -8987,11 +8993,31 @@ html body.si166-on .si166-now {
 
 /* PART H PHASE 16.8 — Phase 16, unit 16.8: the line under the Combat card's Initiative naming the always-on bonuses
    in it. Every rule waits for body.ib168-on. */
+/* Device-round fix (owner's board, 10 December 2026, card 4): under the row, a small label, one bonus per line. */
 html body.ib168-on .ib168-line {
-  margin-top: 4px;
-  font-size: .8rem;
+  margin: 6px 0 2px;
+  font-size: .82rem;
   line-height: 1.35;
   color: var(--ink-soft);
+}
+html body.ib168-on .ib168-line .ib168-k {
+  display: block;
+  margin-bottom: 2px;
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+html body.ib168-on .ib168-line ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html body.ib168-on .ib168-line li {
+  margin: 0 0 2px;
+}
+html body.ib168-on .ib168-line b {
+  font-weight: 600;
+  color: var(--ink);
 }
 html body.ib168-on .ib168-line[hidden] {
   display: none;
@@ -62140,8 +62166,15 @@ return fontkitCache=module.exports;}
       {key: 'void', label: 'Void'},
       {key: 'slots', label: 'Spell slots'}
     ];
-    api.SHIELD = '<svg viewBox="0 0 24 27" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">' +
-      '<path d="M12 1.2 22.6 4.8v7.6c0 6.6-4.7 10.9-10.6 13.4C6.1 23.3 1.4 19 1.4 12.4V4.8Z"/></svg>';
+    // Device-round fix (owner's board, 10 December 2026, card 1): the outline stretches to the shield's box, which is wider
+    // for a two-digit number, and its line keeps its weight while it does.
+    api.SHIELD = '<svg viewBox="0 0 24 27" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">' +
+      '<path vector-effect="non-scaling-stroke" d="M12 1.2 22.6 4.8v7.6c0 6.6-4.7 10.9-10.6 13.4C6.1 23.3 1.4 19 1.4 12.4V4.8Z"/></svg>';
+    // Device-round fix (card 2): a name too long for its place shrinks in half-pixel steps down to this share of its size,
+    // and only then is cut with "…".
+    api.NAME_FLOOR = 0.75;
+    api.nameSize = null;
+    api.nameWidth = null;
     api.enabled = function(){
       return STATS_HEADER_ENABLED === true && !!document.body && !!document.querySelector('#carTopbar .titlebar') && !!$('headerName');
     };
@@ -62276,6 +62309,7 @@ return fontkitCache=module.exports;}
       }
       // Armor TN
       setText(c.armor.querySelector('.sh161-tn'), v.armor);
+      c.armor.querySelector('.sh161-shield').classList.toggle('sh161-two', String(v.armor).length >= 2);
       // Initiative
       setText(c.initiative.querySelector('.sh161-v'), v.initiative);
       c.initiative.classList.toggle('sh161-score', v.initiativeIsScore);
@@ -62293,13 +62327,41 @@ return fontkitCache=module.exports;}
       if(!c.slots.hidden) setText(c.slots.querySelector('.sh161-num'), v.slotsLeft + ' / ' + v.slotsAll);
       api.onRender.forEach(function(fn){ try { fn(api, v); } catch(e){ /* another unit's hook never breaks the header */ } });
     };
-    api.render = function(){ api.place(); api.refresh(); };
+    api.render = function(){ api.place(); api.refresh(); api.fitName(); };
+    // Fit the name to its place: from its full size, smaller in half-pixel steps while it overflows, never below
+    // NAME_FLOOR of the full size (the CSS cuts it with "…" after that). Only the name's own inline font size is written.
+    api.fitName = function(){
+      const n = $('headerName');
+      if(!n || !api.installed) return;
+      n.style.fontSize = '';
+      const full = parseFloat(getComputedStyle(n).fontSize) || 0;
+      if(!full) return;
+      const floor = full * api.NAME_FLOOR;
+      let size = full;
+      while(n.scrollWidth > n.clientWidth + 0.5 && size - 0.5 >= floor - 0.01){ size -= 0.5; n.style.fontSize = size + 'px'; }
+      api.nameSize = size;
+      api.nameWidth = Math.round(n.clientWidth);
+    };
+    // The name is refitted when its text changes (every path that names the character writes #headerName) and when its
+    // place changes width (a turned phone, or a button leaving the row). A new size only changes the name's height, so
+    // the width check keeps the two observers from feeding each other.
+    api.watchName = function(){
+      const n = $('headerName');
+      if(!n || api.nameWatch) return;
+      api.nameWatch = new MutationObserver(function(){ api.fitName(); });
+      api.nameWatch.observe(n, {childList: true, characterData: true, subtree: true});
+      if(typeof ResizeObserver === 'function'){
+        api.nameResize = new ResizeObserver(function(){ if(Math.round(n.clientWidth) !== api.nameWidth) api.fitName(); });
+        api.nameResize.observe(n);
+      }
+    };
     // ---- Installing ----
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       api.build();
       document.body.classList.add('sh161-on');
       api.installed = true;
+      api.watchName();
       api.render();
       if(window.matchMedia){
         const mq = window.matchMedia(api.PHONE);
@@ -62729,27 +62791,28 @@ return fontkitCache=module.exports;}
         return skill.toLowerCase() === 'polearms';
       });
     };
-    // Each bonus: when it applies, what it adds, and its line.
+    // Each bonus: when it applies, what it adds, and its line. The words are the device-round fix's shorter ones (owner's
+    // board, 10 December 2026, card 4): the amount is shown beside the name, so the note does not repeat it.
     api.BONUSES = [
       {id: 'kakita', label: 'Kakita Bushi Technique', applies: function(){ return hasSchool(/\bKakita Bushi\b/i) && rank('Iaijutsu') > 0; },
         add: function(){ return {total: 2 * rank('Iaijutsu')}; },
         note: function(){ return 'twice your Iaijutsu Rank (' + rank('Iaijutsu') + '), Core p.109'; }},
       {id: 'bayushi', label: 'Bayushi Bushi Technique', applies: function(){ return hasSchool(/\bBayushi Bushi\b/i); },
-        add: function(){ return {rolled: 1, kept: 1}; }, note: function(){ return '+1k1, Core p.126'; }},
+        add: function(){ return {rolled: 1, kept: 1}; }, note: function(){ return 'Core p.126'; }},
       {id: 'tsuruchi', label: 'Tsuruchi Archer Technique', applies: function(){ return hasSchool(/\bTsuruchi Archer\b/i); },
-        add: function(){ return {total: 3}; }, note: function(){ return '+3 to your Initiative Score, Core p.122'; }},
-      {id: 'battle', label: 'Battle mastery (Rank 5)', applies: function(){ return rank('Battle') >= 5; },
+        add: function(){ return {total: 3}; }, note: function(){ return 'to your Initiative Score, Core p.122'; }},
+      {id: 'battle', label: 'Battle mastery', applies: function(){ return rank('Battle') >= 5; },
         add: function(){ return {total: rank('Battle')}; },
-        note: function(){ return 'your Battle Rank (' + rank('Battle') + ') in a skirmish, Core p.139'; }},
+        note: function(){ return 'your Battle Rank (' + rank('Battle') + '), in a skirmish, Core p.139'; }},
       {id: 'hiruma', label: 'Hiruma Scout Technique', applies: function(){ return hasSchool(/\bHiruma Scout\b/i) && rank('Stealth') > 0; },
         add: function(){ return {total: rank('Stealth')}; },
-        note: function(){ return 'your Stealth Rank (' + rank('Stealth') + '); not when you are surprised, Imperial Histories p.147'; }},
+        note: function(){ return 'your Stealth Rank (' + rank('Stealth') + '), not when surprised, Imperial Histories p.147'; }},
       {id: 'utaku', label: 'Utaku Mounted Infantry Technique', applies: function(){ return hasSchool(/\bUtaku Mounted Infantry\b/i); },
-        add: function(){ return {rolled: 1, kept: 0}; }, note: function(){ return '+1k0, Imperial Histories 2 p.169'; }},
-      {id: 'polearms', source: 'polearms', label: 'Polearms mastery (Rank 3)',
+        add: function(){ return {rolled: 1, kept: 0}; }, note: function(){ return 'Imperial Histories 2 p.169'; }},
+      {id: 'polearms', source: 'polearms', label: 'Polearms mastery',
         applies: function(){ return rank('Polearms') >= 3 && api.polearmListed() && round() === 1; },
         add: function(){ return {total: 5}; },
-        note: function(){ return '+5 to your Initiative Score in Round 1, with a polearm in your Weapons list, Core p.142'; }}
+        note: function(){ return 'Round 1, with a polearm listed, Core p.142'; }}
     ];
     api.enabled = function(){
       return INITIATIVE_BONUSES_ENABLED === true && typeof ROLL_KINDS === 'object' && !!ROLL_KINDS &&
@@ -62794,15 +62857,34 @@ return fontkitCache=module.exports;}
       mods.forEach(function(m){ rolled += m.rolledDelta; kept += m.keptDelta; flat += m.totalDelta; });
       const text = formatRollNotation(rolled, kept) + (flat ? ' +' + flat : '');
       if(field.value !== text) field.value = text;
+      // Under the row that holds the box and its die, never inside it: inside, the line squeezed the box to an empty
+      // square on a phone (device-round fix, card 4).
+      const row = field.parentElement;
       if(!line){
         line = document.createElement('div');
         line.id = 'ib168Line';
         line.className = 'ib168-line';
-        field.after(line);
       }
+      if(line.previousElementSibling !== row) row.after(line);
       line.hidden = false;
-      const words = 'Always on: ' + mods.map(function(m){ return m.label + ' ' + api.signed(m) + ' (' + m.note + ')'; }).join('; ');
-      if(line.textContent !== words) line.textContent = words;
+      // A small "Always on" label, then one bonus per line: its name and amount in bold, then its note.
+      const key = JSON.stringify(mods.map(function(m){ return [m.label, api.signed(m), m.note]; }));
+      if(line.dataset.ib168 !== key){
+        line.dataset.ib168 = key;
+        line.textContent = '';
+        const label = document.createElement('span');
+        label.className = 'ib168-k';
+        label.textContent = 'Always on';
+        const list = document.createElement('ul');
+        mods.forEach(function(m){
+          const li = document.createElement('li');
+          const b = document.createElement('b');
+          b.textContent = m.label + ' ' + api.signed(m);
+          li.append(b, ': ' + m.note);
+          list.appendChild(li);
+        });
+        line.append(label, list);
+      }
     };
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
@@ -62828,6 +62910,93 @@ return fontkitCache=module.exports;}
   })();
   if(INITIATIVE_BONUSES_ENABLED) IB168.install();
   // ============ END PART H PHASE 16.8 IB168 ============
+
+  // ============ PART H PHASE 16.10 — Phase 16, unit 16.10: Save in the ⋯ menu ============
+  // The owner's answers on the device-round fixes board (10 December 2026, cards 2 and 3):
+  //   - Save leaves the header for the top of the ⋯ menu, on phones and laptops alike, so a long name has room beside
+  //     the buttons (with 16.1's shrink to fit, about 26 letters on a phone). Phase 12.8 (Part K), the owner's choice of
+  //     30 September, had put it in the header; this revises that. The button is MOVED, not rebuilt, so its id, its
+  //     listeners and every wrapper on saveCharacter() keep working.
+  //   - A first blank sheet saves itself: with no characters saved at all, a person's first change to the blank sheet
+  //     (nothing loaded or imported over it since it opened) saves it as a new character, one autosave delay later, as
+  //     Create New Character would. From then on Phase 11's (Part K) autosave follows it like any other.
+  //   - The 記 seal stamps on every save: a pressed Save already stamps (the trunk's saveCharacter()); autosave's writes
+  //     now stamp too, so a person can see that the sheet saved itself.
+  // Only a person's own change counts (event.isTrusted): code that changes the sheet never starts a save.
+  // Depends on Phase 12.8 (Part K) (MODES128's menu) and Phase 11 (Part K) (CL11's autosave and its toolbar hook), both
+  // declared in their ROLLBACK.md files and this unit's. Without either it installs nothing.
+  const SAVE_IN_MENU_ENABLED = true;
+
+  const SV1610 = (function(){
+    const api = {installed: false, fresh: true, timer: null, firstSaves: 0, stamps: 0};
+    api.enabled = function(){ return SAVE_IN_MENU_ENABLED === true; };
+    api.ready = function(){
+      return typeof MODES128 === 'object' && !!MODES128 && typeof MODES128.menu === 'function' && !!MODES128.menu() &&
+        !!document.getElementById('btnSave') && typeof CL11 === 'object' && !!CL11 && CL11.ready === true;
+    };
+    // Save at the top of the menu, drawn and announced like the menu's other items (they are "ghost" buttons; in the
+    // header Save was the one filled button). No stylesheet of its own, deliberately: the menu's rules already apply.
+    api.move = function(){
+      const save = document.getElementById('btnSave'), menu = MODES128.menu();
+      if(!save || !menu) return false;
+      if(menu.firstElementChild !== save) menu.insertBefore(save, menu.firstElementChild);
+      save.setAttribute('role', 'menuitem');
+      save.classList.add('ghost', 'pm128-item', 'sv1610-item');
+      return true;
+    };
+    // ---- A first blank sheet saves itself ----
+    api.noteEdit = function(e){
+      if(!api.installed || !e.isTrusted || !api.fresh || currentId) return;
+      if(CL11.view && CL11.view.contains(e.target)) return;
+      clearTimeout(api.timer);
+      api.timer = setTimeout(api.check, CL11.AUTOSAVE_DELAY);
+    };
+    api.check = async function(){
+      api.timer = null;
+      if(!api.installed || !api.fresh || currentId || CL11.blank === null || CL11.snapshot() === CL11.blank) return false;
+      const list = await getIndex();
+      if(list.length || currentId) return false;
+      await saveCharacter(true);
+      if(!currentId) return false;   // the save failed; saveCharacter() has already said why
+      api.firstSaves += 1;
+      // The seal's stamp says it saved; the trunk's "Saved …" line would push the header down for a moment.
+      setStatus('');
+      return true;
+    };
+    // ---- Installing ----
+    api.install = function(){
+      if(api.installed || !api.enabled() || !api.ready()) return false;
+      if(!api.move()) return false;
+      document.body.classList.add('sv1610-on');
+      ['input', 'change', 'click', 'contextmenu'].forEach(function(type){ document.addEventListener(type, api.noteEdit, true); });
+      // Anything loaded or imported over the sheet means it is no longer the blank first sheet; a reset makes it blank
+      // again (the last character deleted, or the picker's "New / unsaved").
+      const previousApply = applyData;
+      applyData = function(){ api.fresh = false; clearTimeout(api.timer); return previousApply.apply(this, arguments); };
+      const previousReset = resetToBaseline;
+      resetToBaseline = function(){ const result = previousReset.apply(this, arguments); api.fresh = true; return result; };
+      // Autosave's writes stamp the seal, as a pressed Save does.
+      const previousWrite = CL11.write;
+      CL11.write = async function(){
+        const ok = await previousWrite.apply(this, arguments);
+        if(ok && api.installed && typeof stampSeal === 'function'){ api.stamps += 1; stampSeal(); }
+        return ok;
+      };
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+  // Installed once Phase 12.8 (Part K) has built its menu, which it does inside Phase 11's (Part K) toolbar hook.
+  if(SAVE_IN_MENU_ENABLED && typeof CL11 === 'object' && CL11 && typeof CL11.addToolbarButton === 'function'){
+    const sv1610PreviousAdd = CL11.addToolbarButton;
+    CL11.addToolbarButton = function(){
+      const result = sv1610PreviousAdd.apply(this, arguments);
+      SV1610.install();
+      return result;
+    };
+  }
+  // ============ END PART H PHASE 16.10 SV1610 ============
 
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
@@ -63973,6 +64142,9 @@ return fontkitCache=module.exports;}
   // PART H PHASE 16.8 BEGIN initiative-bonuses-seam
   if(typeof IB168 === 'object' && IB168) Object.assign(window.__L5R_TEST__, {IB168, INITIATIVE_BONUSES_ENABLED});
   // END IB168 initiative-bonuses-seam
+  // PART H PHASE 16.10 BEGIN save-in-menu-seam
+  if(typeof SV1610 === 'object' && SV1610) Object.assign(window.__L5R_TEST__, {SV1610, SAVE_IN_MENU_ENABLED});
+  // END SV1610 save-in-menu-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

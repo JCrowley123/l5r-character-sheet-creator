@@ -551,6 +551,9 @@ async function phoneOthers(browser, F) {
     await check('BN-PDF-PHONE', async () => {
       await page.evaluate(() => window.__L5R_TEST__.CL11.close());
       await settle(page);
+      // Test-only term for Phase 16 (Part H) unit 16.10, 10 December 2026: while it is present Save sits at the top of the
+      // ⋯ menu, so the menu is opened first, as a person would. Declared in that unit's ROLLBACK.md.
+      if (await page.evaluate(() => !!window.__L5R_TEST__.SV1610?.installed)) await press(page, phone, page.locator('#pm128More'));
       await press(page, phone, page.locator('#btnSave'));
       await wait(500);
       await page.evaluate(async () => { await window.__L5R_TEST__.CL11.open('characters'); });

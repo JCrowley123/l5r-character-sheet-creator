@@ -25,8 +25,15 @@
       {key: 'void', label: 'Void'},
       {key: 'slots', label: 'Spell slots'}
     ];
-    api.SHIELD = '<svg viewBox="0 0 24 27" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">' +
-      '<path d="M12 1.2 22.6 4.8v7.6c0 6.6-4.7 10.9-10.6 13.4C6.1 23.3 1.4 19 1.4 12.4V4.8Z"/></svg>';
+    // Device-round fix (owner's board, 10 December 2026, card 1): the outline stretches to the shield's box, which is wider
+    // for a two-digit number, and its line keeps its weight while it does.
+    api.SHIELD = '<svg viewBox="0 0 24 27" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">' +
+      '<path vector-effect="non-scaling-stroke" d="M12 1.2 22.6 4.8v7.6c0 6.6-4.7 10.9-10.6 13.4C6.1 23.3 1.4 19 1.4 12.4V4.8Z"/></svg>';
+    // Device-round fix (card 2): a name too long for its place shrinks in half-pixel steps down to this share of its size,
+    // and only then is cut with "…".
+    api.NAME_FLOOR = 0.75;
+    api.nameSize = null;
+    api.nameWidth = null;
     api.enabled = function(){
       return STATS_HEADER_ENABLED === true && !!document.body && !!document.querySelector('#carTopbar .titlebar') && !!$('headerName');
     };
@@ -161,6 +168,7 @@
       }
       // Armor TN
       setText(c.armor.querySelector('.sh161-tn'), v.armor);
+      c.armor.querySelector('.sh161-shield').classList.toggle('sh161-two', String(v.armor).length >= 2);
       // Initiative
       setText(c.initiative.querySelector('.sh161-v'), v.initiative);
       c.initiative.classList.toggle('sh161-score', v.initiativeIsScore);
@@ -178,13 +186,41 @@
       if(!c.slots.hidden) setText(c.slots.querySelector('.sh161-num'), v.slotsLeft + ' / ' + v.slotsAll);
       api.onRender.forEach(function(fn){ try { fn(api, v); } catch(e){ /* another unit's hook never breaks the header */ } });
     };
-    api.render = function(){ api.place(); api.refresh(); };
+    api.render = function(){ api.place(); api.refresh(); api.fitName(); };
+    // Fit the name to its place: from its full size, smaller in half-pixel steps while it overflows, never below
+    // NAME_FLOOR of the full size (the CSS cuts it with "…" after that). Only the name's own inline font size is written.
+    api.fitName = function(){
+      const n = $('headerName');
+      if(!n || !api.installed) return;
+      n.style.fontSize = '';
+      const full = parseFloat(getComputedStyle(n).fontSize) || 0;
+      if(!full) return;
+      const floor = full * api.NAME_FLOOR;
+      let size = full;
+      while(n.scrollWidth > n.clientWidth + 0.5 && size - 0.5 >= floor - 0.01){ size -= 0.5; n.style.fontSize = size + 'px'; }
+      api.nameSize = size;
+      api.nameWidth = Math.round(n.clientWidth);
+    };
+    // The name is refitted when its text changes (every path that names the character writes #headerName) and when its
+    // place changes width (a turned phone, or a button leaving the row). A new size only changes the name's height, so
+    // the width check keeps the two observers from feeding each other.
+    api.watchName = function(){
+      const n = $('headerName');
+      if(!n || api.nameWatch) return;
+      api.nameWatch = new MutationObserver(function(){ api.fitName(); });
+      api.nameWatch.observe(n, {childList: true, characterData: true, subtree: true});
+      if(typeof ResizeObserver === 'function'){
+        api.nameResize = new ResizeObserver(function(){ if(Math.round(n.clientWidth) !== api.nameWidth) api.fitName(); });
+        api.nameResize.observe(n);
+      }
+    };
     // ---- Installing ----
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       api.build();
       document.body.classList.add('sh161-on');
       api.installed = true;
+      api.watchName();
       api.render();
       if(window.matchMedia){
         const mq = window.matchMedia(api.PHONE);
