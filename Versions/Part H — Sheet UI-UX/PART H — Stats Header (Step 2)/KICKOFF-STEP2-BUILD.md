@@ -35,12 +35,17 @@ step 2 plus about 11 for the picture (my estimate, not measured).
    before the name). Choose or remove it in Manage; saved small with the character; goes with Export JSON. Prove
    removal leaves the header as approved, and test how a save with a picture loads once the part is removed.
 
-## Open at kickoff (for the owner)
+## Open at kickoff (for the owner) — answered 10 December 2026
 
 - The build folder's name and `PART H PHASE <n>` marker: the roadmap gives this work no phase number (CLAUDE.md
-  says to raise such a clash, not settle it silently).
-- Rest in step 2 or step 3 (item 5).
-- One release or two (the picture as its own release after the header).
+  says to raise such a clash, not settle it silently). **Answer: "Yes, Phase 16"** — the build folder is
+  `PART H — Phase 16 Stats Header` (in `Part H — Sheet UI-UX/`), marker `PART H PHASE 16`, each removable part its
+  own sub-number (16.1, 16.2, …), the picture last.
+- Rest in step 2 or step 3 (item 5). **Answer: "Yes, with step 3"** — step 2's header leaves Rest out completely
+  (no button and no empty place); the button arrives with Rest itself in step 3. (Confirmed the same day in the design
+  session: "The Rest button arrives with step 3".)
+- One release or two (the picture as its own release after the header). **Answer: "Yes, two releases"** — the
+  header goes live first; the picture follows with its own device check and qualification.
 
 ## Standing rules
 

@@ -138,6 +138,11 @@ The roadmap gives this work no phase number, so the folder is named for the step
 `PART H PHASE <n>` marker) is settled when the build starts. Nothing here touches the sheet: removing this stage is
 deleting this folder (and, if wanted, the private board).
 
+**Settled at the build's kickoff, 10 December 2026 (the owner's answers):** the build is **Phase 16**, folder
+`Part H — Sheet UI-UX/PART H — Phase 16 Stats Header`, marker `PART H PHASE 16` with one sub-number per removable
+part (the picture last); **Rest arrives with step 3** (step 2's header has no Rest button and no empty place for
+one); **two releases**, the header first and the picture after it.
+
 ## Usage
 
 Weekly 28% at the start of this stage, 31% after round 1 was published, 33% when round 2 started (resets 16 December
