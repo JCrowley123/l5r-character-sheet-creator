@@ -428,6 +428,23 @@ CHAIN: tuple[Release, ...] = (
     # Step 1 after Phase 15: the Search keystroke-speed fix.
     Release("PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing",
             fragment="src/sheet/209.9999999999999999999989-feat-search-keeps-pace.js"),
+    # Step 2 after Phase 15: Phase 16 (Part H), the stats header, release 16a. 16.2, 16.3 and 16.4 depend on 16.1.
+    Release("PART H — Phase 16 Stats Header/16.1 — Your Stats Under Your Name",
+            fragment="src/sheet/209.9999999999999999999991-feat-stats-header.js"),
+    Release("PART H — Phase 16 Stats Header/16.2 — Tap a Stat to Reach Its Card",
+            fragment="src/sheet/209.9999999999999999999992-feat-stat-tap.js"),
+    Release("PART H — Phase 16 Stats Header/16.3 — Quick Access Goes",
+            fragment="src/sheet/209.9999999999999999999993-feat-quick-access-goes.js"),
+    Release("PART H — Phase 16 Stats Header/16.4 — In a Fight",
+            fragment="src/sheet/209.9999999999999999999994-feat-fight-line.js"),
+    Release("PART H — Phase 16 Stats Header/16.5 — The Combat i's at the End of Their Headings",
+            fragment="src/sheet/209.9999999999999999999995-feat-combat-i-end.js"),
+    Release("PART H — Phase 16 Stats Header/16.6 — One Stance i",
+            fragment="src/sheet/209.9999999999999999999996-feat-one-stance-i.js"),
+    Release("PART H — Phase 16 Stats Header/16.7 — Wounds Leave Initiative Alone",
+            fragment="src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js"),
+    Release("PART H — Phase 16 Stats Header/16.8 — Always-On Initiative Bonuses",
+            fragment="src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js"),
 )
 
 

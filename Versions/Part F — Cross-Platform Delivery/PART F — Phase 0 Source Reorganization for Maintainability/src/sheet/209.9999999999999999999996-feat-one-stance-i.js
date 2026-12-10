@@ -60,6 +60,9 @@
       const button = proto.cloneNode(true);
       button.id = 'si166StanceInfo';
       button.removeAttribute('title');
+      // No text of its own: the heading still reads "Stance" (other layers find the panel by its words). The glyph is
+      // drawn by Release 15b B18's ring i where that is in, otherwise by this unit's stylesheet.
+      button.textContent = '';
       button.classList.add('si166-i');
       button.setAttribute('aria-label', 'Stance information');
       button.addEventListener('click', function(e){

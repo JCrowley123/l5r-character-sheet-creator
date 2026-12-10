@@ -13,7 +13,11 @@ never a surprise. Verified with
   Its CSS comment mentions Phase 1's `.scroll-top-btn` to explain a shared visual language —
   a comment-only reference, not a dependency; if Phase 1 is removed, that sentence just goes
   stale.
-- **Removable features that depend on this phase:** none.
+- **Removable features that depend on this phase:** none that would break. Phase 16 (Part H) unit 16.3, "Quick
+  Access Goes" (added 10 December 2026), hides this phase's button and panel while the stats header (unit 16.1)
+  shows the same stats; it edits nothing here and every call it makes into this phase is guarded, so removing this
+  phase leaves 16.3 with nothing to hide. Removing 16.3 (or the header) brings this phase's button back as it was.
+  Declared in 16.3's own ROLLBACK.md, with the list of what lived only in the panel and where it shows now.
 
 ## The safe way now: surgical removal (verified, order-independent)
 

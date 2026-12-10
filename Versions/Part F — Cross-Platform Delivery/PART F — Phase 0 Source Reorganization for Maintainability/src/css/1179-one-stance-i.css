@@ -3,6 +3,9 @@
 html body.si166-on #stanceDetails > summary > #si166StanceInfo {
   margin-left: auto;
 }
+html body.si166-on #si166StanceInfo:not(.bn15-i)::after {
+  content: '\24D8';
+}
 html body.si166-on #stanceTiles .stance-info-btn {
   display: none !important;
 }
