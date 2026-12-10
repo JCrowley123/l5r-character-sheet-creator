@@ -1,0 +1,29 @@
+/* PART H PHASE 16.2 — Phase 16, unit 16.2: each stat in the header is a button to its card. A pointer, a faint wash
+   on hover and press, the sheet's focus ring for the keyboard, and no ring on the heading that takes focus when the
+   card opens (the Phase 15 rule for buttons that open another page). Every rule waits for body.ts162-on. */
+html body.ts162-on .sh161-s[data-ts162] {
+  cursor: pointer;
+  border-radius: 4px;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .12s ease;
+}
+@media (hover: hover) {
+  html body.ts162-on .sh161-s[data-ts162]:hover {
+    background-color: rgba(201,187,152,.22);
+  }
+}
+html body.ts162-on .sh161-s[data-ts162]:active {
+  background-color: rgba(201,187,152,.34);
+}
+html body.ts162-on .sh161-s[data-ts162]:focus {
+  outline: none;
+}
+html body.ts162-on .sh161-s[data-ts162]:focus-visible {
+  outline: 2px solid var(--shu);
+  outline-offset: 2px;
+}
+html body.ts162-on [data-ts162-target],
+html body.ts162-on [data-ts162-target]:focus,
+html body.ts162-on [data-ts162-target]:focus-visible {
+  outline: none;
+}

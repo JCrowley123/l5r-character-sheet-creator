@@ -1,0 +1,7 @@
+/* PART H PHASE 16.3 — Phase 16, unit 16.3: Quick Access's floating button and its panel leave the screen while the
+   header (unit 16.1) shows the same stats. Phase 2 (Part H) is not edited; its elements stay in the page for the code
+   that writes into them. Every rule waits for body.qg163-on, which the fragment sets only while the header is in. */
+html body.qg163-on #quickAccessToggleBtn,
+html body.qg163-on #quickAccessPanel {
+  display: none !important;
+}

@@ -1,0 +1,48 @@
+/* PART H PHASE 16.6 — Phase 16, unit 16.6: one i on the Stance heading, at its right-hand end; the five i's under the
+   tiles hidden; the window lists the five stances, the current one marked. Every rule waits for body.si166-on. */
+html body.si166-on #stanceDetails > summary > #si166StanceInfo {
+  margin-left: auto;
+}
+html body.si166-on #stanceTiles .stance-info-btn {
+  display: none !important;
+}
+html body.si166-on #stanceInfoBody.si166-list {
+  white-space: normal;
+  max-height: min(62vh, 560px);
+  overflow-y: auto;
+}
+html body.si166-on .si166-stance {
+  padding: 8px 0 10px;
+  border-top: 1px solid var(--line);
+}
+html body.si166-on .si166-stance:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+html body.si166-on .si166-stance h4 {
+  margin: 0 0 4px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1rem;
+  color: var(--ink);
+}
+html body.si166-on .si166-stance p {
+  margin: 0;
+  white-space: pre-line;
+}
+html body.si166-on .si166-current h4 {
+  color: var(--shu-dark);
+}
+html body.si166-on .si166-now {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: .66rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--shu);
+  border-radius: 3px;
+  padding: 1px 6px;
+}

@@ -60,6 +60,12 @@
       out.pips = Array.prototype.map.call(document.querySelectorAll('#voidPips .void-pip'), function(p){ return p.classList.contains('filled'); });
       out.voidPoints = Math.max(0, int('void_current', 0));
       out.voidRank = Math.max(0, int('ring_void', 0));
+      // Lord Moon's Curse (its fix, LM7): while the moon is full the Void card holds one more point, which Quick
+      // Access wrote as "+ the moon’s"; the header says the same.
+      out.moon = false;
+      if(typeof LM7 === 'object' && LM7 && typeof LM7.full === 'function'){
+        try { out.moon = LM7.full() === true; } catch(e){ out.moon = false; }
+      }
       // Spell slots, casters only: every slot left (the Bonus pool included) out of all of them.
       out.caster = (typeof characterCasterLock === 'function') && characterCasterLock() === 'shugenja';
       if(out.caster && typeof SPELL_ELEMENTS !== 'undefined' && Array.isArray(SPELL_ELEMENTS)){
@@ -166,7 +172,7 @@
         pips.textContent = '';
         pipWant.forEach(function(cls){ const b = document.createElement('b'); if(cls) b.className = cls; pips.appendChild(b); });
       }
-      setText(c.void.querySelector('.sh161-num'), v.voidPoints + '/' + v.voidRank);
+      setText(c.void.querySelector('.sh161-num'), v.voidPoints + '/' + v.voidRank + (v.moon ? ' + the moon’s' : ''));
       // Spell slots
       c.slots.hidden = !v.caster || !Number.isFinite(v.slotsAll);
       if(!c.slots.hidden) setText(c.slots.querySelector('.sh161-num'), v.slotsLeft + ' / ' + v.slotsAll);
