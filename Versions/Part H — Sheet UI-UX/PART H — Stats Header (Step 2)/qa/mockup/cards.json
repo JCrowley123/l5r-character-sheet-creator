@@ -1,0 +1,377 @@
+{
+ "source_sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
+ "bytes": 17918876,
+ "captured_utc": "2026-12-10T01:38:46.006Z",
+ "measured": {
+  "stats": {
+   "text": "Quick Access\n✕\nVOID\n3 / 3\nSPELL SLOTS (AVAILABLE/TOTAL)\nAir 2/2 · Earth 2/2 · Fire 3/3 · Water 3/3 · Void 3/3\nBonus (shared): 3/3\nWOUNDS\nHealthy — No TN penalty — 0 of 38 wound points\nARMOR TN\n7\nINITIATIVE\n3k2\nScore not set",
+   "void": [
+    3,
+    3
+   ],
+   "slots": [
+    16,
+    16
+   ],
+   "slotPairs": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "woundsLine": "Healthy — No TN penalty — 0 of 38 wound points",
+   "level": "Healthy",
+   "penalty": "",
+   "armor": "7",
+   "init": "3k2",
+   "score": ""
+  },
+  "phone": {
+   "now": {
+    "topbar": 99,
+    "page": {
+     "top": 144,
+     "h": 641
+    },
+    "titlebar": 76
+   },
+   "after": {
+    "topbar": 101,
+    "page": {
+     "top": 146,
+     "h": 639
+    },
+    "name": {
+     "w": 162,
+     "sw": 194,
+     "cut": true
+    },
+    "tiles": [
+     {
+      "stat": "Void",
+      "w": 66,
+      "h": 40,
+      "fits": true
+     },
+     {
+      "stat": "Wounds",
+      "w": 83,
+      "h": 40,
+      "fits": true
+     },
+     {
+      "stat": "Armor TN",
+      "w": 66,
+      "h": 40,
+      "fits": true
+     },
+     {
+      "stat": "Initiative",
+      "w": 66,
+      "h": 40,
+      "fits": true
+     },
+     {
+      "stat": "Spell slots",
+      "w": 66,
+      "h": 40,
+      "fits": true
+     }
+    ]
+   },
+   "names": [
+    {
+     "name": "Kuni Tetsuya",
+     "w": 162,
+     "sw": 162,
+     "cut": false
+    },
+    {
+     "name": "Bayushi Kachiko",
+     "w": 162,
+     "sw": 162,
+     "cut": false
+    },
+    {
+     "name": "Phase 15 dense audit",
+     "w": 162,
+     "sw": 194,
+     "cut": true
+    },
+    {
+     "name": "Hida Yakamo no Kazuhiro",
+     "w": 162,
+     "sw": 243,
+     "cut": true
+    }
+   ],
+   "stanceNow": 482,
+   "stanceAfter": 404,
+   "fight": {
+    "topbar": 120,
+    "page": {
+     "top": 165,
+     "h": 620
+    }
+   }
+  },
+  "menuNow": [
+   "Print",
+   "Export JSON",
+   "History"
+  ],
+  "menuAfter": [
+   "Rest…",
+   "Print",
+   "Export JSON",
+   "History"
+  ],
+  "fight": {
+   "round": "2",
+   "stance": "Attack",
+   "active": "1"
+  },
+  "statsFight": {
+   "text": "Quick Access\n✕\nVOID\n3 / 3\nSPELL SLOTS (AVAILABLE/TOTAL)\nAir 2/2 · Earth 2/2 · Fire 3/3 · Water 3/3 · Void 3/3\nBonus (shared): 3/3\nWOUNDS\nNicked — TN of all rolls +3 — 12 of 38 wound points\nARMOR TN\n7\nINITIATIVE\n3k2\nScore 21",
+   "void": [
+    3,
+    3
+   ],
+   "slots": [
+    16,
+    16
+   ],
+   "slotPairs": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "woundsLine": "Nicked — TN of all rolls +3 — 12 of 38 wound points",
+   "level": "Nicked",
+   "penalty": "",
+   "armor": "7",
+   "init": "3k2",
+   "score": "21"
+  },
+  "statsHurt": {
+   "text": "Quick Access\n✕\nVOID\n3 / 3\nSPELL SLOTS (AVAILABLE/TOTAL)\nAir 2/2 · Earth 2/2 · Fire 3/3 · Water 3/3 · Void 3/3\nBonus (shared): 3/3\nWOUNDS\nHurt — TN of all rolls +10 — 20 of 38 wound points\nARMOR TN\n7\nINITIATIVE\n3k2\nScore 21",
+   "void": [
+    3,
+    3
+   ],
+   "slots": [
+    16,
+    16
+   ],
+   "slotPairs": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "woundsLine": "Hurt — TN of all rolls +10 — 20 of 38 wound points",
+   "level": "Hurt",
+   "penalty": "",
+   "armor": "7",
+   "init": "3k2",
+   "score": "21"
+  },
+  "initPreviewNow": {
+   "id": "rollPreviewOverlay",
+   "cls": "roll-modal-overlay",
+   "text": "Before you roll\nInitiative\n✕\n10\n3\nROLLED\n10\n2\nKEPT\n3k2\n-10 to total\nReflexes 2\n2k2 — Reflexes sets the dice kept\nInsight Rank 1\n+1k0\nWound Penalty\n-10 to total — Hurt\nCANCEL\nRoll 3k2",
+   "box": {
+    "x": 12,
+    "y": 215,
+    "width": 366,
+    "height": 414
+   },
+   "rows": [
+    {
+     "cls": "rp-mods",
+     "text": "Wound Penalty-10 to total — Hurt"
+    },
+    {
+     "cls": "rp-mod",
+     "text": "Wound Penalty-10 to total — Hurt"
+    },
+    {
+     "cls": "rp-mod-label",
+     "text": "Wound Penalty"
+    },
+    {
+     "cls": "rp-mod-txt",
+     "text": "-10 to total — Hurt"
+    }
+   ]
+  },
+  "initPreviewAfter": {
+   "id": "rollPreviewOverlay",
+   "cls": "roll-modal-overlay",
+   "text": "Before you roll\nInitiative\n✕\n10\n3\nROLLED\n10\n2\nKEPT\n3k2\nReflexes 2\n2k2 — Reflexes sets the dice kept\nInsight Rank 1\n+1k0\nCANCEL\nRoll 3k2",
+   "box": {
+    "x": 12,
+    "y": 243,
+    "width": 366,
+    "height": 358
+   },
+   "rows": [
+    {
+     "cls": "rp-mods",
+     "text": "Wound Penalty-10 to total — Hurt"
+    },
+    {
+     "cls": "rp-mod",
+     "text": "Wound Penalty-10 to total — Hurt"
+    },
+    {
+     "cls": "rp-mod-label",
+     "text": "Wound Penalty"
+    },
+    {
+     "cls": "rp-mod-txt",
+     "text": "-10 to total — Hurt"
+    }
+   ]
+  },
+  "laptop": {
+   "now": {
+    "topbar": 81,
+    "page": {
+     "top": 126,
+     "h": 825
+    }
+   },
+   "after": {
+    "topbar": 81,
+    "page": {
+     "top": 126,
+     "h": 825
+    },
+    "tiles": [
+     {
+      "stat": "Void",
+      "x": 526,
+      "w": 66
+     },
+     {
+      "stat": "Wounds",
+      "x": 600,
+      "w": 97
+     },
+     {
+      "stat": "Armor TN",
+      "x": 705,
+      "w": 79
+     },
+     {
+      "stat": "Initiative",
+      "x": 792,
+      "w": 78
+     },
+     {
+      "stat": "Spell slots",
+      "x": 878,
+      "w": 91
+     }
+    ],
+    "save": 1166,
+    "name": 413
+   },
+   "fight": {
+    "topbar": 100
+   }
+  },
+  "bayushi": {
+   "school": "Bayushi Bushi",
+   "init": "3k2",
+   "techText": "[School Technique — Rank 1, Bayushi Bushi] +1k1 to Initiative Rolls; +5 Armor TN against any opponent with lower Initiative than you.",
+   "after": "4k3"
+  }
+ },
+ "pictures": [
+  "header-phone-now",
+  "header-phone-after",
+  "quick-phone-now",
+  "quick-phone-after",
+  "tap-phone-after",
+  "combati-phone-now",
+  "combati-phone-after",
+  "stance-phone-now",
+  "stance-phone-after",
+  "rest-phone-now",
+  "rest-phone-after",
+  "fight-phone-now",
+  "fight-phone-after",
+  "q2-phone-now",
+  "q2-phone-after",
+  "header-laptop-now",
+  "header-laptop-after",
+  "fight-laptop-after",
+  "q7-phone-now",
+  "q7-phone-after",
+  "q7-phone-header"
+ ],
+ "errors": []
+}
