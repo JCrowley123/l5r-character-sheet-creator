@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "7c8c1d1e21bc0b3424fd6aaf8929889e4a202c688ee156931e5c5bd5e2576e71",
+  "expect_sha256": "c6848d3975f8a8daf77c4e34e78ed7a9d4ff7eaa77fdad4f7ed91b1b82885805",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -221,10 +221,6 @@
     { "file": "src/css/1174-stats-header.css", "note": "PART H PHASE 16.1 - Phase 16 (stats header) 16.1, your key stats under your name on every page (phone and laptop)" },
     { "file": "src/css/1175-stat-tap.css", "note": "PART H PHASE 16.2 - Phase 16 (stats header) 16.2, tap a stat in the header to reach its card" },
     { "file": "src/css/1176-quick-access-goes.css", "note": "PART H PHASE 16.3 - Phase 16 (stats header) 16.3, Quick Access leaves the screen while the header shows the same" },
-    { "file": "src/css/1177-fight-line.css", "note": "PART H PHASE 16.4 - Phase 16 (stats header) 16.4, in a fight, the header adds the Round and your Stance" },
-    { "file": "src/css/1178-combat-i-end.css", "note": "PART H PHASE 16.5 - Phase 16 (stats header) 16.5, Armor & TN's and Weapons' i at the right end of their headings" },
-    { "file": "src/css/1179-one-stance-i.css", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
-    { "file": "src/css/1180-initiative-bonuses.css", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -610,11 +606,6 @@
     { "file": "src/sheet/209.9999999999999999999991-feat-stats-header.js", "note": "PART H PHASE 16.1 - Phase 16 (stats header) 16.1, your key stats under your name on every page (phone and laptop)" },
     { "file": "src/sheet/209.9999999999999999999992-feat-stat-tap.js", "note": "PART H PHASE 16.2 - Phase 16 (stats header) 16.2, tap a stat in the header to reach its card" },
     { "file": "src/sheet/209.9999999999999999999993-feat-quick-access-goes.js", "note": "PART H PHASE 16.3 - Phase 16 (stats header) 16.3, Quick Access leaves the screen while the header shows the same" },
-    { "file": "src/sheet/209.9999999999999999999994-feat-fight-line.js", "note": "PART H PHASE 16.4 - Phase 16 (stats header) 16.4, in a fight, the header adds the Round and your Stance" },
-    { "file": "src/sheet/209.9999999999999999999995-feat-combat-i-end.js", "note": "PART H PHASE 16.5 - Phase 16 (stats header) 16.5, Armor & TN's and Weapons' i at the right end of their headings" },
-    { "file": "src/sheet/209.9999999999999999999996-feat-one-stance-i.js", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
-    { "file": "src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js", "note": "PART H PHASE 16.7 - Phase 16 (stats header) 16.7, wound penalties no longer lower Initiative rolls (audit question 2, option 1)" },
-    { "file": "src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
