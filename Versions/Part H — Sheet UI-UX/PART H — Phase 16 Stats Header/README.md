@@ -252,8 +252,9 @@ QA on the final build (`852e4cdf`, 17,999,897 bytes, recombine BYTE-IDENTICAL):
 | Removal chain (`qa/build/chain.py`) | 16.9 off gives `b8a059a8` (the fixes round's build) byte for byte; all ten off gives B19.1 as live, `33ac9cd3`, byte-identical |
 | `qa/feature-dependencies.py`, 16.9 with its ids, classes, custom properties and save key | exit 0: every reference inside 16.9's own blocks |
 | A save with a picture once 16.9 is gone (`qa/build/picture-removed.cjs`) | 6 of 6 on the build without 16.9 (`b8a059a8`) and 6 of 6 with it switched off (`CHARACTER_PICTURE_ENABLED = false` in the final build: `08fb23d049ed`, 17,999,898 bytes) |
-| Full suite 4 (B19.1's flat runner) | FULLSUITELINE |
+| Full suite 4 (B19.1's flat runner) | **7,929 of 7,929** in 238 leaves, no leaf failing, on `852e4cdf` (10 December 2026; fingerprint `b9509055d31a`). A02 and Manage Button Clipping pass in it |
 
-Preview: `claude/p16-9`, PREVIEWLINE. The device checklist is the Claude Doc
+Preview: `claude/p16-9` at `e3671345`, https://claude-p16-9.l5r-character-sheet-creator.pages.dev/, serving 18,006,674
+bytes (the build and the deploy's 6,777). The device checklist is the Claude Doc
 https://claude.ai/artifact/Kv7vFQd5hLnvm1bm6GUX4y (checks 40 to 49), mirrored in `PICTURE-CHECKS.md`. Nothing is on
 `main`.
