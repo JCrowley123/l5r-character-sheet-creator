@@ -3,8 +3,8 @@
 Step 2 of the work order agreed on 9 December 2026: the stats header, designed with the Combat tab's status header,
 with the Combat page's i's and the combat audit's questions 2 and 7. About 35 weekly points (25–50).
 
-**Stage: round 2 answered (10 December 2026); the picture's shown-only-when-chosen version waits for the owner's yes.
-Nothing is built.** Build, device round, qualification and go-live each wait for the owner's word.
+**Stage: design agreed (10 December 2026). Nothing is built.** The build brief is `KICKOFF-STEP2-BUILD.md`. Build,
+device round, qualification and go-live each wait for the owner's word.
 
 - **Board:** <https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1> — private artifact
   `6bf2bc99-94e0-442f-a96b-62ce22e430c2`. Round 1 was version `1796866799-e9cf`; round 2 is `1796868815-4ee4` (same
@@ -60,6 +60,9 @@ Answer given in the session: both points are worth it and cheap together.
   add a picture when none shows. Recommended: in **Manage** only, the same spot shows a dashed "Add picture" frame. In
   Play, with no picture, nothing shows. On a phone the stats then move right to make room (round 2 measured that all
   five still fit), and the height does not change.
+
+**Owner, 10 December 2026: go with the picture shown only once chosen, with the "Add picture" frame in Manage.** With
+that, every card on both rounds is answered.
 
 ## Round 1 (below as published)
 - **Pictures from:** the live sheet, `l5r-character-sheet.html` sha256 `33ac9cd3…f2110ea` (B19.1 live, main
