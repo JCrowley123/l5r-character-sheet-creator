@@ -1,0 +1,92 @@
+# Phase 16 (Part H) — the stats header
+
+Step 2 after Phase 15 (the agreed work order of 9 December 2026). Your key stats sit under your name on every page,
+each one a shortcut to its card. Built on branch `claude/step2-stats-header-build-9192e6`, cut from `3beff39f`. Nothing
+here is on `main` until the owner says so.
+
+- Design: `../PART H — Stats Header (Step 2)/` (kickoff, mock-ups; round 2 is the agreed look). Board:
+  https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1
+- Device round checklist (the owner fills it in): https://claude.ai/artifact/H8frFNmfyV5kexwXGEFa1f, mirrored in
+  `DEVICE-CHECKS.md`.
+
+## The owner's answers (10 December 2026)
+
+| Question | Answer |
+|---|---|
+| Is this its own phase? | Yes: Phase 16 (Part H). |
+| Where does the Rest button go? | It arrives with step 3 (Combat tab). Until then no button and no empty place for one. |
+| One release or two? | Two: release 16a is the header (16.1 to 16.8); release 16b is the character picture (16.9), after it. |
+| 16.8: which always-on Initiative bonuses? | "Build what it can see": the bonuses the sheet can tell apply from the character alone. Foresight, Swift weapons and Striking as Void wait for step 6. The option not chosen is kept with its pros and cons in 16.8's `ROLLBACK.md`. |
+
+## The units
+
+Each is removable on its own: its own fragment, marker, switch, body class, seam block, harness and `ROLLBACK.md`.
+
+| Unit | What the player sees | Own checks |
+|---|---|---|
+| [16.1](16.1%20—%20Your%20Stats%20Under%20Your%20Name/) Your stats under your name | Wounds, Armor TN, Initiative, Void and Spell slots under the name (phone: two rows under it; laptop: in the name row) | 24 |
+| [16.2](16.2%20—%20Tap%20a%20Stat%20to%20Reach%20Its%20Card/) Tap a stat | Each stat opens its card: Void → Rings & Traits, Wounds → Combat's Wounds, Armor TN and Initiative → Armor & TN (opened), Spell slots → Spell Slots | 16 |
+| [16.3](16.3%20—%20Quick%20Access%20Goes/) Quick Access goes | The Quick Access button and panel leave; the dice stays | 10 |
+| [16.4](16.4%20—%20In%20a%20Fight/) In a fight | "In a fight · Round N · {Stance} stance" under the stats while Combat active is ticked | 13 |
+| [16.5](16.5%20—%20The%20Combat%20i's%20at%20the%20End%20of%20Their%20Headings/) Combat i's at the end | Armor & TN's and Weapons' i at the right end of their headings | 8 |
+| [16.6](16.6%20—%20One%20Stance%20i/) One Stance i | One i on the Stance heading: one window with all five stances, yours marked | 12 |
+| [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
+| [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each with a line saying why (question 7 option 1) | 14 |
+| 16.9 The character picture | Release 16b; not built yet | — |
+
+**Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
+hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.8 routes through Feature 4.5.15's
+pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at seven seats. Details in each unit's
+`ROLLBACK.md`.
+
+## Measurements (10 December 2026, phone 390 × 844, laptop 1440 × 1000, A03's dense character)
+
+| What | Measured | Target |
+|---|---|---|
+| Phone top bar with the header | 142 px | 142 px (mock-up) |
+| Laptop top bar with the header | 96 px (97 px before the header) | 85 px in the mock-up; the header adds no height |
+| With the fight line, phone / laptop | 189 px / 127 px | 169 px / 112 px; about 20 px of the difference is the sheet's own "Round 2." status message in the toolbar, not the header |
+
+## Removal
+
+`qa/build/chain.py` copies the Phase 0 tree to a scratch folder and takes the units off newest first, each with its own
+`qa/remove-phase.py` (generated from Release 15b B13's by `qa/build/make_removers.py`), rebuilding after each. With
+16.1 to 16.8 in, taking all eight off rebuilds **byte-identical to B19.1 as live** (`33ac9cd3`, 17,918,876 bytes).
+The stages, as measured on that run:
+
+| Stage | Units in, up to | SHA-256 | Bytes |
+|---|---|---|---|
+| 0 | none (B19.1 as live) | `33ac9cd3b2fb` | 17,918,876 |
+| 1 | 16.1 | `deb19addf026` | 17,937,109 |
+| 2 | 16.2 | `316274788345` | 17,943,566 |
+| 3 | 16.3 | `c6848d3975f8` | 17,946,288 |
+| 4 | 16.4 | `1fc7105fa068` | 17,950,460 |
+| 5 | 16.5 | `95e0c862eedb` | 17,952,222 |
+| 6 | 16.6 | `4fdcdd90f0e4` | 17,958,225 |
+| 7 | 16.7 | `0f6a4b7cc633` | 17,960,660 |
+| 8 | 16.8 (the build) | `7c8c1d1e21bc` | 17,970,994 |
+
+`qa/feature-dependencies.py` (Phase 0) per unit: 16.2 to 16.8 exit 0; 16.1 exits 1 with every hit inside 16.2's,
+16.3's or 16.4's own blocks (the declared dependency). The units are entered in `QA — Removal Chain Registry`.
+
+## Checks in other phases' harnesses (declared)
+
+Quick Access going (16.3) and the one Stance i (16.6) change what six older checks pressed. Each now asks the seam
+whether the unit is installed and, if so, holds the new state exactly; otherwise it runs as before. None is relaxed.
+They are listed in 16.3's and 16.6's `ROLLBACK.md`: Release 15a A02, Release 15b A14, B04 and B18, and Phase 11.3's
+(Part K) app bar. Release 15b B12.6 needed no change: 16.6's i carries no text, so the Stance heading still reads
+"Stance".
+
+## Previews for the device round
+
+One branch per unit, each holding every unit up to its own (`qa/build/previews.py`, which checks each build against the
+stage above): `claude/p16-1` … `claude/p16-8`, served at `https://claude-p16-<n>.l5r-character-sheet-creator.pages.dev/`.
+
+## QA so far
+
+- Light check (`qa/build/light.cjs`, 16.1 to 16.7): 32/32.
+- Each unit's own harness: all pass and are pinned (counts above).
+- Full suite on 16.1 to 16.7 (B19.1's flat runner): the failures were the six older harnesses above plus the notice
+  leaf, which refuses any sheet but the Phase 0 build (it was given a scratch copy). After the declared conditions, the
+  six pass in full on the 16.1 to 16.8 build (11, 35, 17, 12, 23 and 25 checks).
+- Group QA, the device round and qualification follow the grouped QA process.
