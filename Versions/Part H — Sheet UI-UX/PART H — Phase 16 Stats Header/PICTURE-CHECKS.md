@@ -48,3 +48,21 @@ Do the rows in order: each one starts where the last one left off.
 additions: in Play, tapping the picture shows it enlarged in the middle of the screen; after choosing a photo in
 Manage, the same enlarged window opens with guide lines to pan and crop it (for example to the face), with OK to use
 it and Cancel to go back to the sheet unchanged. Both go on a mock-up board first.
+
+## Revision 1: your two additions (checks 50 to 57)
+
+**Preview:** claude-p16-9 again (now with the frame step and the larger view). Rows 40 to 49 above are the record of the
+first round. Choosing a photo now always opens the frame step: press OK there to go on as before.
+
+| # | Check | iPhone Safari | Laptop Edge | Comments |
+|---|---|---|---|---|
+| 50 | Tap Manage, tap the picture and choose the tall photo: a "Frame your picture" window opens, with the photo behind a square with guide lines, a slider, Cancel and OK. The square starts on the upper part of the photo. | | | |
+| 51 | Drag the photo to put the face in the square (laptop: with the mouse), then zoom in: pinch on the iPhone, the mouse wheel on the laptop. The slider moves with it, and the square never shows an empty edge. | | | |
+| 52 | Tap OK: the picture in the header shows what was in the square. | | | |
+| 53 | Choose a photo again and tap Cancel: the window closes and the picture is unchanged. Laptop: do the same with the Esc key. | | | |
+| 54 | Tap Done. In Play, tap the picture: it opens large in the middle of the screen, sharp, over a darkened sheet, with the character's name under it. | | | |
+| 55 | Close it by tapping anywhere. Open it again and close it with the ×. Laptop: also with the Esc key. | | | |
+| 56 | Tap Manage, then tap the picture: the photo chooser opens, not the large view. | | | |
+| 57 | (optional) Reload the page and open the character: the framed picture is there, and still sharp when shown large in Play. | | | |
+
+**Decision (revision 1):**

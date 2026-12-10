@@ -480,15 +480,32 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
   const tall = async p => Buffer.from(await p.evaluate(() => { const c = document.createElement('canvas'); c.width = 300; c.height = 400;
     const g = c.getContext('2d'); [['rgb(200,40,40)', 0, 100], ['rgb(40,120,200)', 100, 200], ['rgb(40,160,60)', 300, 100]].forEach(([s, y, h]) => { g.fillStyle = s; g.fillRect(0, y, 300, h); });
     return c.toDataURL('image/png').split(',')[1]; }), 'base64');
-  const choose = async (p, buffer, name) => {
+  // Choosing opens the frame step (the owner's answer of 10 December 2026); OK is pressed unless `act` does otherwise.
+  // A file that is not a picture never reaches it.
+  const choose = async (p, buffer, name, act) => {
     await p.locator('#cp169File').setInputFiles({name: name || 'tall.png', mimeType: 'image/png', buffer});
+    await p.waitForFunction(() => { const T = window.__L5R_TEST__.CP169; return !!T.cropEl || !T.busy; }, null, {timeout: 15000});
+    if (await p.evaluate(() => !!window.__L5R_TEST__.CP169.cropEl)) { await wait(100); if (act) await act(p); else await p.locator('.cp169-crop-ok').click(); }
     await p.waitForFunction(() => !window.__L5R_TEST__.CP169.busy, null, {timeout: 10000}); await settle(p);
   };
+  const S = p => p.evaluate(() => { const T = window.__L5R_TEST__.CP169; return {data: T.data, chosen: T.chosen, cancelled: T.cancelled, unreadable: T.unreadable}; });
+  const crop = p => p.evaluate(() => { const T = window.__L5R_TEST__.CP169, w = document.querySelector('.cp169-crop'); if (!w || !T.cropState) return null;
+    const sq = w.querySelector('.cp169-crop-square').getBoundingClientRect(), im = w.querySelector('.cp169-crop-img').getBoundingClientRect(), r = x => Math.round(x * 100) / 100;
+    return {title: w.querySelector('.cp169-crop-title').textContent, hint: w.querySelector('.cp169-crop-hint').textContent, okFocused: document.activeElement === w.querySelector('.cp169-crop-ok'),
+      sq: {x: r(sq.left), y: r(sq.top), w: r(sq.width), h: r(sq.height)}, covers: im.left <= sq.left + 0.5 && im.top <= sq.top + 0.5 && im.right >= sq.right - 0.5 && im.bottom >= sq.bottom - 0.5,
+      inView: sq.left >= 0 && sq.top >= 0 && sq.right <= innerWidth && sq.bottom <= innerHeight,
+      btns: [...w.querySelectorAll('.cp169-crop-buttons button')].map(b => b.textContent + ':' + Math.round(b.getBoundingClientRect().height)),
+      onTop: (document.elementFromPoint(sq.left + sq.width / 2, sq.top + sq.height / 2) || document.body).closest('.cp169-crop') === w,
+      z: T.cropState.z, ox: T.cropState.ox, oy: T.cropState.oy, rect: T.rectOf(T.cropState)}; });
+  // Colours at points of a saved picture, drawn at its own 600 px.
+  const px600 = (p, src, pts) => p.evaluate(([src, pts]) => new Promise(res => { const i = new Image(); i.onload = () => { const c = document.createElement('canvas'); c.width = c.height = 600;
+    const g = c.getContext('2d'); g.drawImage(i, 0, 0); res(pts.map(([x, y]) => Array.from(g.getImageData(x, y, 1, 1).data.slice(0, 3)))); }; i.src = src; }), [src, pts]);
+  const near = (a, w) => a.every((v, i) => Math.abs(v - w[i]) <= 14);
   const picker = async (p, sel) => { const fc = p.waitForEvent('filechooser', {timeout: 2500}).then(() => true, () => false);
     await p.locator(sel).click(); return fc; };
   const stored = (p, id) => p.evaluate(id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id); return s ? JSON.parse(s) : null; }, id);
   const chars = p => p.evaluate(() => Object.keys(localStorage).filter(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0).length);
-  const jpeg = v => typeof v === 'string' && v.indexOf('data:image/jpeg;base64,') === 0 && v.length <= 200000;
+  const jpeg = v => typeof v === 'string' && v.indexOf('data:image/jpeg;base64,') === 0 && v.length <= 400000;
   // Opening a saved character from an unsaved sheet asks first (Phase 11's discard question), so it is not awaited
   // inside the page: the question is answered here, as a person would.
   const openSaved = async (p, id) => {
@@ -515,19 +532,89 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     check(`CP169-${D}-CHOSEN`, jpeg(s2.data) && s2.chosen === 1 && m2.img && m2.src === s2.data && m2.border === 'solid' && m2.text === '' &&
       m2.label === 'Choose another picture of your character' && m2.removeShown && m2.box.w === size, {s2: {...s2, data: s2.data.length}, m2: {...m2, src: m2.src.length}});
     if (phone) {
-      const px = await p.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => { const c = document.createElement('canvas'); c.width = c.height = 160;
-        const g = c.getContext('2d'); g.drawImage(i, 0, 0); res([[80, 6], [80, 80], [80, 154]].map(([x, y]) => Array.from(g.getImageData(x, y, 1, 1).data.slice(0, 3)))); }; i.src = src; }), s2.data);
-      const near = (a, w) => a.every((v, i) => Math.abs(v - w[i]) <= 14);
-      check('CP169-SQUARE-160-KEEPS-TOP', await p.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => res([i.naturalWidth, i.naturalHeight]); i.src = src; }), s2.data)
-        .then(wh => wh[0] === 160 && wh[1] === 160) && near(px[0], [200, 40, 40]) && near(px[1], [40, 120, 200]) && near(px[2], [40, 160, 60]), px);
+      // OK without moving keeps the starting square: a tall picture's upper part, saved at 600 px.
+      const px = await px600(p, s2.data, [[300, 22], [300, 300], [300, 578]]);
+      check('CP169-SQUARE-600-KEEPS-TOP', await p.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => res([i.naturalWidth, i.naturalHeight]); i.src = src; }), s2.data)
+        .then(wh => wh[0] === 600 && wh[1] === 600) && near(px[0], [200, 40, 40]) && near(px[1], [40, 120, 200]) && near(px[2], [40, 160, 60]), px);
       // Turned sideways (laptop width) and back: the picture moves before the name, then back beside the stats.
       await p.setViewportSize({width: 1000, height: 600}); await wait(300); const wide = await pic(p);
       await p.setViewportSize({width: 390, height: 844}); await wait(300); const narrow = await pic(p);
       check('CP169-PHONE-TURNS', wide.host && wide.beforeName && wide.box.w === 42 && narrow.parent === 'sh161-band' && narrow.first && narrow.box.w === 54, {wide, narrow});
     }
+    // The frame step (the owner's answer of 10 December 2026): a chosen photo opens behind a square with guide lines;
+    // it can be moved and zoomed, and only OK changes the picture.
+    {
+      const before = await S(p);
+      let seen = null;
+      await choose(p, await tall(p), 'tall.png', async p => { seen = await crop(p); await p.locator('.cp169-crop-cancel').click(); });
+      const afterCancel = await S(p), gone1 = await p.evaluate(() => !document.querySelector('.cp169-crop'));
+      check(`CP169-${D}-FRAME-STEP-OPENS`, !!seen && seen.title === 'Frame your picture' && seen.covers && seen.inView && seen.onTop && seen.okFocused &&
+        seen.sq.w === seen.sq.h && seen.sq.w >= 200 && seen.z === 1 && seen.btns.length === 2 && /^Cancel:/.test(seen.btns[0]) && /^OK:/.test(seen.btns[1]) &&
+        seen.btns.every(s => +s.split(':')[1] >= 44) && seen.hint === (phone ? 'Drag to move · pinch or slide to zoom' : 'Drag to move · scroll or slide to zoom') &&
+        Math.abs(seen.rect.sx) < 0.6 && Math.abs(seen.rect.sy - 25) < 0.6 && Math.abs(seen.rect.side - 300) < 0.6, seen);
+      check(`CP169-${D}-FRAME-CANCEL-CHANGES-NOTHING`, gone1 && afterCancel.data === before.data && afterCancel.chosen === before.chosen &&
+        afterCancel.cancelled === before.cancelled + 1, {gone1, chosen: [before.chosen, afterCancel.chosen], cancelled: [before.cancelled, afterCancel.cancelled]});
+      await choose(p, await tall(p), 'tall.png', async p => { await p.keyboard.press('Escape'); });
+      const afterEsc = await S(p), gone2 = await p.evaluate(() => !document.querySelector('.cp169-crop'));
+      check(`CP169-${D}-FRAME-ESC-CANCELS`, gone2 && afterEsc.data === before.data && afterEsc.chosen === before.chosen && afterEsc.cancelled === before.cancelled + 2, afterEsc.cancelled);
+      let ar = null;
+      await choose(p, await tall(p), 'tall.png', async p => { const a = await crop(p); await p.locator('.cp169-crop-stage').focus(); await p.keyboard.press('ArrowDown');
+        const b2 = await crop(p); ar = {a: a.oy, b: b2.oy}; await p.keyboard.press('Escape'); });
+      check(`CP169-${D}-FRAME-ARROWS-MOVE`, !!ar && Math.abs(ar.b - ar.a - 10) < 0.01, ar);
+      // Dragged down past the photo's top edge: it stops there (the photo always covers the square), and OK keeps that square.
+      let dragged = null;
+      await choose(p, await tall(p), 'tall.png', async p => { const s = await crop(p), cx = s.sq.x + s.sq.w / 2, cy = s.sq.y + s.sq.h / 2;
+        await p.mouse.move(cx, cy); await p.mouse.down(); await p.mouse.move(cx + 40, cy + 300, {steps: 6}); await p.mouse.up();
+        dragged = await crop(p); await p.locator('.cp169-crop-ok').click(); });
+      const sd = await S(p), last = await p.evaluate(() => window.__L5R_TEST__.CP169.lastRect), bottom = await px600(p, sd.data, [[300, 585]]);
+      check(`CP169-${D}-FRAME-DRAG-MOVES`, !!dragged && dragged.covers && Math.abs(dragged.rect.sx) < 0.6 && Math.abs(dragged.rect.sy) < 0.6 &&
+        sd.chosen === before.chosen + 1 && !!last && Math.abs(last.sy) < 0.6 && Math.abs(last.side - 300) < 0.6 && near(bottom[0], [40, 120, 200]), {dragged, last, bottom});
+      let zoomed = null;
+      await choose(p, await tall(p), 'tall.png', async p => { await p.evaluate(() => { const z = document.querySelector('.cp169-crop-zoom'); z.value = '2'; z.dispatchEvent(new Event('input', {bubbles: true})); });
+        zoomed = await crop(p); await p.locator('.cp169-crop-ok').click(); });
+      const lz = await p.evaluate(() => window.__L5R_TEST__.CP169.lastRect), sz = await S(p);
+      // Zoomed about the square's middle: half the side, the same middle.
+      check(`CP169-${D}-FRAME-SLIDER-ZOOMS`, !!zoomed && zoomed.covers && Math.abs(zoomed.z - 2) < 0.001 && sz.chosen === before.chosen + 2 &&
+        !!lz && Math.abs(lz.side - 150) < 0.6 && Math.abs(lz.sx - 75) < 0.6 && Math.abs(lz.sy - 100) < 0.6, {zoomed, lz});
+      if (phone) {
+        let pz = null;
+        await choose(p, await tall(p), 'tall.png', async p => { pz = await p.evaluate(() => { const st = document.querySelector('.cp169-crop-stage'), q = document.querySelector('.cp169-crop-square').getBoundingClientRect();
+          const ev = (type, id, x, y) => st.dispatchEvent(new PointerEvent(type, {pointerId: id, pointerType: 'touch', clientX: q.left + x, clientY: q.top + y, bubbles: true, cancelable: true, isPrimary: id === 11}));
+          const c = q.width / 2; ev('pointerdown', 11, c - 40, c); ev('pointerdown', 12, c + 40, c); ev('pointermove', 12, c + 120, c); ev('pointerup', 11, c - 40, c); ev('pointerup', 12, c + 120, c);
+          return {z: window.__L5R_TEST__.CP169.cropState.z}; }); await p.locator('.cp169-crop-cancel').click(); });
+        check('CP169-PHONE-FRAME-PINCH-ZOOMS', !!pz && Math.abs(pz.z - 2) < 0.01, pz);
+        // A very busy photo (random noise, far busier than any real one) is still saved, a little more compressed.
+        const noisy = Buffer.from(await p.evaluate(() => { const c = document.createElement('canvas'); c.width = 1200; c.height = 900; const g = c.getContext('2d'), d = g.createImageData(1200, 900);
+          for (let i = 0; i < d.data.length; i++) d.data[i] = (i % 4 === 3) ? 255 : Math.random() * 256; g.putImageData(d, 0, 0); return c.toDataURL('image/png').split(',')[1]; }), 'base64');
+        const b4 = await S(p); await choose(p, noisy, 'busy.png'); const sn = await S(p);
+        console.log('SIZES tall', sd.data.length, 'busy', sn.data.length);
+        check('CP169-BUSY-PHOTO-STILL-SAVED', jpeg(sn.data) && sn.chosen === b4.chosen + 1 && sn.unreadable === b4.unreadable, sn.data.length);
+      } else {
+        let wz = null;
+        await choose(p, await tall(p), 'tall.png', async p => { const s = await crop(p); await p.mouse.move(s.sq.x + s.sq.w / 2, s.sq.y + s.sq.h / 2); await p.mouse.wheel(0, -400); await wait(150);
+          wz = await crop(p); await p.locator('.cp169-crop-cancel').click(); });
+        check('CP169-LAPTOP-FRAME-WHEEL-ZOOMS', !!wz && wz.z > 2.6 && wz.z < 2.8 && wz.covers, wz);
+      }
+    }
     await mode(p, 'play'); const m3 = await pic(p), h3 = await H(p);
-    check(`CP169-${D}-PLAY-SHOWS-PICTURE`, m3.shown && m3.img && !m3.removeShown && m3.tab === -1 && m3.label === 'Picture of your character', {...m3, src: m3.src.length});
-    check(`CP169-${D}-PLAY-TAP-NO-PICKER`, !(await picker(p, '.cp169-frame')));
+    check(`CP169-${D}-PLAY-SHOWS-PICTURE`, m3.shown && m3.img && !m3.removeShown && m3.tab === 0 && m3.label === 'Show the picture of your character larger', {...m3, src: m3.src.length});
+    // Play: a tap on the picture shows it large in the middle of the screen (the owner's answer of 10 December 2026);
+    // a tap anywhere, Esc or the × closes it, and the picker never opens.
+    const tapPicker = await picker(p, '.cp169-frame'); await wait(150);
+    const v = await p.evaluate(() => { const w = document.querySelector('.cp169-view'); if (!w) return null; const T = window.__L5R_TEST__.CP169, i = w.querySelector('.cp169-view-img').getBoundingClientRect();
+      return {src: w.querySelector('.cp169-view-img').getAttribute('src') === T.data, w: Math.round(i.width), h: Math.round(i.height),
+        mid: [Math.round(i.left + i.width / 2 - innerWidth / 2), Math.round(i.top + i.height / 2 - innerHeight / 2)],
+        inView: i.left >= 0 && i.right <= innerWidth && i.top >= 0 && i.bottom <= innerHeight, label: w.getAttribute('aria-label'),
+        name: (w.querySelector('.cp169-view-name') || {}).textContent || '', closeFocused: document.activeElement === w.querySelector('.cp169-view-close'),
+        onTop: (document.elementFromPoint(innerWidth / 2, innerHeight / 2) || document.body).closest('.cp169-view') === w}; });
+    const nm = await p.evaluate(() => document.getElementById('headerName').textContent.trim());
+    check(`CP169-${D}-PLAY-TAP-SHOWS-LARGER`, !tapPicker && !!v && v.src && v.w === v.h && v.w >= (phone ? 300 : 400) && v.inView && v.onTop && v.closeFocused &&
+      v.label === 'Picture of ' + nm && v.name === nm && Math.abs(v.mid[0]) <= 1 && Math.abs(v.mid[1]) <= 40, v);
+    await p.mouse.click(12, 12); await wait(150); const c1 = await p.evaluate(() => !document.querySelector('.cp169-view'));
+    await p.locator('.cp169-frame').click(); await wait(150); await p.keyboard.press('Escape'); await wait(150); const c2 = await p.evaluate(() => !document.querySelector('.cp169-view'));
+    await p.locator('.cp169-frame').click(); await wait(150); await p.locator('.cp169-view-close').click(); await wait(150);
+    const c3 = await p.evaluate(() => !document.querySelector('.cp169-view') && document.activeElement === document.querySelector('.cp169-frame'));
+    check(`CP169-${D}-PLAY-LARGER-CLOSES`, c1 && c2 && c3, [c1, c2, c3]);
     check(`CP169-${D}-HEADER-HEIGHT-SAME`, h0 === h1 && h1 === h2 && h2 === h3, [h0, h1, h2, h3]);
     // The owner's answer of 10 December 2026 ("Hide the subtitle"): on a laptop-width screen the sheet's fixed subtitle
     // gives way while the picture or the frame shows, and only then, keeping its room for the picture (the width sweep

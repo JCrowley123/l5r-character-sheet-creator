@@ -35,7 +35,7 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 | [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
 | [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each saying why (question 7 option 1); after the fixes, under the Initiative row, one per line | 16 |
 | [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 23 |
-| [16.9](16.9%20—%20The%20Character%20Picture/) The character picture | Release 16b: a picture of your character in the header, shown only once you choose one. In Manage a dashed "Add picture" frame takes its place (phone: left of the stats; laptop: before the name, in the room of the subtitle, which gives way while the picture or frame shows); tap to choose, × to remove. Saved small with the character; Export JSON carries it | 53 |
+| [16.9](16.9%20—%20The%20Character%20Picture/) The character picture | Release 16b: a picture of your character in the header, shown only once you choose one. In Manage a dashed "Add picture" frame takes its place (phone: left of the stats; laptop: before the name, in the room of the subtitle, which gives way while the picture or frame shows); tap to choose (a frame step: move, zoom, OK or Cancel), × to remove. In Play, tap it to see it larger. Saved at 600 px with the character; Export JSON carries it | 70 |
 
 **Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
 hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.10 depends on Phase 12.8 (Part K)'s ⋯
@@ -76,7 +76,7 @@ byte:
 | 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
 | 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
 | 9 | 16.10 (release 16a, the fixes round's build) | `b8a059a85d46` | 17,980,778 |
-| 10 | 16.9 (the build) | `852e4cdf29ab` | 17,999,897 |
+| 10 | 16.9 (the build) | `2eef9d22e825` | 18,014,534 |
 
 `qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes; 16.9 on 10 December): 16.2 to 16.8, 16.10 and 16.9
 exit 0; 16.1 exits 1 with every hit inside 16.2's,
@@ -258,3 +258,36 @@ Preview: `claude/p16-9` at `e3671345`, https://claude-p16-9.l5r-character-sheet-
 bytes (the build and the deploy's 6,777). The device checklist is the Claude Doc
 https://claude.ai/artifact/Kv7vFQd5hLnvm1bm6GUX4y (checks 40 to 49), mirrored in `PICTURE-CHECKS.md`. Nothing is on
 `main`.
+
+### Revision 1: your two additions (10 December 2026)
+
+Your picture checklist passed every check (40 to 48 on both devices; 49, optional, not run), with the decision Revise
+and two additions, drawn on `PICTURE-ADDITIONS-BOARD.html` (https://claude.ai/artifact/Gahu2h6MtWspERYdSfm6ry) and
+answered "Build both as recommended":
+
+- **In Play, tap the picture to see it larger.** It opens large in the middle of the screen, over a darkened sheet,
+  with the character's name under it; a tap anywhere, Esc or its × closes it. In Manage a tap still chooses another
+  picture. The picture is now saved at 600 px so it stays sharp large (not chosen: 320 px, smaller saves but a little
+  soft; or no larger view).
+- **After choosing a photo, frame it.** The photo opens behind a square with guide lines at the thirds: drag it (or the
+  arrow keys) to move it, pinch, the mouse wheel or the slider to zoom it; OK keeps that square, Cancel or Esc changes
+  nothing. Only the framed square is kept; to frame it again, choose the photo again (not chosen: keeping the whole
+  photo too, which could be 1 MB or more per character; or no frame step).
+
+Both stay inside 16.9's own fragment and stylesheet. Size: a very busy photo (random noise, far busier than a real one)
+saves at 265,475 characters, under the 400,000 limit; the sheet compresses a little more rather than refuse one.
+
+QA on build `2eef9d22` (18,014,534 bytes, recombine BYTE-IDENTICAL):
+
+| Check | Result |
+|---|---|
+| 16.9's harness, pinned | 70 of 70 (17 new: the frame step opens, covers and starts on the old square; Cancel and Esc change nothing; arrows, drag, slider, pinch (phone) and wheel (laptop) move and zoom it; a busy photo is still saved; Play's tap shows it larger and every way of closing works) |
+| The checks bite | two broken copies: with no frame step, 56 of 70 (all 14 frame-step checks fail); with no larger view, the larger-view check fails and the harness stops |
+| The nine other units' harnesses | all pass: 16.1 34/34, 16.10 23/23, 16.2 16/16, 16.3 10/10, 16.4 13/13, 16.5 8/8, 16.6 12/12, 16.7 7/7, 16.8 16/16 |
+| Release 15a A02 / BUGFIX — Manage Button Clipping | 23 of 23 / 36 of 36 |
+| Removal chain (`qa/build/chain.py`) | all ten off gives B19.1 as live, `33ac9cd3`, byte-identical |
+| `qa/feature-dependencies.py`, 16.9 with its new classes too | exit 0: every reference inside 16.9's own blocks |
+| A save with a picture once 16.9 is gone (`qa/build/picture-removed.cjs`) | 6 of 6 on the build without 16.9 (`b8a059a8`) and 6 of 6 with it switched off (`283f67185492`, 18,014,535 bytes) |
+| R1FULL |
+
+R1PREVIEW
