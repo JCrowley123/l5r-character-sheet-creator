@@ -191,3 +191,11 @@ twice (the score is `total - held + now`, Phase 4.5.35's (Part I) model).
   blank sheet would stay reachable from the Sheet tab, so it closes the gap less surely); keeping Save in the header.
 - Built on the owner's word ("Yes, build them", 10 December 2026): commit `6587b7cd`, then the full-suite fixes (QA
   so far, above). The fixes round's checklist: https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij.
+
+## The fixes round (10 December 2026)
+
+Checked on the iPhone (Safari) and the laptop (Edge) on preview `claude/p16-10` at `4c874169` (build `b8a059a8`), with
+the checklist Doc (https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij, mirrored in `FIXES-CHECKS.md`). Every check run
+passed on both devices; the two optional checks (33 and 37) were not run; no comments. All four fixes accepted. The
+owner: "They all passed and I am happy to accept and proceed." Release 16a (16.1 to 16.8 and 16.10) is complete as
+built; next is release 16b, the character picture (16.9), then qualification. Nothing is on `main`.
