@@ -3,13 +3,44 @@
 Step 2 of the work order agreed on 9 December 2026: the stats header, designed with the Combat tab's status header,
 with the Combat page's i's and the combat audit's questions 2 and 7. About 35 weekly points (25–50).
 
-**Stage: mock-up board, waiting for the owner's answers (10 December 2026). Nothing is built.** Build, device round,
-qualification and go-live each wait for the owner's word.
+**Stage: mock-up board round 2, waiting for the owner's answers (10 December 2026). Nothing is built.** Build, device
+round, qualification and go-live each wait for the owner's word.
 
-- **Board (round 1):** <https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1> — private artifact
-  `6bf2bc99-94e0-442f-a96b-62ce22e430c2`, version `1796866799-e9cf`. Answers save in its `answers` collection
-  (owner-only `db`), one document per card id plus `NOTE`; "Copy my answers" works without it.
-- **A copy of the board:** `mockups/step2-stats-header-board.html`.
+- **Board:** <https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1> — private artifact
+  `6bf2bc99-94e0-442f-a96b-62ce22e430c2`. Round 1 was version `1796866799-e9cf`; round 2 is `1796868815-4ee4` (same
+  link). Answers save in its `answers` collection (owner-only `db`), one document per card id plus `NOTE`; "Copy my
+  answers" works without it.
+- **Copies:** `mockups/step2-stats-header-board.html` (round 1), `mockups/step2-stats-header-board-round2.html`.
+
+## Round 1 answers (10 December 2026, read from the board's `answers` collection)
+
+Every card as recommended except card 6: **Rest is a button in the header**, not first in the ⋯ menu. Question 2:
+**(1) leave Initiative alone**. Question 7: **(1) add the always-on ones now**; no note, so the three conditional
+bonuses (Ox Bushi mounted, Ujina, Yotsu) wait for step 6 as the card said. No notes on any card.
+
+The owner's note the same day, with a D&D Beyond character header as the reference: mostly happy, but (1) the header
+looked "too distinct", not a natural part of the sheet, and (2) a section for a picture of the character, a generic
+person icon until one is chosen, perhaps later. Round 2 answers both.
+
+## Round 2 (cards2.cjs, build_board2.py)
+
+| # | Card | Recommended | Other answers |
+|---|---|---|---|
+| 1 | On a phone, the header looks like part of the sheet: no boxes; the sheet's small capitals and hairlines; Armor TN in an ink shield; Void as the Void card's dots; Wounds with a small copy of the Combat page's own wound track; the Rest button beside the stats, drawn like Manage. Two lines. | Approve | Change it · Keep round 1's look |
+| 2 | On a laptop, the same look in the name row | Approve | Change it · Keep round 1's look |
+| 3 | A picture of your character, a person outline (in the seal's brown frame) until one is chosen; chosen in Manage, saved small with the character, goes with Export JSON; about 10 more points (estimate) | Approve, in step 2 | Later, as its own step · Change it · Leave it out |
+| 4 | In a fight, with cards 1 to 3 | Approve | Change it |
+
+Measured: the phone header is **142 px** with round 2's look (round 1: 101; today: 99), page 598 of 641 px; **169 px**
+in a fight (round 1: 120), page 571. The picture adds no height (54 px square beside the two stat lines). Laptop: 85 px
+(round 1 and today: 81), 112 px in a fight (round 1: 100). Every stat fits at 390 px; no sideways scroll; "Hida Yakamo
+no Kazuhiro" still ends in "…". Board checks (`qa/mockup/board-checks2.json`): phone and laptop, light and dark, no
+errors, 11 of 11 pictures.
+
+Noticed, not proposed: the Characters screen shows each character's Clan mon; whether it should show the picture is
+for later.
+
+## Round 1 (below as published)
 - **Pictures from:** the live sheet, `l5r-character-sheet.html` sha256 `33ac9cd3…f2110ea` (B19.1 live, main
   `4ccaa838`), in the project's QA Chromium at 390 × 844 (phone, touch) and 1440 × 1000 (laptop), as the dense test
   character (15a A03's fixture) unless a card says otherwise. Each "after" is drawn in that browser only.
@@ -68,6 +99,10 @@ PATH):
 sh run.sh cards.cjs <out>                              # 21 pictures + cards.json, from the live sheet, read-only
 python -X utf8 build_board.py <out> <out>/board.html   # asserts every quoted number, writes board.html and board-page.html
 sh run.sh check-board.cjs <out>/board.html <out>/check # phone/laptop, light/dark
+# round 2 (needs round 1's pictures for its "Now")
+sh run.sh cards2.cjs <out2>
+python -X utf8 build_board2.py <out> <out2> <out2>/board2.html
+FOCUS='#r2pic' sh run.sh check-board.cjs <out2>/board2.html <out2>/check
 ```
 
 `probe.cjs`, `probe2.cjs` and `probe3.cjs` are the read-only probes the design started from. `board-template.html`
@@ -81,4 +116,5 @@ deleting this folder (and, if wanted, the private board).
 
 ## Usage
 
-Weekly 28% at the start of this stage, 31% after the board was published (resets 16 December 01:00 UTC).
+Weekly 28% at the start of this stage, 31% after round 1 was published, 33% when round 2 started (resets 16 December
+01:00 UTC).

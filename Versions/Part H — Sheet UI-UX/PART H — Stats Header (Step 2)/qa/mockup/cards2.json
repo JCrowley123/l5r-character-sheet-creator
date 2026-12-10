@@ -1,0 +1,545 @@
+{
+ "source_sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
+ "bytes": 17918876,
+ "captured_utc": "2026-12-10T02:11:58.339Z",
+ "measured": {
+  "track": [
+   "wound-seg sev-ok current",
+   "wound-seg sev-warn",
+   "wound-seg sev-warn",
+   "wound-seg sev-danger",
+   "wound-seg sev-danger",
+   "wound-seg sev-danger",
+   "wound-seg sev-danger",
+   "wound-seg sev-out"
+  ],
+  "phone": {
+   "stats": {
+    "void": [
+     3,
+     3
+    ],
+    "slots": [
+     16,
+     16
+    ],
+    "woundsLine": "Healthy — No TN penalty — 0 of 38 wound points",
+    "level": "Healthy",
+    "taken": 0,
+    "max": 38,
+    "armor": "7",
+    "init": "3k2",
+    "score": ""
+   },
+   "look": {
+    "topbar": 142,
+    "page": {
+     "top": 187,
+     "h": 598
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 12,
+      "y": 98,
+      "w": 147,
+      "h": 43
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 159,
+      "y": 98,
+      "w": 109,
+      "h": 34
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 269,
+      "y": 98,
+      "w": 109,
+      "h": 34
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 12,
+      "y": 145,
+      "w": 147,
+      "h": 34
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 159,
+      "y": 145,
+      "w": 109,
+      "h": 34
+     }
+    ],
+    "rest": {
+     "x": 321,
+     "y": 148,
+     "w": 57,
+     "h": 28
+    },
+    "pic": null,
+    "save": {
+     "x": 180,
+     "y": 53,
+     "w": 47,
+     "h": 34
+    },
+    "name": {
+     "w": 162,
+     "sw": 194,
+     "cut": true
+    },
+    "hscroll": false
+   },
+   "pic": {
+    "topbar": 142,
+    "page": {
+     "top": 187,
+     "h": 598
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 76,
+      "y": 98,
+      "w": 122,
+      "h": 43
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 198,
+      "y": 98,
+      "w": 90,
+      "h": 34
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 288,
+      "y": 98,
+      "w": 90,
+      "h": 34
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 76,
+      "y": 145,
+      "w": 122,
+      "h": 34
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 198,
+      "y": 145,
+      "w": 90,
+      "h": 34
+     }
+    ],
+    "rest": {
+     "x": 321,
+     "y": 148,
+     "w": 57,
+     "h": 28
+    },
+    "pic": {
+     "x": 12,
+     "y": 111,
+     "w": 54,
+     "h": 54
+    },
+    "save": {
+     "x": 180,
+     "y": 53,
+     "w": 47,
+     "h": 34
+    },
+    "name": {
+     "w": 162,
+     "sw": 194,
+     "cut": true
+    },
+    "hscroll": false
+   },
+   "statsFight": {
+    "void": [
+     3,
+     3
+    ],
+    "slots": [
+     16,
+     16
+    ],
+    "woundsLine": "Nicked — TN of all rolls +3 — 12 of 38 wound points",
+    "level": "Nicked",
+    "taken": 12,
+    "max": 38,
+    "armor": "7",
+    "init": "3k2",
+    "score": "21"
+   },
+   "fight": {
+    "topbar": 169,
+    "page": {
+     "top": 214,
+     "h": 571
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 76,
+      "y": 98,
+      "w": 122,
+      "h": 43
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 198,
+      "y": 98,
+      "w": 90,
+      "h": 34
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 288,
+      "y": 98,
+      "w": 90,
+      "h": 34
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 76,
+      "y": 145,
+      "w": 122,
+      "h": 34
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 198,
+      "y": 145,
+      "w": 90,
+      "h": 34
+     }
+    ],
+    "rest": {
+     "x": 321,
+     "y": 148,
+     "w": 57,
+     "h": 28
+    },
+    "pic": {
+     "x": 12,
+     "y": 111,
+     "w": 54,
+     "h": 54
+    },
+    "save": {
+     "x": 180,
+     "y": 53,
+     "w": 47,
+     "h": 34
+    },
+    "name": {
+     "w": 162,
+     "sw": 194,
+     "cut": true
+    },
+    "hscroll": false
+   },
+   "names": [
+    {
+     "name": "Kuni Tetsuya",
+     "cut": false
+    },
+    {
+     "name": "Bayushi Kachiko",
+     "cut": false
+    },
+    {
+     "name": "Hida Yakamo no Kazuhiro",
+     "cut": true
+    }
+   ]
+  },
+  "fight": {
+   "round": "2",
+   "stance": "Attack"
+  },
+  "laptop": {
+   "stats": {
+    "void": [
+     3,
+     3
+    ],
+    "slots": [
+     16,
+     16
+    ],
+    "woundsLine": "Healthy — No TN penalty — 0 of 38 wound points",
+    "level": "Healthy",
+    "taken": 0,
+    "max": 38,
+    "armor": "7",
+    "init": "3k2",
+    "score": ""
+   },
+   "look": {
+    "topbar": 85,
+    "page": {
+     "top": 130,
+     "h": 822
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 493,
+      "y": 55,
+      "w": 95,
+      "h": 46
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 588,
+      "y": 60,
+      "w": 86,
+      "h": 37
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 674,
+      "y": 60,
+      "w": 87,
+      "h": 37
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 761,
+      "y": 60,
+      "w": 93,
+      "h": 37
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 854,
+      "y": 60,
+      "w": 100,
+      "h": 37
+     }
+    ],
+    "rest": {
+     "x": 974,
+     "y": 61,
+     "w": 57,
+     "h": 34
+    },
+    "pic": null,
+    "save": {
+     "x": 1166,
+     "y": 61,
+     "w": 59,
+     "h": 34
+    },
+    "name": {
+     "w": 397,
+     "sw": 397,
+     "cut": false
+    },
+    "hscroll": false
+   },
+   "pic": {
+    "topbar": 85,
+    "page": {
+     "top": 130,
+     "h": 821
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 541,
+      "y": 55,
+      "w": 95,
+      "h": 46
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 636,
+      "y": 60,
+      "w": 86,
+      "h": 37
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 722,
+      "y": 60,
+      "w": 87,
+      "h": 37
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 809,
+      "y": 60,
+      "w": 93,
+      "h": 37
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 902,
+      "y": 60,
+      "w": 100,
+      "h": 37
+     }
+    ],
+    "rest": {
+     "x": 1022,
+     "y": 61,
+     "w": 57,
+     "h": 34
+    },
+    "pic": {
+     "x": 16,
+     "y": 55,
+     "w": 46,
+     "h": 46
+    },
+    "save": {
+     "x": 1166,
+     "y": 61,
+     "w": 59,
+     "h": 34
+    },
+    "name": {
+     "w": 397,
+     "sw": 397,
+     "cut": false
+    },
+    "hscroll": false
+   },
+   "statsFight": {
+    "void": [
+     3,
+     3
+    ],
+    "slots": [
+     16,
+     16
+    ],
+    "woundsLine": "Nicked — TN of all rolls +3 — 12 of 38 wound points",
+    "level": "Nicked",
+    "taken": 12,
+    "max": 38,
+    "armor": "7",
+    "init": "3k2",
+    "score": "21"
+   },
+   "fight": {
+    "topbar": 112,
+    "page": {
+     "top": 157,
+     "h": 794
+    },
+    "cells": [
+     {
+      "stat": "Wounds",
+      "fits": true,
+      "x": 544,
+      "y": 55,
+      "w": 87,
+      "h": 46
+     },
+     {
+      "stat": "Armor TN",
+      "fits": true,
+      "x": 631,
+      "y": 60,
+      "w": 86,
+      "h": 37
+     },
+     {
+      "stat": "Initiative",
+      "fits": true,
+      "x": 717,
+      "y": 60,
+      "w": 87,
+      "h": 37
+     },
+     {
+      "stat": "Void",
+      "fits": true,
+      "x": 804,
+      "y": 60,
+      "w": 93,
+      "h": 37
+     },
+     {
+      "stat": "Spell slots",
+      "fits": true,
+      "x": 896,
+      "y": 60,
+      "w": 100,
+      "h": 37
+     }
+    ],
+    "rest": {
+     "x": 1017,
+     "y": 61,
+     "w": 57,
+     "h": 34
+    },
+    "pic": {
+     "x": 16,
+     "y": 68,
+     "w": 46,
+     "h": 46
+    },
+    "save": {
+     "x": 1166,
+     "y": 74,
+     "w": 59,
+     "h": 34
+    },
+    "name": {
+     "w": 397,
+     "sw": 397,
+     "cut": false
+    },
+    "hscroll": false
+   }
+  }
+ },
+ "pictures": [
+  "r2-look-phone",
+  "r2-pic-phone",
+  "r2-pic-phone-close",
+  "r2-fight-phone",
+  "r2-look-laptop",
+  "r2-pic-laptop",
+  "r2-fight-laptop"
+ ],
+ "errors": []
+}
