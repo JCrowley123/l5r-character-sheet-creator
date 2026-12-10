@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 16 — Character Picture Additions</title>
+<style>
+  :root { --paper:#f6f0e2; --ink:#2b2118; --soft:#6b5d4d; --seal:#9a3324; --line:#cbbd9f; --card:#fffaf0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 Georgia, "Times New Roman", serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 0 0 4px; }
+  p { margin: 6px 0; }
+  .intro { color: var(--soft); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin: 22px 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 14px 0; }
+  @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } }
+  .col h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 0 0 6px; }
+  .phone { position: relative; width: 240px; height: 420px; margin: 0 auto; border: 2px solid #3a2f25; border-radius: 26px; overflow: hidden; background: var(--paper); }
+  .hdr { display: flex; align-items: center; gap: 8px; padding: 30px 10px 8px; border-bottom: 1px solid var(--line); }
+  .pic { width: 44px; height: 44px; border: 1.5px solid var(--seal); border-radius: 4px; overflow: hidden; flex: none; }
+  .pic svg, .big svg, .crop svg { display: block; width: 100%; height: 100%; }
+  .name { font-weight: bold; font-size: 14px; }
+  .stats { font-size: 10px; color: var(--soft); }
+  .body { padding: 10px; }
+  .body i { display: block; height: 9px; margin: 9px 0; background: #e6dcc6; border-radius: 3px; }
+  .dim { position: absolute; inset: 0; background: rgba(30,22,16,.62); }
+  .big { position: absolute; left: 30px; top: 92px; width: 180px; height: 180px; border: 3px solid var(--seal); border-radius: 6px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+  .x { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: var(--card); color: var(--ink); font: bold 15px/26px sans-serif; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+  .tag { position: absolute; left: 0; right: 0; text-align: center; color: #fff; font-size: 11px; }
+  .note { font-size: 13px; color: var(--soft); text-align: center; margin-top: 6px; }
+  .win { position: absolute; inset: 0; background: #1f1812; color: #f3eadb; }
+  .win .t { text-align: center; font-size: 13px; padding-top: 30px; }
+  .crop { position: absolute; left: 20px; top: 62px; width: 200px; height: 260px; overflow: hidden; }
+  .crop .shade { position: absolute; inset: 0; box-shadow: 0 0 0 999px rgba(0,0,0,.55) inset; pointer-events: none; }
+  .sq { position: absolute; left: 10px; top: 22px; width: 180px; height: 180px; border: 2px solid #fff; box-shadow: 0 0 0 999px rgba(0,0,0,.55);
+        background:
+          linear-gradient(to right, transparent 33%, rgba(255,255,255,.55) 33%, rgba(255,255,255,.55) calc(33% + 1px), transparent calc(33% + 1px), transparent 66%, rgba(255,255,255,.55) 66%, rgba(255,255,255,.55) calc(66% + 1px), transparent calc(66% + 1px)),
+          linear-gradient(to bottom, transparent 33%, rgba(255,255,255,.55) 33%, rgba(255,255,255,.55) calc(33% + 1px), transparent calc(33% + 1px), transparent 66%, rgba(255,255,255,.55) 66%, rgba(255,255,255,.55) calc(66% + 1px), transparent calc(66% + 1px)); }
+  .hint { position: absolute; left: 0; right: 0; top: 330px; text-align: center; font-size: 10.5px; color: #cbbfae; }
+  .zoom { position: absolute; left: 40px; right: 40px; top: 350px; height: 4px; background: #5c5045; border-radius: 2px; }
+  .zoom b { position: absolute; left: 35%; top: -5px; width: 14px; height: 14px; border-radius: 50%; background: #f3eadb; }
+  .btns { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; gap: 10px; }
+  .btns span { flex: 1; text-align: center; padding: 7px 0; border-radius: 6px; font-size: 13px; border: 1px solid #8d7f6f; }
+  .btns .ok { background: var(--seal); border-color: var(--seal); color: #fff; }
+  .tall { position: absolute; left: 50px; top: 40px; width: 140px; height: 230px; overflow: hidden; border: 1px solid var(--line); }
+  .tall .keep { position: absolute; left: 0; top: 22px; width: 140px; height: 140px; border: 2px dashed var(--seal); }
+  .arrow { position: absolute; left: 0; right: 0; top: 282px; text-align: center; font-size: 12px; color: var(--soft); }
+  .result { position: absolute; left: 0; right: 0; top: 304px; }
+  .cost { border-left: 3px solid var(--seal); padding: 4px 12px; margin: 12px 0; background: #fbf3e2; }
+  .answers { margin: 12px 0 0; padding-left: 20px; }
+  .answers li { margin: 4px 0; }
+  .rec { color: var(--seal); font-weight: bold; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb4c2"/><stop offset="1" stop-color="#5d6f63"/></linearGradient>
+    <symbol id="portrait" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+      <rect width="100" height="100" fill="url(#bg)"/>
+      <circle cx="50" cy="38" r="17" fill="#e2c3a0"/>
+      <path d="M33 30 Q50 8 67 30 L67 26 Q50 14 33 26Z" fill="#2b2118"/>
+      <path d="M14 100 Q16 64 50 60 Q84 64 86 100Z" fill="#7a2a20"/>
+      <path d="M42 62 L50 80 L58 62" fill="none" stroke="#f3eadb" stroke-width="3"/>
+    </symbol>
+    <symbol id="tallphoto" viewBox="0 0 100 164" preserveAspectRatio="xMidYMid slice">
+      <rect width="100" height="164" fill="url(#bg)"/>
+      <circle cx="50" cy="40" r="15" fill="#e2c3a0"/>
+      <path d="M35 33 Q50 14 65 33 L65 29 Q50 19 35 29Z" fill="#2b2118"/>
+      <path d="M14 164 L18 70 Q50 56 82 70 L86 164Z" fill="#7a2a20"/>
+      <path d="M20 120 L80 120" stroke="#c9a14a" stroke-width="5"/>
+    </symbol>
+  </defs>
+</svg>
+<main>
+  <h1>Character picture: your two additions</h1>
+  <p class="intro">Every check on the picture passed (10 December). You asked for two more things. Each card shows one change, with the
+  sheet as it is now beside how it would be, and asks one question. Nothing is built yet. Phone drawn here; the laptop works the same
+  way, in a larger window, closed with the Esc key too.</p>
+
+  <section class="card">
+    <h2>1. In Play, tap the picture to see it larger</h2>
+    <div class="pair">
+      <div class="col"><h3>Now</h3>
+        <div class="phone">
+          <div class="hdr"><div class="pic"><svg><use href="#portrait"/></svg></div><div><div class="name">Kuni Shugenja</div><div class="stats">Insight 168 · Initiative 4k3 · TN 20</div></div></div>
+          <div class="body"><i></i><i style="width:80%"></i><i></i><i style="width:60%"></i><i></i><i style="width:75%"></i></div>
+        </div>
+        <p class="note">Tapping the picture in Play does nothing.</p>
+      </div>
+      <div class="col"><h3>After</h3>
+        <div class="phone">
+          <div class="hdr"><div class="pic"><svg><use href="#portrait"/></svg></div><div><div class="name">Kuni Shugenja</div><div class="stats">Insight 168 · Initiative 4k3 · TN 20</div></div></div>
+          <div class="body"><i></i><i style="width:80%"></i><i></i><i style="width:60%"></i><i></i><i style="width:75%"></i></div>
+          <div class="dim"></div>
+          <div class="big"><svg><use href="#portrait"/></svg></div>
+          <div class="x" style="left:198px; top:80px">×</div>
+          <div class="tag" style="top:290px">Kuni Shugenja</div>
+        </div>
+        <p class="note">The picture opens large in the middle, over a darkened sheet. Tap anywhere or the × to close it.
+        In Manage, tapping the picture still lets you change it.</p>
+      </div>
+    </div>
+    <div class="cost"><b>What it costs.</b> The picture is saved today at 160 pixels square, enough for the small header picture but blurry
+    when shown large. To look sharp large on an iPhone, the sheet would save it at 600 pixels square: about 50 to 100 KB per character
+    instead of 10 to 25 KB. The sheet keeps characters in the browser's own storage; I will measure how many characters with pictures fit
+    before building, and say so if it is a real limit.</div>
+    <p><b>Your answer:</b></p>
+    <ol class="answers">
+      <li><span class="rec">Yes, as drawn, with the picture saved at 600 pixels (recommended)</span></li>
+      <li>Yes, but keep the saves smaller: 320 pixels, a little soft when large</li>
+      <li>No, leave Play as it is</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>2. After choosing a photo, frame it before it is used</h2>
+    <div class="pair">
+      <div class="col"><h3>Now</h3>
+        <div class="phone">
+          <div class="tall"><svg><use href="#tallphoto"/></svg><div class="keep"></div></div>
+          <div class="arrow">used at once, cut to this square ↓</div>
+          <div class="result"><div class="pic" style="margin:0 auto; width:54px; height:54px"><svg><use href="#portrait"/></svg></div></div>
+        </div>
+        <p class="note">The photo goes straight into the header, cut to a square near its top. You cannot choose which part.</p>
+      </div>
+      <div class="col"><h3>After</h3>
+        <div class="phone">
+          <div class="win">
+            <div class="t">Frame your picture</div>
+            <div class="crop"><svg style="width:200px; height:328px; margin-top:-30px"><use href="#tallphoto"/></svg><div class="sq"></div></div>
+            <div class="hint">Drag to move · pinch or slide to zoom</div>
+            <div class="zoom"><b></b></div>
+            <div class="btns"><span>Cancel</span><span class="ok">OK</span></div>
+          </div>
+        </div>
+        <p class="note">The same large window opens with the photo behind a square frame and guide lines (thirds). Move and zoom until
+        the face sits where you want it. OK uses that square; Cancel goes back to the sheet with nothing changed. On the laptop: drag with
+        the mouse, zoom with the wheel or the slider.</p>
+      </div>
+    </div>
+    <div class="cost"><b>One thing to decide.</b> To frame a picture again later, the sheet would need to keep the whole photo as well,
+    which can be 1 MB or more per character. Recommended: keep only the framed square; to re-frame, tap the picture in Manage and choose
+    the photo again (the frame window opens again).</div>
+    <p><b>Your answer:</b></p>
+    <ol class="answers">
+      <li><span class="rec">Yes, as drawn; to re-frame, choose the photo again (recommended)</span></li>
+      <li>Yes, and keep the whole photo so it can be re-framed later (much bigger saves)</li>
+      <li>No, keep choosing as it is now</li>
+    </ol>
+  </section>
+  <p class="intro">Checklist rows 43 ("tapping the picture does nothing") and 42 and 44 (choosing) would change to match, and both
+  additions stay inside unit 16.9, so removing the unit still removes all of it.</p>
+</main>
+</body>
+</html>

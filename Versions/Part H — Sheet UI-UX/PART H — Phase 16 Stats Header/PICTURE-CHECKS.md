@@ -33,15 +33,18 @@ Do the rows in order: each one starts where the last one left off.
 
 | # | Check | iPhone Safari | Laptop Edge | Comments |
 |---|---|---|---|---|
-| 40 | In Play, the header looks as it does on claude-p16-10: no picture and no empty frame. | | | |
-| 41 | Tap Manage: a dashed "Add picture" frame appears, in the 記 seal's colour. iPhone: at the left of the stats. Laptop: before the name, which moves over; the small line under the name goes. The header is no taller than in Play, and the stats, buttons and seal stay where they were. | | | |
-| 42 | Tap the frame: the picture chooser opens (on the iPhone: Photo Library, Take Photo or Choose File). Choose the tall photo: it shows in the frame, cut to a square that keeps the top of the photo, with a solid border and a small × at its corner. | | | |
-| 43 | Tap Done: in Play the picture stays and the × goes. Tapping the picture does nothing. | | | |
-| 44 | Tap Manage, then tap the picture: the chooser opens again. Choose the other photo: it replaces the first. | | | |
-| 45 | Tap the ×: the sheet asks "Remove the picture of your character?". Cancel keeps the picture. Tap × again, then Remove: the picture goes and the dashed frame is back. | | | |
-| 46 | Choose a picture again and wait two seconds: the 記 seal stamps (the sheet saved). Reload the page and open the character: the picture is there. | | | |
-| 47 | Open a different character, or start one with Create New Character: no picture; in Manage, the empty dashed frame. | | | |
-| 48 | (optional) Open the character with the picture, then ⋯ → Export JSON, and import that file on the Characters screen: the imported copy has the picture. | | | |
-| 49 | (optional) iPhone: turn the phone sideways, and tap Done and Manage a few times: the picture moves before the name, the header keeps its height, and the page does not jump. Turn it back: it returns beside the stats. Laptop: make the Edge window narrower (about half the screen) and do the same: the header does not grow when you tap Manage. | | | |
+| 40 | In Play, the header looks as it does on claude-p16-10: no picture and no empty frame. | Pass | Pass | |
+| 41 | Tap Manage: a dashed "Add picture" frame appears, in the 記 seal's colour. iPhone: at the left of the stats. Laptop: before the name, which moves over; the small line under the name goes. The header is no taller than in Play, and the stats, buttons and seal stay where they were. | Pass | Pass | |
+| 42 | Tap the frame: the picture chooser opens (on the iPhone: Photo Library, Take Photo or Choose File). Choose the tall photo: it shows in the frame, cut to a square that keeps the top of the photo, with a solid border and a small × at its corner. | Pass | Pass | |
+| 43 | Tap Done: in Play the picture stays and the × goes. Tapping the picture does nothing. | Pass | Pass | |
+| 44 | Tap Manage, then tap the picture: the chooser opens again. Choose the other photo: it replaces the first. | Pass | Pass | |
+| 45 | Tap the ×: the sheet asks "Remove the picture of your character?". Cancel keeps the picture. Tap × again, then Remove: the picture goes and the dashed frame is back. | Pass | Pass | |
+| 46 | Choose a picture again and wait two seconds: the 記 seal stamps (the sheet saved). Reload the page and open the character: the picture is there. | Pass | Pass | |
+| 47 | Open a different character, or start one with Create New Character: no picture; in Manage, the empty dashed frame. | Pass | Pass | |
+| 48 | (optional) Open the character with the picture, then ⋯ → Export JSON, and import that file on the Characters screen: the imported copy has the picture. | Pass | Pass | |
+| 49 | (optional) iPhone: turn the phone sideways, and tap Done and Manage a few times: the picture moves before the name, the header keeps its height, and the page does not jump. Turn it back: it returns beside the stats. Laptop: make the Edge window narrower (about half the screen) and do the same: the header does not grow when you tap Manage. | Not run | Not run | |
 
-**Decision:**
+**Decision:** Revise (10 December 2026). Every check passed (49, optional, not run). The owner asked for two
+additions: in Play, tapping the picture shows it enlarged in the middle of the screen; after choosing a photo in
+Manage, the same enlarged window opens with guide lines to pan and crop it (for example to the face), with OK to use
+it and Cancel to go back to the sheet unchanged. Both go on a mock-up board first.
