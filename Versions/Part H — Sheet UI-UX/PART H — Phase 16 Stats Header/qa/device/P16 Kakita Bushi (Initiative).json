@@ -1,0 +1,261 @@
+{
+ "schemaVersion": 7,
+ "fields": {
+  "f_ancestor": "",
+  "f_name": "P16 Kakita Bushi (Initiative)",
+  "f_clan": "Crane",
+  "f_family": "Kakita",
+  "f_school": "Kakita Bushi",
+  "f_gender": "",
+  "f_rank": "1",
+  "f_insightRank": "1",
+  "f_insightPts": "111",
+  "f_insightToNextRank": "39",
+  "f_insightBonus": "0",
+  "f_age": "",
+  "f_taint": "0",
+  "f_schoolsData": "[{\"name\":\"Kakita Bushi\",\"frozen\":false,\"frozenRank\":null,\"floorRank\":1,\"anchorInsightRank\":0}]",
+  "f_advancedSchoolData": "",
+  "f_familyApplied": "{\"family\":\"Kakita\",\"trait\":\"Agility\",\"amount\":1}",
+  "f_schoolApplied": "{\"school\":\"Kakita Bushi\",\"trait\":\"Reflexes\",\"amount\":1,\"skillGrants\":[{\"name\":\"Etiquette\",\"createdRow\":true},{\"name\":\"Iaijutsu\",\"createdRow\":true},{\"name\":\"Kenjutsu\",\"createdRow\":true},{\"name\":\"Kyujutsu\",\"createdRow\":true},{\"name\":\"Sincerity\",\"createdRow\":true},{\"name\":\"Tea Ceremony\",\"createdRow\":true}],\"affinity\":null,\"deficiencyElement\":null,\"monk\":null}",
+  "f_schoolAffinity": "",
+  "f_schoolDeficiencyElement": "",
+  "f_schoolTechGranted": "{\"school\":\"Kakita Bushi\",\"techs\":[\"The Way of the Crane\"]}",
+  "f_monkKihoElement": "",
+  "f_pathTaken": "{}",
+  "f_monkSpecialisation": "",
+  "f_honorRank": "6",
+  "f_honorPts": "5",
+  "f_gloryRank": "1",
+  "f_gloryPts": "0",
+  "f_statusRank": "1",
+  "f_statusPts": "0",
+  "f_xpTotal": "40",
+  "f_xpAdjust": "0",
+  "f_xpSpent": "11",
+  "f_xpRemain": "29",
+  "f_woundMultiplier": "2",
+  "f_setRuleOverrides": "",
+  "f_armorName": "",
+  "f_armorTN": "0",
+  "f_armorRed": "0",
+  "f_baseTN": "20",
+  "f_currentTN": "20",
+  "f_initiative": "4k3 +11",
+  "f_woundsTaken": "0",
+  "f_koku": "0",
+  "f_bu": "0",
+  "f_zeni": "0",
+  "f_appearance": "",
+  "f_personality": "",
+  "f_history": "",
+  "f_notes": ""
+ },
+ "rings": {
+  "air": "2",
+  "earth": "2",
+  "fire": "2",
+  "water": "2",
+  "void": "2"
+ },
+ "traits": {
+  "reflexes": "3",
+  "awareness": "2",
+  "stamina": "2",
+  "willpower": "2",
+  "agility": "3",
+  "intelligence": "2",
+  "strength": "2",
+  "perception": "2"
+ },
+ "traitsFree": {
+  "reflexes": "3",
+  "awareness": "2",
+  "stamina": "2",
+  "willpower": "2",
+  "agility": "3",
+  "intelligence": "2",
+  "strength": "2",
+  "perception": "2"
+ },
+ "voidFree": "2",
+ "voidCurrent": "2",
+ "spellUsed": {
+  "air": "0",
+  "earth": "0",
+  "fire": "0",
+  "water": "0",
+  "void": "0"
+ },
+ "spellBonusUsed": "0",
+ "skills": [
+  {
+   "name": "Etiquette",
+   "trait": "Awareness",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Iaijutsu",
+   "trait": "Reflexes",
+   "rank": "3",
+   "emph": "Focus",
+   "freeEmph": "Focus",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Kenjutsu",
+   "trait": "Agility",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Kyujutsu",
+   "trait": "Reflexes",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Sincerity",
+   "trait": "Awareness",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Tea Ceremony",
+   "trait": "Void",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Polearms",
+   "trait": "Agility",
+   "rank": "3",
+   "emph": "",
+   "freeEmph": "",
+   "school": false,
+   "freeFloor": "0"
+  }
+ ],
+ "weapons": [
+  {
+   "name": "Nagamaki",
+   "roll": "6k3",
+   "dmg": "4k3",
+   "size": "Large",
+   "notes": "",
+   "key": "Nagamaki",
+   "skill": "Polearms",
+   "dmgRoll": "4",
+   "dmgKeep": "3",
+   "keywords": "",
+   "manualAttack": false,
+   "manualDamage": false,
+   "arrowType": "",
+   "hand": "main"
+  }
+ ],
+ "equip": [
+  {
+   "name": "Light Armor",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  },
+  {
+   "name": "Sturdy Clothing",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  },
+  {
+   "name": "Daisho",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  },
+  {
+   "name": "any 1 weapon",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  },
+  {
+   "name": "Traveling Pack",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  },
+  {
+   "name": "10 koku",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Kakita Bushi"
+  }
+ ],
+ "adv": [],
+ "disadv": [],
+ "tech": [
+  {
+   "name": "The Way of the Crane",
+   "cost": "0",
+   "desc": "[School Technique — Rank 1, Kakita Bushi] Add twice your Iaijutsu Skill to Initiative rolls; while in the Center Stance (and the Round after), gain +1k1 plus your School Rank to attack and Focus rolls.",
+   "spellElement": "",
+   "spellMastery": "",
+   "spellKeywords": "",
+   "spellIsMaho": false,
+   "isMemorised": false,
+   "memorisationXpCost": ""
+  }
+ ],
+ "spellBonusUsedVisual": {
+  "air": "0",
+  "earth": "0",
+  "fire": "0",
+  "water": "0",
+  "void": "0"
+ },
+ "auditLog": [
+  {
+   "at": "2026-12-10T12:50:18.370Z",
+   "what": "XP spent",
+   "from": "0",
+   "to": "11"
+  },
+  {
+   "at": "2026-12-10T12:50:18.370Z",
+   "what": "Honor",
+   "from": "5.0",
+   "to": "6.5"
+  },
+  {
+   "at": "2026-12-10T12:50:18.370Z",
+   "what": "School",
+   "from": "",
+   "to": "Kakita Bushi"
+  },
+  {
+   "at": "2026-12-10T12:50:18.370Z",
+   "what": "Technique added",
+   "from": null,
+   "to": "The Way of the Crane"
+  }
+ ],
+ "schoolReviewVersion": 1
+}

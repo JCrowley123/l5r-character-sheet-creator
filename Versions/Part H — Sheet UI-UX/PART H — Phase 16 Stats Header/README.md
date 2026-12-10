@@ -89,4 +89,14 @@ stage above): `claude/p16-1` … `claude/p16-8`, served at `https://claude-p16-<
 - Full suite on 16.1 to 16.7 (B19.1's flat runner): the failures were the six older harnesses above plus the notice
   leaf, which refuses any sheet but the Phase 0 build (it was given a scratch copy). After the declared conditions, the
   six pass in full on the 16.1 to 16.8 build (11, 35, 17, 12, 23 and 25 checks).
+- Full suite on the 16.1 to 16.8 build (`7c8c1d1e`), B19.1's flat runner, 10 December: 7,669 of 7,856 passed in the run,
+  with three leaves failing at start-up because real Python was not first on PATH (the Store alias answered: Phase 13's
+  (Part K) Library, Release 5a's service-worker checks, Release 5b's notice checks). The run's log is kept as it is.
+  Those three, run again with the PATH set: 187/187, 61/61 and 12/12. Together: **7,929 of 7,929**, the expected total.
+- Previews: all eight deployed and checked to hold exactly their units (each page is the build plus the deploy's own
+  6,777 bytes).
+- Test characters for the device round, in `qa/device/`: the dense Kuni Shugenja (A03's), and the Kakita Bushi made
+  through the sheet's own controls by `qa/device/make-kakita.cjs` (Iaijutsu 3, Polearms 3, a Nagamaki). Imported
+  fresh on phone and laptop it shows "Always on: Kakita Bushi Technique +6 …; Polearms mastery (Rank 3) +5 …" and
+  Initiative 4k3 +11; after Next Round the Polearms part goes (4k3 +6).
 - Group QA, the device round and qualification follow the grouped QA process.
