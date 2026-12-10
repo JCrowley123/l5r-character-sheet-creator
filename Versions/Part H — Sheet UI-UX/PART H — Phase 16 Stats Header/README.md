@@ -118,7 +118,7 @@ words, in the chat; the Claude Doc holds whatever they entered there). Three com
 Also checked from the owner's screenshot: "Initiative Score: 36, 31 before bonuses, Polearms mastery +5" counts nothing
 twice (the score is `total - held + now`, Phase 4.5.35's (Part I) model).
 
-### The fixes board (round 1, published 10 December, answers pending)
+### The fixes board (round 1, published 10 December, answered the same day)
 
 - **Board:** <https://claude.ai/artifact/2vnsrCfsDyveSuPZvyBWZD>, a private artifact with an owner-only `answers` store
   (as the step 2 boards). Source `mockups/p16-fixes-board.html`, published form `mockups/p16-fixes-board-page.html`.
@@ -138,4 +138,18 @@ twice (the score is `total - held + now`, Phase 4.5.35's (Part I) model).
   `dependant-typing-harness.js`; plus 16.1's own.
 - Card 4, the 16.8 line under the row, one bonus per line, shorter words: the box goes from 20 px to 270 px (phone) and
   231 px (laptop). A new check pins the box's width while the line shows.
-- Answers are recorded only when the owner says they have answered; anything is built only on their later word.
+- **The owner's answers (10 December, read from the board's store after they said they had answered), all as
+  recommended, no notes:**
+
+  | Card | Answer |
+  |---|---|
+  | 1 · The Armor TN shield bigger, wider for two digits | Approve |
+  | 2 · Long names on a phone | C. Both: shrink (to three-quarters at most) and move Save |
+  | 3 · Save to the top of the ⋯ menu; a first blank sheet saves itself | Approve: a blank sheet saves itself |
+  | 4 · The 16.8 line under the Initiative row, one bonus per line | Approve |
+
+  Options not chosen, kept for the record (card 2): A shrink only (about 19 letters; the longest name tried still cut),
+  B Save into ⋯ only (about 19 letters at full size; same), D two lines (header 148 px for long names only), E its own
+  line (whole width, but every header 168 px). Card 3: opening Create New Character when there are no characters (the
+  blank sheet would stay reachable from the Sheet tab, so it closes the gap less surely); keeping Save in the header.
+- Nothing built yet: the fixes are built only on the owner's later word.
