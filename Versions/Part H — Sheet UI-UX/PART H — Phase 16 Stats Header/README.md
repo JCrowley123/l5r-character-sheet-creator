@@ -132,7 +132,11 @@ Those eight are left as they were, as the device round's record. The fixes round
   `S-FADES-AFTER-READY-AND-5S` (fade within 250 to 1,500 ms) missed once under the suite's load; alone on the same
   build it passed 3 runs of 3, so it is timing, not these units; the check is unchanged.
 - Removal chain on build `b8a059a8`: all nine units off gives B19.1's `33ac9cd3` byte for byte.
-- Full suite on build `b8a059a8`: running.
+- Full suite on build `b8a059a8`, 10 December (B19.1's flat runner, 238 leaves): **7,929 of 7,929**, every leaf
+  passing, the splash check included. With the phase's own harnesses (34, 16, 10, 13, 8, 12, 7, 16 and 23 checks):
+  139 more, all passing.
+- Preview `claude/p16-10` re-pushed at `4c874169`: the page is build `b8a059a8` plus the deploy's own 6,777 bytes
+  (17,987,555).
 
 ## The device round (10 December 2026)
 
