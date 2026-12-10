@@ -28,5 +28,17 @@
   "school": "Usagi Bushi",
   "code": "v2|magic:2|complexity:2|niche:1|approach:0|fight:6|ambition:0|home:3|rules:1|bushido:4|faith:1|companion:5|death:2",
   "note": "Recorded 1 December 2026 (evening). The page showed Doji Magistrate first; Usagi Bushi scored 9 points (29th in the prototype)."
+ },
+ {
+  "who": "Player 4",
+  "school": "Kakita Bushi",
+  "code": "v2|magic:2|complexity:0|niche:0|approach:0|fight:1|ambition:1|home:1|rules:1|bushido:3|faith:1|companion:3|death:3",
+  "note": "Recorded 10 December 2026. A different player from Player 1. The page showed Suzume Bushi first and Kakita Bushi second (both best matches), then Mirumoto Bushi, Daidoji Iron Warrior, Seppun Guardsman and Shiba Bushi."
+ },
+ {
+  "who": "Player 5",
+  "school": "Shiba Bushi",
+  "code": "v2|magic:1|complexity:1|niche:1|approach:0|fight:6|ambition:0|home:3|rules:1|bushido:0|faith:0|companion:3|death:0",
+  "note": "Recorded 10 December 2026. The page showed Shiba Bushi first (the only best match), then Seppun Guardsman, Yotsu Bushi School, Doji Magistrate and Daidoji Iron Warrior."
  }
 ]

@@ -152,3 +152,30 @@ known-characters.json and record them here until we know what the School is.
 | Recorded | Player wanted | Code | What happened |
 |---|---|---|---|
 | 3 December 2026 | Togashi Chronicler (not one of the app's 105 Schools; the only web mention is a fan document in 5th edition terms, source unconfirmed) | v2\|magic:1\|complexity:2\|niche:1\|approach:2\|fight:4\|ambition:3\|home:9\|rules:2\|bushido:4\|faith:1\|companion:5\|death:3 | Nearest School, the Togashi Tattooed Order, was 4th in the prototype and 3rd on the page (Also worth a look); first was Tengoku's Fist, 38.7 to 36.0. "On the road" decided it (Tengoku's Fist +3.7, Togashi 0): with "mountains" or "no preference" the Togashi comes first; giving back the road home that Rule B removed still leaves it 3rd. Honesty and informants scored only for investigators. |
+
+## Players 4 and 5 (10 December 2026)
+
+Two more group codes, recorded in known-characters.json (seven in all). The group test now passes 4 of 7: only Player
+3's three Usagi tries miss.
+
+- **Player 4, Kakita Bushi** (a different player from Player 1): Kakita 2nd, Suzume Bushi 1st (33.1 to 35.9), the same
+  as Player 1. Suzume won on "Keep it simple" (+3: Suzume is rated Straightforward, Kakita "Some extra") and on the
+  duelling answers, where Suzume's thin rating gets the bigger evening-out boost (fight 12.7 to 9.9). So both Kakita
+  players so far got Suzume first: the 1 December finding is confirmed.
+- **Player 5, Shiba Bushi:** first, as the player wanted (38.4; the Seppun Guardsman next at 29.8).
+
+**Measured, nothing applied.** Where Kakita ranks for the two Kakita codes:
+
+| Version | Player 1 | Player 4 |
+|---|---|---|
+| Finder as it is | 2nd | 2nd |
+| With the five held labels (Suzume + scholar among them) | 1st | 2nd (34.7 to 33.1) |
+| With the five labels and the held Suzume complexity change (Rule C, Core Rulebook p.225, held 30 November) | 1st | 1st |
+
+That last version, eight-seed means against the finder as it is: best match 64.33→64.61%, top six 81.66→81.74%, early
+exit 78.12→78.20%, first place 50.05→50.92%; Kakita-seekers get Kakita first 17→65% (48% with the labels alone),
+Mirumoto Bushi 62→82%, Suzume 94→86%; group ranks Player 1 1st, Player 2 5th, Player 3 39th, 9th, 15th, Player 4 1st,
+Player 5 1st. **It fails one test on the fixed seed: alphabetical bias 0.1516 against a mark of 0.15.** Over eight
+seeds it averages 0.141 (range 0.130–0.152), against 0.138 for the labels alone, so the miss is within seed noise; but
+the rule is checked on the fixed seed, so as it stands this version does not qualify. The five labels alone still pass
+every test.
