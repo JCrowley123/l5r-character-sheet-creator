@@ -134,5 +134,10 @@ agreed on 10 December.
 
 ## Comments
 
+**Owner, 10 December 2026 (in the chat):** every check passed as described. Three comments, put on a board of fixes
+(<https://claude.ai/artifact/2vnsrCfsDyveSuPZvyBWZD>) before anything is built: the Armor TN shield looks cramped at
+two digits (16.1); long names cut with "…" look messy and cramped (16.1); the 16.8 "Always on" line looks cramped
+and messy (16.8: the line squeezes the Initiative box; see the phase README, "The device round").
+
 Anything that looks wrong, or a change you want on a Revise: write it here, in the Comments column, or comment on the
 row.

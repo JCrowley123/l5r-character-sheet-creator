@@ -100,3 +100,42 @@ stage above): `claude/p16-1` … `claude/p16-8`, served at `https://claude-p16-<
   fresh on phone and laptop it shows "Always on: Kakita Bushi Technique +6 …; Polearms mastery (Rank 3) +5 …" and
   Initiative 4k3 +11; after Next Round the Polearms part goes (4k3 +6).
 - Group QA, the device round and qualification follow the grouped QA process.
+
+## The device round (10 December 2026)
+
+The owner ran the round on the eight previews with the two test characters. **Every check passed as described** (their
+words, in the chat; the Claude Doc holds whatever they entered there). Three comments, none a failed check:
+
+1. **16.1, the Armor TN shield** reads well in single digits but looks cramped in double digits; bigger, or growing with
+   the number.
+2. **16.1, long names** cut short with "…" look messy and cramped; is there another way? The owner leans towards a blend
+   of shrinking long names to about three-quarters size and moving Save into the ⋯ menu, aiming for a sheet that is as
+   easy and natural to use as possible.
+3. **16.8, the "Always on" line** looks cramped and messy. Cause found (my mistake in 16.8): `display()` puts the line
+   after `#f_initiative` *inside* its flex row (`field.after(line)`), so the box is squeezed to 20 px and the roll
+   (4k3 +11) cannot be seen on a phone. 16.8's harness did not check the box's width.
+
+Also checked from the owner's screenshot: "Initiative Score: 36, 31 before bonuses, Polearms mastery +5" counts nothing
+twice (the score is `total - held + now`, Phase 4.5.35's (Part I) model).
+
+### The fixes board (round 1, published 10 December, answers pending)
+
+- **Board:** <https://claude.ai/artifact/2vnsrCfsDyveSuPZvyBWZD>, a private artifact with an owner-only `answers` store
+  (as the step 2 boards). Source `mockups/p16-fixes-board.html`, published form `mockups/p16-fixes-board-page.html`.
+- Made by `qa/mockup/fixes.cjs` (pictures and `fixes.json`, drawn in the test browser only, on build `7c8c1d1e`) and
+  `qa/mockup/build_board.py` (asserts every number it quotes). Light checks `qa/mockup/board-checks.json`: phone and
+  laptop, light and dark, no errors, no sideways scroll, 18 pictures, 4 answers: pass.
+- Card 1, the shield: 20 × 22 px today (two digits leave 3.3 to 4.2 px); after, 26 × 29 px, 33 px wide for two digits
+  (about 15 px of room). Header height unchanged (142 px phone, 96 px laptop).
+- Card 2, long names on a phone (the laptop has room for about 37 letters): today 162 px, about 15 letters. A shrink to
+  three-quarters about 19; B Save into ⋯ 214 px, about 19 at full size; **C both (recommended, the owner's leaning)
+  about 26**, all four names tried fit, header 142 px; D two lines, 148 px for long names; E own line, 168 px always.
+- Card 3, Save into the ⋯ menu (revises Phase 12.8 (Part K)): the first-use gap was measured (a name typed on the blank
+  sheet with no characters saved: nothing stored after 3 s). Recommended: the blank sheet saves itself from its first
+  change; the 記 seal stamps on every save, not only on a pressed Save. Six earlier harnesses press or measure Save on
+  screen and would get declared changes: Phase 11's and 12.8's (Part K) `characters-harness.js` and `toolbar-harness.js`,
+  B18's `button-names-harness.js`, A08's `quick-tap-undo-harness.js`, and the bugfixes' `cfs-sync-harness.js` and
+  `dependant-typing-harness.js`; plus 16.1's own.
+- Card 4, the 16.8 line under the row, one bonus per line, shorter words: the box goes from 20 px to 270 px (phone) and
+  231 px (laptop). A new check pins the box's width while the line shows.
+- Answers are recorded only when the owner says they have answered; anything is built only on their later word.

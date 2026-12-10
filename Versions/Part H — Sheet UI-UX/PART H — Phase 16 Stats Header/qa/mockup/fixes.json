@@ -1,0 +1,676 @@
+{
+ "source_sha256": "7c8c1d1e21bc0b3424fd6aaf8929889e4a202c688ee156931e5c5bd5e2576e71",
+ "source_bytes": 17970994,
+ "captured_utc": "2026-12-10T16:32:06.497Z",
+ "errors": [],
+ "measured": {
+  "phone": {
+   "tnNow": "7",
+   "shield": {
+    "now": {
+     "topbar": 142,
+     "tn": {
+      "7": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 8.7,
+       "room": 11.3
+      },
+      "15": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 15.8,
+       "room": 4.2
+      },
+      "20": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 16.7,
+       "room": 3.3
+      },
+      "45": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 16.3,
+       "room": 3.7
+      }
+     }
+    },
+    "after": {
+     "topbar": 142,
+     "tn": {
+      "7": {
+       "shield": {
+        "w": 26,
+        "h": 29
+       },
+       "digits": 9.4,
+       "room": 16.6
+      },
+      "15": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 16.9,
+       "room": 16.1
+      },
+      "20": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 17.9,
+       "room": 15.1
+      },
+      "45": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 17.5,
+       "room": 15.5
+      }
+     }
+    }
+   },
+   "names": {
+    "now": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Kakita Toshimoko": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": true,
+      "topbar": 142
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": true,
+      "topbar": 142
+     }
+    },
+    "shrink": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Kakita Toshimoko": {
+      "font": 16.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 13.92,
+      "width": 162,
+      "lines": 1,
+      "cut": true,
+      "topbar": 142
+     }
+    },
+    "save": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Kakita Toshimoko": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": true,
+      "topbar": 142
+     }
+    },
+    "blend": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Kakita Toshimoko": {
+      "font": 17.92,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 15.42,
+      "width": 214,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     }
+    },
+    "wrap": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 1,
+      "cut": false,
+      "topbar": 142
+     },
+     "Kakita Toshimoko": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 2,
+      "cut": false,
+      "topbar": 148
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 17.92,
+      "width": 162,
+      "lines": 2,
+      "cut": false,
+      "topbar": 148
+     }
+    },
+    "ownline": {
+     "Doji Ayame": {
+      "font": 17.92,
+      "width": 366,
+      "lines": 1,
+      "cut": false,
+      "topbar": 168
+     },
+     "Bayushi Kachiko": {
+      "font": 17.92,
+      "width": 366,
+      "lines": 1,
+      "cut": false,
+      "topbar": 168
+     },
+     "Kakita Toshimoko": {
+      "font": 17.92,
+      "width": 366,
+      "lines": 1,
+      "cut": false,
+      "topbar": 168
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 17.92,
+      "width": 366,
+      "lines": 1,
+      "cut": false,
+      "topbar": 168
+     }
+    }
+   },
+   "letters": {
+    "now": {
+     "width": 162,
+     "full": 15,
+     "small": 19
+    },
+    "shrink": {
+     "width": 162,
+     "full": 15,
+     "small": 19
+    },
+    "save": {
+     "width": 214,
+     "full": 19,
+     "small": 26
+    },
+    "blend": {
+     "width": 214,
+     "full": 19,
+     "small": 26
+    },
+    "wrap": {
+     "width": 162,
+     "full": 15,
+     "small": 19
+    },
+    "ownline": {
+     "width": 366,
+     "full": 35,
+     "small": 46
+    }
+   },
+   "menu_now": [
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "menu_blend": [
+    "Save",
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "ibCardOpen": true,
+   "ib": {
+    "now": {
+     "box": 20,
+     "boxValue": "4k3 +11",
+     "row": 90,
+     "lineInRow": true,
+     "line": "Always on: Kakita Bushi Technique +6 (twice your Iaijutsu Rank (3), Core p.109); Polearms mastery (Rank 3) +5 (+5 to your Initiative Score in Round 1, with a polearm in your Weapons list, Core p.142)",
+     "die": 40
+    },
+    "area": {
+     "x": 38,
+     "y": 424.109375,
+     "width": 314,
+     "height": 241.828125
+    },
+    "after": {
+     "box": 270,
+     "boxValue": "4k3 +11",
+     "row": 40,
+     "lineInRow": false,
+     "line": "Always onKakita Bushi Technique +6: twice your Iaijutsu Rank (3), Core p.109Polearms mastery +5: Round 1, with a polearm listed, Core p.142",
+     "die": 40
+    }
+   }
+  },
+  "laptop": {
+   "tnNow": "7",
+   "shield": {
+    "now": {
+     "topbar": 96,
+     "tn": {
+      "7": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 8.7,
+       "room": 11.3
+      },
+      "15": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 15.8,
+       "room": 4.2
+      },
+      "20": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 16.7,
+       "room": 3.3
+      },
+      "45": {
+       "shield": {
+        "w": 20,
+        "h": 22
+       },
+       "digits": 16.3,
+       "room": 3.7
+      }
+     }
+    },
+    "after": {
+     "topbar": 96,
+     "tn": {
+      "7": {
+       "shield": {
+        "w": 26,
+        "h": 29
+       },
+       "digits": 9.4,
+       "room": 16.6
+      },
+      "15": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 16.9,
+       "room": 16.1
+      },
+      "20": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 17.9,
+       "room": 15.1
+      },
+      "45": {
+       "shield": {
+        "w": 33,
+        "h": 29
+       },
+       "digits": 17.5,
+       "room": 15.5
+      }
+     }
+    }
+   },
+   "names": {
+    "now": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     }
+    },
+    "shrink": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     }
+    },
+    "save": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     }
+    },
+    "blend": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     }
+    },
+    "wrap": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 397,
+      "lines": 1,
+      "cut": false,
+      "topbar": 96
+     }
+    },
+    "ownline": {
+     "Doji Ayame": {
+      "font": 22.4,
+      "width": 1408,
+      "lines": 1,
+      "cut": false,
+      "topbar": 144
+     },
+     "Bayushi Kachiko": {
+      "font": 22.4,
+      "width": 1408,
+      "lines": 1,
+      "cut": false,
+      "topbar": 144
+     },
+     "Kakita Toshimoko": {
+      "font": 22.4,
+      "width": 1408,
+      "lines": 1,
+      "cut": false,
+      "topbar": 144
+     },
+     "Hida Yakamo no Kazuhiro": {
+      "font": 22.4,
+      "width": 1408,
+      "lines": 1,
+      "cut": false,
+      "topbar": 144
+     }
+    }
+   },
+   "letters": {
+    "now": {
+     "width": 397,
+     "full": 37,
+     "small": 50
+    },
+    "shrink": {
+     "width": 397,
+     "full": 37,
+     "small": 50
+    },
+    "save": {
+     "width": 397,
+     "full": 37,
+     "small": 50
+    },
+    "blend": {
+     "width": 397,
+     "full": 37,
+     "small": 50
+    },
+    "wrap": {
+     "width": 397,
+     "full": 37,
+     "small": 50
+    },
+    "ownline": {
+     "width": 1408,
+     "full": 56,
+     "small": 56
+    }
+   },
+   "menu_now": [
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "menu_blend": [
+    "Save",
+    "Print",
+    "Export JSON",
+    "History"
+   ],
+   "ibCardOpen": true,
+   "ib": {
+    "now": {
+     "box": 20,
+     "boxValue": "4k3 +11",
+     "row": 90,
+     "lineInRow": true,
+     "line": "Always on: Kakita Bushi Technique +6 (twice your Iaijutsu Rank (3), Core p.109); Polearms mastery (Rank 3) +5 (+5 to your Initiative Score in Round 1, with a polearm in your Weapons list, Core p.142)",
+     "die": 34
+    },
+    "area": {
+     "x": 446.5,
+     "y": 327.5,
+     "width": 268.5,
+     "height": 242.9375
+    },
+    "after": {
+     "box": 231,
+     "boxValue": "4k3 +11",
+     "row": 37,
+     "lineInRow": false,
+     "line": "Always onKakita Bushi Technique +6: twice your Iaijutsu Rank (3), Core p.109Polearms mastery +5: Round 1, with a polearm listed, Core p.142",
+     "die": 34
+    }
+   }
+  },
+  "firstUse": {
+   "before": {
+    "stored": 0,
+    "characters": null,
+    "listShown": false
+   },
+   "after": {
+    "stored": 0
+   }
+  }
+ }
+}
