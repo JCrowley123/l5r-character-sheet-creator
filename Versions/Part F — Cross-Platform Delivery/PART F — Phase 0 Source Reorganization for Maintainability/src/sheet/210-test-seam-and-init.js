@@ -1118,6 +1118,9 @@
   // PART H PHASE 15.2.15.1 BEGIN keeps-pace-seam
   if(typeof KP151 === 'object' && KP151) Object.assign(window.__L5R_TEST__, {KP151, SEARCH_KEEPS_PACE_ENABLED});
   // END KP151 keeps-pace-seam
+  // PART H PHASE 16.1 BEGIN stats-header-seam
+  if(typeof SH161 === 'object' && SH161) Object.assign(window.__L5R_TEST__, {SH161, STATS_HEADER_ENABLED});
+  // END SH161 stats-header-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

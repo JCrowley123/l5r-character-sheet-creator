@@ -1,0 +1,191 @@
+/* PART H PHASE 16.1 — Phase 16, unit 16.1: your stats under your name (the step 2 board, round 2 cards 1 and 2,
+   approved by the owner on 10 December 2026). The header is drawn in the sheet's own materials: no boxes, the sheet's
+   small uppercase labels and hairlines, the Void card's dots, an ink shield round Armor TN, and a small copy of the
+   Combat page's wound track in the track's own colours. Phone (820 px and narrower): the name and its buttons on one
+   line, a long name ending in "…", and the stats on two lines under the name row's hairline. Laptop: the stats in the
+   name row's middle. Every rule waits for body.sh161-on, which the unit's fragment sets. Screen only. */
+html body.sh161-on #sh161Header {
+  color: var(--ink);
+}
+html body.sh161-on .sh161-band {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+html body.sh161-on .sh161-stats {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+}
+html body.sh161-on .sh161-s {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 0 14px;
+  border-left: 1px solid var(--car-hairline, var(--line));
+  line-height: 1.1;
+  gap: 1px;
+  color: var(--ink);
+  text-align: left;
+}
+html body.sh161-on .sh161-s[hidden] {
+  display: none;
+}
+html body.sh161-on .sh161-l {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 10px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  line-height: 1.15;
+}
+html body.sh161-on .sh161-v {
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 700;
+  font-size: 17px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 1.15;
+  min-height: 24px;
+}
+html body.sh161-on .sh161-v.sh161-hurt {
+  color: #8f2e24;
+}
+html body.sh161-on .sh161-track {
+  display: flex;
+  height: 6px;
+  margin-top: 2px;
+  width: 100%;
+  max-width: 96px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--car-hairline, var(--line));
+}
+html body.sh161-on .sh161-seg {
+  flex: 1;
+  height: 100%;
+  border-right: 1px solid var(--card, #fff);
+}
+html body.sh161-on .sh161-seg:last-child {
+  border-right: 0;
+}
+html body.sh161-on .sh161-seg.sev-ok { background: rgba(124,106,63,.20); }
+html body.sh161-on .sh161-seg.sev-ok.current { background: var(--earth-color); }
+html body.sh161-on .sh161-seg.sev-warn { background: rgba(169,132,63,.22); }
+html body.sh161-on .sh161-seg.sev-warn.current { background: var(--gold); }
+html body.sh161-on .sh161-seg.sev-danger { background: rgba(163,51,42,.18); }
+html body.sh161-on .sh161-seg.sev-danger.current { background: #a3332a; }
+html body.sh161-on .sh161-seg.sev-out { background: rgba(42,36,32,.16); }
+html body.sh161-on .sh161-seg.sev-out.current { background: var(--ink); }
+html body.sh161-on .sh161-shield {
+  position: relative;
+  width: 20px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  font-size: 13.5px;
+}
+html body.sh161-on .sh161-shield svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+html body.sh161-on .sh161-tn {
+  position: relative;
+}
+html body.sh161-on .sh161-pips {
+  display: flex;
+  gap: 3px;
+}
+html body.sh161-on .sh161-pips b {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--void-slot-color);
+}
+html body.sh161-on .sh161-pips b.off {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--void-slot-color);
+}
+html body.sh161-on .sh161-num {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Laptop: in the name row's middle. */
+html body.sh161-on .sh161-wrap.sh161-laptop {
+  flex: 0 1 auto;
+  margin: 0 auto;
+  padding: 0 12px;
+  min-width: 0;
+}
+html body.sh161-on .sh161-laptop .sh161-s:first-child {
+  border-left: 0;
+}
+html body.sh161-on.car-active .car-topbar .titlebar {
+  align-items: center;
+}
+
+/* Phone: the name row on one line; the stats on two lines under its hairline. */
+@media (max-width: 820px) {
+  html body.sh161-on.car-active .car-topbar .titlebar {
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+  }
+  html body.sh161-on.car-active .car-topbar .titlebar > div:first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  html body.sh161-on.car-active #headerName {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  html body.sh161-on .sh161-wrap.sh161-phone {
+    margin: 1px 0 0;
+  }
+  html body.sh161-on .sh161-phone .sh161-band {
+    gap: 10px;
+  }
+  html body.sh161-on .sh161-phone .sh161-stats {
+    grid-auto-flow: row;
+    grid-template-columns: 1.35fr 1fr 1fr;
+    row-gap: 4px;
+    align-items: start;
+  }
+  html body.sh161-on .sh161-phone .sh161-s {
+    padding: 0 8px;
+  }
+  html body.sh161-on .sh161-phone .sh161-s:nth-child(3n+1) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  html body.sh161-on .sh161-phone .sh161-l {
+    font-size: 9.5px;
+  }
+  html body.sh161-on .sh161-phone .sh161-v {
+    font-size: 16px;
+    min-height: 22px;
+  }
+  html body.sh161-on .sh161-phone .sh161-track {
+    max-width: 104px;
+  }
+  html body.sh161-on .sh161-phone .sh161-num {
+    font-size: 14px;
+  }
+}
+
+@media print {
+  html body.sh161-on #sh161Header {
+    display: none !important;
+  }
+}

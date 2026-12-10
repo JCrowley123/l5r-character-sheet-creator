@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
+  "expect_sha256": "feb8bffea3e6cfb62b1755a4b5a01ece20a983c1db0ebb285ec2ec47bf8c66b5",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -218,6 +218,7 @@
     { "file": "src/css/1171-print-no-empty-panels.css", "note": "PART H PHASE 15.2.24 - Release 15b B12.6, Combat's empty Stance and Void panels leave the paper" },
     { "file": "src/css/1172-no-footer.css", "note": "PART H PHASE 15.2.25 - Release 15b B13, the footer leaves the Background page and the paper" },
     { "file": "src/css/1173-no-tab-bar-mon.css", "note": "PART H PHASE 15.2.26 - Release 15b B13.1, the Clan mon leaves the tab bar" },
+    { "file": "src/css/1174-stats-header.css", "note": "PART H PHASE 16.1 - Phase 16 (stats header) 16.1, your key stats under your name on every page (phone and laptop)" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -600,6 +601,7 @@
     { "file": "src/sheet/209.9999999999999999999987-feat-no-footer.js", "note": "PART H PHASE 15.2.25 - Release 15b B13, the footer leaves the Background page and the paper" },
     { "file": "src/sheet/209.9999999999999999999988-feat-no-tab-bar-mon.js", "note": "PART H PHASE 15.2.26 - Release 15b B13.1, the Clan mon leaves the tab bar" },
     { "file": "src/sheet/209.9999999999999999999989-feat-search-keeps-pace.js", "note": "PART H PHASE 15.2.15.1 - Release 15b B19.1, Search keeps up with typing (step 1 after Phase 15); marked blocks in Search's page, the filters page and B19's fragment ask it" },
+    { "file": "src/sheet/209.9999999999999999999991-feat-stats-header.js", "note": "PART H PHASE 16.1 - Phase 16 (stats header) 16.1, your key stats under your name on every page (phone and laptop)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
