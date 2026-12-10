@@ -5,7 +5,8 @@ separate, explicit step (--push), and only these preview branches are pushed, ne
    python -X utf8 previews.py            make the branches (local only)
    python -X utf8 previews.py --push     push them to origin (Cloudflare Pages builds each one)
    --only 16.10[,16.x]                   make or push only those units' branches (the fixes round, 10 December 2026,
-                                         added 16.10's and left the device round's eight as they were)"""
+                                         added 16.10's and left the device round's eight as they were; release 16b
+                                         added 16.9's, the picture, which comes last in the chain)"""
 import json, subprocess, sys, tempfile, shutil, hashlib
 from pathlib import Path
 from units import U, PHASE_DIR, STAGES, V
@@ -13,7 +14,7 @@ from units import U, PHASE_DIR, STAGES, V
 REPO = V.parent
 P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — Phase 0 Source Reorganization for Maintainability'
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
-units = [u for u in U if u['release'] == '16a']
+units = list(U)   # 16.1-16.8 and 16.10 (release 16a), then 16.9 (release 16b), in chain order
 branches = ['claude/p16-' + u['id'].split('.')[1] for u in units]
 only = None
 if '--only' in sys.argv:

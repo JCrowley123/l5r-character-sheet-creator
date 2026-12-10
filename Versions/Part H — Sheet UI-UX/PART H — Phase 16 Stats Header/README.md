@@ -35,11 +35,13 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 | [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
 | [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each saying why (question 7 option 1); after the fixes, under the Initiative row, one per line | 16 |
 | [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 23 |
-| 16.9 The character picture | Release 16b; not built yet | — |
+| [16.9](16.9%20—%20The%20Character%20Picture/) The character picture | Release 16b: a picture of your character in the header, shown only once you choose one. In Manage a dashed "Add picture" frame takes its place (phone: left of the stats; laptop: before the name); tap to choose, × to remove. Saved small with the character; Export JSON carries it | 36 |
 
 **Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
 hides Phase 2's (Part H) Quick Access, declared in Phase 2's `ROLLBACK.md`. 16.10 depends on Phase 12.8 (Part K)'s ⋯
-menu and Phase 11 (Part K)'s autosave, declared in both phases' `ROLLBACK.md`. 16.8 routes through Feature 4.5.15's
+menu and Phase 11 (Part K)'s autosave, declared in both phases' `ROLLBACK.md`. 16.9 depends on 16.1 (the picture goes
+into the header) and softly uses Phase 12 (Part K)'s modes, Phase 11 (Part K)'s autosave and 16.10's first save, each
+through a guard; declared in all four `ROLLBACK.md` files. 16.8 routes through Feature 4.5.15's
 pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at seven seats. Details in each unit's
 `ROLLBACK.md`.
 
@@ -50,14 +52,16 @@ pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at se
 | Phone top bar with the header | 142 px | 142 px (mock-up) |
 | Laptop top bar with the header | 96 px (97 px before the header) | 85 px in the mock-up; the header adds no height |
 | With the fight line, phone / laptop | 189 px / 127 px | 169 px / 112 px; about 20 px of the difference is the sheet's own "Round 2." status message in the toolbar, not the header |
+| With the picture (16.9; after the fixes, status line cleared), phone / laptop | 142 px / 100.61 px in Play with none, Manage with the frame, and Manage and Play with a picture | The picture adds no height (16.9's `HEADER-HEIGHT-SAME` holds all four to 0.01 px) |
 
 ## Removal
 
 `qa/build/chain.py` copies the Phase 0 tree to a scratch folder and takes the units off newest first, each with its own
 `qa/remove-phase.py` (generated from Release 15b B13's by `qa/build/make_removers.py`), rebuilding after each. With
-16.1 to 16.8 and 16.10 in (after the fixes), taking all nine off rebuilds **byte-identical to B19.1 as live**
-(`33ac9cd3`, 17,918,876 bytes). The stages, as measured on that run (10 December, after the fixes; the device round's
-own stages are in git history, commit `5580b57f`):
+16.1 to 16.8, 16.10 and 16.9 in (release 16b), taking all ten off rebuilds **byte-identical to B19.1 as live**
+(`33ac9cd3`, 17,918,876 bytes). The stages, as measured on that run (10 December, with 16.9; the device round's
+own stages are in git history, commit `5580b57f`). Taking 16.9 off gives the fixes round's build, `b8a059a8`, byte for
+byte:
 
 | Stage | Units in, up to | SHA-256 | Bytes |
 |---|---|---|---|
@@ -70,9 +74,11 @@ own stages are in git history, commit `5580b57f`):
 | 6 | 16.6 | `c4c85dfaf562` | 17,960,625 |
 | 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
 | 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
-| 9 | 16.10 (the build) | `b8a059a85d46` | 17,980,778 |
+| 9 | 16.10 (release 16a, the fixes round's build) | `b8a059a85d46` | 17,980,778 |
+| 10 | 16.9 (the build) | `441dcd96d78d` | 17,994,497 |
 
-`qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes): 16.2 to 16.8 and 16.10 exit 0; 16.1 exits 1 with every hit inside 16.2's,
+`qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes; 16.9 on 10 December): 16.2 to 16.8, 16.10 and 16.9
+exit 0; 16.1 exits 1 with every hit inside 16.2's,
 16.3's or 16.4's own blocks (the declared dependency). The units are entered in `QA — Removal Chain Registry`.
 
 ## Checks in other phases' harnesses (declared)

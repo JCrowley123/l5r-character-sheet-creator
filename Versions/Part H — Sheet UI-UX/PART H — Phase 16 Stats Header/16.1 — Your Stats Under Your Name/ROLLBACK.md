@@ -39,6 +39,7 @@ It adds no save field and no storage key. Its names: `STATS_HEADER_ENABLED`, `SH
 
 - **Units 16.2, 16.3 and 16.4 depend on this unit** (hard): each installs only while `SH161.installed`. Remove them first (the removal chain does). 16.3 then brings Quick Access back by itself.
 - **Unit 16.8** soft: it fixes `#f_initiative` before the header reads it; without the header it still works.
+- **Unit 16.9 depends on this unit** (hard): the picture goes into the header (`SH161.band` on a phone, before the name on a laptop) and installs only while `SH161.installed`. Remove it first (the removal chain does).
 
 ## Device-round fixes (owner's board, 10 December 2026)
 

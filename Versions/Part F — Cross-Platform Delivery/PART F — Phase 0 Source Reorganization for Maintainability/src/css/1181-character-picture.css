@@ -1,0 +1,118 @@
+/* PART H PHASE 16.9 — Phase 16, unit 16.9: the character picture (the step 2 board, round 2 card 3, with the owner's
+   two points of 10 December 2026: its own removable part, shown only once chosen). A square framed in the 記 seal's
+   colour: 54 px on a phone, at the left of the stats; 45 px on a laptop, before the name (the board drew 46; the laptop's
+   stats are 45.5 px tall, so 46 made the header half a pixel taller). With no picture it shows only
+   in Manage, as a dashed "Add picture" frame; in Play nothing shows. Every rule waits for body.cp169-on, which the
+   unit's fragment sets. Screen only. */
+html body.cp169-on .cp169 {
+  position: relative;
+  flex: 0 0 auto;
+  width: 45px;
+  height: 45px;
+}
+html body.cp169-on .cp169.cp169-phone {
+  width: 54px;
+  height: 54px;
+}
+html body.cp169-on .cp169.cp169-laptop {
+  margin-right: 12px;
+  align-self: center;
+}
+html body.cp169-on.pm12-play .cp169:not(.cp169-has) {
+  display: none;
+}
+html body.cp169-on .cp169-frame {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 2px dashed var(--shu);
+  border-radius: 8px;
+  background: rgba(163, 51, 42, .04);
+  color: var(--shu);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: none;
+  min-height: 0;
+  min-width: 0;
+}
+html body.cp169-on .cp169.cp169-has .cp169-frame {
+  border-style: solid;
+}
+html body.cp169-on.pm12-play .cp169-frame {
+  cursor: default;
+}
+html body.cp169-on .cp169-img {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+html body.cp169-on .cp169.cp169-has .cp169-img {
+  display: block;
+}
+html body.cp169-on .cp169-add {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 8.5px;
+  line-height: 1.05;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-align: center;
+}
+html body.cp169-on .cp169-add svg {
+  width: 20px;
+  height: 20px;
+}
+html body.cp169-on .cp169-laptop .cp169-add svg {
+  width: 16px;
+  height: 16px;
+}
+html body.cp169-on .cp169.cp169-has .cp169-add {
+  display: none;
+}
+html body.cp169-on .cp169-remove {
+  display: none;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--shu);
+  border-radius: 50%;
+  background: var(--paper, #fff);
+  color: var(--shu);
+  font-size: 15px;
+  line-height: 19px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: none;
+}
+html body.cp169-on:not(.pm12-play) .cp169.cp169-has .cp169-remove {
+  display: block;
+}
+html body.cp169-on .cp169 input[type="file"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+@media print {
+  html body.cp169-on .cp169 {
+    display: none !important;
+  }
+}

@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "b8a059a85d464f2d67ac08c3d040d80205ba53bbc0ea50185a8c7331f211ce22",
+  "expect_sha256": "441dcd96d78d3337342a91f06d2d02415d558a8a8f5969a7f5c101c90c553ea3",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -225,6 +225,7 @@
     { "file": "src/css/1178-combat-i-end.css", "note": "PART H PHASE 16.5 - Phase 16 (stats header) 16.5, Armor & TN's and Weapons' i at the right end of their headings" },
     { "file": "src/css/1179-one-stance-i.css", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
     { "file": "src/css/1180-initiative-bonuses.css", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
+    { "file": "src/css/1181-character-picture.css", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -616,6 +617,7 @@
     { "file": "src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js", "note": "PART H PHASE 16.7 - Phase 16 (stats header) 16.7, wound penalties no longer lower Initiative rolls (audit question 2, option 1)" },
     { "file": "src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/sheet/209.9999999999999999999999-feat-save-in-menu.js", "note": "PART H PHASE 16.10 - Phase 16 (stats header) 16.10, Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save (device-round fixes board)" },
+    { "file": "src/sheet/209.99999999999999999999991-feat-character-picture.js", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

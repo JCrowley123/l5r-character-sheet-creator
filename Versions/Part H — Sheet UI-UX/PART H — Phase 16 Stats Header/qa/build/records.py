@@ -40,7 +40,9 @@ R['16.1'] = dict(
              'name its shrink check uses by whether 16.10 is installed (declared there too).'],
     dependents=['**Units 16.2, 16.3 and 16.4 depend on this unit** (hard): each installs only while `SH161.installed`. '
                 'Remove them first (the removal chain does). 16.3 then brings Quick Access back by itself.',
-                '**Unit 16.8** soft: it fixes `#f_initiative` before the header reads it; without the header it still works.'],
+                '**Unit 16.8** soft: it fixes `#f_initiative` before the header reads it; without the header it still works.',
+                '**Unit 16.9 depends on this unit** (hard): the picture goes into the header (`SH161.band` on a phone, before '
+                'the name on a laptop) and installs only while `SH161.installed`. Remove it first (the removal chain does).'],
     extra='## Device-round fixes (owner\'s board, 10 December 2026)\n\n'
           'Asked for after the device round (all checks passed; the owner commented on the shield and on long names) and '
           'built on the owner\'s word the same day.\n\n'
@@ -239,7 +241,10 @@ R['16.10'] = dict(
              '**Trunk:** `saveCharacter()`, `getIndex()`, `applyData()`, `resetToBaseline()`, `stampSeal()`, `setStatus()`, '
              '`currentId`, `#btnSave`, `#seal`.'],
     dependents=['None. Unit 16.1\'s harness picks the long name its shrink check uses by whether this unit is installed '
-                '(declared in 16.1\'s ROLLBACK.md).'],
+                '(declared in 16.1\'s ROLLBACK.md).',
+                '**Unit 16.9** soft: a picture chosen on a first blank sheet arms this unit\'s first save the way a person\'s '
+                'change does (`SV1610.timer`, `SV1610.check`, `SV1610.fresh`), through a guard; without this unit the picture '
+                'is not saved until the character is.'],
     extra='## It revises Phase 12.8 (Part K)\n\n'
           'Phase 12.8 put Save in the header on the owner\'s choice of 30 September 2026. After the Phase 16 device round '
           'the owner chose to move it into the ⋯ menu (fixes board card 3, "Approve: a blank sheet saves itself"), so '
@@ -279,6 +284,58 @@ R['16.10'] = dict(
           'of 3 alone on the same build, and is not this unit\'s. The phase README\'s QA section has the figures.',
 )
 
+
+R['16.9'] = dict(
+    what='A picture of your character in the header, shown only once you choose one. With no picture, Play shows the '
+         'header exactly as before. In Manage a dashed "Add picture" frame takes the picture\'s place: on a phone at '
+         'the left of the stats (54 px square, beside the two stat lines, so the header is no taller), on a laptop '
+         'before the name (45 px, the height of the stats beside it). The frame is drawn in the 記 seal\'s colour. In '
+         'Manage, tap the frame to choose a picture, tap the picture to choose another, or tap its × to remove it (the '
+         'sheet asks first). The picture is cut to a square, keeping the upper part of a tall picture, and saved small '
+         '(160 px) with the character; Export JSON carries it. Loading another character, starting a new one or '
+         'opening one without a picture shows none.',
+    board='the step 2 board, round 2 card 3, answered "Change it" with the owner\'s two points (ring-fenced; shown only '
+          'once chosen) and the "Add picture" frame in Manage agreed on 10 December 2026; built on the owner\'s word '
+          'after the fixes round ("happy to accept and proceed")',
+    how='One element (`#cp169Picture`): a frame button holding the picture (`img`) or the "Add picture" drawing, a '
+        'remove button (×), and a file input (`#cp169File`, `accept="image/*"`, hidden by the stylesheet, not '
+        '`display:none`, which some phones will not open). It is placed first in 16.1\'s `SH161.band` on a phone and '
+        'before the name\'s block on a laptop, and moves when the screen changes width (16.1\'s own media query). '
+        'Choosing: the file is drawn on a 160 px canvas, cut to a square (a tall picture a quarter of the way down), on '
+        'white, and kept as a JPEG data URL (quality 0.85; a picture over 200,000 characters is refused). Saving: '
+        '`collectData()` is wrapped to add `characterPicture` only when there is a picture, so a save without one is '
+        'exactly what it was; `applyData()` is wrapped to show a loaded save\'s picture or none (a value that is not '
+        'a JPEG, PNG or WebP data URL counts as none); `resetToBaseline()` clears it. A change of picture asks Phase '
+        '11\'s (Part K) autosave to run (`CL11.schedule()`) and, on a first blank sheet, arms 16.10\'s first save. '
+        'Play and Manage: Phase 12\'s (Part K) `pm12-play` body class hides the frame when there is no picture and '
+        'the ×; `MODES12.set` is wrapped so the frame\'s name and tab stop follow the mode. A file the browser cannot '
+        'read leaves the picture as it was and says so on the status line.',
+    owns_extra='It adds one save key, `characterPicture`, written only when a picture is chosen, and no storage key.',
+    names='`CHARACTER_PICTURE_ENABLED`, `CP169`, `cp169-on`, `#cp169Picture`, `#cp169File`, `cp169`, `cp169-frame`, '
+          '`cp169-img`, `cp169-add`, `cp169-remove`, `cp169-has`, `cp169-phone`, `cp169-laptop`, `characterPicture`',
+    depends=['**Hard, on unit 16.1** (`SH161.installed`, `SH161.band`, `SH161.phone()`, `SH161.PHONE`): the picture goes into '
+             'the header; without it this unit installs nothing. Declared in 16.1\'s ROLLBACK.md.',
+             '**Soft, on Phase 12 (Part K)** (`MODES12.set`, the `pm12-play` body class): without it the sheet is always in '
+             'Manage, so the frame always shows. Declared in that phase\'s ROLLBACK.md.',
+             '**Soft, on Phase 11 (Part K)** (`CL11.schedule()`, `CL11.AUTOSAVE_DELAY`): without it a change of picture is '
+             'saved with the next save. Declared in that phase\'s ROLLBACK.md.',
+             '**Soft, on unit 16.10** (`SV1610.installed`, `fresh`, `timer`, `check`): a picture chosen on a first blank sheet '
+             'arms that unit\'s first save. Declared in 16.10\'s ROLLBACK.md.',
+             '**Trunk:** `collectData()`, `applyData()`, `resetToBaseline()`, `appConfirm()`, `setStatus()`, `currentId`, '
+             '`#headerName`, `#seal` (its colour, through `--shu`).'],
+    dependents=['None.'],
+    extra='## A save with a picture, once this unit is removed\n\n'
+          'Measured at build (10 December 2026) with `qa/build/picture-removed.cjs`, phone, A03\'s dense character imported '
+          'twice through Import (as it is, and carrying `characterPicture`): the save with a picture loads with no error, '
+          'the header is exactly as with the plain save (top bar and stats, in Play and in Manage), the key is not read, '
+          'and the next save of that character (Save, or an autosave) writes it without the key, so the picture is '
+          'dropped then. 6 of 6 checks on the build without this unit (removal-chain stage 9, `b8a059a8`, 17,980,778 '
+          'bytes, the fixes round\'s build) and 6 of 6 with the unit switched off (`CHARACTER_PICTURE_ENABLED = false` in '
+          'the live build, `711ba289`, 17,994,498 bytes).\n\n'
+          '## Sizes\n\n'
+          'The board drew the laptop picture at 46 px. The laptop\'s stats are 45.5 px tall, so 46 px made the header half '
+          'a pixel taller; it is 45 px, and the header is the same height with or without it (checked on both devices).',
+)
 
 def owns_table(u):
     rows = [f"| Fragment | `{u['js']}`. Holds `{u['tag']}` and the switch `{u['switch']}`. |"]

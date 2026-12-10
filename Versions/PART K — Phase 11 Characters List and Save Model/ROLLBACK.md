@@ -149,3 +149,9 @@ The independently removable layer in `Versions/PART K — Phase 11.2.5 School Ch
 ## Phase 16 (Part H) unit 16.10 — Save in the ⋯ Menu (10 December 2026)
 
 **Depended on by 16.10 (hard).** It installs from `CL11.addToolbarButton` (wrapped by property, guarded), and reads `CL11.ready`, `CL11.blank`, `CL11.snapshot()`, `CL11.view` and `CL11.AUTOSAVE_DELAY`. A first blank sheet with no characters saved saves itself at its first change (through the trunk's `saveCharacter(true)`); from then on this phase's autosave follows it unchanged. It also wraps `CL11.write` (by property) so that each successful autosave write stamps the seal. Nothing here calls it. Remove 16.10 first (the removal chain registry does). No check in this phase's `qa/characters-harness.js` needed a change: it presses Save from a script, which still works with Save in the closed menu.
+
+## Phase 16 (Part H) unit 16.9 — The Character Picture (10 December 2026)
+
+**Used by 16.9 (soft).** After a change of picture it calls `CL11.schedule()` so autosave writes it, and reads
+`CL11.AUTOSAVE_DELAY` to arm unit 16.10's first save; both through guards. Without this phase a change of picture is saved
+with the next save. Its own ROLLBACK.md declares it.

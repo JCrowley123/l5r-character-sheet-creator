@@ -1,5 +1,5 @@
 'use strict';
-// Phase 16 (Part H), the stats header: the checks of units 16.1-16.8 and 16.10, one section per unit. Each unit's own harness
+// Phase 16 (Part H), the stats header: the checks of units 16.1-16.10, one section per unit. Each unit's own harness
 // (<unit>/qa/*-harness.cjs) runs its section and pins its check ids (<unit>/qa/expected-checks.json).
 //   node <unit harness> [sheet.html]     default: the Phase 0 build
 // Opens the sheet from disk with the dense test character (Release 15a A03's fixture, a Kuni Shugenja) through the
@@ -446,6 +446,143 @@ SECTIONS['16.10'] = async (b, sheet, check) => {
     const {c, p} = await open(b, true, sheet, 'dense'); await mode(p, 'management'); await tab(p, 'Identity');
     await p.locator('#f_name').fill('Imported, then renamed'); await wait(2000);
     check('SV1610-NOT-AFTER-IMPORT', (await chars(p)) === 0 && (await S(p)).firstSaves === 0, await chars(p));
+    await c.close();
+  }
+};
+
+// ---------------- 16.9 — The character picture ----------------
+// The step 2 board, round 2 card 3, with the owner's two points (10 December 2026): its own removable part, and shown
+// only once chosen (in Manage a dashed "Add picture" frame takes its place; in Play nothing shows).
+SECTIONS['16.9'] = async (b, sheet, check) => {
+  const KEY = 'characterPicture';
+  const P = p => p.evaluate(() => { const T = window.__L5R_TEST__.CP169;
+    return T ? {installed: T.installed, data: T.data, chosen: T.chosen, removed: T.removed, unreadable: T.unreadable, busy: T.busy} : null; });
+  const pic = p => p.evaluate(() => {
+    const el = document.getElementById('cp169Picture'); if (!el) return null;
+    const f = el.querySelector('.cp169-frame'), img = el.querySelector('.cp169-img'), x = el.querySelector('.cp169-remove');
+    const r = e => { const q = e.getBoundingClientRect(); return {x: +q.x.toFixed(1), y: +q.y.toFixed(1), w: +q.width.toFixed(1), h: +q.height.toFixed(1), right: +q.right.toFixed(1)}; };
+    const n = document.getElementById('headerName'), st = document.querySelector('.sh161-stats');
+    return {shown: getComputedStyle(el).display !== 'none' && el.getClientRects().length > 0, box: r(el), parent: String(el.parentElement.className),
+      first: el.parentElement.firstElementChild === el, beforeName: !!el.nextElementSibling && el.nextElementSibling.contains(n),
+      stats: st ? r(st) : null, name: n ? r(n) : null, border: getComputedStyle(f).borderTopStyle, colour: getComputedStyle(f).borderTopColor,
+      seal: getComputedStyle(document.getElementById('seal')).borderTopColor, label: f.getAttribute('aria-label'), tab: f.tabIndex,
+      text: f.innerText.replace(/\s+/g, ' ').trim(), img: getComputedStyle(img).display !== 'none' && img.complete && img.naturalWidth > 0,
+      src: img.getAttribute('src') || '', removeShown: getComputedStyle(x).display !== 'none'};
+  });
+  const H = p => p.evaluate(() => +document.getElementById('carTopbar').getBoundingClientRect().height.toFixed(2));
+  // A tall picture in three bands (red, blue, green), drawn by the test browser itself.
+  const tall = async p => Buffer.from(await p.evaluate(() => { const c = document.createElement('canvas'); c.width = 300; c.height = 400;
+    const g = c.getContext('2d'); [['rgb(200,40,40)', 0, 100], ['rgb(40,120,200)', 100, 200], ['rgb(40,160,60)', 300, 100]].forEach(([s, y, h]) => { g.fillStyle = s; g.fillRect(0, y, 300, h); });
+    return c.toDataURL('image/png').split(',')[1]; }), 'base64');
+  const choose = async (p, buffer, name) => {
+    await p.locator('#cp169File').setInputFiles({name: name || 'tall.png', mimeType: 'image/png', buffer});
+    await p.waitForFunction(() => !window.__L5R_TEST__.CP169.busy, null, {timeout: 10000}); await settle(p);
+  };
+  const picker = async (p, sel) => { const fc = p.waitForEvent('filechooser', {timeout: 2500}).then(() => true, () => false);
+    await p.locator(sel).click(); return fc; };
+  const stored = (p, id) => p.evaluate(id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id); return s ? JSON.parse(s) : null; }, id);
+  const chars = p => p.evaluate(() => Object.keys(localStorage).filter(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0).length);
+  const jpeg = v => typeof v === 'string' && v.indexOf('data:image/jpeg;base64,') === 0 && v.length <= 200000;
+  // Opening a saved character from an unsaved sheet asks first (Phase 11's discard question), so it is not awaited
+  // inside the page: the question is answered here, as a person would.
+  const openSaved = async (p, id) => {
+    await p.evaluate(id => { window.__L5R_TEST__.CL11.openCharacter(id); }, id); await wait(400);
+    const asked = await p.evaluate(() => { const o = document.getElementById('appConfirmOk'); return !!o && o.offsetParent !== null; });
+    if (asked) await p.locator('#appConfirmOk').click();
+    await wait(800); return asked;
+  };
+  for (const dev of ['phone', 'laptop']) {
+    const D = dev.toUpperCase(), phone = dev === 'phone', size = phone ? 54 : 45;
+    const {c, p} = await open(b, phone, sheet, 'dense'); await clearStatus(p);
+    check(`CP169-${D}-INSTALLED`, await p.evaluate(() => !!(window.__L5R_TEST__.CP169 && window.__L5R_TEST__.CP169.installed) && document.body.classList.contains('cp169-on')));
+    await mode(p, 'play'); const m0 = await pic(p), h0 = await H(p);
+    check(`CP169-${D}-PLAY-NONE-SHOWS-NOTHING`, !m0.shown, m0);
+    await mode(p, 'management'); const m1 = await pic(p), h1 = await H(p);
+    // innerText is what shows: the frame's words are set in small capitals.
+    check(`CP169-${D}-MANAGE-ADD-FRAME`, m1.shown && m1.border === 'dashed' && m1.text === 'ADD PICTURE' && m1.label === 'Add a picture of your character' &&
+      m1.box.w === size && m1.box.h === size && m1.colour === m1.seal && !m1.removeShown, m1);
+    check(`CP169-${D}-PLACE`, phone ? (m1.parent === 'sh161-band' && m1.first && m1.box.right <= m1.stats.x) : (/titlebar/.test(m1.parent) && m1.beforeName && m1.box.right <= m1.name.x), m1);
+    check(`CP169-${D}-TAP-OPENS-PICKER`, await picker(p, '.cp169-frame'));
+    await choose(p, await tall(p)); const s2 = await P(p), m2 = await pic(p), h2 = await H(p);
+    check(`CP169-${D}-CHOSEN`, jpeg(s2.data) && s2.chosen === 1 && m2.img && m2.src === s2.data && m2.border === 'solid' && m2.text === '' &&
+      m2.label === 'Choose another picture of your character' && m2.removeShown && m2.box.w === size, {s2: {...s2, data: s2.data.length}, m2: {...m2, src: m2.src.length}});
+    if (phone) {
+      const px = await p.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => { const c = document.createElement('canvas'); c.width = c.height = 160;
+        const g = c.getContext('2d'); g.drawImage(i, 0, 0); res([[80, 6], [80, 80], [80, 154]].map(([x, y]) => Array.from(g.getImageData(x, y, 1, 1).data.slice(0, 3)))); }; i.src = src; }), s2.data);
+      const near = (a, w) => a.every((v, i) => Math.abs(v - w[i]) <= 14);
+      check('CP169-SQUARE-160-KEEPS-TOP', await p.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => res([i.naturalWidth, i.naturalHeight]); i.src = src; }), s2.data)
+        .then(wh => wh[0] === 160 && wh[1] === 160) && near(px[0], [200, 40, 40]) && near(px[1], [40, 120, 200]) && near(px[2], [40, 160, 60]), px);
+      // Turned sideways (laptop width) and back: the picture moves before the name, then back beside the stats.
+      await p.setViewportSize({width: 1000, height: 600}); await wait(300); const wide = await pic(p);
+      await p.setViewportSize({width: 390, height: 844}); await wait(300); const narrow = await pic(p);
+      check('CP169-PHONE-TURNS', /titlebar/.test(wide.parent) && wide.beforeName && wide.box.w === 45 && narrow.parent === 'sh161-band' && narrow.first && narrow.box.w === 54, {wide, narrow});
+    }
+    await mode(p, 'play'); const m3 = await pic(p), h3 = await H(p);
+    check(`CP169-${D}-PLAY-SHOWS-PICTURE`, m3.shown && m3.img && !m3.removeShown && m3.tab === -1 && m3.label === 'Picture of your character', {...m3, src: m3.src.length});
+    check(`CP169-${D}-PLAY-TAP-NO-PICKER`, !(await picker(p, '.cp169-frame')));
+    check(`CP169-${D}-HEADER-HEIGHT-SAME`, h0 === h1 && h1 === h2 && h2 === h3, [h0, h1, h2, h3]);
+    if (!phone) {
+      await p.emulateMedia({media: 'print'}); const pr = await pic(p); await p.emulateMedia({media: 'screen'});
+      check('CP169-PRINT-HIDDEN', !pr.shown, pr.shown);
+    }
+    check(`CP169-${D}-NO-ERRORS`, p.errors.length === 0, p.errors); // guard
+    await c.close();
+  }
+  // Saved with the character, carried by Export JSON, removed, reloaded, and gone for another character or a new sheet.
+  {
+    const {c, p} = await open(b, true, sheet, 'dense'); await mode(p, 'management');
+    await p.evaluate(() => document.getElementById('btnSave').click()); await wait(800);
+    const id = await p.evaluate(() => document.getElementById('charSelect').value);
+    check('CP169-SAVE-WITHOUT-PICTURE-HAS-NO-KEY', !!id && !(KEY in (await stored(p, id))) && !(KEY in JSON.parse(await p.evaluate(() => window.__L5R_TEST__.CL11.snapshot()))), id);
+    await choose(p, await tall(p)); await wait(2000);
+    const data = (await P(p)).data, s = await stored(p, id);
+    check('CP169-AUTOSAVED-WITH-CHARACTER', jpeg(data) && s[KEY] === data, s && (s[KEY] || '').length);
+    check('CP169-EXPORT-CARRIES-IT', JSON.parse(await p.evaluate(() => window.__L5R_TEST__.CL11.snapshot()))[KEY] === data);
+    await p.locator('.cp169-remove').click(); await wait(250); await p.locator('#appConfirmCancel').click(); await wait(250);
+    check('CP169-REMOVE-CANCEL-KEEPS', (await P(p)).data === data);
+    await p.locator('.cp169-remove').click(); await wait(250);
+    const ask = await p.evaluate(() => document.getElementById('appConfirmMsg').textContent);
+    await p.locator('#appConfirmOk').click(); await wait(2000);
+    const r = await P(p), mr = await pic(p), sr = await stored(p, id);
+    check('CP169-REMOVE', ask === 'Remove the picture of your character?' && r.data === '' && r.removed === 1 && !(KEY in sr) && mr.shown && mr.border === 'dashed', {ask, r: {...r, data: r.data.length}, key: KEY in sr});
+    await choose(p, await tall(p)); await wait(2000);
+    const again = (await P(p)).data;
+    await p.reload({waitUntil: 'domcontentloaded'});
+    await p.waitForFunction(() => window.__L5R_TEST__?.CL11?.ready, null, {timeout: 60000});
+    await p.waitForFunction(() => !document.getElementById('l5rSplash'), null, {timeout: 30000}); await wait(400);
+    await openSaved(p, id); await mode(p, 'play');
+    const lr = await P(p), ml = await pic(p);
+    check('CP169-RELOAD-SHOWS-IT', jpeg(again) && lr.data === again && ml.shown && ml.img, lr.data.length);
+    const fx = L.fixtureFile('dense', d => { d.fields.f_name = 'Kitsu Hanae'; });
+    await p.locator('#fileImport').setInputFiles(fx.file); await p.waitForFunction(n => document.getElementById('f_name').value === n, fx.name); await wait(400); fs.unlinkSync(fx.file);
+    const lo = await P(p), mo = await pic(p);
+    // Importing opens the character in Manage, where an empty frame shows the dashed "Add picture".
+    check('CP169-OTHER-CHARACTER-HAS-NONE', lo.data === '' && !mo.img && mo.src === '' && (!mo.shown || mo.border === 'dashed'), {data: lo.data.length, mo: {...mo, src: mo.src.length}});
+    await openSaved(p, id);
+    const back = (await P(p)).data;
+    await p.evaluate(() => window.__L5R_TEST__.resetToBaseline()); await settle(p);
+    check('CP169-NEW-SHEET-HAS-NONE', back === again && (await P(p)).data === '', back.length);
+    const fx2 = L.fixtureFile('dense', d => { d.fields.f_name = 'Asahina Ren'; d[KEY] = again; });
+    await p.locator('#fileImport').setInputFiles(fx2.file); await p.waitForFunction(n => document.getElementById('f_name').value === n, fx2.name); await wait(400); fs.unlinkSync(fx2.file);
+    const im = await P(p), mi = await pic(p);
+    check('CP169-IMPORT-SHOWS-IT', im.data === again && mi.shown && mi.img, im.data.length);
+    await mode(p, 'management'); await clearStatus(p);
+    await choose(p, Buffer.from('this is not a picture'), 'notes.png');
+    const un = await P(p), st = await p.evaluate(() => document.getElementById('statusMsg').textContent);
+    check('CP169-UNREADABLE-KEEPS-PICTURE', un.unreadable === 1 && un.data === again && st === 'That picture could not be read. Try a JPEG or PNG.', {un: un.unreadable, st});
+    check('CP169-SAVING-NO-ERRORS', p.errors.length === 0, p.errors); // guard
+    await c.close();
+  }
+  // A first blank sheet whose first change is a picture saves itself when unit 16.10 is in the build (without it, nothing
+  // saves a blank sheet by itself).
+  {
+    const {c, p} = await open(b, true, sheet, null); await mode(p, 'management'); await wait(400);
+    const sv = await p.evaluate(() => !!(window.__L5R_TEST__.SV1610 && window.__L5R_TEST__.SV1610.installed));
+    await choose(p, await tall(p)); await wait(2200);
+    const n = await chars(p), data = (await P(p)).data;
+    const s = n ? await p.evaluate(() => JSON.parse(localStorage.getItem(Object.keys(localStorage).find(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0)))) : null;
+    check('CP169-FIRST-BLANK-SAVES-PICTURE', sv ? (n === 1 && s[KEY] === data) : n === 0, {sv, n});
+    check('CP169-BLANK-NO-ERRORS', p.errors.length === 0, p.errors); // guard
     await c.close();
   }
 };

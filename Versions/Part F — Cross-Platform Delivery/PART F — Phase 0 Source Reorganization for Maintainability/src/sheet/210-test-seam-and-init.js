@@ -1145,6 +1145,9 @@
   // PART H PHASE 16.10 BEGIN save-in-menu-seam
   if(typeof SV1610 === 'object' && SV1610) Object.assign(window.__L5R_TEST__, {SV1610, SAVE_IN_MENU_ENABLED});
   // END SV1610 save-in-menu-seam
+  // PART H PHASE 16.9 BEGIN character-picture-seam
+  if(typeof CP169 === 'object' && CP169) Object.assign(window.__L5R_TEST__, {CP169, CHARACTER_PICTURE_ENABLED});
+  // END CP169 character-picture-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

@@ -35,6 +35,7 @@ It adds no save field and no storage key; the characters it saves are ordinary s
 **Who depends on this unit:**
 
 - None. Unit 16.1's harness picks the long name its shrink check uses by whether this unit is installed (declared in 16.1's ROLLBACK.md).
+- **Unit 16.9** soft: a picture chosen on a first blank sheet arms this unit's first save the way a person's change does (`SV1610.timer`, `SV1610.check`, `SV1610.fresh`), through a guard; without this unit the picture is not saved until the character is.
 
 ## It revises Phase 12.8 (Part K)
 
