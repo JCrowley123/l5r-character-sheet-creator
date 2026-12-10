@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **9 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
+Updated **10 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
 
 **Contents**
 
@@ -23,9 +23,9 @@ Updated **9 December 2026** (Claude). Reorganised on 23 November 2026 at the own
 ## 1. Now
 
 - **Live:** B19.1 (Search keeps up with typing), step 1's keystroke-speed fix, on top of Release 15b group 5 and everything before it. It went live on 9 December 2026 (`main` `960bb922`, application `33ac9cd3…110ea`). On the live files, 212 harnesses passed 7,346/7,346 checks, and the browser and offline test passed 22/22. Release 15b is complete, and **step 1 of the order after Phase 15 is done.**
-- **Waiting on you:** your word to start step 2, the stats header (part 2).
-- **Next:** step 2, the stats header, designed with the Combat tab's status header; then the Combat tab (steps 3 and 4). The combat audit's nine questions are put to you one at a time, each when its step is designed (part 4).
-- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. After Phase 15, the work order and its records used at most about 5 weekly points and step 1 at most about 16 (part 3). The weekly meter read 24% while these records were written; it resets on 16 December at 01:00 UTC.
+- **Waiting on you:** your answers on step 2's board of fixes from your device round, in its build session (part 2).
+- **Next:** step 2, the stats header (Phase 16). Its first release, 16a (the header), is built in its own session and passed your device round, with three fixes to settle; the character picture (16.9) follows as its own release. Then the Combat tab (steps 3 and 4). The combat audit's nine questions are put to you one at a time, each when its step is designed (part 4).
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. After Phase 15, the work order and its records used at most about 5 weekly points and step 1 at most about 16 (part 3). The weekly meter read 24% when step 1 was recorded and 58% when the duel's design was recorded on 10 December, with step 2's work in between; it resets on 16 December at 01:00 UTC.
 
 ### After Phase 15 so far
 
@@ -104,7 +104,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 10 | A small-fixes pack: FU-15a-1, "Needs a choice", badges and ticks, A04.2, A11's offsets, B18's leftovers, the Void pip, the free-choice note | 71 (47–109) |
 | 11 | Ronin | 65 (45–100) |
 | 12 | Tattoos | 60 (40–90) |
-| 13 | Combat extensions: the end-of-combat summary, Honor reminders, Iaijutsu duels | 67 (43–105) |
+| 13 | Combat extensions: the end-of-combat summary, Honor reminders, Iaijutsu duels (FT-53: a Duel button and its popup, designed with you on 10 December, part 6) | 67 (43–105) |
 | 14 | The career planner with future options | 55 (40–70) |
 | 15 | Everything else in the work order, when you choose | about 610 |
 
@@ -1694,6 +1694,34 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 10 December 2026 — Claude: the Iaijutsu duel's design (FT-53) recorded
+
+**10 December 2026 · a Duel button (owner).** The owner proposed a Duel button on the Combat tab. It opens a popup that takes the player through the duel's stages, offering the dice, Void and Raises at each one: for a bushi the Iaijutsu duel (Core pp.87–88: Assessment, Focus, Strike), for a shugenja the shugenja's duel.
+
+**10 December 2026 · Claude's view (Claude).** The idea is already step 13 of the agreed order and the roadmap's FT-53, and step 1's combat audit read its rules and lists it as not built (row M08). Claude agreed with the button and the popup, and added five points, now recorded under FT-53:
+
+1. **The duel type is suggested, not decided.** The popup opens with a choice of Iaijutsu duel or taryu-jiai, the default from the School. Anyone may fight an iaijutsu duel, a shugenja included.
+2. **The opponent's numbers are asked when a stage needs them:** their Insight Rank for Assessment's TN, their Assessment and Focus totals (both contested), their Armor TN for the Strike, and at the end "Were you struck?", so the damage goes into Wounds.
+3. **Assessment's results:** one fact about the opponent, plus one per Raise; beating the opponent's total by 10 or more carries +1k1 to the Focus roll; a Concede button (honourable, but a defeat). Focus's Free Raises carry to the Strike in the same way.
+4. **Every roll goes through the existing roll preview,** so Void, wound penalties, Advantages and, from step 6, School Techniques apply. The popup rolls no dice of its own.
+5. **The start and the end:** first blood or to the death, asked at the start; Center Stance throughout; no duel while Dazed; a kharmic strike drops the cause with no victor; in a duel to the death with both still alive, "Continue as a skirmish" hands over to the Combat tab's rounds.
+
+It stays after step 6. Raises are recorded from step 3 (the manoeuvre picker); rounds, Initiative and Dazed come with step 4; and the dueling Schools' Techniques (Kakita, Mirumoto) apply from step 6. The roadmap already has Mirumoto Rank 2 waiting on the duel. Claude's advice: leave it in step 13, or move it to just after roll odds if duels come up often. Taryu-jiai needs a short rules read first. The Core Rulebook has only a sidebar (p.87: Spellcraft in place of Iaijutsu, damage from the shugenja's Affinity Ring); the Book of Fire's two taryu-jiai sections (pp.61 and 184) were not read in step 1. On the owner's word ("Yes, record it"), the design is recorded under FT-53 in the roadmap and here. The order is unchanged and nothing is built.
+
+**9 December 2026 · the ledger page (Claude).** On the owner's word, the ledger page was republished from step 1's records at 23:58 UTC as version 119 (15 word-level edits, its database kept).
+
+*What was next:*
+
+**10 December 2026 · next (Claude).** Step 2, the stats header, continues in its build session: the owner's answers on its board of device-round fixes.
+
+*Cost:*
+
+**10 December 2026 · these records (Claude).** On a Pro plan, the weekly meter read 58% while these records were written, against 24% when step 1 was recorded. Step 2's design and build ran in between, so this record's own share is not measured separately; it is small.
+
+*The summary at the top of the ledger then:*
+
+**10 December 2026 · Now (Claude).** Live: B19.1 on top of Release 15b group 5 and everything before it (application `33ac9cd3…110ea`, from `main` `960bb922`; records on `main` `4ccaa838`). Step 1 is done; step 2, the stats header, is in its build session. The Iaijutsu duel's design is recorded under FT-53, step 13.
 
 ### 9 December 2026 — Claude: Step 1 after Phase 15 (the combat groundwork) done; B19.1 qualified and live
 
