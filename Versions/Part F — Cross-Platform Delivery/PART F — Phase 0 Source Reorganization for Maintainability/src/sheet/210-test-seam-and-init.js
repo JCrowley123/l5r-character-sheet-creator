@@ -1136,12 +1136,6 @@
   // PART H PHASE 16.6 BEGIN one-stance-i-seam
   if(typeof SI166 === 'object' && SI166) Object.assign(window.__L5R_TEST__, {SI166, ONE_STANCE_I_ENABLED});
   // END SI166 one-stance-i-seam
-  // PART H PHASE 16.7 BEGIN initiative-without-wounds-seam
-  if(typeof WI167 === 'object' && WI167) Object.assign(window.__L5R_TEST__, {WI167, INITIATIVE_WITHOUT_WOUNDS_ENABLED});
-  // END WI167 initiative-without-wounds-seam
-  // PART H PHASE 16.8 BEGIN initiative-bonuses-seam
-  if(typeof IB168 === 'object' && IB168) Object.assign(window.__L5R_TEST__, {IB168, INITIATIVE_BONUSES_ENABLED});
-  // END IB168 initiative-bonuses-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
