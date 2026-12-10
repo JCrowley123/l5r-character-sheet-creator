@@ -1,6 +1,7 @@
 # Phase 16 Stats Header Fixes Round Checklist
 
-10 December 2026 (Claude). A mirror of the Claude Doc the owner fills in (link added when it is published). The Doc is
+10 December 2026 (Claude). A mirror of the Claude Doc the owner fills in:
+https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij. The Doc is
 the record; this file only mirrors it.
 
 This round covers the four fixes the owner approved on the fixes board

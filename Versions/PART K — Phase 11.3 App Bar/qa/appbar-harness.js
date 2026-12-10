@@ -113,7 +113,10 @@ async function main() {
       const hidden = await page.evaluate(() => [window.__ab.shown(document.querySelector('#cl11View .cl11-nav')),
         window.__ab.shown(document.getElementById('cl11Toolbar')), window.__ab.shown(document.getElementById('s14MenuItem'))]);
       await page.click('#ab113Bar [data-section="sheet"]');
-      check('AB-DUPLICATES-HIDDEN', {menu, shown:hidden}, {menu:['Save As a copy', 'Print', 'Export JSON'].concat(await page.evaluate(() => (!!window.__L5R_TEST__.AL71 && window.__L5R_TEST__.AL71.enabled())) ? ['History'] : []),
+      // Test-only term for Phase 16 (Part H) unit 16.10, 10 December 2026: while it is present Save is the ⋯ menu's first
+      // item, so the list starts with it. Declared in that unit's ROLLBACK.md.
+      const saveFirst = (await page.evaluate(() => !!window.__L5R_TEST__.SV1610?.installed)) ? ['Save'] : [];
+      check('AB-DUPLICATES-HIDDEN', {menu, shown:hidden}, {menu:saveFirst.concat(['Save As a copy', 'Print', 'Export JSON']).concat(await page.evaluate(() => (!!window.__L5R_TEST__.AL71 && window.__L5R_TEST__.AL71.enabled())) ? ['History'] : []),
         shown:[false, false, false]});
     });
 

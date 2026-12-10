@@ -118,6 +118,11 @@ last page loads timed out (`CW5-SCENARIO-RAN-*`), on `main`'s own build too. 71/
 
 The removal chain registry gained one entry, at its end.
 
+**Phase 16 (Part H) unit 16.10, Save in the ⋯ Menu (10 December 2026):** while it is installed Save is the More
+menu's first item, so `S14-MENU-ITEMS-MANAGE` and `S14-MENU-ITEMS-PLAY` expect the list to start with Save (a
+test-only term that asks the seam for `SV1610.installed`). Without that unit both checks are exactly as before. 62/62
+with it and without it. Declared in that unit's own ROLLBACK.md.
+
 ## Skill Traits dependency (11 October 2026)
 
 The Skill Traits fix optionally wraps SEARCH14.get to add the Craft reminder and invalidates the index after correcting Intimidation. Its guard tolerates absent Search. For surgical Search removal, remove Skill Traits first or explicitly sever that wrapper; the Skill Traits row and info features do not require Search. The dependency harness checks Search disabled.

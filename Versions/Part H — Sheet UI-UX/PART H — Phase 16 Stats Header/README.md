@@ -9,7 +9,7 @@ here is on `main` until the owner says so.
 - Device round checklist (the owner fills it in): https://claude.ai/artifact/H8frFNmfyV5kexwXGEFa1f, mirrored in
   `DEVICE-CHECKS.md`.
 - Fixes board (after the device round): https://claude.ai/artifact/2vnsrCfsDyveSuPZvyBWZD. Fixes round checklist:
-  mirrored in `FIXES-CHECKS.md`.
+  https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij, mirrored in `FIXES-CHECKS.md`.
 
 ## The owner's answers (10 December 2026)
 
@@ -34,7 +34,7 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 | [16.6](16.6%20—%20One%20Stance%20i/) One Stance i | One i on the Stance heading: one window with all five stances, yours marked | 12 |
 | [16.7](16.7%20—%20Wounds%20Leave%20Initiative%20Alone/) Wounds leave Initiative alone | Wound penalties no longer come off Initiative rolls (audit row I02, question 2 option 1) | 7 |
 | [16.8](16.8%20—%20Always-On%20Initiative%20Bonuses/) Always-on Initiative bonuses | Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3 (Round 1) bonuses applied, each saying why (question 7 option 1); after the fixes, under the Initiative row, one per line | 16 |
-| [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 22 |
+| [16.10](16.10%20—%20Save%20in%20the%20Menu/) Save in the ⋯ menu | From the fixes board: Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save | 23 |
 | 16.9 The character picture | Release 16b; not built yet | — |
 
 **Declared dependencies:** 16.2, 16.3 and 16.4 depend on 16.1 (each installs only while the header is installed). 16.3
@@ -70,7 +70,7 @@ own stages are in git history, commit `5580b57f`):
 | 6 | 16.6 | `c4c85dfaf562` | 17,960,625 |
 | 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
 | 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
-| 9 | 16.10 (the build) | `a7184da9002a` | 17,980,291 |
+| 9 | 16.10 (the build) | `b8a059a85d46` | 17,980,778 |
 
 `qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes): 16.2 to 16.8 and 16.10 exit 0; 16.1 exits 1 with every hit inside 16.2's,
 16.3's or 16.4's own blocks (the declared dependency). The units are entered in `QA — Removal Chain Registry`.
@@ -86,12 +86,16 @@ They are listed in 16.3's and 16.6's `ROLLBACK.md`: Release 15a A02, Release 15b
 Save moving into the ⋯ menu (16.10) changes four more, listed in 16.10's `ROLLBACK.md`: Phase 12.8's (Part K) toolbar
 harness (each Save press opens ⋯ first; the row holds Characters and ⋯; the menu lists Save first), and the Save press in
 BUGFIX — Dependant Inline Typing, Release 15a A08 and Release 15b B18. Harnesses that press Save from a script needed no
-change.
+change. The first full-suite run with 16.10 found two more that list the menu's items, Phase 14's (Part K) Search
+and Phase 11.3's (Part K) app bar: both now expect the list to start with Save while 16.10 is installed (declared in
+their `ROLLBACK.md` files and 16.10's).
 
 ## Previews for the device round
 
 One branch per unit, each holding every unit up to its own (`qa/build/previews.py`, which checks each build against the
 stage above): `claude/p16-1` … `claude/p16-8`, served at `https://claude-p16-<n>.l5r-character-sheet-creator.pages.dev/`.
+Those eight are left as they were, as the device round's record. The fixes round has one preview, `claude/p16-10`
+(every unit, 16.1 to 16.10): https://claude-p16-10.l5r-character-sheet-creator.pages.dev/.
 
 ## QA so far
 
@@ -111,6 +115,24 @@ stage above): `claude/p16-1` … `claude/p16-8`, served at `https://claude-p16-<
   fresh on phone and laptop it shows "Always on: Kakita Bushi Technique +6 …; Polearms mastery (Rank 3) +5 …" and
   Initiative 4k3 +11; after Next Round the Polearms part goes (4k3 +6).
 - Group QA, the device round and qualification follow the grouped QA process.
+
+### The fixes (built 10 December 2026, commit `6587b7cd` and the next)
+
+- Own harnesses, pinned: 16.1 34/34, 16.8 16/16, 16.10 23/23.
+- Older harnesses changed for 16.10, each with and without it (without = the stage-8 scratch build `c823b2f6`):
+  Phase 12.8 toolbar 37/37 both, Dependant Inline Typing 73/73 both, A08 21/21 both, B18 35/35 both, Search 62/62
+  both, app bar 25/25 both. Also Phase 11 characters 70/70 and cfs-sync 72/72 on the build, and 16.1's harness 34/34
+  on the build without 16.10.
+- Full suite on build `a7184da9`, 10 December (B19.1's flat runner): **7,924 of 7,929**, four leaves failing. The log
+  is kept as it is. (1) Apply School Skill Rows, `SSR-SWEEP-EVERY-SCHOOL-APPLIED` (105 of 106): the sweep's first click
+  started 16.10's first-blank save, which cleared the status line as the sweep read "Applied …". Fixed in 16.10 (the
+  save now holds back only its own "Saved" message); new check `SV1610-FIRST-SAVE-KEEPS-STATUS` fails on `a7184da9` and
+  passes on `b8a059a8`; the sweep then 37/37, 106 of 106. (2) Search `S14-MENU-ITEMS-MANAGE`/`-PLAY` and (3) app bar
+  `AB-DUPLICATES-HIDDEN`: not given the Save-first term; given it (above). (4) The splash screen's
+  `S-FADES-AFTER-READY-AND-5S` (fade within 250 to 1,500 ms) missed once under the suite's load; alone on the same
+  build it passed 3 runs of 3, so it is timing, not these units; the check is unchanged.
+- Removal chain on build `b8a059a8`: all nine units off gives B19.1's `33ac9cd3` byte for byte.
+- Full suite on build `b8a059a8`: running.
 
 ## The device round (10 December 2026)
 
@@ -163,4 +185,5 @@ twice (the score is `total - held + now`, Phase 4.5.35's (Part I) model).
   B Save into ⋯ only (about 19 letters at full size; same), D two lines (header 148 px for long names only), E its own
   line (whole width, but every header 168 px). Card 3: opening Create New Character when there are no characters (the
   blank sheet would stay reachable from the Sheet tab, so it closes the gap less surely); keeping Save in the header.
-- Nothing built yet: the fixes are built only on the owner's later word.
+- Built on the owner's word ("Yes, build them", 10 December 2026): commit `6587b7cd`, then the full-suite fixes (QA
+  so far, above). The fixes round's checklist: https://claude.ai/artifact/11ct6bkk2neFseQkf1zdij.

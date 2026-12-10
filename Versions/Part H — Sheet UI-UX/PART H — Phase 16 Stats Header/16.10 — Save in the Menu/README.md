@@ -9,11 +9,11 @@ Save leaves the header for the top of the ⋯ menu, on phones and laptops alike:
 
 ## How it is built
 
-Installed from Phase 11 (Part K)'s toolbar hook, once Phase 12.8 (Part K) has built its ⋯ menu. `#btnSave` itself is moved (not copied) to the top of `#pm128Menu` and given the menu items' role and classes, so its listeners, the trunk's `saveCharacter()` and every wrapper on it keep working; the menu's own click handler closes the menu. The first save: a capture listener on input, change, click and contextmenu notes a person's own change (`event.isTrusted`; a change made by code never counts) while the sheet is fresh and no character is open. Fresh means nothing loaded or imported over it since it opened (`applyData` is wrapped to clear the flag; `resetToBaseline` to set it again). 1.2 seconds later, if the sheet differs from the untouched one and the characters list is empty, it calls `saveCharacter(true)` and clears the "Saved" line (the seal says it). The seal: `CL11.write` is wrapped so each successful autosave write calls the trunk's `stampSeal()`.
+Installed from Phase 11 (Part K)'s toolbar hook, once Phase 12.8 (Part K) has built its ⋯ menu. `#btnSave` itself is moved (not copied) to the top of `#pm128Menu` and given the menu items' role and classes, so its listeners, the trunk's `saveCharacter()` and every wrapper on it keep working; the menu's own click handler closes the menu. The first save: a capture listener on input, change, click and contextmenu notes a person's own change (`event.isTrusted`; a change made by code never counts) while the sheet is fresh and no character is open. Fresh means nothing loaded or imported over it since it opened (`applyData` is wrapped to clear the flag; `resetToBaseline` to set it again). 1.2 seconds later, if the sheet differs from the untouched one and the characters list is empty, it calls `saveCharacter(true)` with the trunk's `setStatus()` wrapped for that one call so its "Saved …" message is held back (the seal says it) and whatever the status line already shows is left as it was; any other message, a failed save's included, still shows. The seal: `CL11.write` is wrapped so each successful autosave write calls the trunk's `stampSeal()`.
 
 ## Checks
 
-`qa/save-in-menu-harness.cjs` (22 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and
+`qa/save-in-menu-harness.cjs` (23 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and
 laptop 1440 × 1000 on Release 15a A03's dense test character. Run with the QA environment (Versions/CLAUDE.md):
 `node "qa/save-in-menu-harness.cjs" [sheet.html]`. The phase's light check (`../qa/build/light.cjs`) covers units 16.1-16.7 together.
 

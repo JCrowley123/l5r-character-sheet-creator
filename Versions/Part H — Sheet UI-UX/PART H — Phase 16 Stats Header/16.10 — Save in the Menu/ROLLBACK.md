@@ -46,6 +46,8 @@ Options not chosen (kept in the phase README with their pros and cons): keeping 
 
 Each check below pressed Save on screen, or looked for it in the header. Each now asks the seam whether this unit is installed (`window.__L5R_TEST__.SV1610.installed`). If it is, a Save press opens the ⋯ menu first, as a person would, and the check holds the new place exactly. If it is not, the check runs exactly as before. None is relaxed, and each passes both with this unit in the build and with it removed. Harnesses that press Save from a script (`element.click()`) needed no change: a button in a closed menu still answers. Phase 11's (Part K) `CL-AUTOSAVE-SKIPS-UNSAVED` also runs unchanged and still passes: it changes a blank sheet from a script, which this unit never counts as a person's change (a person's first change is what now saves).
 
+The Phase 14 and Phase 11.3 (Part K) rows were added after the first full-suite run on 10 December 2026, which those checks failed: they list the menu's items and had not been given the Save-first term.
+
 | Harness | Checks | With this unit installed, the check requires |
 |---|---|---|
 | Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-ROW-ORDER` | the row holds Characters and ⋯ only |
@@ -55,4 +57,10 @@ Each check below pressed Save on screen, or looked for it in the header. Each no
 | BUGFIX — Dependant Inline Typing, `dependant-typing-harness.js` | the "Saved immediately" press | ⋯ opened first |
 | Release 15a A08, `quick-tap-undo-harness.js` | `QT-SAVE-ENDS-GROUP-DESKTOP` | ⋯ opened first |
 | Release 15b B18, `button-names-harness.js` | `BN-PDF-PHONE` | ⋯ opened first |
+| Phase 14 (Part K), `search-harness.js` | `S14-MENU-ITEMS-MANAGE`, `S14-MENU-ITEMS-PLAY` | the menu list starts with Save |
+| Phase 11.3 (Part K), `appbar-harness.js` | `AB-DUPLICATES-HIDDEN` | the menu list starts with Save |
 | Phase 16 (Part H) 16.1, `stats-header-harness.cjs` | `SH161-PHONE-LONG-NAME-SHRINKS`, `SH161-PHONE-NAME-REFITS-ON-RESIZE` | the long name is "Hida Yakamo no Kazuhiro" (else "Kakita Toshimoko") |
+
+## The first full-suite run (10 December 2026)
+
+The first run of the whole suite with this unit built (7,924 of 7,929) found three things. (1) The Apply School Skill Rows sweep applies 106 Schools to a blank sheet; its first click started the first-blank save, which then cleared the status line just as the sweep read "Applied …" for one School. The save no longer touches a message already shown (above), and `SV1610-FIRST-SAVE-KEEPS-STATUS` fails on the first build. (2) Two menu-list harnesses had not been given the Save-first term (the Phase 14 and Phase 11.3 rows above). (3) The splash screen's fade-timing check missed its window once under the suite's load; it passed 3 runs of 3 alone on the same build, and is not this unit's. The phase README's QA section has the figures.

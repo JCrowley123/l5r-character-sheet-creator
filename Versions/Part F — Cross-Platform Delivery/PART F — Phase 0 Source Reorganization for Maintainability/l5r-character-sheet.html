@@ -62956,11 +62956,19 @@ return fontkitCache=module.exports;}
       if(!api.installed || !api.fresh || currentId || CL11.blank === null || CL11.snapshot() === CL11.blank) return false;
       const list = await getIndex();
       if(list.length || currentId) return false;
-      await saveCharacter(true);
+      // The seal's stamp says it saved, so the trunk's "Saved …" message is held back for this one save: whatever the
+      // status line shows (say, "Applied …" from the change that started this save) is left exactly as it was. Any
+      // other message, a failed save's included, still shows.
+      const previousStatus = setStatus;
+      const quiet = function(msg){
+        if(typeof msg === 'string' && msg.indexOf('Saved "') === 0) return;
+        return previousStatus.apply(this, arguments);
+      };
+      setStatus = quiet;
+      try { await saveCharacter(true); }
+      finally { if(setStatus === quiet) setStatus = previousStatus; }
       if(!currentId) return false;   // the save failed; saveCharacter() has already said why
       api.firstSaves += 1;
-      // The seal's stamp says it saved; the trunk's "Saved …" line would push the header down for a moment.
-      setStatus('');
       return true;
     };
     // ---- Installing ----

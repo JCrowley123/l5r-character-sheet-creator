@@ -416,10 +416,15 @@ SECTIONS['16.10'] = async (b, sheet, check) => {
     await p.evaluate(() => { const f = document.getElementById('f_name'); f.value = 'Scripted'; f.dispatchEvent(new Event('input', {bubbles: true})); });
     await wait(1600);
     check('SV1610-SCRIPTED-CHANGE-NOT-SAVED', (await chars(p)) === 0, await chars(p));
-    await p.locator('#f_name').fill('Doji Ayame'); await wait(2000);
+    await p.locator('#f_name').fill('Doji Ayame');
+    // A message already on the status line (say, "Applied …" from the change that started the save) is left as it is:
+    // the first full-suite run found the save wiping one that another test was about to read.
+    const kept = 'Applied Doji Courtier School.';
+    await p.evaluate(m => { document.getElementById('statusMsg').textContent = m; }, kept); await wait(2000);
     const first = await p.evaluate(() => ({id: document.getElementById('charSelect').value, status: document.getElementById('statusMsg').textContent}));
     const s1 = await S(p), n1 = await chars(p), st1 = await stamps(p);
-    check('SV1610-FIRST-BLANK-SAVES', n1 === 1 && !!first.id && s1.firstSaves === 1 && first.status === '' && st1 >= 1, {first, s1, n1, st1});
+    check('SV1610-FIRST-BLANK-SAVES', n1 === 1 && !!first.id && s1.firstSaves === 1 && !/^Saved/.test(first.status) && st1 >= 1, {first, s1, n1, st1});
+    check('SV1610-FIRST-SAVE-KEEPS-STATUS', first.status === kept, first.status);
     check('SV1610-FIRST-SAVE-HAS-NAME', (await storedName(p, first.id)) === 'Doji Ayame', await storedName(p, first.id));
     // From then on Phase 11's (Part K) autosave follows it: the same character, never a second.
     await p.locator('#f_name').fill('Doji Ayame the Second'); await wait(2000);

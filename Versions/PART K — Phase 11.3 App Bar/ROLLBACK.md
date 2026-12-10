@@ -72,6 +72,11 @@ this machine, on the build without the bar as well as with it.
 
 The removal chain registry gained one entry, at its end.
 
+**Phase 16 (Part H) unit 16.10, Save in the ⋯ Menu (10 December 2026):** while it is installed Save is the More
+menu's first item, so `AB-DUPLICATES-HIDDEN` expects the menu list to start with Save (a test-only term that asks the
+seam for `SV1610.installed`). Without that unit the check is exactly as before. 25/25 with it and without it.
+Declared in that unit's own ROLLBACK.md.
+
 **Depended on by BUGFIX — Screen Focus from the App Bar (Cycle 1, 14 October 2026):** it reads `APPBAR113.element()`
 to tell that the bar opened the Characters screen, through a guard; with the bar removed it simply does nothing.
 Removing the bar first is safe; its own `ROLLBACK.md` covers the fix.

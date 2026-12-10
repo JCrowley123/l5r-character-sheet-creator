@@ -225,7 +225,9 @@ R['16.10'] = dict(
         '(`event.isTrusted`; a change made by code never counts) while the sheet is fresh and no character is open. Fresh '
         'means nothing loaded or imported over it since it opened (`applyData` is wrapped to clear the flag; '
         '`resetToBaseline` to set it again). 1.2 seconds later, if the sheet differs from the untouched one and the '
-        'characters list is empty, it calls `saveCharacter(true)` and clears the "Saved" line (the seal says it). The '
+        'characters list is empty, it calls `saveCharacter(true)` with the trunk\'s `setStatus()` wrapped for that one call '
+        'so its "Saved …" message is held back (the seal says it) and whatever the status line already shows is left as '
+        'it was; any other message, a failed save\'s included, still shows. The '
         'seal: `CL11.write` is wrapped so each successful autosave write calls the trunk\'s `stampSeal()`.',
     owns_extra='It adds no save field and no storage key; the characters it saves are ordinary saves. No stylesheet, '
                'deliberately: the ⋯ menu\'s own rules style Save once it carries their classes.',
@@ -254,6 +256,8 @@ R['16.10'] = dict(
           'from a script (`element.click()`) needed no change: a button in a closed menu still answers. Phase 11\'s '
           '(Part K) `CL-AUTOSAVE-SKIPS-UNSAVED` also runs unchanged and still passes: it changes a blank sheet from a '
           'script, which this unit never counts as a person\'s change (a person\'s first change is what now saves).\n\n'
+          'The Phase 14 and Phase 11.3 (Part K) rows were added after the first full-suite run on 10 December 2026, '
+          'which those checks failed: they list the menu\'s items and had not been given the Save-first term.\n\n'
           '| Harness | Checks | With this unit installed, the check requires |\n|---|---|---|\n'
           '| Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-ROW-ORDER` | the row holds Characters and ⋯ only |\n'
           '| Phase 12.8 (Part K), `toolbar-harness.js` | `PM128-MENU-ITEMS`, `PM128-PLAY-ITEMS` | Save listed first in the menu |\n'
@@ -262,7 +266,17 @@ R['16.10'] = dict(
           '| BUGFIX — Dependant Inline Typing, `dependant-typing-harness.js` | the "Saved immediately" press | ⋯ opened first |\n'
           '| Release 15a A08, `quick-tap-undo-harness.js` | `QT-SAVE-ENDS-GROUP-DESKTOP` | ⋯ opened first |\n'
           '| Release 15b B18, `button-names-harness.js` | `BN-PDF-PHONE` | ⋯ opened first |\n'
-          '| Phase 16 (Part H) 16.1, `stats-header-harness.cjs` | `SH161-PHONE-LONG-NAME-SHRINKS`, `SH161-PHONE-NAME-REFITS-ON-RESIZE` | the long name is "Hida Yakamo no Kazuhiro" (else "Kakita Toshimoko") |',
+          '| Phase 14 (Part K), `search-harness.js` | `S14-MENU-ITEMS-MANAGE`, `S14-MENU-ITEMS-PLAY` | the menu list starts with Save |\n'
+          '| Phase 11.3 (Part K), `appbar-harness.js` | `AB-DUPLICATES-HIDDEN` | the menu list starts with Save |\n'
+          '| Phase 16 (Part H) 16.1, `stats-header-harness.cjs` | `SH161-PHONE-LONG-NAME-SHRINKS`, `SH161-PHONE-NAME-REFITS-ON-RESIZE` | the long name is "Hida Yakamo no Kazuhiro" (else "Kakita Toshimoko") |\n\n'
+          '## The first full-suite run (10 December 2026)\n\n'
+          'The first run of the whole suite with this unit built (7,924 of 7,929) found three things. (1) The Apply '
+          'School Skill Rows sweep applies 106 Schools to a blank sheet; its first click started the first-blank save, '
+          'which then cleared the status line just as the sweep read "Applied …" for one School. The save no longer '
+          'touches a message already shown (above), and `SV1610-FIRST-SAVE-KEEPS-STATUS` fails on the first build. '
+          '(2) Two menu-list harnesses had not been given the Save-first term (the Phase 14 and Phase 11.3 rows above). '
+          '(3) The splash screen\'s fade-timing check missed its window once under the suite\'s load; it passed 3 runs '
+          'of 3 alone on the same build, and is not this unit\'s. The phase README\'s QA section has the figures.',
 )
 
 
