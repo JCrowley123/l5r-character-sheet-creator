@@ -3,8 +3,8 @@
 Step 2 of the work order agreed on 9 December 2026: the stats header, designed with the Combat tab's status header,
 with the Combat page's i's and the combat audit's questions 2 and 7. About 35 weekly points (25–50).
 
-**Stage: mock-up board round 2, waiting for the owner's answers (10 December 2026). Nothing is built.** Build, device
-round, qualification and go-live each wait for the owner's word.
+**Stage: round 2 answered (10 December 2026); the picture's shown-only-when-chosen version waits for the owner's yes.
+Nothing is built.** Build, device round, qualification and go-live each wait for the owner's word.
 
 - **Board:** <https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1> — private artifact
   `6bf2bc99-94e0-442f-a96b-62ce22e430c2`. Round 1 was version `1796866799-e9cf`; round 2 is `1796868815-4ee4` (same
@@ -39,6 +39,27 @@ errors, 11 of 11 pictures.
 
 Noticed, not proposed: the Characters screen shows each character's Clan mon; whether it should show the picture is
 for later.
+
+## Round 2 answers (10 December 2026)
+
+Cards 1, 2 and 4 approved: the header's new look on phone and laptop, and in a fight. Card 3 (the picture): **Change
+it**, with two points in the owner's note:
+
+1. **Ring-fenced.** The picture must be removable or changeable later without affecting anything else.
+2. **Shown only when chosen.** With no picture the header has no icon and looks exactly like card 1 (phone) or card 2
+   (laptop); once a picture is added, it appears as card 3 drew it. The owner asked whether this is worth it or
+   overcomplicated.
+
+Answer given in the session: both points are worth it and cheap together.
+
+- The picture is built as its own removable part: its own fragment, marker, kill-switch and save field. The header
+  itself knows nothing about it; the picture adds itself to the header when one is saved. Removing it leaves card 1's
+  header, which is already the approved look. How an old save with a picture loads once the feature is removed gets
+  checked at build, not assumed.
+- Showing it only when chosen costs about 1 point on top of the picture's ~10. The one thing it needs is a place to
+  add a picture when none shows. Recommended: in **Manage** only, the same spot shows a dashed "Add picture" frame. In
+  Play, with no picture, nothing shows. On a phone the stats then move right to make room (round 2 measured that all
+  five still fit), and the height does not change.
 
 ## Round 1 (below as published)
 - **Pictures from:** the live sheet, `l5r-character-sheet.html` sha256 `33ac9cd3…f2110ea` (B19.1 live, main
