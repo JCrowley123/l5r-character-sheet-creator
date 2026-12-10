@@ -1,6 +1,0 @@
-/* PART H PHASE 16.5 — Phase 16, unit 16.5: the i on the Combat page's "Armor & TN" and "Weapons" headings sits at the
-   right-hand end of the heading (the headings are already flex rows). Every rule waits for body.ce165-on. */
-html body.ce165-on #armorTnDetails > summary > #combatTnInfoBtn,
-html body.ce165-on #weaponsDetails > summary > #combatAttackInfoBtn {
-  margin-left: auto;
-}
