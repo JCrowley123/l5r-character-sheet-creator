@@ -337,13 +337,17 @@ async function phoneSessions(browser, F) {
     });
     await goTo(page, 'Clan & School');
     const anc = await page.evaluate(() => window.BNH.byId('anc48Info'));
-    await press(page, phone, page.locator('#quickAccessToggleBtn'));
+    // Phase 16 (Part H) unit 16.3 ("Quick Access Goes"), declared in its ROLLBACK.md: while it is installed Quick Access
+    // is not drawn, so its Armor TN i is not pressed open; it keeps its name, and neither it nor the button is drawn.
+    const qaGone = await page.evaluate(() => !!(window.__L5R_TEST__.QG163 && window.__L5R_TEST__.QG163.installed));
+    if (!qaGone) await press(page, phone, page.locator('#quickAccessToggleBtn'));
     const armor = await page.evaluate(() => window.BNH.byId('at15QaInfo'));
     const wound = await page.evaluate(() => window.__L5R_TEST__.WP15 ? window.__L5R_TEST__.WP15.LABEL : 'Wound penalty information');
-    await press(page, phone, page.locator('#quickAccessToggleBtn'));
+    const qaButton = await page.evaluate(() => window.BNH.byId('quickAccessToggleBtn'));
+    if (!qaGone) await press(page, phone, page.locator('#quickAccessToggleBtn'));
     return [(got.noLuckI ? got.luck === null : !!got.luck && got.luck.spoken === (got.a04 ? 'Luck information' : 'Reset information')) && !!got.wealthy && got.wealthy.spoken === (got.a04 ? 'Wealthy information' : 'Choose… information') &&
       got.all.length >= (got.noLuckI ? 2 : 3) && got.all.every(s => / information$/.test(s)) && anc.spoken === 'Ancestors information' &&
-      armor.spoken === 'Armor TN information' && wound === 'Wound penalty information', {got, anc, armor, wound}];
+      armor.spoken === 'Armor TN information' && wound === 'Wound penalty information' && (!qaGone || (armor.shown === false && qaButton.shown === false)), {got, anc, armor, wound, qaGone, qaButton}];
   });
   await check('BN-COMBAT-I-PHONE', async () => {
     // The stance tiles are a Play control.
@@ -354,17 +358,23 @@ async function phoneSessions(browser, F) {
       const one = el => ({spoken: H.spoken(el), look: H.ringLook(el), shown: H.shown(el)});
       return {tn: one(document.getElementById('combatTnInfoBtn')), attack: one(document.getElementById('combatAttackInfoBtn')),
         weapons: Array.from(document.querySelectorAll('#weaponsBody .wp-info-btn')).map(b => [b.closest('tr').querySelector('.wp-name').value, one(b)]),
-        stances: Array.from(document.querySelectorAll('#stanceTiles .stance-tile')).map(t => [t.querySelector('.stance-name').textContent, one(t.querySelector('.stance-info-btn'))])}; });
+        stances: Array.from(document.querySelectorAll('#stanceTiles .stance-tile')).map(t => [t.querySelector('.stance-name').textContent, one(t.querySelector('.stance-info-btn'))]),
+        // Phase 16 (Part H) unit 16.6 ("One Stance i"), declared in its ROLLBACK.md: while it is installed the five tile
+        // i's are not drawn and the Stance heading carries one i, whose window lists every stance.
+        oneStance: !!(window.__L5R_TEST__.SI166 && window.__L5R_TEST__.SI166.installed), heading: one(document.getElementById('si166StanceInfo'))}; });
     const ring = x => x.shown && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.font === '0px' && x.look.glyph === '"i"' && x.look.border === 'solid';
     // Pressing a stance's i still opens its rules, and the stance stays as it was.
     const stance = got.stances[0];
     const before = await page.evaluate(() => document.getElementById('combatStance').value);
-    await press(page, phone, button(page, stance[1].spoken));
+    await press(page, phone, button(page, got.oneStance ? 'Stance information' : stance[1].spoken));
     const opened = await page.evaluate(() => ({open: window.BNH.overlay('stanceInfoOverlay'), title: document.getElementById('stanceInfoTitle').textContent, stance: document.getElementById('combatStance').value}));
     await closeWindows(page); await settle(page);
+    const stancesOk = got.oneStance
+      ? got.stances.every(([n, x]) => x.spoken === n + ' stance information' && !x.shown) && got.heading.spoken === 'Stance information' && ring(got.heading) && opened.title === 'Stances'
+      : got.stances.every(([n, x]) => x.spoken === n + ' stance information' && ring(x));
     return [got.tn.spoken === 'TN & Initiative information' && ring(got.tn) && got.attack.spoken === 'Attack & Damage information' && ring(got.attack) &&
       got.weapons.length > 0 && got.weapons.every(([n, x]) => x.spoken === n + ' information' && ring(x)) && got.stances.length === 5 &&
-      got.stances.every(([n, x]) => x.spoken === n + ' stance information' && ring(x)) && opened.open && opened.stance === before, {got, opened, before}];
+      stancesOk && opened.open && opened.stance === before, {got, opened, before}];
   });
   // ---- G14 − and + ----
   await check('BN-STEPPERS-PHONE', async () => {
@@ -598,9 +608,14 @@ async function desktop(browser, F) {
     await goTo(page, 'Combat');
     await page.evaluate(() => ['armorTnDetails', 'weaponsDetails', 'stanceDetails'].forEach(i => { const d = document.getElementById(i); if (d) d.open = true; }));
     await settle(page);
-    const got = await page.evaluate(() => Array.from(document.querySelectorAll('#combatTnInfoBtn, #combatAttackInfoBtn, #weaponsBody .wp-info-btn, #stanceTiles .stance-info-btn'))
-      .map(b => ({spoken: window.BNH.spoken(b), look: window.BNH.ringLook(b)})));
-    return [got.length === 8 && got.every(x => / information$/.test(x.spoken) && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.glyph === '"i"'), got];
+    // Phase 16 (Part H) unit 16.6 ("One Stance i"), declared in its ROLLBACK.md: while it is installed the Stance heading's
+    // one i stands for the five tile i's, which are not drawn: four ring i's, not eight.
+    const oneStance = await page.evaluate(() => !!(window.__L5R_TEST__.SI166 && window.__L5R_TEST__.SI166.installed));
+    const tilesHidden = await page.evaluate(() => Array.from(document.querySelectorAll('#stanceTiles .stance-info-btn')).every(b => !window.BNH.shown(b)));
+    const got = await page.evaluate(sel => Array.from(document.querySelectorAll(sel))
+      .map(b => ({spoken: window.BNH.spoken(b), look: window.BNH.ringLook(b)})),
+      '#combatTnInfoBtn, #combatAttackInfoBtn, #weaponsBody .wp-info-btn, ' + (oneStance ? '#si166StanceInfo' : '#stanceTiles .stance-info-btn'));
+    return [got.length === (oneStance ? 4 : 8) && (!oneStance || tilesHidden) && got.every(x => / information$/.test(x.spoken) && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.glyph === '"i"'), got];
   });
   await check('BN-WINDOWS-DESKTOP', async () => {
     await goTo(page, 'Skills');

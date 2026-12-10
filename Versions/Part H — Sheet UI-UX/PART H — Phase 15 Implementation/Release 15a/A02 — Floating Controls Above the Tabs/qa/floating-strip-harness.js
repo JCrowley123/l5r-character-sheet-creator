@@ -25,6 +25,14 @@ const NARROW = {viewport: {width: 320, height: 568}, isMobile: true, hasTouch: t
 const LANDSCAPE = {viewport: {width: 844, height: 390}, isMobile: true, hasTouch: true};
 const DESKTOP = {viewport: {width: 1440, height: 1000}};
 const CONTROLS = ['quickAccessToggleBtn', 'scrollTopBtn', 'floatingDiceBtn'];
+// Phase 16 (Part H) unit 16.3 ("Quick Access Goes"), declared in its ROLLBACK.md: while it is installed Quick Access's
+// button and panel are not drawn (the stats header shows the same stats on every page). The Quick Access checks below
+// then hold that state instead: neither drawn, the panel closed, the header drawn, nothing in the bottom-left corner.
+const qaGone = page => page.evaluate(() => !!(window.__L5R_TEST__ && window.__L5R_TEST__.QG163 && window.__L5R_TEST__.QG163.installed));
+const goneState = page => page.evaluate(() => { const F = window.__fc, b = document.getElementById('quickAccessToggleBtn'), p = document.getElementById('quickAccessPanel');
+  const left = ['quickAccessToggleBtn', 'scrollTopBtn', 'floatingDiceBtn'].map(id => document.getElementById(id)).filter(e => e && F.shown(e) && F.rect(e).right <= innerWidth / 2).map(e => e.id);
+  return {gone: !!b && !!p && !F.shown(b) && !F.shown(p), closed: p ? p.hidden === true : false, header: F.shown(document.getElementById('sh161Header')),
+    leftCorner: left, topShown: F.shown(document.getElementById('scrollTopBtn'))}; });
 
 // In-page helpers: geometry from the carousel's own elements.
 function helpers() {
@@ -196,29 +204,38 @@ async function session(browser, opts, body) {
       // Quick Access opens upward from its button, between the header and the button, and closes as before.
       await page.evaluate(() => window.__fc.scroll(500)); await settle(page);
       const kept0 = await page.evaluate(() => window.__fc.page().scrollTop);
-      await page.tap('#quickAccessToggleBtn'); await settle(page);
-      const qa = await page.evaluate(() => { const F = window.__fc, p = document.getElementById('quickAccessPanel'), b = document.getElementById('quickAccessToggleBtn');
-        const head = F.rect(document.getElementById('carTopbar'));
-        if (!F.shown(p)) return {shown: false};
-        // The button's own layout box, not its painted one: its existing :hover/:active scale (Phase 2, Part H) is
-        // still transitioning just after a tap, which moves getBoundingClientRect by 1-2 px (found by the 4x screen).
-        const pr = F.rect(p), br = {left: b.offsetLeft, top: b.offsetTop};
-        return {shown: true, expanded: b.getAttribute('aria-expanded'), belowHeader: pr.top >= head.bottom - 0.5, aboveButton: pr.bottom <= br.top + 0.5,
-          beside: Math.abs(br.top - 8 - pr.bottom) < 1 && Math.abs(pr.left - br.left) < 1, inView: pr.top >= 0 && pr.bottom <= innerHeight,
-          voidRead: F.hits(document.getElementById('qaVoidValue')), closeTappable: F.hits(document.getElementById('quickAccessCloseBtn'))}; });
-      set('QA-OPENS-UPWARD', qa.shown && qa.expanded === 'true' && qa.belowHeader && qa.aboveButton && qa.inView && qa.voidRead && qa.closeTappable, qa);
-      set('QA-PANEL-BESIDE-BUTTON', qa.beside === true, qa);
-      await page.tap('#quickAccessToggleBtn'); await settle(page);
-      const c1 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
-      await page.tap('#quickAccessToggleBtn'); await settle(page);
-      await page.keyboard.press('Escape'); await settle(page);
-      const c2 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
-      await page.tap('#quickAccessToggleBtn'); await settle(page);
-      await page.evaluate(() => { const r = window.__fc.page().getBoundingClientRect(); window.__fcOutside = [r.left + r.width / 2, r.top + 40]; });
-      const at = await page.evaluate(() => window.__fcOutside);
-      await page.touchscreen.tap(at[0], at[1]); await settle(page);
-      const c3 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
-      set('QA-CLOSES', c1 && c2 && c3, [c1, c2, c3]);
+      if (await qaGone(page)) {
+        const g = await goneState(page);
+        set('QA-OPENS-UPWARD', g.gone && g.closed && g.header, g);
+        set('QA-PANEL-BESIDE-BUTTON', g.gone && g.leftCorner.length === 0, g);
+        await page.keyboard.press('Escape'); await settle(page);
+        const g2 = await goneState(page);
+        set('QA-CLOSES', g2.gone && g2.closed, g2);
+      } else {
+        await page.tap('#quickAccessToggleBtn'); await settle(page);
+        const qa = await page.evaluate(() => { const F = window.__fc, p = document.getElementById('quickAccessPanel'), b = document.getElementById('quickAccessToggleBtn');
+          const head = F.rect(document.getElementById('carTopbar'));
+          if (!F.shown(p)) return {shown: false};
+          // The button's own layout box, not its painted one: its existing :hover/:active scale (Phase 2, Part H) is
+          // still transitioning just after a tap, which moves getBoundingClientRect by 1-2 px (found by the 4x screen).
+          const pr = F.rect(p), br = {left: b.offsetLeft, top: b.offsetTop};
+          return {shown: true, expanded: b.getAttribute('aria-expanded'), belowHeader: pr.top >= head.bottom - 0.5, aboveButton: pr.bottom <= br.top + 0.5,
+            beside: Math.abs(br.top - 8 - pr.bottom) < 1 && Math.abs(pr.left - br.left) < 1, inView: pr.top >= 0 && pr.bottom <= innerHeight,
+            voidRead: F.hits(document.getElementById('qaVoidValue')), closeTappable: F.hits(document.getElementById('quickAccessCloseBtn'))}; });
+        set('QA-OPENS-UPWARD', qa.shown && qa.expanded === 'true' && qa.belowHeader && qa.aboveButton && qa.inView && qa.voidRead && qa.closeTappable, qa);
+        set('QA-PANEL-BESIDE-BUTTON', qa.beside === true, qa);
+        await page.tap('#quickAccessToggleBtn'); await settle(page);
+        const c1 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
+        await page.tap('#quickAccessToggleBtn'); await settle(page);
+        await page.keyboard.press('Escape'); await settle(page);
+        const c2 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
+        await page.tap('#quickAccessToggleBtn'); await settle(page);
+        await page.evaluate(() => { const r = window.__fc.page().getBoundingClientRect(); window.__fcOutside = [r.left + r.width / 2, r.top + 40]; });
+        const at = await page.evaluate(() => window.__fcOutside);
+        await page.touchscreen.tap(at[0], at[1]); await settle(page);
+        const c3 = await page.evaluate(() => document.getElementById('quickAccessPanel').hidden);
+        set('QA-CLOSES', c1 && c2 && c3, [c1, c2, c3]);
+      }
 
       // The dice opens the manual roll, which sits above the controls like every modal.
       await page.tap('#floatingDiceBtn'); await settle(page);
@@ -259,12 +276,15 @@ async function session(browser, opts, body) {
       set('SEARCH-IN-APP-BAR', search.there && search.noneFloating, search);
 
       // Screens and dialogs above the sheet still cover the strip and its controls.
+      // With Phase 16 (Part H) unit 16.3 installed (declared above) Quick Access is not drawn; the stats header that
+      // replaces it is measured in its place, so two things must still be covered.
+      const qaIsGone = await qaGone(page), qaState = qaIsGone ? await goneState(page) : null;
       await page.evaluate(() => window.__L5R_TEST__.CL11.open()); await settle(page);
-      const over = await page.evaluate(() => { const v = document.getElementById('cl11View'), out = [];
-        for (const id of ['floatingDiceBtn', 'quickAccessToggleBtn']) { const e = document.getElementById(id); if (!e) continue;
+      const over = await page.evaluate(ids => { const v = document.getElementById('cl11View'), out = [];
+        for (const id of ids) { const e = document.getElementById(id); if (!e) continue;
           const r = e.getBoundingClientRect(); if (!r.width) continue; const h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); out.push(!!h && v.contains(h)); }
-        return out; });
-      set('OVERLAYS-ABOVE', over.length >= 2 && over.every(Boolean), over);
+        return out; }, qaIsGone ? ['floatingDiceBtn', 'sh161Header'] : ['floatingDiceBtn', 'quickAccessToggleBtn']);
+      set('OVERLAYS-ABOVE', over.length >= 2 && over.every(Boolean) && (!qaIsGone || qaState.gone === true), {over, qaState});
       await page.evaluate(() => window.__L5R_TEST__.CL11.close()); await settle(page);
 
       // Print shows none of the controls, and the end-of-page room is not printed.
@@ -283,10 +303,11 @@ async function session(browser, opts, body) {
     // ---------- Small phone, 375 x 667
     await session(browser, SMALL, async page => {
       const r = await sweep(page, ['top', 'end']);
-      const qa = await (async () => { await page.tap('#quickAccessToggleBtn'); await settle(page);
+      const gone = await qaGone(page);
+      const qa = gone ? await goneState(page) : await (async () => { await page.tap('#quickAccessToggleBtn'); await settle(page);
         return page.evaluate(() => { const F = window.__fc, p = document.getElementById('quickAccessPanel'), b = document.getElementById('quickAccessToggleBtn'), h = F.rect(document.getElementById('carTopbar'));
           if (!F.shown(p)) return {shown: false}; const pr = F.rect(p); return {shown: true, inBand: pr.top >= h.bottom - 0.5 && pr.bottom <= b.offsetTop + 0.5}; }); })();
-      set('SMALL-PHONE-CLEAR', r.bad.length === 0 && r.last.length === 0 && qa.inBand === true, {bad: r.bad.slice(0, 4), last: r.last, qa});
+      set('SMALL-PHONE-CLEAR', r.bad.length === 0 && r.last.length === 0 && (gone ? qa.gone === true && qa.closed === true : qa.inBand === true), {bad: r.bad.slice(0, 4), last: r.last, qa});
     });
     // ---------- Narrowest phone, 320 x 568: the same, and with the page scrolled (return-to-top showing) the Quick
     // Access panel's lower right corner, which reaches return-to-top's column at this width, must be the panel's own.
@@ -294,12 +315,14 @@ async function session(browser, opts, body) {
       const r = await sweep(page, ['top', 'end']);
       await tabs(page, 'management'); await go(page, 'Skills');
       await page.evaluate(() => window.__fc.scroll(600)); await settle(page);
-      await page.tap('#quickAccessToggleBtn'); await settle(page);
-      const qa = await page.evaluate(() => { const F = window.__fc, p = document.getElementById('quickAccessPanel'), b = document.getElementById('quickAccessToggleBtn'), h = F.rect(document.getElementById('carTopbar'));
+      const gone = await qaGone(page);
+      if (!gone) { await page.tap('#quickAccessToggleBtn'); await settle(page); }
+      const qa = gone ? await goneState(page) : await page.evaluate(() => { const F = window.__fc, p = document.getElementById('quickAccessPanel'), b = document.getElementById('quickAccessToggleBtn'), h = F.rect(document.getElementById('carTopbar'));
         if (!F.shown(p)) return {shown: false};
         const pr = F.rect(p), corner = document.elementFromPoint(pr.right - 6, pr.bottom - 6);
         return {shown: true, topShown: F.shown(document.getElementById('scrollTopBtn')), inBand: pr.top >= h.bottom - 0.5 && pr.bottom <= b.offsetTop + 0.5, cornerOwn: !!corner && p.contains(corner)}; });
-      set('SMALL-PHONE-CLEAR', r.bad.length === 0 && r.last.length === 0 && qa.inBand === true && qa.topShown === true && qa.cornerOwn === true,
+      set('SMALL-PHONE-CLEAR', r.bad.length === 0 && r.last.length === 0 && qa.topShown === true &&
+        (gone ? qa.gone === true && qa.closed === true : qa.inBand === true && qa.cornerOwn === true),
         {narrow: true, bad: r.bad.slice(0, 4), last: r.last, qa});
     });
 

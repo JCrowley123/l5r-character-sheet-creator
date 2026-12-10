@@ -283,10 +283,10 @@ SECTIONS['16.8'] = async (b, sheet, check) => {
   // Polearms: Rank 3, a polearm in the Weapons list, Round 1 only.
   await setup(['Kuni Shugenja'], {Polearms: 3});
   const noPole = (await ini()).length;
-  const added = await p.evaluate(() => { const T = window.__L5R_TEST__; const sel = document.getElementById('addWeaponPreset') || document.querySelector('select[id*="eapon"][id*="dd"]');
-    if (typeof T.addWeaponRow === 'function') { T.addWeaponRow({name: 'Nagamaki', key: 'Nagamaki', skill: 'Polearms', dmgRoll: 2, dmgKeep: 3}); }
-    const rows = [...document.querySelectorAll('#weaponsBody tr .wp-skill-name')]; if (rows.length && !rows.some(e => e.value === 'Polearms')) rows[0].value = 'Polearms';
-    T.recalcAll(); return [...document.querySelectorAll('#weaponsBody tr .wp-skill-name')].some(e => e.value === 'Polearms'); });
+  // Added the way a player does: the Weapons card's own "choose a weapon to add" list.
+  const added = await p.evaluate(() => { const sel = document.getElementById('weaponQuickAdd');
+    sel.value = 'Nagamaki'; sel.dispatchEvent(new Event('change', {bubbles: true}));
+    window.__L5R_TEST__.recalcAll(); return [...document.querySelectorAll('#weaponsBody tr .wp-skill')].some(e => e.value === 'Polearms'); });
   m = await ini();
   check('IB168-POLEARMS-ROUND-1', noPole === 0 && added && m.length === 1 && m[0].s === 'polearms' && m[0].t === 5, {noPole, added, m});
   const src = await p.evaluate(() => window.__L5R_TEST__.IS4535 ? window.__L5R_TEST__.IS4535.SOURCES.polearms : null);

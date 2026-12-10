@@ -129,6 +129,18 @@ const previewOk = rows => same(woundRows(rows), ['Wound Penalty-5 to total — N
         return [w.open && w.title === 'Grazed' && w.pen === 'TN of all rolls +7' && same(w.rows, GRAZED_ROWS) && same(w.after, [rule]), w];
       });
       await check('WP-QA-NET-AND-I-PHONE', async () => {
+        // Phase 16 (Part H) unit 16.3 ("Quick Access Goes"), declared in its ROLLBACK.md: while it is installed Quick
+        // Access is not drawn, and the stats header carries the wound level instead. Then: Quick Access's button and
+        // panel are not drawn, the header's Wounds reads the net level, and the Combat line's i opens the same window.
+        if (await page.evaluate(() => !!(window.__L5R_TEST__.QG163 && window.__L5R_TEST__.QG163.installed))) {
+          const g = await page.evaluate(() => { const vis = e => !!e && e.getClientRects().length > 0 && getComputedStyle(e).display !== 'none';
+            const lv = document.querySelector('#sh161Header [data-stat="wounds"] .sh161-level');
+            return {qaDrawn: vis(document.getElementById('quickAccessToggleBtn')) || vis(document.getElementById('quickAccessPanel')), header: lv ? lv.textContent.trim() : null}; });
+          await press(page, P, lineInfo(page));
+          const w = await page.evaluate(() => window.WPH.window());
+          await page.evaluate(() => window.WPH.close()); await settle(page);
+          return [!g.qaDrawn && g.header === 'Nicked' && w.open && w.title === 'Nicked' && same(w.rows, NICKED_ROWS), {g, w}];
+        }
         await press(page, P, page.locator('#quickAccessToggleBtn'));
         const qa = await page.evaluate(() => window.WPH.qa());
         await press(page, P, page.locator('#qaWoundsValue button').first());

@@ -134,7 +134,12 @@ async function main() {
         return [bottom ? Math.round(bar.top - v.bottom) : Math.round(v.top - bar.bottom), A.reachable()]; }, bottom), [0, [true, true, true, true]]);
       await page.click('#ab113Bar [data-section="sheet"]');
       await page.evaluate(() => { document.getElementById('quickAccessToggleBtn').click(); });
+      // Phase 16 (Part H) unit 16.3 ("Quick Access Goes"), declared in its ROLLBACK.md: while it is installed Quick Access's
+      // button and panel are not drawn, even after the click; the stats header that replaces them must then clear the bar.
       check('AB-QUICK-ACCESS-CLEAR', await page.evaluate(() => { const A = window.__ab, p = document.getElementById('quickAccessPanel');
+        const T = window.__L5R_TEST__, gone = !!(T && T.QG163 && T.QG163.installed);
+        if (gone) { const h = document.getElementById('sh161Header');
+          return !A.shown(p) && !A.shown(document.getElementById('quickAccessToggleBtn')) && A.shown(h) && !A.overlap(A.rect(A.bar()), A.rect(h)); }
         return A.shown(p) && !A.overlap(A.rect(A.bar()), A.rect(p)); }));
       await page.evaluate(() => { document.getElementById('quickAccessToggleBtn').click(); });
       // A modal sits above the bar.

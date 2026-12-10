@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "ff9b5ad160e1d26833df5b2ae5b6fb3cd616c982f0e55aaace95364c2f40883f",
+  "expect_sha256": "7c8c1d1e21bc0b3424fd6aaf8929889e4a202c688ee156931e5c5bd5e2576e71",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -224,6 +224,7 @@
     { "file": "src/css/1177-fight-line.css", "note": "PART H PHASE 16.4 - Phase 16 (stats header) 16.4, in a fight, the header adds the Round and your Stance" },
     { "file": "src/css/1178-combat-i-end.css", "note": "PART H PHASE 16.5 - Phase 16 (stats header) 16.5, Armor & TN's and Weapons' i at the right end of their headings" },
     { "file": "src/css/1179-one-stance-i.css", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
+    { "file": "src/css/1180-initiative-bonuses.css", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -613,6 +614,7 @@
     { "file": "src/sheet/209.9999999999999999999995-feat-combat-i-end.js", "note": "PART H PHASE 16.5 - Phase 16 (stats header) 16.5, Armor & TN's and Weapons' i at the right end of their headings" },
     { "file": "src/sheet/209.9999999999999999999996-feat-one-stance-i.js", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
     { "file": "src/sheet/209.9999999999999999999997-feat-initiative-without-wounds.js", "note": "PART H PHASE 16.7 - Phase 16 (stats header) 16.7, wound penalties no longer lower Initiative rolls (audit question 2, option 1)" },
+    { "file": "src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

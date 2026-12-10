@@ -89,6 +89,15 @@ async function combatWindow(page, phone) {
   return w;
 }
 const value = s => Number(String(s).replace('−', '-'));
+// Phase 16 (Part H) unit 16.3 ("Quick Access Goes"), declared in its ROLLBACK.md: while it is installed Quick Access is
+// not drawn, so its Armor TN i cannot be pressed. The Quick Access checks then hold the new state instead: Quick
+// Access's button and panel not drawn, the stats header's Armor TN equal to Current TN, and the same breakdown rows in
+// the Combat card's own window (its i is the one this phase's breakdown is also in).
+const qaGone = page => page.evaluate(() => !!(window.__L5R_TEST__.QG163 && window.__L5R_TEST__.QG163.installed));
+const goneState = page => page.evaluate(() => { const vis = e => !!e && e.getClientRects().length > 0 && getComputedStyle(e).display !== 'none';
+  const tn = document.querySelector('#sh161Header [data-stat="armor"] .sh161-tn');
+  return {qaDrawn: vis(document.getElementById('quickAccessToggleBtn')) || vis(document.getElementById('quickAccessPanel')),
+    header: tn ? tn.textContent.trim() : null, current: document.getElementById('f_currentTN').value}; });
 
 (async () => {
   const browser = await chromium.launch();
@@ -103,12 +112,16 @@ const value = s => Number(String(s).replace('−', '-'));
       });
       await check('AT-NUMBERS-UNCHANGED-PHONE', async () => { const f = await page.evaluate(() => window.ATH.fields()); return [same(f, {base: '7', current: '7', qa: '7'}), f]; });
       await check('AT-QA-I-PHONE', async () => {
+        if (await qaGone(page)) { const g = await goneState(page); return [!g.qaDrawn && g.header === '7' && g.current === '7', g]; }
         await press(page, P, page.locator('#quickAccessToggleBtn'));
         const i = await page.evaluate(() => window.ATH.qaInfo()), blind = await page.evaluate(() => window.ATH.qaBlindShown());
         await press(page, P, page.locator('#quickAccessToggleBtn'));
         return [!!i && i.shown && i.own === '' && i.name === ((await b18(page)) ? 'Armor TN information' : 'Armor TN: how it is worked out') && blind === false, {i, blind}];
       });
-      await check('AT-QA-WINDOW-PHONE', async () => { const w = await qaWindow(page, P);
+      await check('AT-QA-WINDOW-PHONE', async () => {
+        if (await qaGone(page)) { const g = await goneState(page), w = await combatWindow(page, P);
+          return [!g.qaDrawn && g.header === '7' && w.open && same(w.rows, BLIND_ROWS), {g, w}]; }
+        const w = await qaWindow(page, P);
         return [w.open && w.title === 'Armor TN' && w.sub === '7 to be hit' && same(w.rows, BLIND_ROWS) && w.after.length === 0, w]; });
       await check('AT-COMBAT-WINDOW-PHONE', async () => { const w = await combatWindow(page, P);
         return [w.open && w.title === 'TN & Initiative' && w.sub === 'Armor & TN' && same(w.rows, BLIND_ROWS) && same(w.after, [FORMULA]), w]; });
@@ -123,13 +136,14 @@ const value = s => Number(String(s).replace('−', '-'));
         const key = await page.evaluate(() => window.ATH.stanceKey('Defense'));
         await press(page, P, page.locator('.stance-tile-btn[data-stance="' + key + '"]').first());
         const f = await page.evaluate(() => window.ATH.fields());
-        const w = await qaWindow(page, P);
+        const gone = await qaGone(page), g = gone ? await goneState(page) : null;
+        const w = gone ? await combatWindow(page, P) : await qaWindow(page, P);
         const total = w.rows.length ? value(w.rows[w.rows.length - 1][2]) : NaN;
         const parts = w.rows.slice(0, -1).reduce((n, r) => n + value(r[2]), 0);
         const stance = w.rows.find(r => r[0] === 'Defense stance');
-        return [w.title === 'Armor TN' && same(w.rows[0], ['Base: Reflexes 2 × 5 + 5', '', '15']) && same(w.rows[1], ['Armor TN Bonus (Ashigaru armor)', '', '+5']) &&
+        return [w.title === (gone ? 'TN & Initiative' : 'Armor TN') && same(w.rows[0], ['Base: Reflexes 2 × 5 + 5', '', '15']) && same(w.rows[1], ['Armor TN Bonus (Ashigaru armor)', '', '+5']) &&
           !!stance && value(stance[2]) > 0 && same(w.rows[w.rows.length - 1].slice(0, 2), ['Armor TN', '']) && total === value(f.current) &&
-          parts === total && f.qa === f.current && f.base === '15', {f, w}];
+          parts === total && (gone ? !g.qaDrawn && g.header === f.current : f.qa === f.current) && f.base === '15', {f, w, g}];
       });
       await check('AT-PRINT-HIDES-I-PHONE', async () => {
         const fresh = await open(browser, DEVICES.PHONE);
@@ -146,7 +160,10 @@ const value = s => Number(String(s).replace('−', '-'));
     {
       const {context, page, errors} = await open(browser, DEVICES.DESKTOP);
       const P = false;
-      await check('AT-QA-WINDOW-DESKTOP', async () => { const w = await qaWindow(page, P);
+      await check('AT-QA-WINDOW-DESKTOP', async () => {
+        if (await qaGone(page)) { const g = await goneState(page), w = await combatWindow(page, P);
+          return [!g.qaDrawn && g.header === '7' && w.open && same(w.rows, BLIND_ROWS), {g, w}]; }
+        const w = await qaWindow(page, P);
         return [w.open && w.title === 'Armor TN' && w.sub === '7 to be hit' && same(w.rows, BLIND_ROWS), w]; });
       await check('AT-COMBAT-WINDOW-DESKTOP', async () => { const w = await combatWindow(page, P);
         return [w.open && w.title === 'TN & Initiative' && same(w.rows, BLIND_ROWS) && same(w.after, [FORMULA]), w]; });

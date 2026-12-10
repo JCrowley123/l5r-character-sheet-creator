@@ -80,7 +80,18 @@ R['16.3'] = dict(
           '| Session Resources (Luck, Kharmic Tie uses) | Phase 4.5 (Part I) | Each entry\'s own row on Adv & Disadv (its pips and Reset); Unlucky\'s uses (4.5.7) likewise |\n\n'
           'The layers that place or style the button and panel (Release 15a A02\'s corner placement, 1128-floating-strip.css; '
           'the app bar\'s clearance, 59.999983-feat-app-bar.css; Phase 2\'s own styles) are unchanged and simply have nothing '
-          'to show. The corner on the bottom left is empty.',
+          'to show. The corner on the bottom left is empty.\n\n'
+          '## Checks in other phases\' harnesses made conditional on this unit (declared)\n\n'
+          'Each check below pressed Quick Access open. Each now asks the seam whether this unit is installed '
+          '(`window.__L5R_TEST__.QG163.installed`). If it is, the check holds the new state exactly: Quick Access\'s button '
+          'and panel not drawn, and the same information where it now lives. If it is not, the check runs exactly as before. '
+          'None is relaxed, and each passes both with this unit in the build and with it removed.\n\n'
+          '| Harness | Checks | With this unit installed, the check requires |\n|---|---|---|\n'
+          '| Release 15a A02, `floating-strip-harness.js` | `QA-OPENS-UPWARD`, `QA-PANEL-BESIDE-BUTTON`, `QA-CLOSES`, `SMALL-PHONE-CLEAR` (both phone sizes), `OVERLAYS-ABOVE` | button and panel not drawn, the panel closed (also after Escape), the header drawn, nothing in the bottom-left corner; the small-phone sweep unchanged; the Characters screen covers the dice and the stats header (two things, as before) |\n'
+          '| Release 15b A14, `net-wound-harness.js` | `WP-QA-NET-AND-I-PHONE` | Quick Access not drawn, the header\'s Wounds reads "Nicked", and the Combat Wounds line\'s i opens the same Nicked window |\n'
+          '| Release 15b B04, `armor-tn-harness.js` | `AT-QA-I-PHONE`, `AT-QA-WINDOW-PHONE`, `AT-SIGHTED-ARMOR-AND-STANCE-PHONE`, `AT-QA-WINDOW-DESKTOP` | Quick Access not drawn, the header\'s Armor TN equal to Current TN, and the same breakdown rows in the Combat card\'s own window |\n'
+          '| Release 15b B18, `button-names-harness.js` | `BN-INFO-PHONE` | the Armor TN i keeps its name "Armor TN information"; it and the Quick Access button are not drawn |\n'
+          '| Phase 11.3 (Part K), `appbar-harness.js` | `AB-QUICK-ACCESS-CLEAR` | Quick Access not drawn after the click, and the stats header clear of the app bar |',
 )
 R['16.4'] = dict(
     what='While the Combat page\'s "Combat active" is ticked, the header adds one line under the stats: '
@@ -113,14 +124,22 @@ R['16.6'] = dict(
     how='The i is a copy of the Armor & TN heading\'s i (so it is drawn the same, as Release 15b B18 draws it), named '
         '"Stance information". It fills the sheet\'s own stance window through `populateInfoOverlay()` and then lists the '
         'stances from `STANCE_LIBRARY`. `populateInfoOverlay()` is wrapped so the next window opened through it is plain '
-        'text again. The five tile i\'s stay in the page, hidden by the stylesheet.',
+        'text again. The five tile i\'s stay in the page, hidden by the stylesheet. The new i carries no text of its own '
+        '(its glyph is drawn by the stylesheet), so the heading still reads "Stance": Release 15b B12.6 finds the panel '
+        'by those words when printing.',
     owns_extra='It adds no save field and no storage key.',
     names='`ONE_STANCE_I_ENABLED`, `SI166`, `si166-on`, `#si166StanceInfo` and the `si166-*` classes',
     depends=['**Trunk:** `#stanceDetails`, `#combatTnInfoBtn` (copied), `populateInfoOverlay()`, `STANCE_LIBRARY`, '
              '`getCurrentStance()`, `#stanceInfoOverlay`.',
              '**Comment-only / look:** the copied i carries Release 15b B18\'s `bn15-i` class when B18 is in, so it is '
-             'drawn as B18 draws the others; without B18 it is drawn as the sheet\'s plain i.'],
+             'drawn as B18 draws the others; without B18 this unit\'s stylesheet draws a plain circled i.'],
     dependents=['None.'],
+    extra='## Checks in other phases\' harnesses made conditional on this unit (declared)\n\n'
+          'Each asks the seam whether this unit is installed (`window.__L5R_TEST__.SI166.installed`); if not, it runs exactly '
+          'as before. None is relaxed.\n\n'
+          '| Harness | Checks | With this unit installed, the check requires |\n|---|---|---|\n'
+          '| Release 15b B18, `button-names-harness.js` | `BN-COMBAT-I-PHONE` | the five tile i\'s keep their names and are not drawn; the heading\'s one i is named "Stance information", has the ring look, and opens the "Stances" window with the stance unchanged |\n'
+          '| Release 15b B18, `button-names-harness.js` | `BN-COMBAT-I-DESKTOP` | four ring i\'s on the Combat page (TN, Attack, the weapon, Stance), not eight, the tile i\'s not drawn |',
 )
 R['16.7'] = dict(
     what='Wound penalties no longer come off Initiative rolls (the owner\'s answer to the combat groundwork audit\'s '
@@ -150,7 +169,7 @@ R['16.8'] = dict(
     owns_extra='It adds no save field and no storage key.',
     names='`INITIATIVE_BONUSES_ENABLED`, `IB168`, `ib168-on`, `#ib168Line`, modifier sources `ib168-*` and `polearms`',
     depends=['**Trunk:** `getSchoolsList()`, `getCharacterSkillRank()`, `getCombatRound()`, `formatRollNotation()`, '
-             '`getTraitValueByName()`, `getStanceInitiativeBonus()`, `getVoidInitiativeBonus()`, `#weaponsBody .wp-skill-name`.',
+             '`getTraitValueByName()`, `getStanceInitiativeBonus()`, `getVoidInitiativeBonus()`, `#weaponsBody` rows (`.wp-skill`, `.wp-key`, `findWeapon()`).',
              '**Phase 4.5 (Part I)** (`advConfigExtendedRollModifiers`): without it this unit installs nothing.',
              '**Soft, on Feature 4.5.35 (Part I)** (`IS4535.SOURCES`) and **Feature 4.5.36** (`weakness4536Reflexes`).'],
     dependents=['None.'],
