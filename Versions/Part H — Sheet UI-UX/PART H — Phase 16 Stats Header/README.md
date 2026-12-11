@@ -1,8 +1,10 @@
 # Phase 16 (Part H) — the stats header
 
 Step 2 after Phase 15 (the agreed work order of 9 December 2026). Your key stats sit under your name on every page,
-each one a shortcut to its card. Built on branch `claude/step2-stats-header-build-9192e6`, cut from `3beff39f`. Nothing
-here is on `main` until the owner says so.
+each one a shortcut to its card. Built on branch `claude/step2-stats-header-build-9192e6`, cut from `3beff39f`.
+
+- **Live, 11 December 2026.** Qualified the same day (run 4: every stage and both full passes passed the first time),
+  then live on the owner's word ("Yes, go live"); see [Production](#production).
 
 - Design: `../PART H — Stats Header (Step 2)/` (kickoff, mock-ups; round 2 is the agreed look). Board:
   https://claude.ai/artifact/EL8nz7hfz2MWWR3TyFKTz1
@@ -375,3 +377,27 @@ Every stage passed the first time (11 December, 16:08 to 19:56 UTC), with no fai
 
 The detail is in `qa/qualify/README.md`. Nothing is on `main` until the owner says so; going live is a fast-forward,
 and `main` has not moved since the branch took it in.
+
+## Production
+
+**11 December 2026 · Phase 16 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from
+`9dd9497f` to `6777ad8a` at 20:31:15 UTC (34 commits, no new merge commit, no force).
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`).
+  The deploy was current at 20:34:04 UTC, about three minutes after the push; the check's first five fetches still found
+  the old page (five "waiting" lines).
+  - Application `3d01ae23…10fdc5`; deployed page `486ebf9b…4761b`, 18,021,847 bytes; service worker build
+    `3af6bdc4966ae363`.
+- **Harnesses:** 224 application harnesses passed **7,664/7,664** on the downloaded production files: B19.1's go-live
+  set (212 harnesses, 7,346 checks; its lists read from B19.1's folder), the ten units' own harnesses (209 checks), and
+  the two older harnesses Phase 16 changed that the set did not already run, BUGFIX — Dependant Inline Typing (73) and
+  BUGFIX — Manage Button Clipping (36). The other eight changed harnesses were already in the set. The three keystroke
+  checks passed.
+- **Browser/offline smoke:** **22/22**, no page errors.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
+[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+
+**How they ran:** `qa/verify-live.py` (B19.1's script with Phase 16 added) and the Older School Choices browser smoke.
+
+The ledger, the roadmap and CLAUDE.md are not updated yet: that needs the owner's word, as for B19.1.
