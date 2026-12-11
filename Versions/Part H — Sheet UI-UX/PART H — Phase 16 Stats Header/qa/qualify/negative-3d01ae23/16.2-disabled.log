@@ -1,0 +1,18 @@
+Phase 16 (Part H) 16.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-opc03xgv\index.html 5cde7753e4a6a94a394f02d3833a31ea67d517c0d19d942249abc7104895ca32 18015071
+FAIL TS162-PHONE-BUTTONS ["null:-1","null:-1","null:-1","null:-1","null:-1"]
+FAIL TS162-PHONE-VOID {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-PHONE-WOUNDS {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-PHONE-ARMOR {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-PHONE-INITIATIVE {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-PHONE-SLOTS {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-PHONE-KEYBOARD
+PASS TS162-PHONE-NO-ERRORS
+FAIL TS162-LAPTOP-BUTTONS ["null:-1","null:-1","null:-1","null:-1","null:-1"]
+FAIL TS162-LAPTOP-VOID {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-LAPTOP-WOUNDS {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-LAPTOP-ARMOR {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-LAPTOP-INITIATIVE {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-LAPTOP-SLOTS {"tab":"Skills","focus":"SheetCharactersLibrarySearch\n\n","inView":false,"open":false,"outline":"none"}
+FAIL TS162-LAPTOP-KEYBOARD
+PASS TS162-LAPTOP-NO-ERRORS
+2/16 checks passed

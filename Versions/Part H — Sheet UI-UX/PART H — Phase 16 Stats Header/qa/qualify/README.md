@@ -110,3 +110,19 @@ affected. A correction needs the owner's OK, and then a second chain under its o
   `correction-1/variants-discover-3d01ae23.log`): all four match their pins.
 
 **The record:** chain 2 writes `qualification-3d01ae23.json`. Chain 1's record stays as it is.
+
+### Chain 2 (11 December 2026, 10:17-11:58Z, build `3d01ae23`): failed at the 4x screen
+
+**The stages:**
+- `removal-final`, `chain-final`, `variants-final` and `dependencies` all passed.
+- `under-load-final` passed 220 of 221. A03 passed 37/37. The one failure was 16.9's
+  `CP169-FIRST-BLANK-SAVES-PICTURE`, 69/70.
+
+**Not started:** the two full passes. The records (`qualification-3d01ae23.json` and the `*-3d01ae23` logs) are kept
+and will not be re-run.
+
+**The cause:** the check waits a fixed 2,200 ms for the first save. At 4x that save starts 1.25 to 2.21 seconds after
+choosing, on chain 1's build as well. Chain 1 passed by a 9 ms margin, so correction 1 did not cause this. Measured in
+`picture-save-investigation/`; the full account and both options are in `PICTURE-SAVE-INVESTIGATION.md`. Waiting for
+the owner's choice.
+

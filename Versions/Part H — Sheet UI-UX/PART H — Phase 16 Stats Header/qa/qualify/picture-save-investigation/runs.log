@@ -1,0 +1,8 @@
+new-3d01ae23-cpu4-1 {"cpu":"4","chooseToCrop":83,"okToChosen":26,"checkAt":2205,"savedAtCheck":1,"savedLater":1,"checks":[{"start":2206,"end":2217,"took":11,"result":true}],"errors":[]}
+new-3d01ae23-cpu4-2 {"cpu":"4","chooseToCrop":82,"okToChosen":22,"checkAt":2212,"savedAtCheck":1,"savedLater":1,"checks":[{"start":2015,"end":2028,"took":13,"result":true}],"errors":[]}
+new-3d01ae23-cpu4-3 {"cpu":"4","chooseToCrop":93,"okToChosen":30,"checkAt":2206,"savedAtCheck":1,"savedLater":1,"checks":[{"start":1348,"end":1359,"took":12,"result":true}],"errors":[]}
+old-2eef9d22-cpu4-1 {"cpu":"4","chooseToCrop":87,"okToChosen":22,"checkAt":2207,"savedAtCheck":1,"savedLater":1,"checks":[{"start":1373,"end":1383,"took":10,"result":true}],"errors":[]}
+old-2eef9d22-cpu4-2 {"cpu":"4","chooseToCrop":81,"okToChosen":21,"checkAt":2214,"savedAtCheck":1,"savedLater":1,"checks":[{"start":1252,"end":1264,"took":12,"result":true}],"errors":[]}
+old-2eef9d22-cpu4-3 {"cpu":"4","chooseToCrop":82,"okToChosen":36,"checkAt":2217,"savedAtCheck":1,"savedLater":1,"checks":[{"start":2191,"end":2201,"took":10,"result":true}],"errors":[]}
+new-3d01ae23-cpu1 {"cpu":"1","chooseToCrop":26,"okToChosen":35,"checkAt":2204,"savedAtCheck":1,"savedLater":1,"checks":[{"start":1174,"end":1177,"took":3,"result":true}],"errors":[]}
+ALL DONE
