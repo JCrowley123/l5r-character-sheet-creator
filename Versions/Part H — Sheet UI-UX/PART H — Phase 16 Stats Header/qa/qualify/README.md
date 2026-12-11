@@ -1,0 +1,76 @@
+# Phase 16 qualification (releases 16a and 16b)
+
+The owner's word, 11 December 2026: "start Phase 16's qualification now". This follows B19.1's procedure. First the
+chain runs: the ten units' removal chain, the removal-chain registry's test, the pinned negative variants, the
+dependency check, and the 4x CPU screen. Then two full passes run. Every stage must pass the first time. A failed stage
+is kept and investigated, never re-run, and corrections need the owner's OK.
+
+The application qualified is `2eef9d22…42885`, 18,014,534 bytes (`qualified-sha256.txt`). The branch is
+`claude/step2-stats-header-build-9192e6`, with `main` (`9dd9497f`) merged in at `dedea1e5`. The build is unchanged by
+that merge, and going live stays a fast-forward.
+
+## Pinned before any run
+
+- **Counts.** Each count is checked two ways: by arithmetic, and by the recorded test-file lists from
+  `flat-suite-runner.js --list`.
+  - **Candidate: 8,138 checks in 248 test files** (`candidate-list.json`). That is the ten units' own harnesses
+    (209 checks: 16.1 34, 16.2 16, 16.3 10, 16.4 13, 16.5 8, 16.6 12, 16.7 7, 16.8 16, 16.10 23, 16.9 70) plus
+    B19.1's 7,929 in 238.
+  - **Retained: 7,856 checks in 236 test files** (`retained-list.json`). This is the tree with the ten units removed,
+    which is B19.1 as live (`33ac9cd3`), less the two live-site test files (73 checks). It is B19.1's own harness
+    (16) plus B19.1's retained 7,840.
+  - **The 4x CPU screen: 221 test files** (`run-under-load.py --count`). That is B19.1's 211 plus the ten units' own
+    harnesses. The Phase 16 names added to the screen's pattern pick no older test file that it did not already pick.
+  - Phase 16 changed ten older harnesses: declared test-only terms or conditional checks, each recorded in its own
+    ROLLBACK.md. Their counts are unchanged, and the candidate runner pins them with the units'
+    (`changedHarnesses`).
+- **No allowed failure** in either full pass or in the screen. B19.1, the keystroke fix, is live, so the owner's ruling
+  of 8 December 2026 no longer applies to anything here.
+- **Variants** (`variants.json`, `VARIANT-PINS.md`). There are two per unit: its baseline and its switch turned off.
+  - The baseline is the frozen candidate with that unit and every later one removed by the removal chain. It must
+    equal the stage `qa/build/chain.py` recorded before the unit: 16.1's is B19.1 as live.
+  - The switch-off case is the frozen candidate with the unit's `*_ENABLED` constant set to false.
+  - Each runs through the unit's own harness. Phase 16 kept no per-unit "without the unit" logs at build, so the pins
+    are the one discovery's exact FAIL lists, written before the chain.
+- **Dependencies** (`dependencies.py`, `dependencies-pins.json`). Phase 0's checker runs once per unit, with the names
+  that unit's ROLLBACK.md lists. Each unit's exit code and every line reported outside its blocks must equal the pins
+  from the one trial:
+  - **16.1: exit 1, 14 lines.** These are 16.2's, 16.3's, 16.4's and 16.9's uses of `SH161`: the hard dependencies
+    declared in both sides' ROLLBACK.md.
+  - **16.10: exit 1, 4 lines.** These are 16.9's guarded use of `SV1610`: the soft dependency declared in both
+    ROLLBACK.md files.
+  - **Every other unit: exit 0.**
+
+## Trials before the chain (not stages)
+
+- **Every baseline rebuilt exactly by removal** (`verify-variants.py --dry-run`, `pre-run-variants-dry-run.log`).
+  All 10 mutations are unique. 16.1 removes 10 units to reach `33ac9cd3`, and so on down to 16.9, which removes 1 to
+  reach `b8a059a8`. Every baseline matched exactly.
+- **The removal-chain registry's test:** 11 tests OK in 416 seconds.
+- **The dependency check:** every unit matches its pin, exit 0 (`pre-run-dependencies.log`).
+- **The one variant discovery** (`variants-discover.log`, `variants-discover-2eef9d22/`): all 20 cases fail, so each
+  unit's harness notices its unit missing or switched off. The pins were written from it (`VARIANT-PINS.md`).
+  - Five harnesses stop early on the build without their unit: 16.1, 16.4, 16.6, 16.9, and 16.10's baseline. Each
+    stop is structural, either a seam object that is not there or 16.6's stance button that does not exist.
+  - The harness core prints a stop as one uncounted `FAIL HARNESS-ERROR` line, and counts the unreached checks through
+    `FAIL EXPECTED-IDS`. `verify-variants.py`'s `matches()` therefore expects exactly that: the FAIL lines, less that
+    one line, equal passed-to-total, and a stop must come with `EXPECTED-IDS`. The units' harnesses are unchanged.
+
+## Launch
+
+First `qualify-before-full.py` runs the stages, in this order:
+
+| Stage | What it runs |
+|---|---|
+| `removal-final` | Phase 16's own `qa/build/chain.py`: each unit removed newest first, every rebuild verified, all ten off byte-identical to B19.1 as live |
+| `chain-final` | The registry's `test-chain.py` |
+| `variants-final` | `verify-variants.py` |
+| `dependencies` | `dependencies.py` |
+| `under-load-final` | The 4x CPU screen |
+
+That writes the record `qualification-2eef9d22.json` and the launch log `qualify-launch.log`. Then, only if every stage
+passed, `run-final-twice.py 1` runs both full passes (`run-final-twice.log`, `final-run-1/`, `final-run-2/`).
+
+## Results
+
+Not run yet.

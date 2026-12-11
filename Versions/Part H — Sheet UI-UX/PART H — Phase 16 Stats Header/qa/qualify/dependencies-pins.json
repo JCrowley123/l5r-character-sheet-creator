@@ -1,0 +1,132 @@
+{
+  "16.1": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 9 [PART H PHASE 16.2 +8] // DEPENDS ON unit 16.1 (SH161: the header and its cells). Without it this unit installs nothing",
+      ">>NOT 25 [PART H PHASE 16.2 +24] return STAT_TAP_ENABLED === true && typeof SH161 === 'object' && !!SH161 && SH161.installed ===",
+      ">>NOT 73 [PART H PHASE 16.2 +72] const cell = SH161.cells[key];",
+      ">>NOT 8 [PART H PHASE 16.3 +7] // the panel and closes the panel if it was open. It installs only while the header (unit 16.1,",
+      ">>NOT 16 [PART H PHASE 16.3 +15] return QUICK_ACCESS_GONE_ENABLED === true && typeof SH161 === 'object' && !!SH161 && SH161.insta",
+      ">>NOT 6 [PART H PHASE 16.4 +5] // The line refreshes with the header (unit 16.1's SH161.onRender list): ticking Combat active a",
+      ">>NOT 8 [PART H PHASE 16.4 +7] // DEPENDS ON unit 16.1 (SH161). Without it this unit installs nothing.",
+      ">>NOT 14 [PART H PHASE 16.4 +13] return FIGHT_LINE_ENABLED === true && typeof SH161 === 'object' && !!SH161 && SH161.installed ==",
+      ">>NOT 34 [PART H PHASE 16.4 +33] SH161.wrap.appendChild(line);",
+      ">>NOT 52 [PART H PHASE 16.4 +51] SH161.onRender.push(api.render);",
+      ">>NOT 31 [PART H PHASE 16.9 +30] api.ready = function(){ return typeof SH161 === 'object' && !!SH161 && SH161.installed === true",
+      ">>NOT 80 [PART H PHASE 16.9 +79] const phone = SH161.phone();",
+      ">>NOT 82 [PART H PHASE 16.9 +81] const band = SH161.band;",
+      ">>NOT 431 [PART H PHASE 16.9 +430] const mq = window.matchMedia(SH161.PHONE);"
+    ],
+    "also": [
+      "STATS_HEADER_ENABLED",
+      "SH161",
+      "sh161-on",
+      "sh161Header"
+    ]
+  },
+  "16.2": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "STAT_TAP_ENABLED",
+      "TS162",
+      "ts162-on",
+      "data-ts162",
+      "data-ts162-target"
+    ]
+  },
+  "16.3": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "QUICK_ACCESS_GONE_ENABLED",
+      "QG163",
+      "qg163-on"
+    ]
+  },
+  "16.4": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "FIGHT_LINE_ENABLED",
+      "IF164",
+      "if164-on",
+      "if164-fight"
+    ]
+  },
+  "16.5": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "COMBAT_I_AT_END_ENABLED",
+      "CE165",
+      "ce165-on"
+    ]
+  },
+  "16.6": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "ONE_STANCE_I_ENABLED",
+      "SI166",
+      "si166-on",
+      "si166StanceInfo"
+    ]
+  },
+  "16.7": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "INITIATIVE_WITHOUT_WOUNDS_ENABLED",
+      "WI167"
+    ]
+  },
+  "16.8": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "INITIATIVE_BONUSES_ENABLED",
+      "IB168",
+      "ib168-on",
+      "ib168Line",
+      "polearms"
+    ]
+  },
+  "16.10": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 387 [PART H PHASE 16.9 +386] if(typeof SV1610 === 'object' && SV1610 && SV1610.installed && SV1610.fresh && !currentId &&",
+      ">>NOT 388 [PART H PHASE 16.9 +387] typeof SV1610.check === 'function' && typeof CL11 === 'object' && CL11){",
+      ">>NOT 389 [PART H PHASE 16.9 +388] clearTimeout(SV1610.timer);",
+      ">>NOT 390 [PART H PHASE 16.9 +389] SV1610.timer = setTimeout(SV1610.check, CL11.AUTOSAVE_DELAY);"
+    ],
+    "also": [
+      "SAVE_IN_MENU_ENABLED",
+      "SV1610",
+      "sv1610-on",
+      "sv1610-item"
+    ]
+  },
+  "16.9": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "CHARACTER_PICTURE_ENABLED",
+      "CP169",
+      "cp169-on",
+      "cp169Picture",
+      "cp169File",
+      "cp169",
+      "cp169-frame",
+      "cp169-img",
+      "cp169-add",
+      "cp169-remove",
+      "cp169-has",
+      "cp169-phone",
+      "cp169-laptop",
+      "--cp169-name-shift",
+      "--cp169-name-fade",
+      "characterPicture"
+    ]
+  }
+}

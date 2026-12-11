@@ -1,0 +1,11 @@
+Phase 16 (Part H) 16.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-3rpjzj4u\index.html 350b8caffbd7a96ebe86debc57b948dd029498cfbb027b5bb1100ebdf63c0c7e 17948688
+FAIL IF164-PHONE-NOT-IN-A-FIGHT
+FAIL IF164-PHONE-IN-A-FIGHT ""
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of null (reading 'innerText')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:45)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at SECTIONS.16.4 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step2-stats-header-build-9192e6\Versions\Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\qa\build\harness-core.cjs:196:27)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step2-stats-header-build-9192e6\Versions\Part H — Sheet UI-UX\P
+FAIL EXPECTED-IDS {"missing":["IF164-PHONE-FOLLOWS-ROUND-AND-STANCE","IF164-PHONE-ONE-LINE-TALLER","IF164-PHONE-GONE-AFTER-THE-FIGHT","IF164-PHONE-NO-ERRORS","IF164-LAPTOP-NOT-IN-A-FIGHT","IF164-LAPTOP-IN-A-FIGHT","IF164-LAPTOP-FOLLOWS-ROUND-AND-STANCE","IF164-LAPTOP-ONE-LINE-TALLER","IF164-LAPTOP-CENTRED-UNDER-STATS","IF164-LAPTOP-GONE-AFTER-THE-FIGHT","IF164-LAPTOP-NO-ERRORS"],"extra":[],"count":2,"want":13}
+0/3 checks passed

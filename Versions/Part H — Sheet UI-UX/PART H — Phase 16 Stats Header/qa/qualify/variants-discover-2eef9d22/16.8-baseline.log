@@ -1,0 +1,18 @@
+Phase 16 (Part H) 16.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-jel_y8u8\index.html b7cae893ab713d738cc7a47be9f46b4392bbbd1cbe7e8db3dc55c2ccfb6b97fe 17963060
+PASS IB168-NONE-FOR-THIS-CHARACTER
+FAIL IB168-KAKITA []
+FAIL IB168-COMBAT-CARD-AND-LINE {"fi":"3k2","label":"","items":[],"bold":[],"underRow":false,"box":270,"hdr":"3k2"}
+FAIL IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH {"fi":"3k2","label":"","items":[],"bold":[],"underRow":false,"box":270,"hdr":"3k2"}
+PASS IB168-HEADER-SHOWS-IT
+FAIL IB168-BAYUSHI []
+FAIL IB168-TSURUCHI []
+FAIL IB168-HIRUMA-SCOUT []
+FAIL IB168-UTAKU []
+FAIL IB168-BATTLE-RANK-5 {"four":0,"m":[]}
+FAIL IB168-POLEARMS-ROUND-1 {"noPole":0,"added":true,"m":[]}
+FAIL IB168-ONE-BONUS-PER-LINE []
+FAIL IB168-POLEARMS-NOT-AFTER-ROUND-1 {"m":[]}
+FAIL IB168-ONLY-INITIATIVE-ROLLS {"others":[0,0,0,0],"others2":[0,0,0,0]}
+PASS IB168-SEVEN-SEATS
+PASS IB168-NO-ERRORS
+4/16 checks passed
