@@ -1,5 +1,15 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- ft53-duel-design-roadmap -->
+## The Iaijutsu duel's design (FT-53) — 10 December 2026
+
+**10 December 2026 · a Duel button, designed (owner and Claude).** The owner proposed a Duel button on the Combat tab. It opens a popup that takes the player through the duel's stages, offering the dice, Void and Raises at each one: for a bushi the Iaijutsu duel (Core pp.87–88: Assessment, Focus, Strike), for a shugenja the shugenja's duel. Claude agreed and added five points:
+the duel type suggested from the School rather than decided; the opponent's numbers asked when a stage needs them;
+Assessment's facts, its +1k1 to Focus and a Concede button; every roll through the existing roll preview; and the
+duel's start and end (first blood or death, Center Stance, Dazed, the kharmic strike, a skirmish after). It stays at
+step 13, after Raises (step 3), rounds (step 4) and Techniques (step 6); taryu-jiai needs the Book of Fire's sections
+read first. The design is under FT-53 in the PLANNED Combat tab section. Nothing is built.
+
 <!-- step1-after-p15-roadmap -->
 ## Step 1 after Phase 15, the combat groundwork — 9 December 2026
 
@@ -1927,7 +1937,22 @@ rules. Mock-ups: [Combat Tab Mock-ups](https://claude.ai/artifact/3xjspD1SqtVrRz
   asked on attack, Full Attack greyed for ranged) with Part C's range and ammunition; Fear and other resistance
   rolls with Phase 15's accepted A12.
 - **FT-53 — Iaijutsu duels.** Assessment, Focus and Strike as their own flow; Mirumoto Rank 2 waits on it. A later
-  phase.
+  phase: step 13 of the order after Phase 15. **Designed with the owner on 10 December 2026:**
+  - A **Duel** button on the Combat tab opens a popup that takes the player through the duel's stages, offering the
+    dice, Void and Raises at each one.
+  - It opens with a choice of Iaijutsu duel or taryu-jiai, the default from the School; anyone may fight an iaijutsu
+    duel, a shugenja included.
+  - The opponent's numbers are asked when a stage needs them: Insight Rank (Assessment's TN), the Assessment and Focus
+    totals (contested), Armor TN (Strike), then "Were you struck?" so the damage goes into Wounds.
+  - Assessment: one fact about the opponent plus one per Raise; beating the opponent's total by 10 or more carries
+    +1k1 to Focus; a Concede button (honourable, a defeat). Focus's Free Raises carry to the Strike.
+  - Every roll goes through the existing roll preview (Void, wound penalties, Advantages, and Techniques from step 6);
+    no dice of its own.
+  - First blood or to the death, asked at the start; Center Stance throughout; no duel while Dazed; a kharmic strike
+    drops the cause with no victor; to the death with both alive, "Continue as a skirmish" hands over to the rounds.
+  - Needs Raises (step 3), rounds, Initiative and Dazed (step 4) and the dueling Schools' Techniques (step 6).
+    Taryu-jiai needs a short read first: Core p.87's sidebar only (Spellcraft for Iaijutsu, damage from the Affinity
+    Ring); the Book of Fire's taryu-jiai sections (pp.61 and 184) are unread.
 - **FT-54 — Grappling and mounted combat** as actions in the list, with their own rules (Jiujutsu control,
   Horsemanship). Later; the layout needs no change.
 - **FT-55 — Mass battles.** A different scale of rules; left out unless the owner asks.
