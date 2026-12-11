@@ -74,6 +74,7 @@ unit(id='16.8', folder='16.8 — Always-On Initiative Bonuses', tag='IB168', swi
      css='src/css/1180-initiative-bonuses.css',
      note='the always-on Initiative bonuses the sheet can see (audit question 7, option 1)', release='16a')
 unit(id='16.10', folder='16.10 — Save in the Menu', tag='SV1610', switch='SAVE_IN_MENU_ENABLED', short='save-in-menu',
+     seam_more="  // A test page's load through this seam ends the blank first sheet, as a real load does: the seam keeps the applyData\n  // that existed before this unit wrapped it during init() (qualification correction, 11 December 2026).\n  if(typeof SV1610 === 'object' && SV1610 && typeof window.__L5R_TEST__.applyData === 'function'){\n    const sv1610SeamApply = window.__L5R_TEST__.applyData;\n    window.__L5R_TEST__.applyData = function(){ SV1610.fresh = false; clearTimeout(SV1610.timer); return sv1610SeamApply.apply(this, arguments); };\n  }\n",
      js='src/sheet/209.9999999999999999999999-feat-save-in-menu.js', css=None,
      note='Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save (device-round fixes board)',
      release='16a')
@@ -97,6 +98,7 @@ def files(u):
 def seam_block(u) -> str:
     return (f"  // PART H PHASE {u['id']} BEGIN {u['slug']}\n"
             f"  if(typeof {u['tag']} === 'object' && {u['tag']}) Object.assign(window.__L5R_TEST__, {{{u['tag']}, {u['switch']}}});\n"
+            + u.get('seam_more', '') +
             f"  // END {u['tag']} {u['slug']}\n")
 
 

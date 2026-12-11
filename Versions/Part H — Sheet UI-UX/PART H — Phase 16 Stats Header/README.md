@@ -60,9 +60,11 @@ pattern (wrapping `advConfigExtendedRollModifiers`), so the registry stays at se
 `qa/build/chain.py` copies the Phase 0 tree to a scratch folder and takes the units off newest first, each with its own
 `qa/remove-phase.py` (generated from Release 15b B13's by `qa/build/make_removers.py`), rebuilding after each. With
 16.1 to 16.8, 16.10 and 16.9 in (release 16b), taking all ten off rebuilds **byte-identical to B19.1 as live**
-(`33ac9cd3`, 17,918,876 bytes). The stages, as measured on that run (10 December, with 16.9; the device round's
-own stages are in git history, commit `5580b57f`). Taking 16.9 off gives the fixes round's build, `b8a059a8`, byte for
-byte:
+(`33ac9cd3`, 17,918,876 bytes). The stages below were measured on 11 December, after the qualification correction to
+16.10's test-hook block (see "Qualification" below). Earlier stages are in git history: the device round's at commit
+`5580b57f`, and the accepted build `2eef9d22` at `23ba1f45`. Taking 16.9 off gives the fixes round's build plus that
+correction, `32c7cf61`. Taking 16.10 off as well gives stage 8, unchanged, so the correction's lines go with 16.10's
+block:
 
 | Stage | Units in, up to | SHA-256 | Bytes |
 |---|---|---|---|
@@ -75,12 +77,15 @@ byte:
 | 6 | 16.6 | `c4c85dfaf562` | 17,960,625 |
 | 7 | 16.7 | `b7cae893ab71` | 17,963,060 |
 | 8 | 16.8 | `c823b2f6376c` | 17,974,836 |
-| 9 | 16.10 (release 16a, the fixes round's build) | `b8a059a85d46` | 17,980,778 |
-| 10 | 16.9 (the build) | `2eef9d22e825` | 18,014,534 |
+| 9 | 16.10 (release 16a; the fixes round's `b8a059a8` plus the correction) | `32c7cf617b18` | 17,981,314 |
+| 10 | 16.9 (the build) | `3d01ae23de51` | 18,015,070 |
 
-`qa/feature-dependencies.py` (Phase 0) per unit (re-run after the fixes; 16.9 on 10 December): 16.2 to 16.8, 16.10 and 16.9
-exit 0; 16.1 exits 1 with every hit inside 16.2's,
-16.3's or 16.4's own blocks (the declared dependency). The units are entered in `QA — Removal Chain Registry`.
+`qa/feature-dependencies.py` (Phase 0) per unit, pinned for qualification (`qa/qualify/dependencies-pins.json`,
+re-run 11 December on `3d01ae23`):
+
+- 16.2 to 16.8 and 16.9 exit 0.
+- 16.1 exits 1, with every hit inside 16.2's, 16.3's, 16.4's or 16.9's own blocks: the declared hard dependency.
+- 16.10 exits 1, with four hits inside 16.9's block: the declared soft dependency. The units are entered in `QA — Removal Chain Registry`.
 
 ## Checks in other phases' harnesses (declared)
 
@@ -296,3 +301,40 @@ Preview: `claude/p16-9` at `989c90c3`, https://claude-p16-9.l5r-character-sheet-
 
 **Your checks, 11 December 2026:** rows 50 to 56 passed on the iPhone and the laptop (57, optional, not run).
 Decision: **Accept**. Release 16b is ready for qualification. Nothing is on `main`.
+
+## Qualification (11 December 2026)
+
+The procedure, pins and results are in `qa/qualify/README.md`.
+
+### Chain 1, on the accepted build `2eef9d22`: failed
+
+- **Passed the first time:** the removal chain, the registry test, all 20 variants and the dependency check.
+- **Failed:** the 4x CPU screen passed 220 of 221. Release 15a A03's `VALUES-KEPT` failed.
+- **Not started:** the two full passes.
+- **Kept, not re-run.**
+
+### The cause
+
+A test page's load through the test seam did not end 16.10's "blank first sheet" state. The seam is built before
+`init()`, so it keeps the `applyData` from before 16.10 wrapped it. A03's taps then armed 16.10's first save, which
+cleared AE2's given-spells note mid-check, and only at x4. People are not affected. The evidence is in
+`qa/qualify/VALUES-KEPT-INVESTIGATION.md`.
+
+### Correction 1 (your choice, 11 December: "Fix 16.10's hook")
+
+16.10's own block in `210-test-seam-and-init.js` now wraps the seam's `applyData` to end the blank first sheet, as the
+unit's real wrapper does. The new build is `3d01ae23…`, 18,015,070 bytes, recombine BYTE-IDENTICAL. Nothing a person
+sees changed, so no device check is owed. 16.10's ROLLBACK.md records it. Checks before chain 2 (logs in
+`qa/qualify/correction-1/`):
+
+| Check | Result |
+|---|---|
+| The ten units' harnesses | all pass (34, 16, 10, 13, 8, 12, 7, 16, 23, 70) |
+| A02 / Manage button (MT) | 23/23 / 36/36 |
+| A03 at CPU x4 | the original harness 37/37, and the investigation copy 37/37 three times, with nothing in the save changing |
+| Removal chain | all ten off byte-identical to `33ac9cd3`; 16.10 off gives stage 8 `c823b2f6` unchanged |
+| On the build without 16.9 (`32c7cf61`) | picture-removed 6/6; 16.10's harness 23/23 |
+| Dependencies | every unit matches its pin |
+| 16.9 and 16.10 variants, rediscovered | all four match their existing pins; every baseline exact |
+
+Chain 2 runs on `3d01ae23` under its own record (`qualification-3d01ae23.json`). Nothing is on `main`.

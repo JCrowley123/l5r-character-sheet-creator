@@ -46,7 +46,7 @@ BASELINE = {
     '16.10': ('PART H — Phase 16 Stats Header/16.8 — Always-On Initiative Bonuses',
             'c823b2f6376cb5defd5bd450edcfdfaaf84e43365050af0aabbcea97908bd0e8', 17974836),
     '16.9': ('PART H — Phase 16 Stats Header/16.10 — Save in the Menu',
-            'b8a059a85d464f2d67ac08c3d040d80205ba53bbc0ea50185a8c7331f211ce22', 17980778)}
+            '32c7cf617b1880c6c4b004661b71e0e16cbfea6171283eb0869b4676caddef38', 17981314)}
 DISCOVER = '--discover' in sys.argv
 ONLY = next((x.split('=', 1)[1].split(',') for x in sys.argv if x.startswith('--only=')), None)
 assert ONLY is None or DISCOVER, '--only is for discovery; the qualification run asserts every pin'

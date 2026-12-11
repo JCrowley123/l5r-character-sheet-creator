@@ -5,9 +5,10 @@ chain runs: the ten units' removal chain, the removal-chain registry's test, the
 dependency check, and the 4x CPU screen. Then two full passes run. Every stage must pass the first time. A failed stage
 is kept and investigated, never re-run, and corrections need the owner's OK.
 
-The application qualified is `2eef9d22…42885`, 18,014,534 bytes (`qualified-sha256.txt`). The branch is
-`claude/step2-stats-header-build-9192e6`, with `main` (`9dd9497f`) merged in at `dedea1e5`. The build is unchanged by
-that merge, and going live stays a fast-forward.
+The application qualified is now `3d01ae23…10fdc5`, 18,015,070 bytes (`qualified-sha256.txt`), for chain 2. That is
+the accepted build `2eef9d22` plus correction 1, the owner's choice after chain 1 failed (see Results). The branch is
+`claude/step2-stats-header-build-9192e6`, with `main` (`9dd9497f`) merged in at `dedea1e5`. Going live stays a
+fast-forward.
 
 ## Pinned before any run
 
@@ -87,3 +88,25 @@ The chain ran 01:04 to 02:38. The two full passes did not start. The failure is 
 `VALUES-KEPT-INVESTIGATION.md` gives the cause and the two fixes put to the owner. In short: a test page's load through
 the test seam does not end unit 16.10's "blank first sheet" state, so its first save fires mid-check. People are not
 affected. A correction needs the owner's OK, and then a second chain under its own record name.
+
+### Correction 1 (owner, 11 December 2026: "Fix 16.10's hook"), then chain 2
+
+**What changed:** 16.10's own block in the test seam now wraps the seam's `applyData` to end the blank first sheet, as
+16.10's real wrapper does. The build is `3d01ae23`.
+
+**Pins changed:**
+- `qualified-sha256.txt`.
+- 16.9's variant baseline: stage 9, now `32c7cf61`, 17,981,314 bytes.
+
+**Unchanged:** every count, list and other pin.
+
+**Checks before chain 2** (`correction-1/`; the Phase 16 README has the table):
+- The units' harnesses, A02 and the Manage button all pass.
+- A03 passes 4 of 4 at CPU x4.
+- The removal chain is exact, and 16.10 off gives stage 8 unchanged.
+- picture-removed passes 6/6, and 16.10's harness 23/23, on stage 9.
+- The dependencies match their pins.
+- The 16.9 and 16.10 variants were rediscovered (`variants-discover-3d01ae23-2/`, log
+  `correction-1/variants-discover-3d01ae23.log`): all four match their pins.
+
+**The record:** chain 2 writes `qualification-3d01ae23.json`. Chain 1's record stays as it is.

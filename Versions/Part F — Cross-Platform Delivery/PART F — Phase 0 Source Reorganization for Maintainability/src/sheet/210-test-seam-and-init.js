@@ -1144,6 +1144,12 @@
   // END IB168 initiative-bonuses-seam
   // PART H PHASE 16.10 BEGIN save-in-menu-seam
   if(typeof SV1610 === 'object' && SV1610) Object.assign(window.__L5R_TEST__, {SV1610, SAVE_IN_MENU_ENABLED});
+  // A test page's load through this seam ends the blank first sheet, as a real load does: the seam keeps the applyData
+  // that existed before this unit wrapped it during init() (qualification correction, 11 December 2026).
+  if(typeof SV1610 === 'object' && SV1610 && typeof window.__L5R_TEST__.applyData === 'function'){
+    const sv1610SeamApply = window.__L5R_TEST__.applyData;
+    window.__L5R_TEST__.applyData = function(){ SV1610.fresh = false; clearTimeout(SV1610.timer); return sv1610SeamApply.apply(this, arguments); };
+  }
   // END SV1610 save-in-menu-seam
   // PART H PHASE 16.9 BEGIN character-picture-seam
   if(typeof CP169 === 'object' && CP169) Object.assign(window.__L5R_TEST__, {CP169, CHARACTER_PICTURE_ENABLED});
