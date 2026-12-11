@@ -1,0 +1,490 @@
+{
+  "checked_utc": "2026-12-11T01:12:03.066072+00:00",
+  "cases": [
+    {
+      "id": "16.1:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SH161-PHONE-FIVE-STATS",
+        "SH161-PHONE-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SH161-PHONE-FIVE-STATS",
+        "SH161-PHONE-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.2:baseline",
+      "expected_failures": [
+        "TS162-LAPTOP-ARMOR",
+        "TS162-LAPTOP-BUTTONS",
+        "TS162-LAPTOP-INITIATIVE",
+        "TS162-LAPTOP-KEYBOARD",
+        "TS162-LAPTOP-SLOTS",
+        "TS162-LAPTOP-VOID",
+        "TS162-LAPTOP-WOUNDS",
+        "TS162-PHONE-ARMOR",
+        "TS162-PHONE-BUTTONS",
+        "TS162-PHONE-INITIATIVE",
+        "TS162-PHONE-KEYBOARD",
+        "TS162-PHONE-SLOTS",
+        "TS162-PHONE-VOID",
+        "TS162-PHONE-WOUNDS"
+      ],
+      "actual_failures": [
+        "TS162-LAPTOP-ARMOR",
+        "TS162-LAPTOP-BUTTONS",
+        "TS162-LAPTOP-INITIATIVE",
+        "TS162-LAPTOP-KEYBOARD",
+        "TS162-LAPTOP-SLOTS",
+        "TS162-LAPTOP-VOID",
+        "TS162-LAPTOP-WOUNDS",
+        "TS162-PHONE-ARMOR",
+        "TS162-PHONE-BUTTONS",
+        "TS162-PHONE-INITIATIVE",
+        "TS162-PHONE-KEYBOARD",
+        "TS162-PHONE-SLOTS",
+        "TS162-PHONE-VOID",
+        "TS162-PHONE-WOUNDS"
+      ],
+      "counts": [
+        2,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.3:baseline",
+      "expected_failures": [
+        "QG163-LAPTOP-BUTTON-GONE",
+        "QG163-LAPTOP-PANEL-GONE",
+        "QG163-PHONE-BUTTON-GONE",
+        "QG163-PHONE-PANEL-GONE"
+      ],
+      "actual_failures": [
+        "QG163-LAPTOP-BUTTON-GONE",
+        "QG163-LAPTOP-PANEL-GONE",
+        "QG163-PHONE-BUTTON-GONE",
+        "QG163-PHONE-PANEL-GONE"
+      ],
+      "counts": [
+        6,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.4:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "IF164-PHONE-IN-A-FIGHT",
+        "IF164-PHONE-NOT-IN-A-FIGHT"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "IF164-PHONE-IN-A-FIGHT",
+        "IF164-PHONE-NOT-IN-A-FIGHT"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.5:baseline",
+      "expected_failures": [
+        "CE165-LAPTOP-ATTACK-I-AT-END",
+        "CE165-LAPTOP-TN-I-AT-END",
+        "CE165-PHONE-ATTACK-I-AT-END",
+        "CE165-PHONE-TN-I-AT-END"
+      ],
+      "actual_failures": [
+        "CE165-LAPTOP-ATTACK-I-AT-END",
+        "CE165-LAPTOP-TN-I-AT-END",
+        "CE165-PHONE-ATTACK-I-AT-END",
+        "CE165-PHONE-TN-I-AT-END"
+      ],
+      "counts": [
+        4,
+        8
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.6:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SI166-PHONE-NO-I-UNDER-THE-TILES",
+        "SI166-PHONE-ONE-I-ON-THE-HEADING"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SI166-PHONE-NO-I-UNDER-THE-TILES",
+        "SI166-PHONE-ONE-I-ON-THE-HEADING"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.7:baseline",
+      "expected_failures": [
+        "WI167-INITIATIVE-WITHOUT-WOUNDS"
+      ],
+      "actual_failures": [
+        "WI167-INITIATIVE-WITHOUT-WOUNDS"
+      ],
+      "counts": [
+        6,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.8:baseline",
+      "expected_failures": [
+        "IB168-BATTLE-RANK-5",
+        "IB168-BAYUSHI",
+        "IB168-COMBAT-CARD-AND-LINE",
+        "IB168-HIRUMA-SCOUT",
+        "IB168-KAKITA",
+        "IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH",
+        "IB168-ONE-BONUS-PER-LINE",
+        "IB168-ONLY-INITIATIVE-ROLLS",
+        "IB168-POLEARMS-NOT-AFTER-ROUND-1",
+        "IB168-POLEARMS-ROUND-1",
+        "IB168-TSURUCHI",
+        "IB168-UTAKU"
+      ],
+      "actual_failures": [
+        "IB168-BATTLE-RANK-5",
+        "IB168-BAYUSHI",
+        "IB168-COMBAT-CARD-AND-LINE",
+        "IB168-HIRUMA-SCOUT",
+        "IB168-KAKITA",
+        "IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH",
+        "IB168-ONE-BONUS-PER-LINE",
+        "IB168-ONLY-INITIATIVE-ROLLS",
+        "IB168-POLEARMS-NOT-AFTER-ROUND-1",
+        "IB168-POLEARMS-ROUND-1",
+        "IB168-TSURUCHI",
+        "IB168-UTAKU"
+      ],
+      "counts": [
+        4,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.10:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SV1610-AUTOSAVE-STAMPS-SEAL",
+        "SV1610-LAPTOP-INSTALLED",
+        "SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST",
+        "SV1610-LAPTOP-SAVE-FIRST-IN-MENU",
+        "SV1610-PHONE-INSTALLED",
+        "SV1610-PHONE-NAME-ROOM",
+        "SV1610-PHONE-PLAY-MENU-SAVE-FIRST",
+        "SV1610-PHONE-SAVE-FIRST-IN-MENU"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SV1610-AUTOSAVE-STAMPS-SEAL",
+        "SV1610-LAPTOP-INSTALLED",
+        "SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST",
+        "SV1610-LAPTOP-SAVE-FIRST-IN-MENU",
+        "SV1610-PHONE-INSTALLED",
+        "SV1610-PHONE-NAME-ROOM",
+        "SV1610-PHONE-PLAY-MENU-SAVE-FIRST",
+        "SV1610-PHONE-SAVE-FIRST-IN-MENU"
+      ],
+      "counts": [
+        8,
+        17
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.9:baseline",
+      "expected_failures": [
+        "CP169-PHONE-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "CP169-PHONE-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.1:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SH161-PHONE-FIVE-STATS",
+        "SH161-PHONE-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SH161-PHONE-FIVE-STATS",
+        "SH161-PHONE-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.2:disabled",
+      "expected_failures": [
+        "TS162-LAPTOP-ARMOR",
+        "TS162-LAPTOP-BUTTONS",
+        "TS162-LAPTOP-INITIATIVE",
+        "TS162-LAPTOP-KEYBOARD",
+        "TS162-LAPTOP-SLOTS",
+        "TS162-LAPTOP-VOID",
+        "TS162-LAPTOP-WOUNDS",
+        "TS162-PHONE-ARMOR",
+        "TS162-PHONE-BUTTONS",
+        "TS162-PHONE-INITIATIVE",
+        "TS162-PHONE-KEYBOARD",
+        "TS162-PHONE-SLOTS",
+        "TS162-PHONE-VOID",
+        "TS162-PHONE-WOUNDS"
+      ],
+      "actual_failures": [
+        "TS162-LAPTOP-ARMOR",
+        "TS162-LAPTOP-BUTTONS",
+        "TS162-LAPTOP-INITIATIVE",
+        "TS162-LAPTOP-KEYBOARD",
+        "TS162-LAPTOP-SLOTS",
+        "TS162-LAPTOP-VOID",
+        "TS162-LAPTOP-WOUNDS",
+        "TS162-PHONE-ARMOR",
+        "TS162-PHONE-BUTTONS",
+        "TS162-PHONE-INITIATIVE",
+        "TS162-PHONE-KEYBOARD",
+        "TS162-PHONE-SLOTS",
+        "TS162-PHONE-VOID",
+        "TS162-PHONE-WOUNDS"
+      ],
+      "counts": [
+        2,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.3:disabled",
+      "expected_failures": [
+        "QG163-LAPTOP-BUTTON-GONE",
+        "QG163-LAPTOP-PANEL-GONE",
+        "QG163-PHONE-BUTTON-GONE",
+        "QG163-PHONE-PANEL-GONE"
+      ],
+      "actual_failures": [
+        "QG163-LAPTOP-BUTTON-GONE",
+        "QG163-LAPTOP-PANEL-GONE",
+        "QG163-PHONE-BUTTON-GONE",
+        "QG163-PHONE-PANEL-GONE"
+      ],
+      "counts": [
+        6,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.4:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "IF164-PHONE-IN-A-FIGHT",
+        "IF164-PHONE-NOT-IN-A-FIGHT"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "IF164-PHONE-IN-A-FIGHT",
+        "IF164-PHONE-NOT-IN-A-FIGHT"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.5:disabled",
+      "expected_failures": [
+        "CE165-LAPTOP-ATTACK-I-AT-END",
+        "CE165-LAPTOP-TN-I-AT-END",
+        "CE165-PHONE-ATTACK-I-AT-END",
+        "CE165-PHONE-TN-I-AT-END"
+      ],
+      "actual_failures": [
+        "CE165-LAPTOP-ATTACK-I-AT-END",
+        "CE165-LAPTOP-TN-I-AT-END",
+        "CE165-PHONE-ATTACK-I-AT-END",
+        "CE165-PHONE-TN-I-AT-END"
+      ],
+      "counts": [
+        4,
+        8
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.6:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SI166-PHONE-NO-I-UNDER-THE-TILES",
+        "SI166-PHONE-ONE-I-ON-THE-HEADING"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SI166-PHONE-NO-I-UNDER-THE-TILES",
+        "SI166-PHONE-ONE-I-ON-THE-HEADING"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.7:disabled",
+      "expected_failures": [
+        "WI167-INITIATIVE-WITHOUT-WOUNDS"
+      ],
+      "actual_failures": [
+        "WI167-INITIATIVE-WITHOUT-WOUNDS"
+      ],
+      "counts": [
+        6,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.8:disabled",
+      "expected_failures": [
+        "IB168-BATTLE-RANK-5",
+        "IB168-BAYUSHI",
+        "IB168-COMBAT-CARD-AND-LINE",
+        "IB168-HIRUMA-SCOUT",
+        "IB168-KAKITA",
+        "IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH",
+        "IB168-ONE-BONUS-PER-LINE",
+        "IB168-ONLY-INITIATIVE-ROLLS",
+        "IB168-POLEARMS-NOT-AFTER-ROUND-1",
+        "IB168-POLEARMS-ROUND-1",
+        "IB168-TSURUCHI",
+        "IB168-UTAKU"
+      ],
+      "actual_failures": [
+        "IB168-BATTLE-RANK-5",
+        "IB168-BAYUSHI",
+        "IB168-COMBAT-CARD-AND-LINE",
+        "IB168-HIRUMA-SCOUT",
+        "IB168-KAKITA",
+        "IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH",
+        "IB168-ONE-BONUS-PER-LINE",
+        "IB168-ONLY-INITIATIVE-ROLLS",
+        "IB168-POLEARMS-NOT-AFTER-ROUND-1",
+        "IB168-POLEARMS-ROUND-1",
+        "IB168-TSURUCHI",
+        "IB168-UTAKU"
+      ],
+      "counts": [
+        4,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.10:disabled",
+      "expected_failures": [
+        "SV1610-AUTOSAVE-STAMPS-SEAL",
+        "SV1610-FIRST-BLANK-SAVES",
+        "SV1610-FIRST-SAVE-HAS-NAME",
+        "SV1610-LAPTOP-INSTALLED",
+        "SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST",
+        "SV1610-LAPTOP-SAVE-FIRST-IN-MENU",
+        "SV1610-NOT-WHEN-CHARACTERS-SAVED",
+        "SV1610-PHONE-INSTALLED",
+        "SV1610-PHONE-NAME-ROOM",
+        "SV1610-PHONE-PLAY-MENU-SAVE-FIRST",
+        "SV1610-PHONE-SAVE-FIRST-IN-MENU",
+        "SV1610-THEN-AUTOSAVE-FOLLOWS"
+      ],
+      "actual_failures": [
+        "SV1610-AUTOSAVE-STAMPS-SEAL",
+        "SV1610-FIRST-BLANK-SAVES",
+        "SV1610-FIRST-SAVE-HAS-NAME",
+        "SV1610-LAPTOP-INSTALLED",
+        "SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST",
+        "SV1610-LAPTOP-SAVE-FIRST-IN-MENU",
+        "SV1610-NOT-WHEN-CHARACTERS-SAVED",
+        "SV1610-PHONE-INSTALLED",
+        "SV1610-PHONE-NAME-ROOM",
+        "SV1610-PHONE-PLAY-MENU-SAVE-FIRST",
+        "SV1610-PHONE-SAVE-FIRST-IN-MENU",
+        "SV1610-THEN-AUTOSAVE-FOLLOWS"
+      ],
+      "counts": [
+        11,
+        23
+      ],
+      "exit": 1
+    },
+    {
+      "id": "16.9:disabled",
+      "expected_failures": [
+        "CP169-PHONE-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "CP169-PHONE-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": true
+}

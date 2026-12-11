@@ -73,4 +73,17 @@ passed, `run-final-twice.py 1` runs both full passes (`run-final-twice.log`, `fi
 
 ## Results
 
-Not run yet.
+### Chain 1 (`qualification-2eef9d22.json`): failed at the 4x CPU screen, 11 December 2026 (UTC)
+
+| Stage | Result | Record |
+|---|---|---|
+| `removal-final` | 10 units removed newest first, every rebuild verified; all ten off byte-identical to `33ac9cd3` | `removal-final-2eef9d22.log` |
+| `chain-final` | 11 tests OK | `chain-final-2eef9d22.log` |
+| `variants-final` | every baseline exact; all 20 variants failed exactly their pinned checks | `variants-final-2eef9d22.log`, `negative-2eef9d22/` |
+| `dependencies` | every unit matched its pin | `dependencies-2eef9d22.log` |
+| `under-load-final` | **220/221** at CPU x4: A03's `compact-skills-harness.js` 36/37, `VALUES-KEPT` | `under-load-final-2eef9d22.log`, `under-load-final-2eef9d22/` |
+
+The chain ran 01:04 to 02:38. The two full passes did not start. The failure is kept, and the stage is not re-run.
+`VALUES-KEPT-INVESTIGATION.md` gives the cause and the two fixes put to the owner. In short: a test page's load through
+the test seam does not end unit 16.10's "blank first sheet" state, so its first save fires mid-check. People are not
+affected. A correction needs the owner's OK, and then a second chain under its own record name.

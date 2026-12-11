@@ -1,0 +1,8 @@
+cand-cpu4-1 exit 1 36/37 checks passed
+live-cpu4-1 exit 0 37/37 checks passed
+cand-cpu4-2 exit 1 36/37 checks passed
+live-cpu4-2 exit 0 37/37 checks passed
+cand-cpu4-3 exit 1 36/37 checks passed
+live-cpu4-3 exit 0 37/37 checks passed
+cand-cpu1-1 exit 0 37/37 checks passed
+ALL DONE

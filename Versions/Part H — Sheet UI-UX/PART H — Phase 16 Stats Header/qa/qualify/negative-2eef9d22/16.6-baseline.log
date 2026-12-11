@@ -1,0 +1,11 @@
+Phase 16 (Part H) 16.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-2vqs895_\index.html 5095d495bedd18cee06af8c3707e4ee3bcf4c86558f22c37e804c6296f6b067f 17954622
+FAIL SI166-PHONE-ONE-I-ON-THE-HEADING {"count":0,"gap":null}
+FAIL SI166-PHONE-NO-I-UNDER-THE-TILES
+FAIL HARNESS-ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#stanceDetails > summary button:visible').first()[22m
+
+    at SECTIONS.16.6 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step2-stats-header-build-9192e6\Versions\Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\qa\build\harness-core.cjs:251:72)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step2-stats-header-build-9192e6\Versions\Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\qa\build\harness-core.cjs:747:9)
+FAIL EXPECTED-IDS {"missing":["SI166-PHONE-WINDOW-LISTS-ALL-FIVE","SI166-PHONE-CURRENT-MARKED","SI166-PHONE-OTHER-WINDOWS-PLAIN","SI166-PHONE-NO-ERRORS","SI166-LAPTOP-ONE-I-ON-THE-HEADING","SI166-LAPTOP-NO-I-UNDER-THE-TILES","SI166-LAPTOP-WINDOW-LISTS-ALL-FIVE","SI166-LAPTOP-CURRENT-MARKED","SI166-LAPTOP-OTHER-WINDOWS-PLAIN","SI166-LAPTOP-NO-ERRORS"],"extra":[],"count":2,"want":12}
+0/3 checks passed
