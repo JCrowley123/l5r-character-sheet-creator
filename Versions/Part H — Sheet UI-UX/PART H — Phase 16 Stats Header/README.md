@@ -288,6 +288,8 @@ QA on build `2eef9d22` (18,014,534 bytes, recombine BYTE-IDENTICAL):
 | Removal chain (`qa/build/chain.py`) | all ten off gives B19.1 as live, `33ac9cd3`, byte-identical |
 | `qa/feature-dependencies.py`, 16.9 with its new classes too | exit 0: every reference inside 16.9's own blocks |
 | A save with a picture once 16.9 is gone (`qa/build/picture-removed.cjs`) | 6 of 6 on the build without 16.9 (`b8a059a8`) and 6 of 6 with it switched off (`283f67185492`, 18,014,535 bytes) |
-| R1FULL |
+| Full suite 5 (B19.1's flat runner) | **7,929 of 7,929** in 238 leaves, no leaf failing, on `2eef9d22` (11 December 2026; fingerprint `22e4f40e2768`) |
 
-R1PREVIEW
+Preview: `claude/p16-9` at `989c90c3`, https://claude-p16-9.l5r-character-sheet-creator.pages.dev/, serving
+18,021,311 bytes (the build and the deploy's 6,777). Checklist rows 50 to 57 in the same Claude Doc and
+`PICTURE-CHECKS.md`. Nothing is on `main`.
