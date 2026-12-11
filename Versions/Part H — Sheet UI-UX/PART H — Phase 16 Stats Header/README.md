@@ -293,3 +293,6 @@ QA on build `2eef9d22` (18,014,534 bytes, recombine BYTE-IDENTICAL):
 Preview: `claude/p16-9` at `989c90c3`, https://claude-p16-9.l5r-character-sheet-creator.pages.dev/, serving
 18,021,311 bytes (the build and the deploy's 6,777). Checklist rows 50 to 57 in the same Claude Doc and
 `PICTURE-CHECKS.md`. Nothing is on `main`.
+
+**Your checks, 11 December 2026:** rows 50 to 56 passed on the iPhone and the laptop (57, optional, not run).
+Decision: **Accept**. Release 16b is ready for qualification. Nothing is on `main`.
