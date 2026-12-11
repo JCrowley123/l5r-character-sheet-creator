@@ -1,0 +1,436 @@
+{
+ "source_sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+ "bytes": 18015070,
+ "captured_utc": "2026-12-11T23:45:05.402Z",
+ "measured": {
+  "miru": {
+   "rows": [
+    {
+     "name": "Katana",
+     "hand": "main",
+     "skill": "Kenjutsu",
+     "atk": "6k3",
+     "dmg": "6k2",
+     "size": "Medium"
+    },
+    {
+     "name": "Wakizashi",
+     "hand": "off",
+     "skill": "Kenjutsu",
+     "atk": "6k3",
+     "dmg": "5k2",
+     "size": "Medium"
+    },
+    {
+     "name": "Yumi",
+     "hand": "main",
+     "skill": "Kyujutsu",
+     "atk": "2k2",
+     "dmg": "4k2",
+     "size": "Large"
+    }
+   ],
+   "tn": "22",
+   "baseTN": "15",
+   "armorTN": "5",
+   "red": "3",
+   "armorName": "Light Armor",
+   "init": "3k2",
+   "rings": {
+    "air": "2",
+    "earth": "2",
+    "fire": "2",
+    "water": "2",
+    "void": "2"
+   },
+   "traits": {
+    "reflexes": "2",
+    "awareness": "2",
+    "stamina": "3",
+    "willpower": "2",
+    "agility": "3",
+    "intelligence": "2",
+    "strength": "2",
+    "perception": "2"
+   },
+   "insight": "1",
+   "void": "2",
+   "woundMax": "38",
+   "header": "WOUNDS Healthy ARMOR TN 22 INITIATIVE 3k2 VOID 2/2",
+   "page": {
+    "scroll": 1509,
+    "client": 598
+   },
+   "voidButtons": [
+    "Spend Void: +1k1 to a Skill, Trait, Ring, or Spell Casting roll",
+    "Spend Void: Make an Unskilled roll Skilled (Rank 0 → 1) — 10s explode",
+    "Spend Void: +10 TN to be hit",
+    "Spend Void: +10 Initiative (skirmish)",
+    "Spend Void: Reduce damage by 10",
+    "Spend Void: Activate a Kiho"
+   ],
+   "listPage": {
+    "scroll": 1926,
+    "actionsTop": 116,
+    "actionsH": 1003,
+    "firstAttackTop": 340
+   },
+   "move": {
+    "water": 2,
+    "simple": 20,
+    "free": 10,
+    "max": 40
+   }
+  },
+  "kata": {
+   "name": "Striking as Void",
+   "ring": "Void",
+   "mastery": 3,
+   "schools": "Any",
+   "desc": "Center Stance: Armor TN increases by your Void Ring."
+  },
+  "bowPrompt": [
+   "MAIN HAND — YUMI NO PENALTY — WAY OF THE DRAGON",
+   "OFF HAND — WAKIZASHI NO PENALTY — WAY OF THE DRAGON",
+   "BOTH WEAPONS TWO SEPARATE ATTACK ROLLS — THE MAIN HAND FIRST, THEN THE OFF HAND FROM A BUTTON ON THE RESULT"
+  ],
+  "fullAttackHand": true,
+  "fullAttackAlert": "The Full Attack Stance cannot be used to deliver ranged attacks.\n\nChange stance, or attack with a melee weapon.",
+  "previewHand": true,
+  "preview": {
+   "sub": "Katana — Attack (Kenjutsu 3, main hand)",
+   "body": "10 6 ROLLED 10 3 KEPT 6k3 Agility 3 3k3 — the Trait sets the dice kept Kenjutsu Rank 3 +3k0 Dual-wielding no penalty (Way of the Dragon) SPEND A VOID POINT ON THIS ROLL +1k1 to a Skill, Trait, Ring, or Spell Casting roll Nothing is spent until you roll. CANCEL Roll 6k3"
+  },
+  "result": {
+   "title": "Katana — Attack (Kenjutsu 3, main hand)",
+   "notation": "6k3",
+   "body": "25 Keeping 3 of 6 (suggested 3) Base pool Agility 3: 3k3 — the Trait sets the dice kept Kenjutsu Rank 3: +3k0 Roll modifiers Dual-wielding: no penalty (Way of the Dragon) 9 9 7 6 6 5 Emphasis (Katana) REROLL 1S No dice showing 1 — nothing to re-roll. Click a die to keep or drop it. 10s explode and reroll, adding onto the same die. Suggested keep: 3.",
+   "total": "25",
+   "totalRead": 25
+  },
+  "wounds": {
+   "earth": 2,
+   "stamina": 3,
+   "willpower": 2,
+   "max": 38,
+   "bar": [
+    {
+     "t": "Healthy"
+    },
+    {
+     "t": "Nicked"
+    },
+    {
+     "t": "Grazed"
+    },
+    {
+     "t": "Hurt"
+    },
+    {
+     "t": "Injured"
+    },
+    {
+     "t": "Crippled"
+    },
+    {
+     "t": "Down"
+    },
+    {
+     "t": "Out"
+    }
+   ],
+   "summary": "Healthy — No TN penalty — 0 of 38 wound points",
+   "insight": 1,
+   "levels": [
+    {
+     "name": "Healthy",
+     "from": 0,
+     "pen": "+0",
+     "line": "Healthy — No TN penalty — 0 of 38 wound points"
+    },
+    {
+     "name": "Nicked",
+     "from": 11,
+     "pen": "+3",
+     "line": "Nicked — TN of all rolls +3 — 11 of 38 wound points"
+    },
+    {
+     "name": "Grazed",
+     "from": 15,
+     "pen": "+5",
+     "line": "Grazed — TN of all rolls +5 — 15 of 38 wound points"
+    },
+    {
+     "name": "Hurt",
+     "from": 19,
+     "pen": "+10",
+     "line": "Hurt — TN of all rolls +10 — 19 of 38 wound points"
+    },
+    {
+     "name": "Injured",
+     "from": 23,
+     "pen": "+15",
+     "line": "Injured — TN of all rolls +15 — 23 of 38 wound points"
+    },
+    {
+     "name": "Crippled",
+     "from": 27,
+     "pen": "+20",
+     "line": "Crippled — TN of all rolls +20 — 27 of 38 wound points"
+    },
+    {
+     "name": "Down",
+     "from": 31,
+     "pen": "+40",
+     "line": "Down — TN of all rolls +40 — 31 of 38 wound points"
+    },
+    {
+     "name": "Out",
+     "from": 35,
+     "pen": "—",
+     "line": "Out — Unconscious — 35 of 38 wound points"
+    }
+   ]
+  },
+  "take": {
+   "before": 12,
+   "rolled": 12,
+   "red": 3,
+   "dealt": 9,
+   "after": 21,
+   "nowLevel": "Nicked",
+   "afterLevel": "Hurt"
+  },
+  "heal": {
+   "stamina": 3,
+   "insight": 1,
+   "night": 7
+  },
+  "headerLayout": {
+   "cols": "147.484px 109.25px 109.266px",
+   "rest": {
+    "x": 317,
+    "y": 145,
+    "w": 61,
+    "h": 35
+   },
+   "voidY": 145,
+   "sameRow": true,
+   "inside": true
+  },
+  "beforeReload": {
+   "round": "3",
+   "stance": "Defense",
+   "active": "1"
+  },
+  "savedHasFight": false,
+  "savedWounds": "21",
+  "afterReload": {
+   "round": "1",
+   "stance": "Attack",
+   "active": "0"
+  },
+  "headerLaptop": {
+   "restRight": 987,
+   "restW": 61,
+   "gapToMore": 244
+  },
+  "kuni": {
+   "name": "Phase 15 dense audit",
+   "school": "Kuni Shugenja",
+   "rank": "1",
+   "insight": "1",
+   "rings": {
+    "air": "2",
+    "earth": "2",
+    "fire": "3",
+    "water": "3",
+    "void": "3"
+   },
+   "traits": {
+    "reflexes": "2",
+    "awareness": "2",
+    "stamina": "2",
+    "willpower": "4",
+    "agility": "3",
+    "intelligence": "3",
+    "strength": "3",
+    "perception": "3"
+   },
+   "voidCurrent": "3",
+   "spells": [
+    {
+     "name": "Sense",
+     "el": "universal",
+     "mastery": "1"
+    },
+    {
+     "name": "Commune",
+     "el": "universal",
+     "mastery": "1"
+    },
+    {
+     "name": "Summon",
+     "el": "universal",
+     "mastery": "1"
+    }
+   ],
+   "slots": [
+    {
+     "e": "water",
+     "used": 0,
+     "max": 3
+    },
+    {
+     "e": "fire",
+     "used": 0,
+     "max": 3
+    },
+    {
+     "e": "earth",
+     "used": 0,
+     "max": 2
+    },
+    {
+     "e": "air",
+     "used": 0,
+     "max": 2
+    },
+    {
+     "e": "void",
+     "used": 0,
+     "max": 3
+    }
+   ],
+   "woundsMax": 38,
+   "headerSlots": "SPELL SLOTS\n16 / 16",
+   "levels": [
+    {
+     "name": "Healthy",
+     "from": 0
+    },
+    {
+     "name": "Nicked",
+     "from": 11
+    },
+    {
+     "name": "Grazed",
+     "from": 15
+    },
+    {
+     "name": "Hurt",
+     "from": 19
+    },
+    {
+     "name": "Injured",
+     "from": 23
+    },
+    {
+     "name": "Crippled",
+     "from": 27
+    },
+    {
+     "name": "Down",
+     "from": 31
+    },
+    {
+     "name": "Out",
+     "from": 35
+    }
+   ]
+  },
+  "kiho": {
+   "name": "Air Fist",
+   "ring": "Air",
+   "mastery": 3,
+   "type": "Internal",
+   "desc": "Initiative Score +5 so long as every attack you make is unarmed; unarmed damage drops by your Air Ring, and any other attack cancels it. Las"
+  },
+  "rest": {
+   "stamina": 2,
+   "insight": 1,
+   "heals": 5,
+   "taken": 16,
+   "voidRing": 3,
+   "voidNow": 0,
+   "used": {
+    "water": 2,
+    "fire": 1
+   },
+   "slots": [
+    {
+     "e": "water",
+     "max": 3,
+     "left": 1
+    },
+    {
+     "e": "fire",
+     "max": 3,
+     "left": 2
+    },
+    {
+     "e": "earth",
+     "max": 2,
+     "left": 2
+    },
+    {
+     "e": "air",
+     "max": 2,
+     "left": 2
+    },
+    {
+     "e": "void",
+     "max": 3,
+     "left": 3
+    }
+   ],
+   "after": 11,
+   "fromLevel": "Grazed",
+   "toLevel": "Nicked"
+  }
+ },
+ "pictures": [
+  "now-combat-top",
+  "now-combat-tall",
+  "now-weapons",
+  "now-hand",
+  "now-armor",
+  "now-void-damage",
+  "now-wounds",
+  "now-header-fight",
+  "now-header",
+  "after-list-tall",
+  "after-list-top",
+  "after-chips-top",
+  "now-move",
+  "after-move",
+  "after-kata",
+  "after-ranged",
+  "after-ranged-fa",
+  "now-bow-prompt",
+  "now-ranged-fa",
+  "now-preview",
+  "after-preview",
+  "now-result",
+  "after-result",
+  "now-equipment",
+  "after-equipment",
+  "after-hand",
+  "after-armor",
+  "after-take",
+  "after-heal",
+  "after-log",
+  "after-header",
+  "after-header-fight",
+  "now-reload",
+  "after-reload",
+  "now-header-laptop",
+  "after-header-laptop",
+  "now-shug-top",
+  "after-shug",
+  "after-kiho",
+  "after-rest",
+  "after-rest-short"
+ ],
+ "errors": []
+}
