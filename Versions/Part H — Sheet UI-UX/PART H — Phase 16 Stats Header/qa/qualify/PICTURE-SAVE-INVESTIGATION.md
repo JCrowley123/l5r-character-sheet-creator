@@ -58,3 +58,5 @@ chosen, instead of after the usual 1.2-second pause.
 
 **Considered, not offered:** re-running chain 2 as it was, because a failed stage is kept and never re-run. Also
 lengthening the fixed wait, which is weaker than waiting for the save itself.
+
+**The owner's choice (11 December 2026): "Wait for the save" (option 1).** It was built as correction 2; see `README.md`.

@@ -126,3 +126,25 @@ choosing, on chain 1's build as well. Chain 1 passed by a 9 ms margin, so correc
 `picture-save-investigation/`; the full account and both options are in `PICTURE-SAVE-INVESTIGATION.md`. Waiting for
 the owner's choice.
 
+### Correction 2 (owner, 11 December 2026: "Wait for the save"), then chain 3
+
+**What changed (tests only):** `qa/build/harness-core.cjs` gained `untilSaved()`. Every check that expects a save now
+waits for that save, up to 10 seconds, and never less than its earlier fixed wait. It then decides pass or fail exactly
+as before. The checks changed:
+- 16.10: `SV1610-AUTOSAVE-STAMPS-SEAL`, `SV1610-FIRST-BLANK-SAVES` and `SV1610-THEN-AUTOSAVE-FOLLOWS`.
+- 16.9: `CP169-AUTOSAVED-WITH-CHARACTER`, `CP169-REMOVE`, the save before `CP169-RELOAD-SHOWS-IT`, and
+  `CP169-FIRST-BLANK-SAVES-PICTURE`.
+
+The checks that something is *not* saved keep their fixed waits.
+
+**Unchanged:** the build is still `3d01ae23`, so every stage, pin and count stays the same. No device check is owed.
+
+**Record names:** chain 3's records carry the chain's number, set in `qualified-chain.txt`. That gives
+`qualification-3d01ae23-chain3.json`, `*-3d01ae23-chain3.log`, `under-load-final-3d01ae23-chain3/` and
+`negative-3d01ae23-chain3/`. `qualify-before-full.py`, `run-final-twice.py` and `verify-variants.py` read it, and a
+folder from an earlier chain is never reused.
+
+**Checks before chain 3** (`correction-2/`):
+- 16.10's harness passed 23/23 and 16.9's 70/70, once at x1, then three times (16.9) and twice (16.10) at CPU x4.
+- The 16.9 and 16.10 variants were rediscovered (`variants-discover-3d01ae23-chain3-2/`, log
+  `correction-2/variants-discover.log`). All four cases match their pins exactly, and both baselines are exact.

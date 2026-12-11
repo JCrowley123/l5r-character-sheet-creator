@@ -9,6 +9,13 @@ const L = require('./lib.cjs');
 const {fs, path, chromium, settle, wait, tab, mode, open} = L;
 
 const T = p => p.evaluate(() => Object.keys(window.__L5R_TEST__ || {}));
+// A save check waits for the save itself, up to 10 seconds, and never less than its earlier fixed wait (`min` ms).
+// Qualification correction 2, 11 December 2026, was the owner's choice ("Wait for the save"): at CPU x4 a save that a
+// 1.2-second timer starts can begin more than 2 seconds later. `fn(arg)` runs in the page and says the save is there.
+// The check that follows still decides pass or fail exactly as before. Checks that something is NOT saved keep their
+// fixed waits.
+const untilSaved = (p, min, fn, arg) => Promise.all([wait(min),
+  p.waitForFunction(fn, arg, {timeout: 10000, polling: 100}).then(() => true, () => false)]);
 const clearStatus = p => p.evaluate(() => { const s = document.getElementById('statusMsg'); if (s) s.textContent = ''; });
 const setWounds = (p, n) => p.evaluate(n => { const e = document.getElementById('f_woundsTaken'); e.value = String(n);
   e.dispatchEvent(new Event('input', {bubbles: true})); e.dispatchEvent(new Event('change', {bubbles: true})); }, n);
@@ -400,7 +407,8 @@ SECTIONS['16.10'] = async (b, sheet, check) => {
       // Autosave's writes stamp the seal as well.
       await mode(p, 'management'); await tab(p, 'Identity'); await wait(1500);
       const w0 = await p.evaluate(() => window.__L5R_TEST__.CL11.writes), st0 = await stamps(p);
-      await p.locator('#f_name').fill('Kuni Autosaved'); await wait(2000);
+      await p.locator('#f_name').fill('Kuni Autosaved');
+      await untilSaved(p, 2000, a => window.__L5R_TEST__.CL11.writes >= a.w0 + 1 && window.__sv1610Stamps >= a.st0 + 1, {w0, st0});
       const w1 = await p.evaluate(() => window.__L5R_TEST__.CL11.writes), st1 = await stamps(p);
       check('SV1610-AUTOSAVE-STAMPS-SEAL', w1 === w0 + 1 && st1 === st0 + 1 && (await storedName(p, after.id)) === 'Kuni Autosaved', {w0, w1, st0, st1});
     }
@@ -420,14 +428,17 @@ SECTIONS['16.10'] = async (b, sheet, check) => {
     // A message already on the status line (say, "Applied …" from the change that started the save) is left as it is:
     // the first full-suite run found the save wiping one that another test was about to read.
     const kept = 'Applied Doji Courtier School.';
-    await p.evaluate(m => { document.getElementById('statusMsg').textContent = m; }, kept); await wait(2000);
+    await p.evaluate(m => { document.getElementById('statusMsg').textContent = m; }, kept);
+    await untilSaved(p, 2000, () => window.__L5R_TEST__.SV1610.firstSaves >= 1 && !!document.getElementById('charSelect').value && window.__sv1610Stamps >= 1);
     const first = await p.evaluate(() => ({id: document.getElementById('charSelect').value, status: document.getElementById('statusMsg').textContent}));
     const s1 = await S(p), n1 = await chars(p), st1 = await stamps(p);
     check('SV1610-FIRST-BLANK-SAVES', n1 === 1 && !!first.id && s1.firstSaves === 1 && !/^Saved/.test(first.status) && st1 >= 1, {first, s1, n1, st1});
     check('SV1610-FIRST-SAVE-KEEPS-STATUS', first.status === kept, first.status);
     check('SV1610-FIRST-SAVE-HAS-NAME', (await storedName(p, first.id)) === 'Doji Ayame', await storedName(p, first.id));
     // From then on Phase 11's (Part K) autosave follows it: the same character, never a second.
-    await p.locator('#f_name').fill('Doji Ayame the Second'); await wait(2000);
+    await p.locator('#f_name').fill('Doji Ayame the Second');
+    await untilSaved(p, 2000, a => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + a.id); return !!s && JSON.parse(s).fields.f_name === a.name; },
+      {id: first.id, name: 'Doji Ayame the Second'});
     const later = await storedName(p, first.id), n2 = await chars(p), s2 = await S(p);
     check('SV1610-THEN-AUTOSAVE-FOLLOWS', n2 === 1 && later === 'Doji Ayame the Second' && s2.firstSaves === 1, {later, n2, s2});
     // Opened again with a character saved: the blank sheet behind the Characters screen does not save itself.
@@ -505,6 +516,10 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     await p.locator(sel).click(); return fc; };
   const stored = (p, id) => p.evaluate(id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id); return s ? JSON.parse(s) : null; }, id);
   const chars = p => p.evaluate(() => Object.keys(localStorage).filter(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0).length);
+  // In the page: the saved character `id` holds the picture now shown / holds none.
+  const pictureSaved = id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id), d = window.__L5R_TEST__.CP169.data;
+    return !!s && !!d && JSON.parse(s).characterPicture === d; };
+  const pictureGone = id => { const s = localStorage.getItem('l5r-sheet:local:l5r-char:' + id); return !!s && !('characterPicture' in JSON.parse(s)); };
   const jpeg = v => typeof v === 'string' && v.indexOf('data:image/jpeg;base64,') === 0 && v.length <= 400000;
   // Opening a saved character from an unsaved sheet asks first (Phase 11's discard question), so it is not awaited
   // inside the page: the question is answered here, as a person would.
@@ -685,7 +700,7 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     await p.evaluate(() => document.getElementById('btnSave').click()); await wait(800);
     const id = await p.evaluate(() => document.getElementById('charSelect').value);
     check('CP169-SAVE-WITHOUT-PICTURE-HAS-NO-KEY', !!id && !(KEY in (await stored(p, id))) && !(KEY in JSON.parse(await p.evaluate(() => window.__L5R_TEST__.CL11.snapshot()))), id);
-    await choose(p, await tall(p)); await wait(2000);
+    await choose(p, await tall(p)); await untilSaved(p, 2000, pictureSaved, id);
     const data = (await P(p)).data, s = await stored(p, id);
     check('CP169-AUTOSAVED-WITH-CHARACTER', jpeg(data) && s[KEY] === data, s && (s[KEY] || '').length);
     check('CP169-EXPORT-CARRIES-IT', JSON.parse(await p.evaluate(() => window.__L5R_TEST__.CL11.snapshot()))[KEY] === data);
@@ -693,10 +708,10 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
     check('CP169-REMOVE-CANCEL-KEEPS', (await P(p)).data === data);
     await p.locator('.cp169-remove').click(); await wait(250);
     const ask = await p.evaluate(() => document.getElementById('appConfirmMsg').textContent);
-    await p.locator('#appConfirmOk').click(); await wait(2000);
+    await p.locator('#appConfirmOk').click(); await untilSaved(p, 2000, pictureGone, id);
     const r = await P(p), mr = await pic(p), sr = await stored(p, id);
     check('CP169-REMOVE', ask === 'Remove the picture of your character?' && r.data === '' && r.removed === 1 && !(KEY in sr) && mr.shown && mr.border === 'dashed', {ask, r: {...r, data: r.data.length}, key: KEY in sr});
-    await choose(p, await tall(p)); await wait(2000);
+    await choose(p, await tall(p)); await untilSaved(p, 2000, pictureSaved, id);
     const again = (await P(p)).data;
     await p.reload({waitUntil: 'domcontentloaded'});
     await p.waitForFunction(() => window.__L5R_TEST__?.CL11?.ready, null, {timeout: 60000});
@@ -729,7 +744,10 @@ SECTIONS['16.9'] = async (b, sheet, check) => {
   {
     const {c, p} = await open(b, true, sheet, null); await mode(p, 'management'); await wait(400);
     const sv = await p.evaluate(() => !!(window.__L5R_TEST__.SV1610 && window.__L5R_TEST__.SV1610.installed));
-    await choose(p, await tall(p)); await wait(2200);
+    await choose(p, await tall(p));
+    if (sv) await untilSaved(p, 2200, () => { const k = Object.keys(localStorage).filter(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0);
+      return k.length === 1 && JSON.parse(localStorage.getItem(k[0])).characterPicture === window.__L5R_TEST__.CP169.data; });
+    else await wait(2200);
     const n = await chars(p), data = (await P(p)).data;
     const s = n ? await p.evaluate(() => JSON.parse(localStorage.getItem(Object.keys(localStorage).find(k => k.indexOf('l5r-sheet:local:l5r-char:') === 0)))) : null;
     check('CP169-FIRST-BLANK-SAVES-PICTURE', sv ? (n === 1 && s[KEY] === data) : n === 0, {sv, n});

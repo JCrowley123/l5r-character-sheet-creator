@@ -337,4 +337,16 @@ sees changed, so no device check is owed. 16.10's ROLLBACK.md records it. Checks
 | Dependencies | every unit matches its pin |
 | 16.9 and 16.10 variants, rediscovered | all four match their existing pins; every baseline exact |
 
-Chain 2 runs on `3d01ae23` under its own record (`qualification-3d01ae23.json`). Nothing is on `main`.
+### Chain 2, on `3d01ae23`: failed
+
+The first four stages passed. The 4x screen passed 220 of 221. A03 passed 37/37; the one failure was 16.9's own
+`CP169-FIRST-BLANK-SAVES-PICTURE` (69/70). That check waited a fixed 2.2 seconds for the first save. At 4x the save
+starts 1.25 to 2.21 seconds after a picture is chosen, on chain 1's build too: chain 1 passed it by 9 ms. Nothing a
+person sees is wrong. The evidence is in `qa/qualify/PICTURE-SAVE-INVESTIGATION.md`. The records are kept and will not
+be re-run.
+
+### Correction 2 (your choice, 11 December: "Wait for the save")
+
+Phase 16's save checks now wait for the save itself, up to 10 seconds and never less than before, then check the same
+things. Only test code changed (`qa/build/harness-core.cjs`). The build stays `3d01ae23`, and no device check is owed.
+The detail is in `qa/qualify/README.md`. Chain 3 runs under its own record names. Nothing is on `main`.

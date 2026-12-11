@@ -10,11 +10,12 @@ first = int(sys.argv[1])
 # Phase 16 (Part H), the stats header: one full qualification, runs 1 and 2, after the chain. B19.1's run-final-twice.py,
 # opened only by this candidate's one chain record, which must have passed every stage, the 4x CPU screen included.
 assert first == 1, 'Phase 16 has one full qualification: runs 1 and 2 only'
-prefix = (Q / 'qualified-sha256.txt').read_text().strip()[:8]
-qualified = json.loads((Q / ('qualification-' + prefix + '.json')).read_bytes())
+# From chain 3 (correction 2 changed tests only) each chain's records carry its number as well as the build's prefix.
+tag = (Q / 'qualified-sha256.txt').read_text().strip()[:8] + '-chain' + (Q / 'qualified-chain.txt').read_text().strip()
+qualified = json.loads((Q / ('qualification-' + tag + '.json')).read_bytes())
 assert qualified.get('passed') is True
 assert [(s['label'], s['exit']) for s in qualified['stages']] == [('removal-final', 0), ('chain-final', 0), ('variants-final', 0), ('dependencies', 0), ('under-load-final', 0)]
-screen = json.loads((Q / ('under-load-final-' + prefix) / 'results.json').read_bytes())
+screen = json.loads((Q / ('under-load-final-' + tag) / 'results.json').read_bytes())
 assert screen and all(r['passed'] for r in screen), 'every leaf of the 4x CPU screen must have passed'
 source = next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d / 'CLAUDE.md').is_file()) / 'Part F — Cross-Platform Delivery/PART F — Phase 0 Source Reorganization for Maintainability/l5r-character-sheet.html'
 assert qualified['sha256'] == (Q / 'qualified-sha256.txt').read_text().strip() == hashlib.sha256(source.read_bytes()).hexdigest()

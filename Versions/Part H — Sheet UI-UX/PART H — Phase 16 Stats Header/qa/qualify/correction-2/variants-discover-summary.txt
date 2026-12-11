@@ -1,0 +1,12 @@
+exit 0
+16.10 baseline: 2 removed, c823b2f6 exactly
+16.9 baseline: 1 removed, 32c7cf61 exactly
+16.10:baseline MATCH {"extra": [], "missing": []} [8, 17]
+16.9:baseline MATCH {"extra": [], "missing": []} [0, 2]
+16.10:disabled MATCH {"extra": [], "missing": []} [11, 23]
+16.9:disabled MATCH {"extra": [], "missing": []} [0, 2]
+variants-discover-2eef9d22
+variants-discover-3d01ae23-2
+variants-discover-3d01ae23-chain3-2
+
+[exited with code 0]

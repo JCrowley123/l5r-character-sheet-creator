@@ -68,7 +68,11 @@ cases = [
 ]
 
 report = {'checked_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'cases': []}
-out = Q / (('variants-discover-' if DISCOVER else 'negative-') + hashlib.sha256(original.encode('utf-8')).hexdigest()[:8] + ('-2' if ONLY else ''))
+# From chain 3 (correction 2 changed tests only, so the build stayed 3d01ae23) the folder also carries the chain's number,
+# and is never reused: earlier chains' folders are kept as they are.
+chain = (Q / 'qualified-chain.txt').read_text().strip() if (Q / 'qualified-chain.txt').exists() else ''
+out = Q / (('variants-discover-' if DISCOVER else 'negative-') + hashlib.sha256(original.encode('utf-8')).hexdigest()[:8]
+           + ('-chain' + chain if chain else '') + ('-2' if ONLY else ''))
 
 
 def matches(pin, text, code, failed, got):
@@ -135,7 +139,7 @@ print(f'{len(cases)} mutations unique.', flush=True)
 base = baselines()
 if '--dry-run' in sys.argv:
     sys.exit(0)
-out.mkdir(exist_ok=True)
+out.mkdir(exist_ok=not chain)
 for unit in HARNESS:
     if wanted(unit, 'baseline'): run(unit, 'baseline', base[unit])
 for unit, label, old, new in cases:
