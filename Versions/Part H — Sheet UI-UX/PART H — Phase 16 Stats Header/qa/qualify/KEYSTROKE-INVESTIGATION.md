@@ -72,3 +72,9 @@ full passes would still need it to pass.
 - Re-running only the 4x screen, because a failed stage is kept and never re-run.
 - Making the Clans & Families list faster to type in. On a quiet computer it already takes under half the limit, on the
   live sheet too, so there is nothing to fix.
+
+## The owner's choice (11 December 2026)
+
+"Run 4 unchanged" (option 1). Nothing in the build or the checks changes. `qualified-chain.txt` is now 4, so run 4
+writes `qualification-3d01ae23-chain4.json`, `*-3d01ae23-chain4.log`, `under-load-final-3d01ae23-chain4/` and
+`negative-3d01ae23-chain4/`, and chain 3's records stay as they are.

@@ -358,3 +358,8 @@ B08.1's typing-speed check in the Clans & Families list: one key took 71 ms agai
 for the first 18 minutes of the screen: those tests took up to twice as long as in chain 2. Timed afterwards on a quiet
 computer, the slowest key takes about 20 ms on the live sheet and on Phase 16 alike. Nothing a person sees is wrong.
 The evidence is in `qa/qualify/KEYSTROKE-INVESTIGATION.md`. The records are kept and will not be re-run.
+
+### Chain 4 (your choice, 11 December: "Run 4 unchanged")
+
+Nothing changes: the same build `3d01ae23` and the same checks. The whole chain runs again under its own record names,
+then both full passes if it passes. Nothing is on `main`.

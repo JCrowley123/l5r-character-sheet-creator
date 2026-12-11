@@ -164,3 +164,9 @@ logs and folders) are kept and will not be re-run.
 long as in chain 2, B08.1's among them, and later tests matched chain 2. Timed afterwards on a quiet computer
 (`keystroke-investigation/`, 18 runs, all 21/21), the slowest key takes about 20 ms on the live sheet `33ac9cd3` and on
 `3d01ae23` alike. The full account and both options are in `KEYSTROKE-INVESTIGATION.md`. Waiting for the owner's choice.
+
+### Chain 4 (owner, 11 December 2026: "Run 4 unchanged")
+
+Nothing changes: the build is still `3d01ae23`, and every check, pin and count stays the same. `qualified-chain.txt` is
+4, so chain 4's records carry `-chain4` and chain 3's stay as they are. The whole chain runs again from removal, then
+both full passes if it passes.
