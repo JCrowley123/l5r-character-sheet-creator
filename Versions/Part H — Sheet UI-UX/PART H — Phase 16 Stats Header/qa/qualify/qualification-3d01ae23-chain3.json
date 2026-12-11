@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-12-11T13:16:42.219570+00:00",
+  "sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+  "chain": 3,
+  "stages": [
+    {
+      "label": "removal-final",
+      "started_utc": "2026-12-11T13:16:42.240119+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-11T13:17:45.809566+00:00"
+    },
+    {
+      "label": "chain-final",
+      "started_utc": "2026-12-11T13:17:45.830948+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-11T13:30:08.317610+00:00"
+    },
+    {
+      "label": "variants-final",
+      "started_utc": "2026-12-11T13:30:08.345642+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-11T13:43:31.741808+00:00"
+    },
+    {
+      "label": "dependencies",
+      "started_utc": "2026-12-11T13:43:31.765466+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-11T13:43:44.636386+00:00"
+    },
+    {
+      "label": "under-load-final",
+      "started_utc": "2026-12-11T13:43:44.658294+00:00",
+      "exit": 1,
+      "finished_utc": "2026-12-11T15:05:31.450073+00:00"
+    }
+  ],
+  "passed": false,
+  "error": "under-load-final failed; later stages were not started",
+  "finished_utc": "2026-12-11T15:05:31.451028+00:00"
+}

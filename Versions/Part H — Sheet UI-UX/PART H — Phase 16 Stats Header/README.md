@@ -350,3 +350,11 @@ be re-run.
 Phase 16's save checks now wait for the save itself, up to 10 seconds and never less than before, then check the same
 things. Only test code changed (`qa/build/harness-core.cjs`). The build stays `3d01ae23`, and no device check is owed.
 The detail is in `qa/qualify/README.md`. Chain 3 runs under its own record names. Nothing is on `main`.
+
+### Chain 3, on `3d01ae23`: failed
+
+The first four stages passed. The 4x screen passed 220 of 221, 16.9 and A03 included. The one failure was Release 15b
+B08.1's typing-speed check in the Clans & Families list: one key took 71 ms against a 50 ms limit. The computer was busy
+for the first 18 minutes of the screen: those tests took up to twice as long as in chain 2. Timed afterwards on a quiet
+computer, the slowest key takes about 20 ms on the live sheet and on Phase 16 alike. Nothing a person sees is wrong.
+The evidence is in `qa/qualify/KEYSTROKE-INVESTIGATION.md`. The records are kept and will not be re-run.

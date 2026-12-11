@@ -1,0 +1,20 @@
+Fri Dec 11 15:07:23 UTC 2026
+screen-live-1 exit=0 times [21.2,9.4,13.3,16.2,18.3,17.6] 21/21 checks passed
+screen-cand-1 exit=0 times [18.1,22.8,8.1,23.6,22.6,15.6] 21/21 checks passed
+screen-live-2 exit=0 times [19,11,3.8,8.3,15.1,12.9] 21/21 checks passed
+screen-cand-2 exit=0 times [19.6,8.7,4.2,7.5,11.2,15.8] 21/21 checks passed
+screen-live-3 exit=0 times [16.5,9.3,4.3,6.3,10.9,11.8] 21/21 checks passed
+screen-cand-3 exit=0 times [16.2,13.4,7,6.4,13.8,9.3] 21/21 checks passed
+screen-live-4 exit=0 times [16.7,11.7,7.7,11.3,8.9,11.3] 21/21 checks passed
+screen-cand-4 exit=0 times [17.2,10.9,8.7,6.5,9.9,12.9] 21/21 checks passed
+screen-live-5 exit=0 times [19.1,10.6,6.1,8.8,8.3,9.5] 21/21 checks passed
+screen-cand-5 exit=0 times [24.7,11.7,8.1,8.7,12.6,10.6] 21/21 checks passed
+screen-live-6 exit=0 times [22.2,13.5,6.3,11.4,11.9,13.5] 21/21 checks passed
+screen-cand-6 exit=0 times [21.2,12.5,8.6,10.2,11.9,15] 21/21 checks passed
+plain-live-1 exit=0 times [20.9,11.6,6.3,11.2,11.4,13.6] 21/21 checks passed
+plain-cand-1 exit=0 times [21,11.7,5.9,12.2,12,14.1] 21/21 checks passed
+plain-live-2 exit=0 times [20.7,12,6.8,11.1,11.2,12.4] 21/21 checks passed
+plain-cand-2 exit=0 times [20.6,11.3,6.1,11.1,12.1,13.1] 21/21 checks passed
+plain-live-3 exit=0 times [20.8,11.5,6.2,12.1,11.4,13.5] 21/21 checks passed
+plain-cand-3 exit=0 times [21.7,13.2,9.1,11.2,9.7,10.6] 21/21 checks passed
+Fri Dec 11 15:13:00 UTC 2026

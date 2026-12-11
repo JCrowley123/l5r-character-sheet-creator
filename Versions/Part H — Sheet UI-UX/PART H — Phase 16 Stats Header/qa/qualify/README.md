@@ -148,3 +148,19 @@ folder from an earlier chain is never reused.
 - 16.10's harness passed 23/23 and 16.9's 70/70, once at x1, then three times (16.9) and twice (16.10) at CPU x4.
 - The 16.9 and 16.10 variants were rediscovered (`variants-discover-3d01ae23-chain3-2/`, log
   `correction-2/variants-discover.log`). All four cases match their pins exactly, and both baselines are exact.
+
+### Chain 3 (11 December 2026, 13:16-15:05Z, build `3d01ae23`): failed at the 4x screen
+
+**The stages:**
+- `removal-final`, `chain-final`, `variants-final` and `dependencies` all passed.
+- `under-load-final` passed 220 of 221. 16.9 passed 70/70, A03 37/37. The one failure was Release 15b B08.1's
+  `CF-KEYSTROKE-UNDER-50MS-LAPTOP`, 20/21: the first of six keys took 71 ms against a 50 ms limit
+  (`[71,48.2,28.6,39.2,43.4,43]`).
+
+**Not started:** the two full passes. The records (`qualification-3d01ae23-chain3.json` and the `*-3d01ae23-chain3`
+logs and folders) are kept and will not be re-run.
+
+**The cause:** the computer was busy. Tests 1 to 34 of the screen (13:43 to about 14:02Z) took 1.27 to 2.02 times as
+long as in chain 2, B08.1's among them, and later tests matched chain 2. Timed afterwards on a quiet computer
+(`keystroke-investigation/`, 18 runs, all 21/21), the slowest key takes about 20 ms on the live sheet `33ac9cd3` and on
+`3d01ae23` alike. The full account and both options are in `KEYSTROKE-INVESTIGATION.md`. Waiting for the owner's choice.
