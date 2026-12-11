@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **10 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
+Updated **11 December 2026** (Claude). Reorganised on 23 November 2026 at the owner's request. Nothing was removed. The dated paragraphs that had gathered at the top of parts 1 to 4 now sit in their update's entry in part 6, and the earlier summaries are in part 8.
 
 **Contents**
 
@@ -22,10 +22,10 @@ Updated **10 December 2026** (Claude). Reorganised on 23 November 2026 at the ow
 
 ## 1. Now
 
-- **Live:** B19.1 (Search keeps up with typing), step 1's keystroke-speed fix, on top of Release 15b group 5 and everything before it. It went live on 9 December 2026 (`main` `960bb922`, application `33ac9cd3…110ea`). On the live files, 212 harnesses passed 7,346/7,346 checks, and the browser and offline test passed 22/22. Release 15b is complete, and **step 1 of the order after Phase 15 is done.**
-- **Waiting on you:** your answers on step 2's board of fixes from your device round, in its build session (part 2).
-- **Next:** step 2, the stats header (Phase 16). Its first release, 16a (the header), is built in its own session and passed your device round, with three fixes to settle; the character picture (16.9) follows as its own release. Then the Combat tab (steps 3 and 4). The combat audit's nine questions are put to you one at a time, each when its step is designed (part 4).
-- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. After Phase 15, the work order and its records used at most about 5 weekly points and step 1 at most about 16 (part 3). The weekly meter read 24% when step 1 was recorded and 58% when the duel's design was recorded on 10 December, with step 2's work in between; it resets on 16 December at 01:00 UTC.
+- **Live:** Phase 16, the stats header, step 2 of the order after Phase 15, on top of B19.1 and everything before it. It went live on 11 December 2026 (`main` `6777ad8a`, application `3d01ae23…10fdc5`): your key stats under your name on every page, each a shortcut to its card; the fight line; the Combat page's i's; Initiative without wound penalties and with the always-on bonuses; Save in the ⋯ menu; and the character picture. On the live files, 224 harnesses passed 7,664/7,664 checks, and the browser and offline test passed 22/22. **Steps 1 and 2 of the order after Phase 15 are done.**
+- **Waiting on you:** nothing. Step 3 starts on your word.
+- **Next:** step 3, the Combat tab: actions and wounds, with Rest (its button arrives with this step, your answer of 10 December). The combat audit's questions on Rest during combat, the wound log, armour and Move Actions are put to you when it is designed; seven of its nine questions are still to be put (part 4). Then step 4.
+- **Cost so far:** Phase 15 has used about 288 weekly points before B18's build (about 229 for Release 15a, 4 for the review after it, 25 for 15b group 1 and 30 for group 2), plus at most about 54 for the B18 group, at most about 61 for group 3, at most about 38 for group 4 and at most about 32 for group 5, each from its mock-ups to its go-live. Other sessions ran in those windows, so the four groups' own shares are lower. After Phase 15, the work order and its records used at most about 5 weekly points, step 1 at most about 16 and step 2 at most about 66 on the meter's readings (part 3). The weekly meter reset early, overnight on 10 to 11 December, and read 29% when step 2's records were written; it resets next on 16 December at 01:00 UTC.
 
 ### After Phase 15 so far
 
@@ -34,8 +34,9 @@ The order agreed on 9 December 2026 (part 2). Each step starts on your word.
 | Step | What | Done | Full pass | Live checks | Points |
 |---|---|---|---|---|---:|
 | [1 · Combat groundwork](<AUDIT — Combat Groundwork 2026-12-09/README.md>) | The combat rules read and audit; [B19.1, Search keeps up with typing](<Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B19.1 — Search Keeps Up with Typing/README.md>); resistance questions 5, 6, 8, 9 and 10 answered | 9 Dec | 7,929 / 7,840 ×2 | 7,346 + 22 | at most about 16 |
+| [2 · The stats header](<Part H — Sheet UI-UX/PART H — Phase 16 Stats Header/README.md>) | Phase 16: ten units in two releases, 16a (the header, the Combat page's i's, the audit's questions 2 and 7, and Save in the ⋯ menu) and 16b (the character picture) | 11 Dec | 8,138 / 7,856 ×2 | 7,664 + 22 | at most about 66 |
 
-*Full pass* and *live checks* are B19.1's: its chain and both full passes passed first time. The read and audit changed no app code.
+*Full pass* and *live checks* are each step's release. B19.1's chain and both full passes passed first time. Phase 16's chain stopped three times at the 4× CPU screen, each kept and followed on your word, and its fourth run passed every stage and both full passes first time. The read and audit changed no app code.
 
 ### Phase 15 so far
 
@@ -93,7 +94,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | Step | What | Points |
 |---|---|---:|
 | 1 | **Done 9 December.** Combat groundwork: Claude read combat's rules and audited them (your change: Codex had no usage left that week); the Search keystroke-speed fix, B19.1, live; your answers to resistance questions 5, 6, 8, 9 and 10 | 25 (14–43); about 55 (35–80) once Claude took the read too; used at most about 16 |
-| 2 | The stats header, designed with the Combat tab's status header (with the Combat page's i's); the audit's questions on wounds and Initiative, and on what changes Initiative | 35 (25–50) |
+| 2 | **Done 11 December.** The stats header, Phase 16 (ten units): your stats under your name on every page, each a shortcut to its card; Quick Access gone; the fight line; the Combat page's i's at the end of their headings and one Stance i; the audit's questions 2 and 7 answered (wounds leave Initiative alone; the always-on bonuses the sheet can see); Save in the ⋯ menu; the character picture | 35 (25–50); used at most about 66 |
 | 3 | The Combat tab: actions and wounds; the audit's questions on Rest during combat, the wound log, armour and Move Actions | 75 (50–110) |
 | 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls; the audit's questions on turn order, Center Stance, how a condition ends and Dazed's recovery roll | 60 (40–90) |
 | 5 | The resistance phase (its rules read is complete, 245 rows; questions 5, 6, 8, 9 and 10 answered on 9 December) | 55 (40–85) |
@@ -118,10 +119,13 @@ Steps 1 to 4 come to about 195 points, roughly two weeks of allowance; all 46 id
 
 | Work | When | Points |
 |---|---|---:|
+| Step 2, the stats header: its design, Phase 16 from build through three device rounds and four qualification runs to go-live, and these records | 10–11 Dec 2026 | at most about 66 |
 | Step 1, combat groundwork: the read and audit (about 3), B19.1 from build to go-live, the resistance answers and these records | 9 Dec 2026 | at most about 16 |
 | The work order after Phase 15 and the order agreed, with the ledger page's republish and the branch deletion | 9 Dec 2026 | at most about 5 |
 
 Step 1 was estimated at 25 (14–43) with Codex reading, and at about 55 (35–80) once Claude took the read too. Its figure is the weekly meter from 8% when it began on 9 December to 24% while these records were written, with no weekly reset between and other sessions' work in the same window.
+
+Step 2 was estimated at 35 (25–50). Its figure is the weekly meter's readings: from 24% when step 1 was recorded to 61% at 18:00 UTC on 10 December, then, after the meter reset early (it read 21% at 02:55 UTC on 11 December), to 29% while these records were written. No reading covers the hours just before the reset, and other sessions' work, the duel's design among them, ran in the same windows. Most of the overrun was the fixes round, the character picture's revision and the three qualification runs that stopped.
 
 ### Phase 15
 
@@ -391,17 +395,18 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items from Phase 15 onwards, kept until their turn. Each is written in full in its dated entry in part 6. Items parked before Phase 15 follow, as they were written.
 
+- **Left from step 2.** Three Initiative bonuses wait for step 6: Foresight, Swift weapons and Striking as Void (your answer "Build what it can see"; the option not chosen is in 16.8's `ROLLBACK.md`), with the three that depend on a choice in play (Ox Bushi mounted, Ujina, Yotsu). Three lessons for later steps, from Phase 16's qualification: a test page loaded through the test seam keeps the function the seam took before `init()`, so a unit that wraps such a function wraps the seam's too (run 1); a check waits for the thing itself, not a fixed time (run 2); and a timing check at 4× CPU wants a quiet computer (run 3). Phase 16's per-leaf logs from its full passes are committed, where B19.1's and group 5's were not. *Raised 10–11 Dec (step 2) · the bonuses in step 6; the lessons for later steps.*
 - **Left from group 5.** A lesson for later groups: the browser print and the app's Print / Export PDF button are two routes to paper, and a print check names which one it means. (Phase 14.1's (Part K) facets keystroke check, which sat at its 50 ms limit on the live build too, is settled: B19.1 went live on 9 December, and the check passed in every suite it ran in, with no allowance.) *Raised 7–8 Dec (group 5); the keystroke check settled 9 Dec (B19.1) · for later groups.*
 - **Left from group 4.** Two lessons for later groups: a check that compares where something sits on a carousel page measures it against that page, not the screen (the carousel can rest a pixel off a page, and on a slow processor reports it has settled before it rests); and a check of typing types key by key (B19's harness filled the box at once and missed both faults the device round found). *Raised 5–6 Dec (group 4) · from group 5.*
 - **Left from group 3.** A lesson for later groups: a unit that changes layout also runs the older harnesses that check layout page-wide, such as A03's. (Its two checks to tidy were done on 5 December.) *Raised 1–4 Dec (group 3) · from group 4.*
 - **Left from B18.** The creation wizard's − and + ("Raise Agility") keep their names: they were not on the approved list, and the Creation Cap fix finds them by their spoken name. An Emphasis's ✕ is heard "Remove Emphasis", without the Emphasis's name, as the board pictured it. *Raised 26 Nov (B18 build) · step 10 after Phase 15.*
 - **Badges, ticks and how an entry shows its choice.** Lord Moon's full-moon tick is larger and in ordinary case beside the small-capitals ticks; Great Potential's choice is a grey pill, Elemental Blessing's and Sworn Enemy's a plain line, Lord Moon's a small-capitals label. Great Potential's badge belongs in the consistency pass. *Raised 24 Nov (15b group 2, comments 1 and 4) · step 10 after Phase 15.*
-- **Combat: what the rules read and audit found.** The read and audit are done ([its README](<AUDIT — Combat Groundwork 2026-12-09/README.md>)): 71 rules checked against the live sheet, 23 correct, 5 partly, 5 wrong and 38 missing, the missing almost all what steps 2 to 4 build. Four discrepancies stay as they are until their step: wound penalties lower Initiative rolls, which the book's do not (step 2); Center Stance's bonus is offered on attacks only, where the book allows any one roll in the next Turn (step 4); Quick's and Leadership's descriptions in the Library and Search are short, though their buttons work (a text fix, no step yet); and undoing a Void spend still says to tell the GM if Touch of the Void left you Dazed (gone when step 4 tracks Dazed). Nine questions wait, each to be put when its step is designed. Status conditions such as Dazed are tracked and applied in step 4. *Raised 24 Nov (15b group 2, comments 6, 7 and 9); read and audited 9 Dec · steps 2 to 4 after Phase 15.*
-- **The Combat page's information buttons.** The formula i's beside Armor & TN and Weapons are a gold ⓘ in a gold ring, and each stance tile has a small grey ⓘ. Neither matches the sheet's standard ink ring. *Raised 23 Nov (15b group 1, P1) · step 2 after Phase 15.*
+- **Combat: what the rules read and audit found.** The read and audit are done ([its README](<AUDIT — Combat Groundwork 2026-12-09/README.md>)): 71 rules checked against the live sheet, 23 correct, 5 partly, 5 wrong and 38 missing, the missing almost all what steps 2 to 4 build. The fourth discrepancy, wound penalties lowering Initiative rolls, was fixed in step 2 (16.7). Three stay as they are until their step: Center Stance's bonus is offered on attacks only, where the book allows any one roll in the next Turn (step 4); Quick's and Leadership's descriptions in the Library and Search are short, though their buttons work (a text fix, no step yet); and undoing a Void spend still says to tell the GM if Touch of the Void left you Dazed (gone when step 4 tracks Dazed). Questions 2 and 7 were answered in step 2; seven wait, each to be put when its step is designed. Status conditions such as Dazed are tracked and applied in step 4. *Raised 24 Nov (15b group 2, comments 6, 7 and 9); read and audited 9 Dec; questions 2 and 7 and the Initiative discrepancy settled 10–11 Dec (step 2) · steps 3 and 4 after Phase 15.*
+- **The Combat page's information buttons.** Step 2 moved Armor & TN's and Weapons' i to the right end of their headings (16.5) and replaced the five stance tiles' grey i's with one i on the Stance heading, drawn like Armor & TN's (16.6). Whether that ring now matches the sheet's standard ink ring was not on step 2's board, and is checked with the small fixes. *Raised 23 Nov (15b group 1, P1); placed 10–11 Dec (step 2) · the ring in step 10 after Phase 15.*
 - **Touch of the Spirit Realms' dashed badge.** The realm is drawn as the dashed badge. When that is fixed, check the whole sheet for missing or mismatched badges. *Raised 23 Nov (15b group 1, P2) · step 10 after Phase 15.*
 - **A Taint phase.** Jigoku's "Lost" tick reads like "lost your way", and it can be ticked with no Taint. It should follow the Taint Rank (Core Rulebook p.278). *Raised 23 Nov (15b group 1, P3) · step 9 after Phase 15.*
 - **FU-15a-1 · learnt Kiho, Kata and spells offered again.** The wizard's Kiho step and the sheet's Add Technique picker offer a Kiho already learnt, so Air Fist could be taken twice. Learnt entries should leave the lists, as Skills do. *Raised 4 Nov (A01 device round) · step 10 after Phase 15.*
-- **Key stats always on view.** A stats header, like D&D Beyond's. The floating strip's Rest then needs a new home. *Parked 5 Nov (A02) · step 2 after Phase 15.*
+- **Key stats always on view.** Built as Phase 16 and live on 11 December. Rest gets its new home with step 3 (your answer of 10 December: until then no button and no empty place for one). *Parked 5 Nov (A02); built 11 Dec (step 2) · Rest with step 3 after Phase 15.*
 - **FT-59 · a mon and a colour theme for every Clan.** About 12 themes, with each Minor Clan keeping its own mon. In full in the 6–7 November entry in part 6. *Parked 7 Nov · step 15 after Phase 15, when you choose.*
 - **A04.2 · one pattern for a configured row.** A filled choice badge, Change in Manage only, then the i. B17 is its first use; Unlucky and the other Reset rows wait for it (B18 renamed "Reset session" to "Reset", and B18.3 took away Luck's i). *Parked 9 Nov (G2) · step 10 after Phase 15.*
 - **A "Needs a choice" character check.** List every Advantage or Disadvantage still at Needs a choice, as missing free Skill choices are listed today. *Your idea, 9 Nov · step 10 after Phase 15.*
@@ -561,6 +566,7 @@ The status of every phase, then the evidence for each, by status. The roadmap de
 | 2 | Quick-Access Sidebar | H | ✅ Done |
 | 9 | Polish & Immersion | H | 🟡 Part done — the Clan skins and School flavour text done; the colophon and floating buttons with Phase 15 |
 | 15 | UI Consistency Pass | H | 🟡 In progress — Release 15a done (26 units, 4–19 November 2026); Release 15b started (group 1 live 23 November) |
+| 16 | Stats Header | H | ✅ Done — live 11 December 2026 (step 2 after Phase 15) |
 | 4.5 | Modal-Configured Advantages/Disadvantages | I | ✅ Done — with 4.5.2 to 4.5.42; the last six in Cycle 5 |
 | 4.6 | Alternate Paths for All Character Types | I | ✅ Done |
 | 4.7 | Advanced Schools and Missing Basic Schools | I | ✅ Done |
@@ -1695,6 +1701,33 @@ until that evening.)
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
 
+### 11 December 2026 — Claude: Step 2 after Phase 15 (Phase 16, the stats header) qualified and live
+
+**11 December 2026 · Phase 16 live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from `9dd9497f` to `6777ad8a` at 20:31 UTC without force (34 commits; the branch had taken in `main` once during the build). Production: all seven deployed files match the qualified build (application `3d01ae23…10fdc5`, page `486ebf9b…4761b`, service worker build `3af6bdc4966ae363`; the deploy was current about three minutes after the push); 224 application harnesses passed 7,664/7,664 on the downloaded production files (B19.1's go-live set, 212 harnesses and 7,346 checks; the ten units' own 209; and 109 in the two older harnesses Phase 16 changed that the set did not already run); the browser/offline smoke passed 22/22. [Phase 16's README](<Part H — Sheet UI-UX/PART H — Phase 16 Stats Header/README.md#production>).
+
+**10–11 December 2026 · Phase 16 built (Claude).** Ten removable units, markers `PART H PHASE 16.1` to `16.10`, in two releases. Release 16a, the header: 16.1 your stats under your name (Wounds, Armor TN, Initiative, Void and Spell slots), 16.2 tap a stat to reach its card, 16.3 Quick Access goes, 16.4 the fight line ("In a fight · Round N · stance"), 16.5 the Combat i's at the end of their headings, 16.6 one Stance i, 16.7 wounds leave Initiative alone, 16.8 the always-on Initiative bonuses (Kakita, Bayushi, Tsuruchi, Hiruma Scout, Utaku, Battle 5 and Polearms 3), and 16.10 Save in the ⋯ menu, which came from the fixes board. Release 16b: 16.9, the character picture, shown only once chosen, with a frame step and a larger view in Play. The first device round passed every check, with three comments (the Armor TN shield at two digits, long names, 16.8's line) that became the fixes board; the fixes round passed on the iPhone and the laptop; the picture's round passed with two additions, built as its revision 1 and accepted.
+
+**10 December 2026 · the owner's answers in step 2 (owner).** Phase 16 is its own phase. Rest arrives with step 3, with no button and no empty place for one until then. Two releases, 16a and 16b. The audit's question 2, option 1: leave Initiative alone, as the book does. Question 7, option 1, "Build what it can see": Foresight, Swift weapons and Striking as Void wait for step 6, and the option not chosen is kept in 16.8's `ROLLBACK.md`. The fixes board's four answers as recommended. The picture shown only once chosen, and its two additions built as recommended.
+
+**11 December 2026 · Phase 16 qualified (Claude).** On the owner's word ("start Phase 16's qualification now"), every stage to pass the first time; a stopped stage kept, never re-run, and each next step on the owner's word. Run 1 (build `2eef9d22`) stopped at the 4× CPU screen, 220/221, on Release 15a A03's `VALUES-KEPT`: a test page loaded through the test seam kept 16.10's "blank first sheet", because the seam takes `applyData` before `init()`. Correction 1 ("Fix 16.10's hook"): 16.10's seam block wraps the seam's `applyData` too; build `3d01ae23`, nothing a person sees changed. Run 2 stopped at the 4× screen, 220/221, on 16.9's own `CP169-FIRST-BLANK-SAVES-PICTURE`, which waited a fixed 2.2 seconds for a save that starts 1.25 to 2.21 seconds after a picture is chosen at 4×. Correction 2 ("Wait for the save"): Phase 16's save checks wait for the save itself, up to 10 seconds and never less than before; tests only. Run 3 stopped at the 4× screen, 220/221, on Release 15b B08.1's typing check: one key took 71 ms against 50 while the computer was busy, and on a quiet computer the slowest key takes about 20 ms on the live sheet and on Phase 16 alike. The owner chose "Run 4 unchanged". Run 4 (16:08 to 19:56 UTC) passed every stage first time: removal byte-identical to B19.1 as live, the removal chain's own test 11 OK, all 20 variants and the dependency check on their pins, the 4× screen 221/221, and both full passes, candidate **8,138/8,138** (248 leaves) and retained **7,856/7,856** (236 leaves), the ten units removed rebuilding `33ac9cd3…110ea` exactly each time. [The qualification](<Part H — Sheet UI-UX/PART H — Phase 16 Stats Header/qa/qualify/README.md>).
+
+**10 December 2026 · the ledger page (Claude).** The ledger page was republished with the duel's design (records `9dd9497f`) at about 17:22 UTC as version 120, its database kept, over version 119 of 9 December.
+
+*What was next:*
+
+**11 December 2026 · after step 2 (Claude).** Step 3, the Combat tab: actions and wounds, on the owner's word.
+
+*Cost:*
+
+**10–11 December 2026 · step 2 (Claude).** On a Pro plan: at most about 66 weekly points on the meter's readings, for step 2's design, Phase 16 from build to go-live, and these records. The meter read 24% when step 1 was recorded and 61% at 18:00 UTC on 10 December; it then reset early, overnight (21% at 02:55 UTC on 11 December), and read 29% while these records were written. No reading covers the hours just before the reset, and other sessions' work, the duel's design among them, ran in the same windows. Estimated at 35 (25–50): the fixes round, the character picture's revision and the three qualification runs that stopped took most of the rest.
+
+*Parked or left open:*
+
+**11 December 2026 · left from step 2 (Claude).** Six Initiative bonuses for step 6 (Foresight, Swift weapons, Striking as Void, and the three that depend on a choice in play); whether the Combat page's i's ring matches the standard one, for step 10; seven of the combat audit's questions and three of its discrepancies, for steps 3 and 4; three lessons from the qualification (part 4). Phase 16's per-leaf logs from its full passes are committed.
+
+*The summary at the top of the ledger then:*
+
+**11 December 2026 · Now (Claude).** Live: Phase 16 on top of B19.1 and everything before it (`main` `6777ad8a`, application `3d01ae23…10fdc5`; 7,664/7,664 in 224 harnesses and 22/22 on the live files). Steps 1 and 2 of the order after Phase 15 are done. Next: step 3, the Combat tab, on the owner's word.
 ### 10 December 2026 — Claude: the Iaijutsu duel's design (FT-53) recorded
 
 **10 December 2026 · a Duel button (owner).** The owner proposed a Duel button on the Combat tab. It opens a popup that takes the player through the duel's stages, offering the dice, Void and Raises at each one: for a bushi the Iaijutsu duel (Core pp.87–88: Assessment, Focus, Strike), for a shugenja the shugenja's duel.

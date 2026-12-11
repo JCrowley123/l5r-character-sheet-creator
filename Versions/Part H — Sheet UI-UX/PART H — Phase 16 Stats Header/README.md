@@ -400,4 +400,4 @@ and `main` has not moved since the branch took it in.
 
 **How they ran:** `qa/verify-live.py` (B19.1's script with Phase 16 added) and the Older School Choices browser smoke.
 
-The ledger, the roadmap and CLAUDE.md are not updated yet: that needs the owner's word, as for B19.1.
+The ledger, the roadmap and CLAUDE.md were updated when these records reached `main`, on the owner's word ("update the ledger, roadmap and CLAUDE.md and put these records on main").
