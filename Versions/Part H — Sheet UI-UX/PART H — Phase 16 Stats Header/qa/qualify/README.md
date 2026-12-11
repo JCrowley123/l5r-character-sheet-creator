@@ -170,3 +170,25 @@ long as in chain 2, B08.1's among them, and later tests matched chain 2. Timed a
 Nothing changes: the build is still `3d01ae23`, and every check, pin and count stays the same. `qualified-chain.txt` is
 4, so chain 4's records carry `-chain4` and chain 3's stay as they are. The whole chain runs again from removal, then
 both full passes if it passes.
+
+### Chain 4 (11 December 2026, 16:08-19:56Z, build `3d01ae23`): passed. Phase 16 is qualified
+
+Every stage passed the first time, and no failure was allowed anywhere. The record is `qualification-3d01ae23-chain4.json`
+(`"passed": true`), and the whole run's output is `run-final-twice-3d01ae23-chain4.log`.
+
+| Stage | Time (UTC) | Result |
+|---|---|---|
+| `removal-final` | 16:08-16:09 | All ten units removed newest first, every rebuild verified; all ten off BYTE-IDENTICAL to B19.1 as live (`33ac9cd3`) |
+| `chain-final` | 16:09-16:16 | The registry's test: 11 tests OK in 435 seconds |
+| `variants-final` | 16:16-16:27 | All 20 variants matched their pins; every baseline exact |
+| `dependencies` | 16:27 | Every unit matches its pin |
+| `under-load-final` | 16:27-17:41 | **221/221** at CPU x4: 16.10 23/23, 16.9 70/70, A03 37/37, B08.1 21/21 |
+| Full pass 1 (`final-run-1/`) | 17:41-18:49 | Candidate **8,138/8,138** in 248 files (36.3 min); retained **7,856/7,856** in 236 (30.9 min) |
+| Full pass 2 (`final-run-2/`) | 18:49-19:56 | Candidate **8,138/8,138** in 248 files (35.9 min); retained **7,856/7,856** in 236 (30.8 min) |
+
+In both full passes the scratch build matched the frozen candidate, and removing the ten units restored `33ac9cd3`
+exactly (17,918,876 bytes). Every count matches its pin. `full-launched.txt` (17:41:49Z) is the single-use lock, now
+spent.
+
+Going live is a fast-forward of `main` to this branch, on the owner's word only. `origin/main` (`9dd9497f`) is already
+in the branch, so nothing needs merging, and the qualified build stays `3d01ae23`.

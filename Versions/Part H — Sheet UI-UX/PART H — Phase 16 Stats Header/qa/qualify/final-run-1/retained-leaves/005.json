@@ -1,0 +1,20 @@
+{
+  "fingerprint": "da1bb57900c854de1e70b007afb1977a370b8e80bb1762f7e5639db73caa2b44",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B12.3 — Screen Instructions Stay on Screen\\qa\\screen-hints-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T18:19:17.938Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS SI-INSTALLED\nPASS SI-SCREEN-UNCHANGED-LAPTOP\nPASS SI-SIX-OFF-PAPER-LAPTOP\nPASS SI-RULES-TEXT-STAYS-LAPTOP\nPASS SI-CLASS-IS-THE-CHANGE\nPASS SI-MARKS-CLEARED-AFTER-PRINT-LAPTOP\nPASS SI-ONLY-THE-INSTRUCTION-MARKED\nPASS SI-NO-ERRORS-LAPTOP\nPASS SI-SCREEN-UNCHANGED-PHONE\nPASS SI-SIX-OFF-PAPER-PHONE\nPASS SI-RULES-TEXT-STAYS-PHONE\nPASS SI-MARKS-CLEARED-AFTER-PRINT-PHONE\nPASS SI-NO-ERRORS-PHONE\n13/13 checks passed\n",
+    "stderr": ""
+  }
+}

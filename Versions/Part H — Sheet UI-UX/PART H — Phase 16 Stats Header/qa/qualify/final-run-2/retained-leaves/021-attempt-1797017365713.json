@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B18 — One Name per Button Job\\qa\\button-names-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T19:29:25.713Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS BN-SEAM-PHONE\nPASS BN-RESET-PHONE\nPASS BN-RESET-PRESS-PHONE\nPASS BN-RESET-LINES-PHONE\nPASS BN-RESET-ANCESTOR-PHONE\nPASS BN-I-WINDOW-HEADING-PHONE\nPASS BN-DESTINY-USE-PHONE\nPASS BN-WINDOW-WORDS-PHONE\nPASS BN-REROLL-PHONE\nPASS BN-LUCK-PRESS-PHONE\nPASS BN-REMOVE-PHONE\nPASS BN-REMOVE-FOLLOWS-PHONE\nPASS BN-EMPHASIS-PHONE\nPASS BN-CHANGE-PHONE\nPASS BN-INFO-PHONE\nPASS BN-COMBAT-I-PHONE\nPASS BN-STEPPERS-PHONE\nPASS BN-QUICK-TAPS-ONE-UNDO-PHONE\nPASS BN-UNCHANGED-PHONE\nPASS BN-CORNERS-PHONE\nPASS BN-NOTHING-OLD-LEFT-PHONE\nPASS BN-NO-ERRORS-PHONE\nPASS BN-USE-PHONE\nPASS BN-TOKU-PHONE\nPASS BN-KAKITA-PHONE\nPASS BN-COURT-PHONE\nPASS BN-BOOK-PHONE\nPASS BN-PDF-PHONE\nPASS BN-WIZARD-PHONE\nPASS BN-NO-ERRORS-OTHERS-PHONE\nPASS BN-RESET-DESKTOP\nPASS BN-COMBAT-I-DESKTOP\nPASS BN-WINDOWS-DESKTOP\nPASS BN-NOTHING-OLD-LEFT-DESKTOP\nPASS BN-NO-ERRORS-DESKTOP\n35/35 checks passed\n",
+    "stderr": ""
+  }
+}

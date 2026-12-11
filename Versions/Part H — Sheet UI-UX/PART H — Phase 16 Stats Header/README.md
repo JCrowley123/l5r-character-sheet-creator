@@ -363,3 +363,15 @@ The evidence is in `qa/qualify/KEYSTROKE-INVESTIGATION.md`. The records are kept
 
 Nothing changes: the same build `3d01ae23` and the same checks. The whole chain runs again under its own record names,
 then both full passes if it passes. Nothing is on `main`.
+
+### Chain 4, on `3d01ae23`: passed. Phase 16 is qualified
+
+Every stage passed the first time (11 December, 16:08 to 19:56 UTC), with no failure allowed anywhere:
+
+- the removal chain (all ten off gives the live sheet `33ac9cd3` byte for byte), the registry test, all 20 variants
+  and the dependency check;
+- the 4x CPU screen, 221/221, including 16.9, A03 and B08.1's typing check;
+- both full passes: 8,138/8,138 with Phase 16, and 7,856/7,856 with it removed, twice.
+
+The detail is in `qa/qualify/README.md`. Nothing is on `main` until the owner says so; going live is a fast-forward,
+and `main` has not moved since the branch took it in.

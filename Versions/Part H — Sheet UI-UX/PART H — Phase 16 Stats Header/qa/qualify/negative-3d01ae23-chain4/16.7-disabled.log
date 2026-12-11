@@ -1,0 +1,9 @@
+Phase 16 (Part H) 16.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-xu_o9sgg\index.html 7201246d56b5dd0e36e998dfa0d26d4f1570764da078c53f1d114b7d6afa6c51 18015071
+FAIL WI167-INITIATIVE-WITHOUT-WOUNDS {"level":"Hurt — TN of all rolls +10 — 20 of 38 wound points","ini":[-10],"skill":[-10],"trait":[-10],"attack":[-10],"damage":[],"seats":"range:20,arrow:25,stance:30,offhand:35,wounds:40,void:50,adv-config:60"}
+PASS WI167-SKILL-KEEPS-WOUNDS
+PASS WI167-TRAIT-KEEPS-WOUNDS
+PASS WI167-ATTACK-KEEPS-WOUNDS
+PASS WI167-DAMAGE-UNCHANGED
+PASS WI167-SEVEN-SEATS
+PASS WI167-NO-ERRORS
+6/7 checks passed

@@ -1,0 +1,20 @@
+{
+  "fingerprint": "44c01d44e466cd6afaf50d00c33fb3d28b8bb291e426897575c7f4d1928f9d20",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.1 — Your Stats Under Your Name\\qa\\stats-header-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T17:42:06.767Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.1: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5 18015070\nPASS SH161-PHONE-INSTALLED\nPASS SH161-PHONE-FIVE-STATS\nPASS SH161-PHONE-VALUES\nPASS SH161-PHONE-NAME-ONE-LINE\nPASS SH161-PHONE-UNDER-NAME-ROW\nPASS SH161-PHONE-TWO-ROWS\nPASS SH161-PHONE-HEIGHT\nPASS SH161-PHONE-SHORT-NAME-FULL-SIZE\nPASS SH161-PHONE-LONG-NAME-SHRINKS\nPASS SH161-PHONE-LONGEST-NAME-CUT-AT-75\nPASS SH161-PHONE-NAME-REFITS-ON-RESIZE\nPASS SH161-PHONE-SHIELD-ONE-DIGIT\nPASS SH161-PHONE-SHIELD-TWO-DIGITS\nPASS SH161-PHONE-SHIELD-NARROWS-AGAIN\nPASS SH161-PHONE-HURT-RED\nPASS SH161-PHONE-TRACK-COPIES-BAR\nPASS SH161-PHONE-VOID-FOLLOWS\nPASS SH161-PHONE-NO-SIDEWAYS-SCROLL\nPASS SH161-PHONE-NO-ERRORS\nPASS SH161-LAPTOP-INSTALLED\nPASS SH161-LAPTOP-FIVE-STATS\nPASS SH161-LAPTOP-VALUES\nPASS SH161-LAPTOP-IN-NAME-ROW\nPASS SH161-LAPTOP-HEIGHT\nPASS SH161-LAPTOP-SHIELD-ONE-DIGIT\nPASS SH161-LAPTOP-SHIELD-TWO-DIGITS\nPASS SH161-LAPTOP-SHIELD-NARROWS-AGAIN\nPASS SH161-LAPTOP-HURT-RED\nPASS SH161-LAPTOP-TRACK-COPIES-BAR\nPASS SH161-LAPTOP-VOID-FOLLOWS\nPASS SH161-LAPTOP-NO-SIDEWAYS-SCROLL\nPASS SH161-PRINT-HIDDEN\nPASS SH161-LAPTOP-NO-ERRORS\nPASS SH161-SLOTS-CASTERS-ONLY\n34/34 checks passed\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fingerprint": "44c01d44e466cd6afaf50d00c33fb3d28b8bb291e426897575c7f4d1928f9d20",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B08 — More Filters\\qa\\more-filters-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T17:46:45.906Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS MF-SEAM-PHONE\nPASS MF-FIRST-ROW-PHONE\nPASS MF-EACH-LIST-PHONE\nPASS MF-OPENS-PHONE\nPASS MF-ONE-SELECT-PHONE\nPASS MF-COMBINE-COUNT-PHONE\nPASS MF-SHUT-SHOWS-COUNT-PHONE\nPASS MF-CLEAR-PHONE\nPASS MF-ITEM-TYPE-PHONE\nPASS MF-SKILL-NAMES-KEPT-PHONE\nPASS MF-STAYS-OPEN-ON-REDRAW-PHONE\nPASS MF-SHUTS-ON-LIST-CHANGE-PHONE\nPASS MF-IN-SEARCH-BAR-PHONE\nPASS MF-NOTHING-SAVED-PHONE\nPASS MF-NO-ERRORS-PHONE\nPASS MF-FIRST-ROW-LAPTOP\nPASS MF-KEYBOARD-LAPTOP\nPASS MF-NO-ERRORS-LAPTOP\n18/18 checks passed\n",
+    "stderr": ""
+  }
+}

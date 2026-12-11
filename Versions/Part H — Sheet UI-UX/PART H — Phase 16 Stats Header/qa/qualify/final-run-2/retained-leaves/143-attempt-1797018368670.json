@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\BUGFIX — Kitsune Shugenja Listed Under Mantis\\qa\\kitsune-mantis-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 2400000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T19:46:08.670Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Kitsune Shugenja [Mantis] removal checks against: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p16-final-ac510tfk\\phase0\\l5r-character-sheet.html\nPASS KM-MANTIS-PICKER\nPASS KM-NOT-IN-LIBRARY\nPASS KM-FOX-UNCHANGED\nPASS KM-SHUGENJA-SCHOOLS\nPASS KM-FAMILY-KEPT\nPASS KM-NO-PAGE-ERRORS-LIBRARY\nPASS KM-WIZARD-MANTIS-CARDS\nPASS KM-WIZARD-FOX-CARDS\nPASS KM-OLD-SAVE-LOADS\n\n9/9 checks passed\n",
+    "stderr": ""
+  }
+}

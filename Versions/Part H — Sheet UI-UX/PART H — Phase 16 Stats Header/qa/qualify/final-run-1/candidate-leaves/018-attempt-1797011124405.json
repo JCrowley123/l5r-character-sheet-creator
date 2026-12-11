@@ -1,0 +1,20 @@
+{
+  "fingerprint": "44c01d44e466cd6afaf50d00c33fb3d28b8bb291e426897575c7f4d1928f9d20",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B12.6 — No Empty Panels on Paper\\qa\\no-empty-panels-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T17:45:24.404Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS EP-INSTALLED\nPASS EP-SCREEN-UNCHANGED-LAPTOP\nPASS EP-EMPTY-PANELS-OFF-LAPTOP\nPASS EP-OTHER-PANELS-STAY-LAPTOP\nPASS EP-CLASS-IS-THE-CHANGE\nPASS EP-PANEL-WITH-CONTENT-KEPT\nPASS EP-NO-ERRORS-LAPTOP\nPASS EP-SCREEN-UNCHANGED-PHONE\nPASS EP-EMPTY-PANELS-OFF-PHONE\nPASS EP-OTHER-PANELS-STAY-PHONE\nPASS EP-NO-ERRORS-PHONE\n11/11 checks passed\n",
+    "stderr": ""
+  }
+}

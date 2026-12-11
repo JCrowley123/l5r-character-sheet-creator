@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5e5b618e93bed07052868f713133432cfc94dada4b540c29755d60bfc9ef58d8",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B12 — The Rings Row Fits the Page\\qa\\rings-fit-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T18:52:39.105Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS RF-INSTALLED\nPASS RF-SCREEN-UNCHANGED-LAPTOP\nPASS RF-PAGE-FITS-LAPTOP\nPASS RF-FIVE-EQUAL-CARDS-LAPTOP\nPASS RF-TRAIT-NAMES-WHOLE-LAPTOP\nPASS RF-TRAIT-VALUES-PRINT-LAPTOP\nPASS RF-CLASS-IS-THE-CHANGE\nPASS RF-NO-ERRORS-LAPTOP\nPASS RF-SCREEN-UNCHANGED-PHONE\nPASS RF-PAGE-FITS-PHONE\nPASS RF-FIVE-EQUAL-CARDS-PHONE\nPASS RF-TRAIT-NAMES-WHOLE-PHONE\nPASS RF-TRAIT-VALUES-PRINT-PHONE\nPASS RF-NO-ERRORS-PHONE\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

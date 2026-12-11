@@ -1,0 +1,5 @@
+built  : l5r-character-sheet.html
+bytes  : 18015070
+lines  : 66471
+sha256 : 3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5
+verify : BYTE-IDENTICAL to the pre-split build

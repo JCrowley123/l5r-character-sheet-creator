@@ -1,0 +1,20 @@
+{
+  "fingerprint": "44c01d44e466cd6afaf50d00c33fb3d28b8bb291e426897575c7f4d1928f9d20",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B01 — Check Buttons Named for What They Do\\qa\\check-names-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T17:48:55.742Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS CN-SEAM-PHONE\nPASS CN-LABELS-PHONE\nPASS CN-SPOKEN-PHONE\nPASS CN-EPILEPSY-UNCHANGED-PHONE\nPASS CN-BRASH-ROLL-PHONE\nPASS CN-CONTRARY-ROLL-PHONE\nPASS CN-RUMORMONGER-ROLL-PHONE\nPASS CN-OTHER-ROLLS-PHONE\nPASS CN-LOST-LOVE-SPENDS-PHONE\nPASS CN-FITS-PHONE\nPASS CN-SURVIVES-REDRAW-PHONE\nPASS CN-NO-ERRORS-PHONE\nPASS CN-LABELS-DESKTOP\nPASS CN-FITS-DESKTOP\nPASS CN-NO-ERRORS-DESKTOP\nPASS CN-R2-TOUCH-NAME-PHONE\nPASS CN-R2-LOOK-PHONE\nPASS CN-R2-FAIL-LINES-PHONE\nPASS CN-R2-NO-ERRORS-PHONE\nPASS CN-R2-LOOK-DESKTOP\nPASS CN-R2-FAIL-LINES-DESKTOP\nPASS CN-R2-IMBALANCE-DESKTOP\nPASS CN-R2-NO-ERRORS-DESKTOP\n23/23 checks passed\n",
+    "stderr": ""
+  }
+}

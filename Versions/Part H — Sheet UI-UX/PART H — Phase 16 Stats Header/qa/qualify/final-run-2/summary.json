@@ -1,0 +1,71 @@
+{
+  "started_utc": "2026-12-11T18:49:33.723737+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8138,
+      "total": 8138,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8138,
+        "passed": 8138,
+        "total": 8138,
+        "leafTotal": 8138,
+        "wrapperCount": 127,
+        "leafCount": 248,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 248,
+        "fingerprint": "5e5b618e93bed07052868f713133432cfc94dada4b540c29755d60bfc9ef58d8",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 35.88
+    },
+    {
+      "label": "04-retained",
+      "passed": 7856,
+      "total": 7856,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 7856,
+        "passed": 7856,
+        "total": 7856,
+        "leafTotal": 7856,
+        "wrapperCount": 112,
+        "leafCount": 236,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 236,
+        "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 30.77
+    }
+  ],
+  "source_sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+  "source_bytes": 18015070,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 16 Stats Header/16.9 \u2014 The Character Picture",
+    "PART H \u2014 Phase 16 Stats Header/16.10 \u2014 Save in the Menu",
+    "PART H \u2014 Phase 16 Stats Header/16.8 \u2014 Always-On Initiative Bonuses",
+    "PART H \u2014 Phase 16 Stats Header/16.7 \u2014 Wounds Leave Initiative Alone",
+    "PART H \u2014 Phase 16 Stats Header/16.6 \u2014 One Stance i",
+    "PART H \u2014 Phase 16 Stats Header/16.5 \u2014 The Combat i's at the End of Their Headings",
+    "PART H \u2014 Phase 16 Stats Header/16.4 \u2014 In a Fight",
+    "PART H \u2014 Phase 16 Stats Header/16.3 \u2014 Quick Access Goes",
+    "PART H \u2014 Phase 16 Stats Header/16.2 \u2014 Tap a Stat to Reach Its Card",
+    "PART H \u2014 Phase 16 Stats Header/16.1 \u2014 Your Stats Under Your Name"
+  ],
+  "restoration": {
+    "sha256": "33ac9cd3b2fbc80e8df1d87564e907c103faa6e14b603611bea31f803f2110ea",
+    "bytes": 17918876,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-11T19:56:42.673200+00:00"
+}

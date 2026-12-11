@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5e5b618e93bed07052868f713133432cfc94dada4b540c29755d60bfc9ef58d8",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.4 — In a Fight\\qa\\fight-line-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T18:50:23.558Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.4: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5 18015070\nPASS IF164-PHONE-NOT-IN-A-FIGHT\nPASS IF164-PHONE-IN-A-FIGHT\nPASS IF164-PHONE-FOLLOWS-ROUND-AND-STANCE\nPASS IF164-PHONE-ONE-LINE-TALLER\nPASS IF164-PHONE-GONE-AFTER-THE-FIGHT\nPASS IF164-PHONE-NO-ERRORS\nPASS IF164-LAPTOP-NOT-IN-A-FIGHT\nPASS IF164-LAPTOP-IN-A-FIGHT\nPASS IF164-LAPTOP-FOLLOWS-ROUND-AND-STANCE\nPASS IF164-LAPTOP-ONE-LINE-TALLER\nPASS IF164-LAPTOP-CENTRED-UNDER-STATS\nPASS IF164-LAPTOP-GONE-AFTER-THE-FIGHT\nPASS IF164-LAPTOP-NO-ERRORS\n13/13 checks passed\n",
+    "stderr": ""
+  }
+}

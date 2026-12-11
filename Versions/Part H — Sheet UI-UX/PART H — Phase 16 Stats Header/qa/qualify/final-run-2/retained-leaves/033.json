@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B17 — One Row for Kharmic Tie\\qa\\kharmic-row-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T19:31:01.942Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS KT-SEAM-PHONE\nPASS KT-ONE-ROW-MANAGE-PHONE\nPASS KT-CHANGE-AND-I-ON-BADGE-LINE-MANAGE-PHONE\nPASS KT-PLAY-ONE-LINE-PHONE\nPASS KT-WINDOW-PLAY-PHONE\nPASS KT-WINDOW-MANAGE-PHONE\nPASS KT-RESET-STILL-WORKS-PHONE\nPASS KT-CHANGE-STILL-OPENS-PHONE\nPASS KT-UNCONFIGURED-UNCHANGED-PHONE\nPASS KT-LONG-NAME-PHONE\nPASS KT-NO-ERRORS-PHONE\nPASS KT-ONE-LINE-MANAGE-DESKTOP\nPASS KT-NO-ERRORS-DESKTOP\n13/13 checks passed\n",
+    "stderr": ""
+  }
+}

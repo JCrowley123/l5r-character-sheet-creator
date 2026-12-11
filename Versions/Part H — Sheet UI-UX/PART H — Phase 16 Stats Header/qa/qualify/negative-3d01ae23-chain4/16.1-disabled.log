@@ -1,0 +1,12 @@
+Phase 16 (Part H) 16.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-negative-pavcwbt_\index.html 5f8f2c25f1fd51ccf2d25cc8a68ec90a1c45e0f2d8ca821e4f148eaa145f2798 18015071
+FAIL SH161-PHONE-INSTALLED
+FAIL SH161-PHONE-FIVE-STATS []
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of null (reading 'querySelector')
+    at t (eval at evaluate (:311:30), <anonymous>:3:34)
+    at eval (eval at evaluate (:311:30), <anonymous>:5:23)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at SECTIONS.16.1 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step2-stats-header-build-9192e6\Versions\Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\qa\build\harness-core.cjs:41:26)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step
+FAIL EXPECTED-IDS {"missing":["SH161-PHONE-VALUES","SH161-PHONE-NAME-ONE-LINE","SH161-PHONE-UNDER-NAME-ROW","SH161-PHONE-TWO-ROWS","SH161-PHONE-HEIGHT","SH161-PHONE-SHORT-NAME-FULL-SIZE","SH161-PHONE-LONG-NAME-SHRINKS","SH161-PHONE-LONGEST-NAME-CUT-AT-75","SH161-PHONE-NAME-REFITS-ON-RESIZE","SH161-PHONE-SHIELD-ONE-DIGIT","SH161-PHONE-SHIELD-TWO-DIGITS","SH161-PHONE-SHIELD-NARROWS-AGAIN","SH161-PHONE-HURT-RED","SH161-PHONE-TRACK-COPIES-BAR","SH161-PHONE-VOID-FOLLOWS","SH161-PHONE-NO-SIDEWAYS-SCROLL","SH161-PHONE-NO-ERRORS","SH161-LAPTOP-INSTALLED","SH161-LAPTOP-FIVE-STATS","SH161-LAPTOP-VALUES","SH161-LAPTOP-IN-NAME-ROW","SH161-LAPTOP-HEIGHT","SH161-LAPTOP-SHIELD-ONE-DIGIT","SH161-LAPTOP-SHIELD-TWO-DIGITS","SH161-LAPTOP-SHIELD-NARROWS-AGAIN","SH161-LAPTOP-HURT-RED","SH161-LAPTOP-TRACK-COPIES-BAR","SH161-LAPTOP-VOID-FOLLOWS","SH161-LAPTOP-NO-SIDEWAYS-SCROLL","SH161-PRINT-HIDDEN","SH161-LAPTOP-NO-ERRORS","SH161-SLOTS-CASTERS-ONLY"],"extra":[],"count":2,"want":34}
+0/3 checks passed

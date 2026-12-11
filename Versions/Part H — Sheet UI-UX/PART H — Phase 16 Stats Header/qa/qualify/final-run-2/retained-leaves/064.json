@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\PART K — Phase 11.2.5 School Choices from the Character Check\\qa\\review-regression-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T19:38:05.638Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS SC8R-FIXED-SKILL-NOT-EXTRA\nPASS SC8R-KNOWN-SPELL-NO-DUPLICATE\nPASS SC8R-SECOND-SCHOOL-GIVEN\nPASS SC8R-FORMER-NAME-ADOPTION\nPASS SC8R-ADOPTED-UNDO-NO-HIDDEN-CONFIRM\nPASS SC8R-PAID-MEMORISED-SPELL-KEPT\n6/6 checks passed\n",
+    "stderr": ""
+  }
+}

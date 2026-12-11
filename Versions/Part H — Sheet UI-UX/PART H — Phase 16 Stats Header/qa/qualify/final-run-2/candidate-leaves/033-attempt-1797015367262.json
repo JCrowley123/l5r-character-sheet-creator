@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5e5b618e93bed07052868f713133432cfc94dada4b540c29755d60bfc9ef58d8",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B18.2 — The i at the End of Its Row\\qa\\info-row-end-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T18:56:07.262Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS IE-SEAM-PHONE\nPASS IE-RIGHT-END-MANAGE-PHONE\nPASS IE-THE-UNIT-MOVES-THEM-PHONE\nPASS IE-RIGHT-END-PLAY-PHONE\nPASS IE-OTHERS-STAY-PHONE\nPASS IE-READING-ORDER-PHONE\nPASS IE-STILL-OPENS-PHONE\nPASS IE-NO-ERRORS-PHONE\nPASS IE-RIGHT-END-MANAGE-DESKTOP\nPASS IE-RIGHT-END-PLAY-DESKTOP\nPASS IE-NO-ERRORS-DESKTOP\n11/11 checks passed\n",
+    "stderr": ""
+  }
+}

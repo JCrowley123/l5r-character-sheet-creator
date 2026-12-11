@@ -1,0 +1,20 @@
+{
+  "fingerprint": "5e5b618e93bed07052868f713133432cfc94dada4b540c29755d60bfc9ef58d8",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B11.1 — Every Counted Requirement in Search\\qa\\counted-requirements-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T18:54:56.290Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS RQ-SEAM-PHONE\nPASS RQ-ADVANCED-13-PHONE\nPASS RQ-PATHS-10-PHONE\nPASS RQ-ROW-BEFORE-NOTES-PHONE\nPASS RQ-ADDED-ONCE-PHONE\nPASS RQ-OTHERS-UNCHANGED-PHONE\nPASS RQ-CITATIONS-KEPT-PHONE\nPASS RQ-ENTRY-LIONS-PRIDE-PHONE\nPASS RQ-ENTRY-WEAPONMASTER-PHONE\nPASS RQ-PICKER-CHECKS-UNCHANGED-PHONE\nPASS RQ-NOTHING-SAVED-PHONE\nPASS RQ-NO-ERRORS-PHONE\nPASS RQ-ENTRY-LIONS-PRIDE-DESKTOP\nPASS RQ-NO-ERRORS-DESKTOP\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

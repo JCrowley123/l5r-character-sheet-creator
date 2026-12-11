@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7dea5ffcacf53c2593699b41c88e4f0c00bdb82803a76ef7ccb658d3b3e6aec7",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B18.3 — Luck Without Its i\\qa\\luck-without-i-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step2-stats-header-build-9192e6\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-11T19:29:56.094Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS LI-SEAM-PHONE\nPASS LI-NO-I-PLAY-PHONE\nPASS LI-NO-I-MANAGE-PHONE\nPASS LI-OTHER-I-STAY-PHONE\nPASS LI-ONLY-LUCK-MARKED-PHONE\nPASS LI-RESET-KEPT-PHONE\nPASS LI-RESET-WORKS-PHONE\nPASS LI-STILL-NO-I-AFTER-CHANGE-PHONE\nPASS LI-NO-ERRORS-PHONE\nPASS LI-NO-I-PLAY-DESKTOP\nPASS LI-NO-I-MANAGE-DESKTOP\nPASS LI-NO-ERRORS-DESKTOP\n12/12 checks passed\n",
+    "stderr": ""
+  }
+}
