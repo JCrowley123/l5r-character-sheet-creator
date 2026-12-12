@@ -38,3 +38,10 @@ data changes.
 `qa/feature-dependencies.py` exits 1 and lists the stylesheet's and seam block's lines as owned by bare "BUGFIX" rather
 than "BUGFIX WEAPONCOLS", the same reading recorded for Printed Weapon Text. Every line it lists is in this release's own
 stylesheet or its BEGIN/END seam block, which the remover deletes. See `qa/ownership.log`.
+
+## Phase 17 (Part H), unit 17.6 (12 December 2026)
+
+17.6 settles weapon rows as they are added (a new weapon takes a free main hand, otherwise it is owned), which changes
+their saved `equipped` flag just after this harness adds its two rows. While 17.6 is installed (`HS176.installed`),
+`PWC-DATA-UNCHANGED`'s data snapshot is taken once that is done, before any print; the print must still change nothing.
+Without 17.6 it runs exactly as before. Declared in 17.6's `ROLLBACK.md`.

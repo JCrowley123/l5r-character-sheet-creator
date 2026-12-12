@@ -153,6 +153,12 @@ async function main() {
         rows.map(tr => [tr.querySelector('.wp-skill').value, tr.querySelector('.wp-size').value]),
         document.getElementById('weaponsTable').parentElement.classList.contains('car-hscroll')];
     });
+    // Phase 17 (Part H), unit 17.6 (declared in its ROLLBACK.md): it settles rows added to the Weapons table (a new weapon
+    // takes a free main hand, otherwise it is owned) just after they are added. While 17.6 is installed, the saved data is
+    // recorded once that is done, before any print; the print must then change nothing, as before.
+    await page.evaluate(() => new Promise(r => requestAnimationFrame(() => r())));
+    await page.evaluate(() => { const T = window.__L5R_TEST__;
+      if (T.HS176 && T.HS176.installed) window.__pwcData = JSON.stringify(T.collectData()); });
     check('PWC-SETUP', [reached, ...added], ['Combat', 3, [['Kenjutsu', 'Medium'], ['Heavy Weapons', 'Large'], ['', '']], true]);
 
     // Screen: the same geometry before printing, while the print copies exist, and after printing.

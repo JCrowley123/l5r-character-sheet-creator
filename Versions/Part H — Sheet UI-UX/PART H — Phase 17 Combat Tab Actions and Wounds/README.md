@@ -117,12 +117,35 @@ second run passed.
 
 ## Checks in other phases' harnesses (declared)
 
-17.8's `raises` provider is a new entry in Feature 4.5.15's registry. Two older checks that hold the provider list
-exactly now set it aside while `RA178` is on the seam, as they already set aside every earlier provider: Feature
-4.5.15's `RD-NO-PRODUCTION-PROVIDER` and Feature 4.5.16's provider-list check. Listed in 17.8's `ROLLBACK.md`.
+Each change below asks the seam whether the Phase 17 unit is installed; without it the check runs exactly as before.
+None is relaxed. Each is listed in the unit's `ROLLBACK.md` and in the older phase's own `ROLLBACK.md`.
+
+| Older harness | Check(s) | Unit | Why, and what it now requires while the unit is installed |
+|---|---|---|---|
+| Feature 4.5.15 (Part I), `roll-declarations-harness.js` | `RD-NO-PRODUCTION-PROVIDER` | 17.8 | sets aside the new `raises` provider, as it already sets aside every earlier one |
+| Feature 4.5.16 (Part I), `heart-vengeance-harness.js` | its provider-list check | 17.8 | the same |
+| Phase 16 (Part H) 16.8, `qa/build/harness-core.cjs` | `IB168-POLEARMS-ROUND-1` | 17.5 | only a held polearm counts: the added Nagamaki gives no bonus while only owned, then +5 in Round 1 once equipped as a player does |
+| Release 15b B12.6, `no-empty-panels-harness.js` | `EP-SCREEN-UNCHANGED-LAPTOP`, `-PHONE`, `EP-CLASS-IS-THE-CHANGE` | 17.1 | the Void card is no longer drawn (its spends moved to the Actions card): the Void panel at exactly 0 characters |
+| Release 15a A19.1, `damage-row-harness.js` | every check (its measure) | 17.1 | the damage row is measured inside the Actions card's Void section, where it now sits; every bound as before |
+| Phase 11.1 (Part K), `pdf-harness.js` | `PDF-COMBAT-EXPANDED` | 17.1 | five Combat cards opened for print (the Actions card is the fifth) instead of four |
+| BUGFIX — Printed Weapon Text, `printed-weapons-harness.js` | `PW-DATA-UNCHANGED` | 17.6 | the data snapshot is taken after 17.6 settles the added rows (held or owned), before any print; the print still changes nothing |
+| BUGFIX — Printed Weapon Columns, `printed-weapon-columns-harness.js` | `PWC-DATA-UNCHANGED` | 17.6 | the same |
 
 ## QA so far
 
 - Each unit's own harness: all pass and are pinned (116 checks; counts above).
 - Removal chain: byte-identical to Phase 16 as live (above).
 - Dependency check: every reported line is a declared dependency (above).
+- Every older check (Phase 16's flat suite runner, candidate mode, 248 files, 8,138 checks) on build `eb33f007`,
+  12 December 2026: 8,121 / 8,138. The 17 failures were all in the six files in the table above (16.8 2, B12.6 3,
+  A19.1 9 (it stopped at its first measure), Phase 11.1 1, Printed Weapon Text 1, Printed Weapon Columns 1); every one
+  was the unit working as designed. That run is kept as it was. After the declared changes, the six files were run
+  again with the suite's own preloads (`navigation-budget.cjs`, `splash-fast.cjs`): 101 / 101 on `eb33f007` and
+  101 / 101 on Phase 16 as live (`3d01ae23`), so each passes with the units and exactly as before without them.
+  (Run without the suite's preloads, Phase 11.1's harness times out behind the opening splash on both builds alike;
+  that is how the suite is meant to run it, not a Phase 17 matter.)
+- Each unit's harness on its own stage (`qa/build/stages-check.py`, 12 December 2026): a scratch copy of the tree,
+  units removed newest first; before each removal the build holds 17.1 to 17.n and unit n's harness runs on it. Stage
+  10 7/7, 9 11/11, 8 13/13, 7 12/12, 6 13/13, 5 15/15, 4 7/7, 3 7/7, 2 6/6, 1 24/24: STAGES PASSED. So each unit's
+  checks hold without the units after it.
+- Phase 17's own 116 checks are not yet in the flat suite; they join it at qualification.

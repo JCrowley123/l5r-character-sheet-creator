@@ -58,6 +58,12 @@ async function main() {
       window.__pwData = JSON.stringify(T.collectData());
       window.__pwStorage = JSON.stringify(Object.entries(localStorage).sort());
     }, [NAME, NOTES]);
+    // Phase 17 (Part H), unit 17.6 (declared in its ROLLBACK.md): it settles rows added to the Weapons table (a new weapon
+    // takes a free main hand, otherwise it is owned) as soon as they are added. While 17.6 is installed, the data is
+    // recorded once that is done, before any print; the print must then change nothing, as before.
+    await page.evaluate(() => new Promise(r => requestAnimationFrame(() => r())));
+    await page.evaluate(() => { const T = window.__L5R_TEST__;
+      if (T.HS176 && T.HS176.installed) window.__pwData = JSON.stringify(T.collectData()); });
     const rows = await page.evaluate(() => document.querySelectorAll('#weaponsBody tr').length);
     const long = rows - 3, library = rows - 2, short = rows - 1;
     const libraryNote = await page.evaluate(i => document.querySelectorAll('#weaponsBody tr')[i].querySelector('.wp-notes').value, library);

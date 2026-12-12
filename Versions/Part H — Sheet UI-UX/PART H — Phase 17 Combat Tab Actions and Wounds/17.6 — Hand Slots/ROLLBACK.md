@@ -38,3 +38,13 @@ It adds no save field and no storage key. Its names: `HAND_SLOTS_ENABLED`, `HS17
 **Who depends on this unit:**
 
 - None.
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.HS176.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Check | With this unit installed, the check requires |
+|---|---|---|
+| BUGFIX — Printed Weapon Columns, `printed-weapon-columns-harness.js` | `PWC-DATA-UNCHANGED` | the data snapshot taken after this unit has settled the two added rows, before any print; the print must change nothing |
+| BUGFIX — Printed Weapon Text, `printed-weapons-harness.js` | `PW-DATA-UNCHANGED` | the data snapshot taken after this unit has settled the three added rows, before any print; the print must change nothing |

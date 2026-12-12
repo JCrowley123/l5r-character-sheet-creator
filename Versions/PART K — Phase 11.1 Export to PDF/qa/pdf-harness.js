@@ -71,7 +71,8 @@ function check(id,actual,expected=true){total++;const ok=JSON.stringify(actual)=
    window.dispatchEvent(new Event('beforeprint'));window.dispatchEvent(new Event('beforeprint'));
    const mirror=field.nextElementSibling;
    return {text:!!mirror?.classList.contains('pdf111-print-text')&&mirror.textContent===field.value,
-    expanded:details.length===4&&details.every(d=>d.open),unique:document.querySelectorAll('.pdf111-print-text').length===fields.length};
+    // Phase 17 (Part H), unit 17.1 (declared in its ROLLBACK.md): its Actions card is a fifth Combat card, opened like the others.
+    expanded:details.length===(window.__L5R_TEST__.AC171&&window.__L5R_TEST__.AC171.installed?5:4)&&details.every(d=>d.open),unique:document.querySelectorAll('.pdf111-print-text').length===fields.length};
   });
   check('PDF-LONG-TEXT-MIRROR',paper.text);
   check('PDF-COMBAT-EXPANDED',paper.expanded);

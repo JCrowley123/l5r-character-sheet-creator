@@ -36,3 +36,10 @@ before. Nothing is stored, so no saved data changes.
 `qa/feature-dependencies.py` exits 1 and lists the stylesheet's and seam block's lines as owned by "BUGFIX": its
 marker pattern reads every BUGFIX name after `DEPTYPE` as bare "BUGFIX" (Search Focus on Close and Skill Traits show
 the same). The remover deletes exactly this release's files and its BEGIN/END seam block. See `qa/ownership.log`.
+
+## Phase 17 (Part H), unit 17.6 (12 December 2026)
+
+17.6 settles weapon rows as they are added (a new weapon takes a free main hand, otherwise it is owned), which changes
+their saved `equipped` flag just after this harness adds its three rows. While 17.6 is installed (`HS176.installed`),
+`PW-DATA-UNCHANGED`'s snapshot is taken once that is done, before any print; the print must still change nothing.
+Without 17.6 it runs exactly as before. Declared in 17.6's `ROLLBACK.md`.

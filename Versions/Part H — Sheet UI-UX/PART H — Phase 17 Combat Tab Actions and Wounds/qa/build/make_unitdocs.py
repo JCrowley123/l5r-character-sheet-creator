@@ -39,7 +39,18 @@ D = {
    names='`#ac171Actions`, `#ac171Info` and the `ac171-*` classes; the API `AC171.register`, `AC171.weaponFilter`, `AC171.weaponDecorators`, `AC171.handsTarget`',
    trunk='`#armorTnDetails`, `#voidDetails` (its `.combat-round-box`, `#voidDisabledReason`, `#voidSpendButtons`, `#voidDamageRow`, `#voidPanelNote`), `#combatActiveToggle`, `#weaponsBody`, `#combatTnInfoBtn` (copied), `rollWeaponAttack()`, `rollWeaponDamage()`, `getRowHand()`, `getCurrentStance()`, `populateInfoOverlay()`, `recalcAll()`, `renderCombatRoundUI()`, the carousel\'s `goToTab()`',
    needs=['Look only: Release 15b B18\'s `BN15.ringI()` draws the i as the sheet\'s others are drawn when B18 is in; without it this unit\'s stylesheet draws a plain circled i.'],
-   needed_by=['17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.', '17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).']),
+   needed_by=['17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.', '17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).'],
+   extra="""## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.AC171.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Checks | With this unit installed, the check requires |
+|---|---|---|
+| Release 15a A19.1, `damage-row-harness.js` | every check (its measure) | the damage row measured against the Actions card's Void section, where it now sits, instead of `.void-panel`; every bound as before |
+| Phase 11.1 (Part K), `pdf-harness.js` | `PDF-COMBAT-EXPANDED` | five Combat cards, all opened for print (the Actions card is the fifth), instead of four |
+| Release 15b B12.6, `no-empty-panels-harness.js` | `EP-SCREEN-UNCHANGED-LAPTOP`, `EP-SCREEN-UNCHANGED-PHONE`, `EP-CLASS-IS-THE-CHANGE` | the Void panel at exactly 0 characters on screen and on paper (the card is no longer drawn); everything else as before |
+"""),
  '17.2': dict(card='round 1 card 3',
    sees="A caster's spells in the Actions card, each a Complex action with a Cast button, after the weapons and before Use a Skill. The line under each name gives the Element, Mastery and \"uses a slot\" (Maho: \"no spell slot\"). With more than five spells, only the ones marked Memorised are listed, then \"All spells ›\", which opens the Techniques page.",
    built="One provider registered with 17.1 (`group: 'complex'`, before Use a Skill). Cast presses the spell entry's own Cast button on the Techniques page, so casting is exactly today's (the same slot and Ring questions). The list follows `#techList` through a MutationObserver and its input and change events.",
@@ -79,7 +90,17 @@ before. None is relaxed.
    built="Replaces 17.5's `slotLines` and `equip` by property. Placing a weapon sets the row's own `.wp-hand` select and its equipped flag, puts away whatever the hand held, and refreshes. A save loads as saved: a weapon whose hand is already taken loads as owned (an older save with every weapon in the main hand never starts dual-wielding). Something that still sets the hidden Hand box places that weapon.",
    checks='phone 390 × 844 on the Mirumoto Kenji',
    names='the `hs176-*` classes', trunk='`.wp-hand` selects, `getRowHand()`, `weaponUsesAmmo()`, `WEAPON_LIBRARY` notes, `populateInfoOverlay()`, `closeStanceInfo()`, `applyData()`, `isDualWieldActive()` (read by checks)',
-   needs=['17.5 (`OE175`): without it this unit installs nothing.'], needed_by=[]),
+   needs=['17.5 (`OE175`): without it this unit installs nothing.'], needed_by=[],
+   extra="""## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.HS176.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Check | With this unit installed, the check requires |
+|---|---|---|
+| BUGFIX — Printed Weapon Columns, `printed-weapon-columns-harness.js` | `PWC-DATA-UNCHANGED` | the data snapshot taken after this unit has settled the two added rows, before any print; the print must change nothing |
+| BUGFIX — Printed Weapon Text, `printed-weapons-harness.js` | `PW-DATA-UNCHANGED` | the data snapshot taken after this unit has settled the three added rows, before any print; the print must change nothing |
+"""),
  '17.7': dict(card='round 2 card 3 (combat audit question 8)',
    sees="Armour you own, under Weapons you own: each armour with its type (Light, Heavy or Other), Armor TN bonus, Reduction and rule, and Edit plus Wear or Take off; + Add Armour. Equipped gains a Worn line with Change. Light armour (+5, Reduction 3) makes the TN of Athletics and Stealth rolls 5 higher; Heavy (+10, Reduction 5) makes the TN of every Agility or Reflexes Skill roll 5 higher, attacks included (Core p.198). Shown in the roll window as −5 to the total.",
    built="One hidden save field `f_armour177` (JSON `{owned, worn}`) in its card, so the trunk's save, load and reset carry it. An older save (no field) becomes one worn armour from the Armor & TN fields. Wearing writes the worn armour's name and numbers into `f_armorName`, `f_armorTN`, `f_armorRed` (only on an explicit action); typing in those fields updates the worn armour. The TN rule reaches the dice through the adv-config seat (`advConfigExtendedRollModifiers`), SKILL and ATTACK rolls only, never damage.",

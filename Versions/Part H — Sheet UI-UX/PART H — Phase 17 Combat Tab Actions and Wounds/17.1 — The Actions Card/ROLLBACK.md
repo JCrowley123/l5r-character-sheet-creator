@@ -39,3 +39,14 @@ It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC
 
 - 17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.
 - 17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.AC171.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Checks | With this unit installed, the check requires |
+|---|---|---|
+| Release 15a A19.1, `damage-row-harness.js` | every check (its measure) | the damage row measured against the Actions card's Void section, where it now sits, instead of `.void-panel`; every bound as before |
+| Phase 11.1 (Part K), `pdf-harness.js` | `PDF-COMBAT-EXPANDED` | five Combat cards, all opened for print (the Actions card is the fifth), instead of four |
+| Release 15b B12.6, `no-empty-panels-harness.js` | `EP-SCREEN-UNCHANGED-LAPTOP`, `EP-SCREEN-UNCHANGED-PHONE`, `EP-CLASS-IS-THE-CHANGE` | the Void panel at exactly 0 characters on screen and on paper (the card is no longer drawn); everything else as before |

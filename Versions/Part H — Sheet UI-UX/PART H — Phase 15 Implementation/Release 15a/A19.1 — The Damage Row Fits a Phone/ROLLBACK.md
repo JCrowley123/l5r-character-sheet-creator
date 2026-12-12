@@ -32,3 +32,10 @@ With nothing later present, the rebuild is exactly A20 on A19 revision 1: 17,716
 
 - **The Void card's damage row (Part C Feature 4) — hard, by its ids** (`#voidDamageRow`, `#voidDamageApply`, `#voidDamageCancel`). Without the row the unit does not install.
 - **A19 and A20 — none.** Nothing depends on this unit.
+
+## Phase 17 (Part H), unit 17.1 (12 December 2026)
+
+17.1's Actions card moves the Void card's spend list and this damage row into its Free actions, and the Void card is no
+longer drawn. While 17.1 is installed (`AC171.installed`), this unit's harness measures the row against the Actions
+card's Void section (`#ac171Actions .ac171-void`) instead of `.void-panel`; every check and bound is unchanged, and
+without 17.1 it runs exactly as before. Declared in 17.1's `ROLLBACK.md`.

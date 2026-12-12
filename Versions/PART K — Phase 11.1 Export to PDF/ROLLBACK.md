@@ -13,3 +13,9 @@ The conditional test-only menu expectation may stay: it retains the old exact as
 **A later unit now reads this release.** Release 15b B18 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18 — One Name per Button Job/`) wraps `PDF111.decorate` and renames the menu item "Export to PDF" to "Export PDF" after it is added. Its words and spoken names are the ones the owner approved on B18's board (25 November 2026); what this release does is unchanged. This release's remover finds `PDF111` and `pdf111-export` in B18's script, so it refuses while B18 is present: **remove B18 first**; the removal chain does this in order.
 
 **Declared fixture correction.** `qa/pdf-harness.js` follows B18: while `BN15` is on the seam, `PDF-MENU-ORDER` expects "Export PDF". It keeps its ids and count, and with B18 removed every line runs as before.
+
+## Phase 17 (Part H), unit 17.1 (12 December 2026)
+
+17.1 adds the Actions card to the Combat page as a fifth `.combat-details` card, which this phase's print step opens with
+the others. While 17.1 is installed (`AC171.installed`), `PDF-COMBAT-EXPANDED` expects five cards, all open, instead of
+four; without 17.1 it runs exactly as before. Declared in 17.1's `ROLLBACK.md`.

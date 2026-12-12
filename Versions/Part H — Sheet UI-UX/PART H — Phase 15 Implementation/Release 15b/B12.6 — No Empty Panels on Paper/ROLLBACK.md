@@ -36,3 +36,11 @@ With the later units off, the rebuild is exactly B12.5's build: 17,904,475 bytes
 ## Harnesses that follow this unit (declared, test-only)
 
 None changed.
+
+## Phase 17 (Part H), unit 17.1 (12 December 2026)
+
+17.1's Actions card takes the Void card's spends and round controls, and the Void card is no longer drawn. This unit's
+harness asks the seam whether 17.1 is installed (`AC171.installed`); while it is, `EP-SCREEN-UNCHANGED-LAPTOP`,
+`EP-SCREEN-UNCHANGED-PHONE` and `EP-CLASS-IS-THE-CHANGE` hold the Void panel to exactly 0 characters on screen and on
+paper; every other expectation is unchanged, and without 17.1 they run exactly as before. Declared in 17.1's
+`ROLLBACK.md`.

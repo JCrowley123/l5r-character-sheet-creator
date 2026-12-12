@@ -29,7 +29,10 @@ function install() {
   const box = e => { const q = e.getBoundingClientRect(); return {left: Math.round(q.left), right: Math.round(q.right), top: Math.round(q.top), bottom: Math.round(q.bottom), width: Math.round(q.width), height: Math.round(q.height)}; };
   H.measure = () => {
     const row = $('voidDamageRow');
-    return {shown: getComputedStyle(row).display !== 'none', row: box(row), panel: box(row.closest('.void-panel')),
+    // Phase 17 (Part H), unit 17.1 (declared in its ROLLBACK.md): while it is installed the row sits in the Actions card's
+    // Void section (the Void card's spends, moved), which is then the panel it must fit inside.
+    const ac = !!(window.__L5R_TEST__.AC171 && window.__L5R_TEST__.AC171.installed);
+    return {shown: getComputedStyle(row).display !== 'none', row: box(row), panel: box(row.closest(ac ? '#ac171Actions .ac171-void' : '.void-panel')),
       label: box(row.querySelector('label')), input: box($('voidDamageInput')), apply: box($('voidDamageApply')), cancel: box($('voidDamageCancel')),
       docScroll: document.documentElement.scrollWidth, vw: innerWidth};
   };
