@@ -129,12 +129,12 @@
       if(context.kind === ROLL_KINDS.DAMAGE) return [];
       if(a.type === 'Light' && context.kind === ROLL_KINDS.SKILL && /^(athletics|stealth)$/i.test(String(context.skillName || '').trim())){
         return [{source: 'adv-config', label: 'Light armour', rolledDelta: 0, keptDelta: 0, totalDelta: -5,
-          note: 'TN +5 on ' + String(context.skillName).trim() + ', shown as -5 to your total'}];
+          note: String(context.skillName).trim() + ' roll (TN +5)'}];
       }
       if(a.type === 'Heavy' && (context.kind === ROLL_KINDS.SKILL || context.kind === ROLL_KINDS.ATTACK) &&
          /^(agility|reflexes)$/i.test(String(context.traitName || '').trim())){
         return [{source: 'adv-config', label: 'Heavy armour', rolledDelta: 0, keptDelta: 0, totalDelta: -5,
-          note: 'TN +5 on ' + String(context.traitName).trim() + ' Skill rolls, shown as -5 to your total'}];
+          note: String(context.traitName).trim() + ' Skill roll (TN +5)'}];
       }
       return [];
     };

@@ -1175,6 +1175,9 @@
   // PART H PHASE 17.7 BEGIN armour-type-seam
   if(typeof AR177 === 'object' && AR177) Object.assign(window.__L5R_TEST__, {AR177, ARMOUR_TYPE_ENABLED});
   // END AR177 armour-type-seam
+  // PART H PHASE 17.8 BEGIN raises-seam
+  if(typeof RA178 === 'object' && RA178) Object.assign(window.__L5R_TEST__, {RA178, RAISES_ENABLED});
+  // END RA178 raises-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
