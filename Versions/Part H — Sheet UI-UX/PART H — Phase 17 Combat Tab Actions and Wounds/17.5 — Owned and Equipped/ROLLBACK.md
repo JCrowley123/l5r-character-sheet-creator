@@ -1,0 +1,43 @@
+# Removing 17.5 — Owned and Equipped
+
+17.5 is one independently removable unit of Phase 17 (Part H), the Combat tab: the Equipment page shows what you own and what you have equipped; only equipped weapons reach Combat.
+
+- **Marker:** `PART H PHASE 17.5`.
+- **Tag:** `OE175`.
+- **Switch:** `OWNED_EQUIPPED_ENABLED`.
+
+## What it owns
+
+| Kind | Item |
+|---|---|
+| Fragment | `src/sheet/209.9999999999999999999999205-feat-owned-equipped.js`. Holds `OE175` and the switch `OWNED_EQUIPPED_ENABLED`. |
+| Stylesheet | `src/css/1185-owned-equipped.css` (every rule under `html body.oe175-on`). |
+| Manifest | The entries naming those files, after the previous unit's. |
+| Shared block | `src/sheet/210-test-seam-and-init.js`, block `owned-equipped-seam` (a guarded `Object.assign`), before the Init line. |
+| Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
+
+It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPED_ENABLED`, `OE175`, `oe175-on`, `#oe175Equipped`, `#oe175Owned` and the `oe175-*` classes; the save field `weapons[i].equipped`; the API `OE175.slotLines`, `OE175.slotDecorators`, `OE175.equip`, `OE175.button`, `OE175.slotLine`.
+
+## How to remove it
+
+1. Copy the Phase 0 tree to an external scratch folder (never the live tree).
+2. From this folder, run `python -B qa/remove-phase.py <scratch copy>` (later units come off first, through the removal
+   chain registry).
+3. Run the scratch copy's `build/recombine.py --verify`.
+
+**Switching it off instead:** set `OWNED_EQUIPPED_ENABLED = false` in its fragment. Nothing installs and the sheet is as before, except as noted under Dependencies.
+
+**A save made with it** keeps its field; without the unit the sheet ignores it (a weapon saved as owned loads as an ordinary weapon row).
+
+## Dependencies (declared)
+
+- **Trunk:** `#weaponsDetails` (moved), `#weaponsBody`, `#weaponsTable`, `#weaponQuickAdd`, `collectData()`, `makeWeaponRow()`, `weaponRows()`, `recalcAll()`, `setStatus()`, the carousel's `goToTab()`.
+
+**What it needs from other removable work:**
+
+- Soft: 17.1 (`AC171.weaponFilter`, `handsTarget`), guarded; without 17.1 it still installs.
+- Soft: Phase 16.8 (`IB168.polearmListed` is replaced with an equipped-only test), guarded; without 16.8 nothing is replaced.
+
+**Who depends on this unit:**
+
+- 17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.

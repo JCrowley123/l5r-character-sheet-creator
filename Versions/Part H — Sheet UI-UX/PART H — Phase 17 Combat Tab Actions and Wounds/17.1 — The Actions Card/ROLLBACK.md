@@ -1,0 +1,41 @@
+# Removing 17.1 — The Actions Card
+
+17.1 is one independently removable unit of Phase 17 (Part H), the Combat tab: one Actions card on the Combat page: your weapons, Skills, Guard and the Void spends, by kind of action.
+
+- **Marker:** `PART H PHASE 17.1`.
+- **Tag:** `AC171`.
+- **Switch:** `ACTIONS_CARD_ENABLED`.
+
+## What it owns
+
+| Kind | Item |
+|---|---|
+| Fragment | `src/sheet/209.9999999999999999999999201-feat-actions-card.js`. Holds `AC171` and the switch `ACTIONS_CARD_ENABLED`. |
+| Stylesheet | `src/css/1182-actions-card.css` (every rule under `html body.ac171-on`). |
+| Manifest | The entries naming those files, after the previous unit's. |
+| Shared block | `src/sheet/210-test-seam-and-init.js`, block `actions-card-seam` (a guarded `Object.assign`), before the Init line. |
+| Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
+
+It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC171`, `ac171-on`, `#ac171Actions`, `#ac171Info` and the `ac171-*` classes; the API `AC171.register`, `AC171.weaponFilter`, `AC171.weaponDecorators`, `AC171.handsTarget`.
+
+## How to remove it
+
+1. Copy the Phase 0 tree to an external scratch folder (never the live tree).
+2. From this folder, run `python -B qa/remove-phase.py <scratch copy>` (later units come off first, through the removal
+   chain registry).
+3. Run the scratch copy's `build/recombine.py --verify`.
+
+**Switching it off instead:** set `ACTIONS_CARD_ENABLED = false` in its fragment. Nothing installs and the sheet is as before, except as noted under Dependencies.
+
+## Dependencies (declared)
+
+- **Trunk:** `#armorTnDetails`, `#voidDetails` (its `.combat-round-box`, `#voidDisabledReason`, `#voidSpendButtons`, `#voidDamageRow`, `#voidPanelNote`), `#combatActiveToggle`, `#weaponsBody`, `#combatTnInfoBtn` (copied), `rollWeaponAttack()`, `rollWeaponDamage()`, `getRowHand()`, `getCurrentStance()`, `populateInfoOverlay()`, `recalcAll()`, `renderCombatRoundUI()`, the carousel's `goToTab()`.
+
+**What it needs from other removable work:**
+
+- Look only: Release 15b B18's `BN15.ringI()` draws the i as the sheet's others are drawn when B18 is in; without it this unit's stylesheet draws a plain circled i.
+
+**Who depends on this unit:**
+
+- 17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.
+- 17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).

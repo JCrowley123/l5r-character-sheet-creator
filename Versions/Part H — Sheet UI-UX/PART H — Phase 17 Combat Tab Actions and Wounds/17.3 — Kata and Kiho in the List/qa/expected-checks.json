@@ -1,0 +1,13 @@
+{
+ "unit": "17.3",
+ "marker": "PART H PHASE 17.3",
+ "checks": [
+  "KK173-INSTALLED",
+  "KK173-KATA-SIMPLE",
+  "KK173-KIHO-FREE",
+  "KK173-ACTIVATE",
+  "KK173-KIHO-TWO-WAYS",
+  "KK173-FIGHT-END-CLEARS",
+  "KK173-NO-ERRORS"
+ ]
+}

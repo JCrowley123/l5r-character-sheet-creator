@@ -1,0 +1,12 @@
+{
+ "unit": "17.2",
+ "marker": "PART H PHASE 17.2",
+ "checks": [
+  "SP172-INSTALLED",
+  "SP172-ROWS",
+  "SP172-SUB-AND-CAST",
+  "SP172-BEFORE-SKILL",
+  "SP172-CAST-PRESSES-OWN-BUTTON",
+  "SP172-NO-ERRORS"
+ ]
+}

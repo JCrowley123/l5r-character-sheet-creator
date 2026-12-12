@@ -81,3 +81,12 @@ As first shipped, that release rebound `RD4515.start` to pre-tick Wary on its Sp
 device correction the same day applies Wary directly instead, so it no longer touches this registry
 (its fragment no longer names `RD4515`). This phase's remover still refuses while Feature 4.5.27 is
 present. No check of this phase's harness changed: 53/53 with 4.5.28 present and removed.
+
+### Later dependent — Raises Before the Roll (Phase 17, Part H, unit 17.8; 12 December 2026)
+
+That unit registers the `raises` provider (the Raises and manoeuvres a weapon attack calls, capped by the Void Ring)
+and draws its own section in the preview by wrapping `rd4515PreviewHtml` (the registry's plain list hides it). It
+installs nothing without this registry. Its fragment names `RD4515`, so this phase's remover refuses while it is
+present: remove 17.8 (and the Phase 17 units after it, through the removal chain registry) first.
+`RD-NO-PRODUCTION-PROVIDER` (this phase) and 4.5.16's provider-list check now also set aside `raises` when
+`window.__L5R_TEST__.RA178` is present; this is declared in 17.8's ROLLBACK and the phase README.

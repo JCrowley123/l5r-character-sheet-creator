@@ -375,3 +375,12 @@ consumers of this base layer still follow their own removal requirements.
 ## Release 15b B18 — one name per button job (26 November 2026)
 
 **Declared fixture correction.** `qa/adv-config-expansion-harness.js` follows B18: while `BN15` is on the seam, Kharmic Tie's and Luck's rows expect "Reset" instead of "Reset session", and Luck's result button "Reroll with Luck (2/2)" instead of "Spend Luck (2/2)". B18 renames this release's buttons as they are drawn (Reset, Change and Choose…, Luck's reroll) by wrapping the trunk's `refreshAdvConfigControl`, `showRollResult` and `recalcAll`; this release's remover does not name B18. It keeps its ids and count, and with B18 removed every line runs as before.
+
+## Later dependent: Armour With a Type (Phase 17, Part H, unit 17.7; 12 December 2026)
+
+Phase 17's unit 17.7 (`Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/17.7 — Armour With a
+Type/`) wraps this phase's `advConfigExtendedRollModifiers` (guarded, the seat pattern Phase 16.8 also uses) to add the
+worn armour's Skill TN rule: Light, Athletics and Stealth TN +5; Heavy, Agility and Reflexes Skill rolls TN +5; shown as
+-5 to the total (Feature 4.5.9's convention), never on damage. The registry stays at seven seats. Remove 17.7 (and the
+Phase 17 units after it, through the removal chain registry) before removing this parent; without this phase 17.7
+still shows each armour's type, and no TN rule reaches a roll. Declared in 17.7's `ROLLBACK.md`.

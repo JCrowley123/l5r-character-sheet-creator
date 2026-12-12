@@ -35,7 +35,10 @@ It adds no save field and no storage key. Its names: `INITIATIVE_BONUSES_ENABLED
 
 **Who depends on this unit:**
 
-- None.
+- **Soft: Phase 17 (Part H), unit 17.5 Owned and Equipped (12 December 2026).** While 17.5 is installed it replaces
+  `IB168.polearmListed` (by property, guarded) with a test that counts only equipped weapons, so a Polearm you own but
+  do not hold no longer gives Polearms 3's Round 1 bonus. Without this unit 17.5 replaces nothing; without 17.5 this
+  unit reads every weapon row, as before. Declared in 17.5's `ROLLBACK.md`.
 
 ## The ruling, and the option not chosen
 

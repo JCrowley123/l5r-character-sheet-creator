@@ -1,0 +1,194 @@
+"""Phase 17 (Part H): writes each unit's README.md, ROLLBACK.md and qa/<short>-harness.cjs from the table below, in
+Phase 16's shape (one unit = one fragment, its stylesheet if any, one seam block, one registry entry). The check count in
+each README is read from the unit's own qa/expected-checks.json when it exists.
+   python -X utf8 make_unitdocs.py"""
+import json
+from pathlib import Path
+from units import U, PHASE_DIR
+
+HARNESS = """'use strict';
+// Phase 17 (Part H), unit {id} ({name}): its own checks, from the phase's shared engine
+// (../../qa/build/harness-core.cjs), pinned by expected-checks.json in this folder.
+//   node {short}-harness.cjs [sheet.html]          default: the Phase 0 build
+//   node {short}-harness.cjs --pin [sheet.html]    run without the pins and write them from this run (only when every check passed)
+const path = require('path'), fs = require('fs');
+const core = require(path.join(__dirname, '..', '..', 'qa', 'build', 'harness-core.cjs'));
+const args = process.argv.slice(2), pin = args.includes('--pin'), sheet = args.find(a => !a.startsWith('--'));
+const pins = path.join(__dirname, 'expected-checks.json');
+if (pin) {{
+  const log = console.log, ids = []; let failed = 0;
+  console.log = (...a) => {{ const s = a.join(' '); const m = /^(PASS|FAIL) (\\S+)/.exec(s); if (m) {{ ids.push(m[2]); if (m[1] === 'FAIL') failed++; }} log(...a); }};
+  fs.writeFileSync(pins + '.tmp', JSON.stringify({{checks: []}}));
+  core.run('{id}', pins + '.tmp', sheet).then(() => {{
+    fs.unlinkSync(pins + '.tmp');
+    const own = ids.filter(i => i !== 'EXPECTED-IDS');
+    if (failed > (ids.includes('EXPECTED-IDS') ? 1 : 0)) {{ log('Not pinned: a check failed.'); process.exitCode = 1; return; }}
+    fs.writeFileSync(pins, JSON.stringify({{unit: '{id}', marker: 'PART H PHASE {id}', checks: own}}, null, 1) + '\\n');
+    log('Pinned ' + own.length + ' checks.'); process.exitCode = 0;
+  }});
+}} else core.run('{id}', pins, sheet);
+"""
+
+# Per unit: the board card, what the player sees, how it is built, the fixture/devices the checks use, the names it
+# owns beyond the switch/tag/body class, the trunk it reads, the other units/phases it needs, and who needs it.
+D = {
+ '17.1': dict(card='round 1 card 1 (the Actions card) and card 2 (the Void spends inside it)',
+   sees="One Actions card on the Combat page, second, under Armor & TN. Its top line holds In a fight, the round, Next Round and Reset (moved from the Void card). Under it: \"This turn: 1 Complex action, or 2 Simple, and any Free actions\" with one i (Kinds of action, Core p.85). Three groups follow: Complex actions (one a turn) with each weapon's Attack and Damage and Use a Skill; Simple actions (two a turn) with Draw or put away a weapon and Guard someone (greyed with the reason in Full Attack stance); Free actions (each once a Round) with the Void card's spends, moved as they are, and Draw a small weapon, or drop something. The Void card itself is no longer drawn.",
+   built="One card built at install, after `#armorTnDetails`. The toggle's label, the round box and the Void card's spend list, reason line, damage box and note are MOVED into it (the same elements, so every trunk handler still works). Rows come from `AC171.ownRows()` plus providers other units register (`AC171.register({id, group, order, rows})`); weapon rows pass through `AC171.weaponFilter` and `AC171.weaponDecorators`. It redraws on `recalcAll()`, `renderCombatRoundUI()` and the Weapons table's own input, change and row changes, only when the rows' signature changes. Attack and Damage call the trunk's `rollWeaponAttack()` and `rollWeaponDamage()`.",
+   checks='phone 390 × 844 and laptop 1440 × 1000 on the step 3 board\'s Mirumoto Kenji',
+   names='`#ac171Actions`, `#ac171Info` and the `ac171-*` classes; the API `AC171.register`, `AC171.weaponFilter`, `AC171.weaponDecorators`, `AC171.handsTarget`',
+   trunk='`#armorTnDetails`, `#voidDetails` (its `.combat-round-box`, `#voidDisabledReason`, `#voidSpendButtons`, `#voidDamageRow`, `#voidPanelNote`), `#combatActiveToggle`, `#weaponsBody`, `#combatTnInfoBtn` (copied), `rollWeaponAttack()`, `rollWeaponDamage()`, `getRowHand()`, `getCurrentStance()`, `populateInfoOverlay()`, `recalcAll()`, `renderCombatRoundUI()`, the carousel\'s `goToTab()`',
+   needs=['Look only: Release 15b B18\'s `BN15.ringI()` draws the i as the sheet\'s others are drawn when B18 is in; without it this unit\'s stylesheet draws a plain circled i.'],
+   needed_by=['17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.', '17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).']),
+ '17.2': dict(card='round 1 card 3',
+   sees="A caster's spells in the Actions card, each a Complex action with a Cast button, after the weapons and before Use a Skill. The line under each name gives the Element, Mastery and \"uses a slot\" (Maho: \"no spell slot\"). With more than five spells, only the ones marked Memorised are listed, then \"All spells ›\", which opens the Techniques page.",
+   built="One provider registered with 17.1 (`group: 'complex'`, before Use a Skill). Cast presses the spell entry's own Cast button on the Techniques page, so casting is exactly today's (the same slot and Ring questions). The list follows `#techList` through a MutationObserver and its input and change events.",
+   checks='phone 390 × 844 on Release 15a A03\'s dense test character (a Kuni Shugenja with spells)',
+   names='the `sp172-*` classes', trunk='`#techList`, each spell entry\'s `.spell-cast-btn` and its `data-spell-*` attributes, the carousel\'s `goToTab()`',
+   needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
+ '17.3': dict(card='round 1 card 4',
+   sees="Each Kata in Simple actions with Activate: tapping it makes it your active Kata (the row and button say so, and its text opens); tapping again clears it; leaving the fight clears it. Each Kiho in Free actions with Use: a window with its text and two ways to activate it, Spend a Void Point (Free) or Roll Meditation (TN 15 Complex, TN 30 Simple).",
+   built="Two providers registered with 17.1. Kata and Kiho are read from the Techniques list's own entries by their \"[Kata — Ring Mastery]\" / \"[Kiho — Ring Mastery, Type]\" description prefix. Use presses the Void card's own \"Activate a Kiho\" spend, or the Meditation Skill's roll button.",
+   checks='phone 390 × 844 on the Mirumoto Kenji, with a Kata and a Kiho added',
+   names='the `kk173-*` classes; `KK173.active` (never saved)', trunk='`#techList`, `#voidSpendButtons`, `#voidDisabledReason`, `findSkillRowByName()`, `populateInfoOverlay()`, `closeStanceInfo()`, `#combatActiveToggle`',
+   needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
+ '17.4': dict(card='round 1 card 5 (combat audit question 9, "Show Move with distances")',
+   sees="Move in Simple actions, \"Up to N ft (Water W × 10)\", and in Free actions, \"Up to N ft (Water W × 5); at most N ft a Round\" (Core p.86). Lame, Blind and Small lower the Water Ring for movement as their library text says, and the line names it (\"Water 3, counted as 1 for Lame\").",
+   built="Two providers registered with 17.1. The Water Ring is read from `#ring_water`; the Disadvantages from `#disadvList`, which a MutationObserver follows.",
+   checks='phone 390 × 844 on the Mirumoto Kenji and on the dense test character (Blind)',
+   names='the `mv174-*` classes', trunk='`#ring_water`, `#disadvList`', needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
+ '17.5': dict(card='round 2 card 1',
+   sees="The Equipment page opens with Equipped (what you hold) and Weapons you own (each with its hand badge and Equip or Unequip, then + Add Weapon). The full Weapons table moves to the Equipment page, closed, under them. Only equipped weapons appear on Combat. On Combat, Draw or put away a weapon's › goes to the Equipment page.",
+   built="Each weapon row carries `data-oe175` ('1' equipped, '0' owned); `collectData()` saves it as `weapons[i].equipped` and `makeWeaponRow()` reads it back (a save without it loads every weapon equipped). `weaponRows()` (dual-wielding) and Phase 16.8's Polearm check (`IB168.polearmListed`) read only equipped weapons. Sets 17.1's `weaponFilter` and `handsTarget`. Redraws on `recalcAll()` and the Weapons table's changes.",
+   checks='phone 390 × 844 and laptop 1440 × 1000 on the Mirumoto Kenji',
+   names='`#oe175Equipped`, `#oe175Owned` and the `oe175-*` classes; the save field `weapons[i].equipped`; the API `OE175.slotLines`, `OE175.slotDecorators`, `OE175.equip`, `OE175.button`, `OE175.slotLine`',
+   trunk='`#weaponsDetails` (moved), `#weaponsBody`, `#weaponsTable`, `#weaponQuickAdd`, `collectData()`, `makeWeaponRow()`, `weaponRows()`, `recalcAll()`, `setStatus()`, the carousel\'s `goToTab()`',
+   needs=['Soft: 17.1 (`AC171.weaponFilter`, `handsTarget`), guarded; without 17.1 it still installs.', 'Soft: Phase 16.8 (`IB168.polearmListed` is replaced with an equipped-only test), guarded; without 16.8 nothing is replaced.'],
+   needed_by=['17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.']),
+ '17.6': dict(card='round 2 card 2',
+   sees="Equipped shows a Main hand line and an Off hand line, each with Change (a window listing your weapons and Empty hand). A bow, or a weapon the library calls two-handed, takes both hands (\"Both hands — Yumi takes both hands\"). Equip puts a weapon in a free hand, or asks which to replace when both are full. The Hand box in the Weapons table is hidden: the slots set it.",
+   built="Replaces 17.5's `slotLines` and `equip` by property. Placing a weapon sets the row's own `.wp-hand` select and its equipped flag, puts away whatever the hand held, and refreshes. A save loads as saved: a weapon whose hand is already taken loads as owned (an older save with every weapon in the main hand never starts dual-wielding). Something that still sets the hidden Hand box places that weapon.",
+   checks='phone 390 × 844 on the Mirumoto Kenji',
+   names='the `hs176-*` classes', trunk='`.wp-hand` selects, `getRowHand()`, `weaponUsesAmmo()`, `WEAPON_LIBRARY` notes, `populateInfoOverlay()`, `closeStanceInfo()`, `applyData()`, `isDualWieldActive()` (read by checks)',
+   needs=['17.5 (`OE175`): without it this unit installs nothing.'], needed_by=[]),
+ '17.7': dict(card='round 2 card 3 (combat audit question 8)',
+   sees="Armour you own, under Weapons you own: each armour with its type (Light, Heavy or Other), Armor TN bonus, Reduction and rule, and Edit plus Wear or Take off; + Add Armour. Equipped gains a Worn line with Change. Light armour (+5, Reduction 3) makes the TN of Athletics and Stealth rolls 5 higher; Heavy (+10, Reduction 5) makes the TN of every Agility or Reflexes Skill roll 5 higher, attacks included (Core p.198). Shown in the roll window as −5 to the total.",
+   built="One hidden save field `f_armour177` (JSON `{owned, worn}`) in its card, so the trunk's save, load and reset carry it. An older save (no field) becomes one worn armour from the Armor & TN fields. Wearing writes the worn armour's name and numbers into `f_armorName`, `f_armorTN`, `f_armorRed` (only on an explicit action); typing in those fields updates the worn armour. The TN rule reaches the dice through the adv-config seat (`advConfigExtendedRollModifiers`), SKILL and ATTACK rolls only, never damage.",
+   checks='phone 390 × 844 on the Mirumoto Kenji',
+   names='`#ar177Armour`, the hidden field `f_armour177` and the `ar177-*` classes', trunk='`f_armorName`, `f_armorTN`, `f_armorRed`, `applyData()`, `resetToBaseline()`, `recalcAll()`, `populateInfoOverlay()`, `ROLL_KINDS`',
+   needs=['17.5 (`OE175`): without it this unit installs nothing.', 'Phase 4.5 (Part I) adv-config seat (`advConfigExtendedRollModifiers`): wrapped by the guarded seat pattern; without it the type is shown but no TN rule reaches a roll.'], needed_by=[]),
+ '17.8': dict(card='round 3 card 1',
+   sees="A weapon attack's roll window gains a Raises section: \"N of M called · your Void Ring is M\". Knockdown (2, or 4 against four legs), Feint (2), Called Shot (Limb 1, Hand or foot 2, Head 3, Eye 4), Increased Damage (+1k0 to +Void k0), Disarm (3) and Extra Attack (5), each with its cost; a move that does not fit is greyed with \"Needs N Raises; you can call M\". The total shows −5 a Raise.",
+   built="One provider registered with Feature 4.5.15's (Part I) declaration registry (`RD4515.register('raises', …)`), so its ticks are fresh each roll, disarmed on Cancel, never on damage, and reach the dice through the adv-config seat (the registry stays at seven seats). Its own section is drawn by wrapping `rd4515PreviewHtml()` (and the registry's plain list hides it). The called Raises are kept on the roll context (`context.raises178`) and in `RA178.last` for 17.9.",
+   checks='phone 390 × 844 on the Mirumoto Kenji (Void 2)',
+   names='the `ra178-*` classes; the provider id `"raises"`; `RA178.last`, `context.raises178`', trunk='`#ring_void`, `ROLL_KINDS`, `#rollPreviewBody`',
+   needs=['Feature 4.5.15 (Part I), the roll declaration registry (`RD4515`): without it this unit installs nothing.'],
+   needed_by=['17.9 reads `RA178.last` (guarded): without 17.8 the result shows Hit or Miss with no Raises line.'],
+   extra="""## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.RA178`); if not, it runs exactly as before. None
+is relaxed: the provider list must still be exactly the expected one, with this unit's `raises` set aside as the older
+providers already are.
+
+| Harness | Check | With this unit installed |
+|---|---|---|
+| Feature 4.5.15 (Part I), `roll-declarations-harness.js` | `RD-NO-PRODUCTION-PROVIDER` | `raises` is set aside from the provider list |
+| Feature 4.5.16 (Part I), `heart-vengeance-harness.js` | its provider-list check | `raises` is set aside from the provider list |
+"""),
+ '17.9': dict(card='round 3 card 2',
+   sees="A weapon attack's result asks \"What did the GM say?\" with Hit (\"Roll damage 6k2\") and Miss. With Raises called, the line under the total reads \"N rolled, −X for k Raises (names)\" and follows the dice you tap. Hit rolls the damage at once, Increased Damage's dice included; Feint adds half the margin over the Armor TN you type in (at most Insight Rank × 5); Disarm rolls only 2k1 (no Strength). The damage result lists what comes next for each manoeuvre. Miss closes the window.",
+   built="Wraps `performWeaponAttack()` (after a result, decorate it) and `getWeaponDamageDice()` (adds Increased Damage's dice for the one Hit roll only, through `HM179.pending`). The lines under the totals follow the live total through a MutationObserver that ignores its own writes.",
+   checks='phone 390 × 844 on the Mirumoto Kenji',
+   names='`#hm179Ask`, `#hm179Next` and the `hm179-*` classes; `HM179.pending`', trunk='`performWeaponAttack()`, `getWeaponDamageDice()`, `rollWeaponDamage()`, `showRollResult()`, `rollDicePool()`, `closeRollModal()`, `#rollTotalDisplay`, `#rollModalBody`, `f_insightRank`',
+   needs=['Soft: 17.8 (`RA178.last`), guarded.'], needed_by=[]),
+ '17.10': dict(card='round 3 card 3',
+   sees="A bow's row in the Actions card reads \"Bow · Willow Leaf · 20 left · range asked when you attack\" (the arrow it is loaded with, or the only kind held, and how many). In Full Attack stance it is greyed with \"Full Attack: no ranged attacks this round\" and its buttons do nothing.",
+   built="One weapon decorator pushed onto 17.1's `AC171.weaponDecorators`. Arrows are read through Feature 6 (Part C)'s own `arrowFromEquipLabel()` from the Equipment list, which it follows; it also redraws after each attack.",
+   checks='phone 390 × 844 on the Mirumoto Kenji, holding the Yumi',
+   names='the `rg1710-*` classes', trunk='`weaponUsesAmmo()`, `getRowArrowType()`, `arrowFromEquipLabel()`, `#equipTable`, `getCurrentStance()`, `performWeaponAttack()`',
+   needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
+}
+
+for u in U:
+    d = D[u['id']]
+    folder = PHASE_DIR / u['folder']
+    (folder / 'qa').mkdir(parents=True, exist_ok=True)
+    name = u['folder'].split(' — ', 1)[1]
+    harness = folder / 'qa' / (u['short'] + '-harness.cjs')
+    harness.write_bytes(HARNESS.format(id=u['id'], name=name, short=u['short']).encode('utf-8'))
+    pins = folder / 'qa' / 'expected-checks.json'
+    n = len(json.loads(pins.read_text(encoding='utf-8'))['checks']) if pins.is_file() else None
+    files = [f for f in (u['js'], u['css']) if f]
+    readme = f"""# {u['folder']}
+
+Phase 17 (Part H), the Combat tab (step 3 after Phase 15), unit {u['id']}: approved by the owner on 12 December 2026 (the step 3 board, {d['card']}).
+Release: 17a (actions). Marker `PART H PHASE {u['id']}`, switch `{u['switch']}`.
+
+## What the player sees
+
+{d['sees']}
+
+## How it is built
+
+{d['built']}
+
+## Checks
+
+`qa/{u['short']}-harness.cjs` ({str(n) + ' checks' if n is not None else 'checks'}, pinned in `qa/expected-checks.json`), {d['checks']}. Run with the QA
+environment (Versions/CLAUDE.md): `node "qa/{u['short']}-harness.cjs" [sheet.html]`. Checks marked `// guard` in
+`../qa/build/harness-core.cjs` must also pass with the unit removed.
+
+Removal proof, the device round and qualification follow the grouped QA process and are recorded in the phase README
+when run.
+"""
+    own = [('Fragment', f"`{u['js']}`. Holds `{u['tag']}` and the switch `{u['switch']}`.")]
+    if u['css']:
+        own.append(('Stylesheet', f"`{u['css']}` (every rule under `html body.{u['cls']}`)."))
+    own += [('Manifest', 'The entries naming ' + ('those files' if len(files) > 1 else 'that file') + ", after the previous unit's."),
+            ('Shared block', f"`src/sheet/210-test-seam-and-init.js`, block `{u['slug']}` (a guarded `Object.assign`), before the Init line."),
+            ('Registry', 'Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`.')]
+    rows = '\n'.join(f'| {k} | {v} |' for k, v in own)
+    needs = '\n'.join('- ' + x for x in d['needs']) or '- Nothing outside the trunk.'
+    needed = '\n'.join('- ' + x for x in d['needed_by']) or '- None.'
+    rollback = f"""# Removing {u['folder']}
+
+{u['id']} is one independently removable unit of Phase 17 (Part H), the Combat tab: {u['note']}.
+
+- **Marker:** `PART H PHASE {u['id']}`.
+- **Tag:** `{u['tag']}`.
+- **Switch:** `{u['switch']}`.
+
+## What it owns
+
+| Kind | Item |
+|---|---|
+{rows}
+
+{'It adds the save field noted below and no storage key.' if u['id'] in ('17.5', '17.7') else 'It adds no save field and no storage key.'} Its names: `{u['switch']}`, `{u['tag']}`, `{u['cls']}`, {d['names']}.
+
+## How to remove it
+
+1. Copy the Phase 0 tree to an external scratch folder (never the live tree).
+2. From this folder, run `python -B qa/remove-phase.py <scratch copy>` (later units come off first, through the removal
+   chain registry).
+3. Run the scratch copy's `build/recombine.py --verify`.
+
+**Switching it off instead:** set `{u['switch']} = false` in its fragment. Nothing installs and the sheet is as before{', except as noted under Dependencies' if d['needed_by'] else ''}.
+{chr(10) + '**A save made with it** keeps its field; without the unit the sheet ignores it (a weapon saved as owned loads as an ordinary weapon row).' + chr(10) if u['id'] == '17.5' else ''}{chr(10) + '**A save made with it** keeps `f_armour177`; without the unit the sheet ignores it and the Armor & TN fields carry the worn armour as before.' + chr(10) if u['id'] == '17.7' else ''}
+## Dependencies (declared)
+
+- **Trunk:** {d['trunk']}.
+
+**What it needs from other removable work:**
+
+{needs}
+
+**Who depends on this unit:**
+
+{needed}
+"""
+    if d.get('extra'):
+        rollback += '\n' + d['extra']
+    (folder / 'README.md').write_bytes(readme.encode('utf-8'))
+    (folder / 'ROLLBACK.md').write_bytes(rollback.encode('utf-8'))
+    print('wrote', u['id'], n)
