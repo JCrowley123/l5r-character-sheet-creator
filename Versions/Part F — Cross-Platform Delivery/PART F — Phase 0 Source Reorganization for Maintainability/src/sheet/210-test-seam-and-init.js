@@ -1172,6 +1172,9 @@
   // PART H PHASE 17.6 BEGIN hand-slots-seam
   if(typeof HS176 === 'object' && HS176) Object.assign(window.__L5R_TEST__, {HS176, HAND_SLOTS_ENABLED});
   // END HS176 hand-slots-seam
+  // PART H PHASE 17.7 BEGIN armour-type-seam
+  if(typeof AR177 === 'object' && AR177) Object.assign(window.__L5R_TEST__, {AR177, ARMOUR_TYPE_ENABLED});
+  // END AR177 armour-type-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

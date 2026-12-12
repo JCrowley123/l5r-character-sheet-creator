@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "42ca98f42510bcee0dba863ec63dcba81e3a86b881598fc8f8a1fd29d08bf35c",
+  "expect_sha256": "c0d29e34cd99bd11efcbf6e087663bbe71753476c1bd1bcde9c867e51c4400d4",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -230,6 +230,7 @@
     { "file": "src/css/1184-kata-kiho-in-list.css", "note": "PART H PHASE 17.3 - Phase 17 (Combat tab) 17.3, Kata (Simple, Activate) and Kiho (Free, Use) in the Actions card" },
     { "file": "src/css/1185-owned-equipped.css", "note": "PART H PHASE 17.5 - Phase 17 (Combat tab) 17.5, the Equipment page shows what you own and what you have equipped; only equipped weapons reach Combat" },
     { "file": "src/css/1186-hand-slots.css", "note": "PART H PHASE 17.6 - Phase 17 (Combat tab) 17.6, Main hand and Off hand slots decide what you hold; a bow takes both hands" },
+    { "file": "src/css/1187-armour-type.css", "note": "PART H PHASE 17.7 - Phase 17 (Combat tab) 17.7, armour you own has a type (Light, Heavy, Other) and the sheet applies it (audit question 8)" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -628,6 +629,7 @@
     { "file": "src/sheet/209.9999999999999999999999204-feat-move-in-list.js", "note": "PART H PHASE 17.4 - Phase 17 (Combat tab) 17.4, Free and Simple Move with your distances (audit question 9)" },
     { "file": "src/sheet/209.9999999999999999999999205-feat-owned-equipped.js", "note": "PART H PHASE 17.5 - Phase 17 (Combat tab) 17.5, the Equipment page shows what you own and what you have equipped; only equipped weapons reach Combat" },
     { "file": "src/sheet/209.9999999999999999999999206-feat-hand-slots.js", "note": "PART H PHASE 17.6 - Phase 17 (Combat tab) 17.6, Main hand and Off hand slots decide what you hold; a bow takes both hands" },
+    { "file": "src/sheet/209.9999999999999999999999207-feat-armour-type.js", "note": "PART H PHASE 17.7 - Phase 17 (Combat tab) 17.7, armour you own has a type (Light, Heavy, Other) and the sheet applies it (audit question 8)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
