@@ -157,6 +157,11 @@ check, one section per unit with Pass / Fail / Not run per device and a Decision
 Device Round Checklist**, https://claude.ai/artifact/KDRyfpx3sGLRYfCH1mhgpZ, 56 checks (9 optional). `DEVICE-CHECKS.md`
 only mirrors it. Each of the nine "built differently" points above is a note under its unit's Decision.
 
+The owner found the first version did not match the agreed format (it followed Phase 16's checklist, which had
+drifted from the standard), so the same day it was rewritten in place to 15b group 4's: a short intro, the standard's
+three-sentence How to check, each "compared with" a link, one-line checks with no full stop, "(optional)" at the end,
+"(on the laptop: mark Not run)" on a one-device row, and short notes. The checks, their numbers and the link stay the same.
+
 - **Previews.** One branch per unit, each holding every unit up to its own (`qa/build/previews.py`, Phase 16's, which
   checks each build against `stages.json`): `claude/p17-1` … `claude/p17-10`, served at
   `https://claude-p17-<n>.l5r-character-sheet-creator.pages.dev/` (all within Cloudflare's 28-character address).
