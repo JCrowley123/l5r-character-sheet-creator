@@ -165,6 +165,8 @@ three-sentence How to check, each "compared with" a link, one-line checks with n
 - **Previews.** One branch per unit, each holding every unit up to its own (`qa/build/previews.py`, Phase 16's, which
   checks each build against `stages.json`): `claude/p17-1` … `claude/p17-10`, served at
   `https://claude-p17-<n>.l5r-character-sheet-creator.pages.dev/` (all within Cloudflare's 28-character address).
+  Checked 12 December 2026 once deployed: each address serves its stage build plus the deploy's own 6,777 bytes
+  (17.1 18,041,347 … 17.10 18,132,633), and holds the markers of units 17.1 to 17.n and none after.
 - **Test characters** (`qa/device/`, made by `qa/device/make-characters.cjs` with Phase 16's live build `3d01ae23`, so
   they load in every preview the way a player's own saved character does): **P17 Mirumoto Kenji.json**, the design
   board's Mirumoto with the Kata Striking as Fire and 20 Willow Leaf arrows; **P17 Kuni Shugenja (dense).json**, the
