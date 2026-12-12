@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "eb33f00715b2456a0d77fd4ec72f14f356c63eb96d4128edd8f0dcd537705be7",
+  "expect_sha256": "343d369be39c890b8bdbcc9acb8b3a4476514a9d9f2b355fc7432a66c9c77fb6",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -227,12 +227,6 @@
     { "file": "src/css/1180-initiative-bonuses.css", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/css/1181-character-picture.css", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
     { "file": "src/css/1182-actions-card.css", "note": "PART H PHASE 17.1 - Phase 17 (Combat tab) 17.1, one Actions card on the Combat page: your weapons, Skills, Guard and the Void spends, by kind of action" },
-    { "file": "src/css/1184-kata-kiho-in-list.css", "note": "PART H PHASE 17.3 - Phase 17 (Combat tab) 17.3, Kata (Simple, Activate) and Kiho (Free, Use) in the Actions card" },
-    { "file": "src/css/1185-owned-equipped.css", "note": "PART H PHASE 17.5 - Phase 17 (Combat tab) 17.5, the Equipment page shows what you own and what you have equipped; only equipped weapons reach Combat" },
-    { "file": "src/css/1186-hand-slots.css", "note": "PART H PHASE 17.6 - Phase 17 (Combat tab) 17.6, Main hand and Off hand slots decide what you hold; a bow takes both hands" },
-    { "file": "src/css/1187-armour-type.css", "note": "PART H PHASE 17.7 - Phase 17 (Combat tab) 17.7, armour you own has a type (Light, Heavy, Other) and the sheet applies it (audit question 8)" },
-    { "file": "src/css/1188-raises.css", "note": "PART H PHASE 17.8 - Phase 17 (Combat tab) 17.8, Raises and manoeuvres chosen in a weapon attack's roll window, capped by the Void Ring" },
-    { "file": "src/css/1189-hit-or-miss.css", "note": "PART H PHASE 17.9 - Phase 17 (Combat tab) 17.9, the attack result: called Raises shown under the total, then Hit (rolls damage) or Miss" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -627,14 +621,6 @@
     { "file": "src/sheet/209.99999999999999999999991-feat-character-picture.js", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
     { "file": "src/sheet/209.9999999999999999999999201-feat-actions-card.js", "note": "PART H PHASE 17.1 - Phase 17 (Combat tab) 17.1, one Actions card on the Combat page: your weapons, Skills, Guard and the Void spends, by kind of action" },
     { "file": "src/sheet/209.9999999999999999999999202-feat-spells-in-list.js", "note": "PART H PHASE 17.2 - Phase 17 (Combat tab) 17.2, a caster's spells in the Actions card, each with Cast" },
-    { "file": "src/sheet/209.9999999999999999999999203-feat-kata-kiho-in-list.js", "note": "PART H PHASE 17.3 - Phase 17 (Combat tab) 17.3, Kata (Simple, Activate) and Kiho (Free, Use) in the Actions card" },
-    { "file": "src/sheet/209.9999999999999999999999204-feat-move-in-list.js", "note": "PART H PHASE 17.4 - Phase 17 (Combat tab) 17.4, Free and Simple Move with your distances (audit question 9)" },
-    { "file": "src/sheet/209.9999999999999999999999205-feat-owned-equipped.js", "note": "PART H PHASE 17.5 - Phase 17 (Combat tab) 17.5, the Equipment page shows what you own and what you have equipped; only equipped weapons reach Combat" },
-    { "file": "src/sheet/209.9999999999999999999999206-feat-hand-slots.js", "note": "PART H PHASE 17.6 - Phase 17 (Combat tab) 17.6, Main hand and Off hand slots decide what you hold; a bow takes both hands" },
-    { "file": "src/sheet/209.9999999999999999999999207-feat-armour-type.js", "note": "PART H PHASE 17.7 - Phase 17 (Combat tab) 17.7, armour you own has a type (Light, Heavy, Other) and the sheet applies it (audit question 8)" },
-    { "file": "src/sheet/209.9999999999999999999999208-feat-raises.js", "note": "PART H PHASE 17.8 - Phase 17 (Combat tab) 17.8, Raises and manoeuvres chosen in a weapon attack's roll window, capped by the Void Ring" },
-    { "file": "src/sheet/209.9999999999999999999999209-feat-hit-or-miss.js", "note": "PART H PHASE 17.9 - Phase 17 (Combat tab) 17.9, the attack result: called Raises shown under the total, then Hit (rolls damage) or Miss" },
-    { "file": "src/sheet/209.9999999999999999999999210-feat-ranged-in-list.js", "note": "PART H PHASE 17.10 - Phase 17 (Combat tab) 17.10, a bow's arrows in the Actions card, greyed in Full Attack with the reason" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
