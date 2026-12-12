@@ -77,7 +77,7 @@ unit(id='17.9', folder='17.9 — Hit or Miss', tag='HM179', switch='HIT_OR_MISS_
      js=J + '09-feat-hit-or-miss.js', css='src/css/1189-hit-or-miss.css',
      note='the attack result: called Raises shown under the total, then Hit (rolls damage) or Miss', release='17a')
 unit(id='17.10', folder='17.10 — Ranged in the List', tag='RG1710', switch='RANGED_IN_LIST_ENABLED', short='ranged-in-list',
-     js=J + '10-feat-ranged-in-list.js', css='src/css/1190-ranged-in-list.css',
+     js=J + '10-feat-ranged-in-list.js', css=None,
      note="a bow's arrows in the Actions card, greyed in Full Attack with the reason", release='17a')
 
 
