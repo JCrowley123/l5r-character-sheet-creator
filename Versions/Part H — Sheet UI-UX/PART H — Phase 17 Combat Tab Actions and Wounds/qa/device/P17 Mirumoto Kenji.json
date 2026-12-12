@@ -1,0 +1,312 @@
+{
+ "schemaVersion": 7,
+ "fields": {
+  "f_ancestor": "",
+  "f_name": "P17 Mirumoto Kenji",
+  "f_clan": "Dragon",
+  "f_family": "Mirumoto",
+  "f_school": "Mirumoto Bushi",
+  "f_gender": "",
+  "f_rank": "1",
+  "f_insightRank": "1",
+  "f_insightPts": "108",
+  "f_insightToNextRank": "42",
+  "f_insightBonus": "0",
+  "f_age": "",
+  "f_taint": "0",
+  "f_schoolsData": "[{\"name\":\"Mirumoto Bushi\",\"frozen\":false,\"frozenRank\":null,\"floorRank\":1,\"anchorInsightRank\":0}]",
+  "f_advancedSchoolData": "",
+  "f_familyApplied": "{\"family\":\"Mirumoto\",\"trait\":\"Agility\",\"amount\":1}",
+  "f_schoolApplied": "{\"school\":\"Mirumoto Bushi\",\"trait\":\"Stamina\",\"amount\":1,\"skillGrants\":[{\"name\":\"Defense\",\"createdRow\":true},{\"name\":\"Iaijutsu\",\"createdRow\":true},{\"name\":\"Kenjutsu\",\"createdRow\":true},{\"name\":\"Lore: Shugenja\",\"createdRow\":true},{\"name\":\"Meditation\",\"createdRow\":true},{\"name\":\"Lore: Theology\",\"createdRow\":true}],\"affinity\":null,\"deficiencyElement\":null,\"monk\":null}",
+  "f_schoolAffinity": "",
+  "f_schoolDeficiencyElement": "",
+  "f_schoolTechGranted": "{\"school\":\"Mirumoto Bushi\",\"techs\":[\"Way of the Dragon\"]}",
+  "f_monkKihoElement": "",
+  "f_pathTaken": "{}",
+  "f_monkSpecialisation": "",
+  "f_honorRank": "4",
+  "f_honorPts": "5",
+  "f_gloryRank": "1",
+  "f_gloryPts": "0",
+  "f_statusRank": "1",
+  "f_statusPts": "0",
+  "f_xpTotal": "40",
+  "f_xpAdjust": "0",
+  "f_xpSpent": "12",
+  "f_xpRemain": "28",
+  "f_woundMultiplier": "2",
+  "f_setRuleOverrides": "",
+  "f_armorName": "Light Armor",
+  "f_armorTN": "5",
+  "f_armorRed": "3",
+  "f_baseTN": "15",
+  "f_currentTN": "22",
+  "f_initiative": "3k2",
+  "f_woundsTaken": "0",
+  "f_koku": "0",
+  "f_bu": "0",
+  "f_zeni": "0",
+  "f_appearance": "",
+  "f_personality": "",
+  "f_history": "",
+  "f_notes": ""
+ },
+ "rings": {
+  "air": "2",
+  "earth": "2",
+  "fire": "2",
+  "water": "2",
+  "void": "2"
+ },
+ "traits": {
+  "reflexes": "2",
+  "awareness": "2",
+  "stamina": "3",
+  "willpower": "2",
+  "agility": "3",
+  "intelligence": "2",
+  "strength": "2",
+  "perception": "2"
+ },
+ "traitsFree": {
+  "reflexes": "2",
+  "awareness": "2",
+  "stamina": "3",
+  "willpower": "2",
+  "agility": "3",
+  "intelligence": "2",
+  "strength": "2",
+  "perception": "2"
+ },
+ "voidFree": "2",
+ "voidCurrent": "2",
+ "spellUsed": {
+  "air": "0",
+  "earth": "0",
+  "fire": "0",
+  "water": "0",
+  "void": "0"
+ },
+ "spellBonusUsed": "0",
+ "skills": [
+  {
+   "name": "Defense",
+   "trait": "Reflexes",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Iaijutsu",
+   "trait": "Reflexes",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Kenjutsu",
+   "trait": "Agility",
+   "rank": "3",
+   "emph": "Katana",
+   "freeEmph": "Katana",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Lore: Shugenja",
+   "trait": "Intelligence",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Meditation",
+   "trait": "Void",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  },
+  {
+   "name": "Lore: Theology",
+   "trait": "Intelligence",
+   "rank": "1",
+   "emph": "",
+   "freeEmph": "",
+   "school": true,
+   "freeFloor": "1"
+  }
+ ],
+ "weapons": [
+  {
+   "name": "Katana",
+   "roll": "6k3",
+   "dmg": "6k2",
+   "size": "Medium",
+   "notes": "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).",
+   "key": "Katana",
+   "skill": "Kenjutsu",
+   "dmgRoll": "6",
+   "dmgKeep": "2",
+   "keywords": "Samurai",
+   "manualAttack": false,
+   "manualDamage": false,
+   "arrowType": "",
+   "hand": "main"
+  },
+  {
+   "name": "Wakizashi",
+   "roll": "6k3",
+   "dmg": "5k2",
+   "size": "Medium",
+   "notes": "May be thrown up to 20 feet.",
+   "key": "Wakizashi",
+   "skill": "Kenjutsu",
+   "dmgRoll": "5",
+   "dmgKeep": "2",
+   "keywords": "Samurai",
+   "manualAttack": false,
+   "manualDamage": false,
+   "arrowType": "",
+   "hand": "off"
+  },
+  {
+   "name": "Yumi",
+   "roll": "2k2",
+   "dmg": "4k2",
+   "size": "Large",
+   "notes": "+10 to the TN of all attack rolls if used from horseback.",
+   "key": "Yumi",
+   "skill": "Kyujutsu",
+   "dmgRoll": "4",
+   "dmgKeep": "2",
+   "keywords": "",
+   "manualAttack": false,
+   "manualDamage": false,
+   "arrowType": "",
+   "hand": "main"
+  }
+ ],
+ "equip": [
+  {
+   "name": "Light Armor",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "Sturdy Clothing",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "Daisho",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "any 1 weapon",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "Traveling Pack",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "5 koku",
+   "qty": "1",
+   "notes": "Starting outfit",
+   "schoolGranted": "Mirumoto Bushi"
+  },
+  {
+   "name": "Arrows — Willow Leaf",
+   "qty": "20",
+   "notes": "",
+   "schoolGranted": ""
+  }
+ ],
+ "adv": [],
+ "disadv": [],
+ "tech": [
+  {
+   "name": "Way of the Dragon",
+   "cost": "0",
+   "desc": "[School Technique — Rank 1, Mirumoto Bushi] Wielding katana and wakizashi together (Niten) removes dual-wield penalties and adds your School Rank to Armor TN, stacking with the normal two-weapon bonus; you may also raise or lower the TN of a spell cast at you by 5.",
+   "spellElement": "",
+   "spellMastery": "",
+   "spellKeywords": "",
+   "spellIsMaho": false,
+   "isMemorised": false,
+   "memorisationXpCost": ""
+  },
+  {
+   "name": "Striking as Fire",
+   "cost": "3",
+   "desc": "[Kata — Fire 3] Full Attack Stance: add your Fire Ring to one attack roll per round.",
+   "spellElement": "",
+   "spellMastery": "",
+   "spellKeywords": "",
+   "spellIsMaho": false,
+   "isMemorised": false,
+   "memorisationXpCost": ""
+  },
+  {
+   "name": "Soul of the Four Winds",
+   "cost": "4",
+   "desc": "[Kiho — Air 4, Internal] Armor TN increases by your Insight Rank plus your Air Ring while active. Activation: Void Point (Free Action), or Meditation / Void vs. TN 15 (Complex Action) or TN 30 (Simple Action).",
+   "spellElement": "",
+   "spellMastery": "",
+   "spellKeywords": "",
+   "spellIsMaho": false,
+   "isMemorised": false,
+   "memorisationXpCost": ""
+  }
+ ],
+ "spellBonusUsedVisual": {
+  "air": "0",
+  "earth": "0",
+  "fire": "0",
+  "water": "0",
+  "void": "0"
+ },
+ "auditLog": [
+  {
+   "at": "2026-12-11T23:27:51.065Z",
+   "what": "Honor",
+   "from": "5.0",
+   "to": "4.5"
+  },
+  {
+   "at": "2026-12-11T23:27:51.065Z",
+   "what": "School",
+   "from": "",
+   "to": "Mirumoto Bushi"
+  },
+  {
+   "at": "2026-12-11T23:27:51.065Z",
+   "what": "Technique added",
+   "from": null,
+   "to": "Way of the Dragon"
+  },
+  {
+   "at": "2026-12-11T23:27:52.719Z",
+   "what": "XP spent",
+   "from": "0",
+   "to": "5"
+  }
+ ],
+ "schoolReviewVersion": 1
+}
