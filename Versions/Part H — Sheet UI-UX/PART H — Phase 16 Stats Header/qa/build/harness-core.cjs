@@ -342,8 +342,19 @@ SECTIONS['16.8'] = async (b, sheet, check) => {
   const added = await p.evaluate(() => { const sel = document.getElementById('weaponQuickAdd');
     sel.value = 'Nagamaki'; sel.dispatchEvent(new Event('change', {bubbles: true}));
     window.__L5R_TEST__.recalcAll(); return [...document.querySelectorAll('#weaponsBody tr .wp-skill')].some(e => e.value === 'Polearms'); });
+  // Phase 17 (Part H), unit 17.5 (declared in its ROLLBACK.md): only a HELD polearm counts. While 17.5 is installed and
+  // the new Nagamaki is only owned (17.6 keeps a new weapon owned when the main hand is full), there is no bonus yet; it
+  // is then equipped as a player does (Equip on its owned row, the main hand if asked) and the bonus must follow.
+  const held = await p.evaluate(async () => { const T = window.__L5R_TEST__, O = T.OE175;
+    if (!(O && O.installed)) return null;
+    const tr = O.rows().find(t => O.name(t) === 'Nagamaki'); if (!tr) return {found: false};
+    const was = O.isEquipped(tr);
+    const before = T.getPreRollModifiers(T.makeRollContext(T.ROLL_KINDS.INITIATIVE, {traitValue: 3, insightRank: 2})).filter(m => m.source === 'polearms').length;
+    if (!was) { O.equip(tr); const c = document.querySelector('.hs176-choice[data-choice="main"]'); if (c) c.click(); T.recalcAll(); }
+    return {found: true, was, before, now: O.isEquipped(tr)}; });
   m = await ini();
-  check('IB168-POLEARMS-ROUND-1', noPole === 0 && added && m.length === 1 && m[0].s === 'polearms' && m[0].t === 5, {noPole, added, m});
+  check('IB168-POLEARMS-ROUND-1', noPole === 0 && added && (held === null || (held.found && held.now && (held.was || held.before === 0))) &&
+    m.length === 1 && m[0].s === 'polearms' && m[0].t === 5, {noPole, added, held, m});
   // Two bonuses at once: one line each, in the order they apply.
   await p.evaluate(() => { const rows = [...document.querySelectorAll('#skillsBody tr')].filter(tr => tr.querySelector('.sk-name') && tr.querySelector('.sk-rank'));
     const tr = rows.reverse().find(tr => tr.querySelector('.sk-name').value !== 'Polearms');

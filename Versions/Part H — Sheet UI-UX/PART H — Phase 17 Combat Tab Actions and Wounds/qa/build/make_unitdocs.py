@@ -64,7 +64,16 @@ D = {
    names='`#oe175Equipped`, `#oe175Owned` and the `oe175-*` classes; the save field `weapons[i].equipped`; the API `OE175.slotLines`, `OE175.slotDecorators`, `OE175.equip`, `OE175.button`, `OE175.slotLine`',
    trunk='`#weaponsDetails` (moved), `#weaponsBody`, `#weaponsTable`, `#weaponQuickAdd`, `collectData()`, `makeWeaponRow()`, `weaponRows()`, `recalcAll()`, `setStatus()`, the carousel\'s `goToTab()`',
    needs=['Soft: 17.1 (`AC171.weaponFilter`, `handsTarget`), guarded; without 17.1 it still installs.', 'Soft: Phase 16.8 (`IB168.polearmListed` is replaced with an equipped-only test), guarded; without 16.8 nothing is replaced.'],
-   needed_by=['17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.']),
+   needed_by=['17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.'],
+   extra="""## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.OE175.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Check | With this unit installed, the check requires |
+|---|---|---|
+| Phase 16 (Part H), unit 16.8, `qa/build/harness-core.cjs` (run by `initiative-bonuses-harness.cjs`) | `IB168-POLEARMS-ROUND-1` | the added Nagamaki gives no bonus while only owned; equipped as a player does (Equip, the main hand if asked), it gives Polearms 3's +5 in Round 1, as before |
+"""),
  '17.6': dict(card='round 2 card 2',
    sees="Equipped shows a Main hand line and an Off hand line, each with Change (a window listing your weapons and Empty hand). A bow, or a weapon the library calls two-handed, takes both hands (\"Both hands — Yumi takes both hands\"). Equip puts a weapon in a free hand, or asks which to replace when both are full. The Hand box in the Weapons table is hidden: the slots set it.",
    built="Replaces 17.5's `slotLines` and `equip` by property. Placing a weapon sets the row's own `.wp-hand` select and its equipped flag, puts away whatever the hand held, and refreshes. A save loads as saved: a weapon whose hand is already taken loads as owned (an older save with every weapon in the main hand never starts dual-wielding). Something that still sets the hidden Hand box places that weapon.",

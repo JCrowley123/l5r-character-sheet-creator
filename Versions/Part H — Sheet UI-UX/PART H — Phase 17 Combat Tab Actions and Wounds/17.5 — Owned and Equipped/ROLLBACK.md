@@ -41,3 +41,12 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
 **Who depends on this unit:**
 
 - 17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.OE175.installed`); if not, it runs exactly as
+before. None is relaxed.
+
+| Harness | Check | With this unit installed, the check requires |
+|---|---|---|
+| Phase 16 (Part H), unit 16.8, `qa/build/harness-core.cjs` (run by `initiative-bonuses-harness.cjs`) | `IB168-POLEARMS-ROUND-1` | the added Nagamaki gives no bonus while only owned; equipped as a player does (Equip, the main hand if asked), it gives Polearms 3's +5 in Round 1, as before |
