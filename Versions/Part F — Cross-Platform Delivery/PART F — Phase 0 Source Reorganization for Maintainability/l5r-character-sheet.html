@@ -9413,6 +9413,128 @@ html body.kk173-on .kk173-way small {
   opacity: .8;
 }
 
+/* PART H PHASE 17.5 — Phase 17, unit 17.5: the Equipment page's Equipped and Weapons you own cards (the step 3 board's
+   round 1 card 6, drawn from the sheet's own styles): framed cards with a red small-capitals heading, lines with a
+   small-capitals label, the item in the sheet's serif with a grey line under it, and ghost buttons; a red hand badge on
+   an equipped weapon. The Weapons card moved here keeps its own look. Every rule waits for body.oe175-on. */
+html body.oe175-on .oe175-card {
+  border: 1px solid var(--car-hairline, var(--line));
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 10px 0;
+  background: rgba(255, 255, 255, .25);
+}
+html body.oe175-on .oe175-head {
+  margin-bottom: 4px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #8f2e24;
+}
+html body.oe175-on .oe175-slot,
+html body.oe175-on .oe175-own {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.oe175-on .oe175-k {
+  flex: none;
+  width: 74px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+html body.oe175-on .oe175-nm {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 17px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+html body.oe175-on .oe175-nm small {
+  display: block;
+  margin-top: 2px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+html body.oe175-on .oe175-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #8f2e24;
+  color: #fff;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+html body.oe175-on .oe175-btn {
+  flex: none;
+  min-height: 40px;
+}
+html body.oe175-on .oe175-add {
+  margin-top: 10px;
+}
+html body.oe175-on .oe175-note {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+@media print {
+  html body.oe175-on #oe175Equipped,
+  html body.oe175-on #oe175Owned {
+    display: none;
+  }
+}
+
+/* PART H PHASE 17.6 — Phase 17, unit 17.6: the hand slots. The Weapons table's Hand drop-down is hidden (the slots set
+   it); the Change and Equip windows list their choices as full-width buttons with a grey second line, the current one
+   drawn in ink. Every rule waits for body.hs176-on. */
+html body.hs176-on #weaponsBody .wp-hand-row {
+  display: none !important;
+}
+html body.hs176-on .hs176-pick {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 12px;
+  white-space: normal;
+}
+html body.hs176-on .hs176-choice {
+  min-height: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  text-align: left;
+}
+html body.hs176-on .hs176-choice small {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: .8;
+}
+html body.hs176-on .hs176-choice.hs176-current {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -64425,6 +64547,470 @@ return fontkitCache=module.exports;}
   if(MOVE_IN_LIST_ENABLED) MV174.install();
   // ============ END PART H PHASE 17.4 MV174 ============
 
+  // ============ PART H PHASE 17.5 — OWNED AND EQUIPPED ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.5, approved by the owner on 12 December 2026 (the step 3
+  // board, round 1 card 6): the Equipment page shows what you own and what you have equipped, and only equipped
+  // weapons reach the Combat page.
+  //   Equipment opens with an Equipped card (each equipped weapon, by hand, with its dice and size), then Weapons you
+  //   own (each with its Skill and size, a hand badge when equipped, and Equip or Unequip; + Add Weapon), then the
+  //   Weapons card itself, moved here from Combat and closed, where a weapon's name, Skill and notes are changed.
+  //   Belongings and money stay below as today.
+  //   Each weapon row keeps a flag (data-oe175: 1 equipped, 0 owned only), saved as "equipped" on the row in the save.
+  //   A save from before this unit has no flag: every weapon loads equipped, exactly as today. A new weapon starts
+  //   equipped. An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and of everything that
+  //   reads which weapons are held: dual-wielding (Part C Feature 7's weaponRows) and Phase 16.8's Polearms bonus
+  //   "while held" (its polearmListed, wrapped by property). Unit 17.6 adds the hand slots.
+  // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this page. Without 17.1 this unit installs nothing.
+  const OWNED_EQUIPPED_ENABLED = true;
+
+  const OE175 = (function(){
+    const api = {installed: false, box: null, owned: null, slotDecorators: [], renders: 0, scheduled: false, signature: ''};
+    api.enabled = function(){
+      return OWNED_EQUIPPED_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true &&
+        !!document.getElementById('weaponsDetails') && !!document.getElementById('equipTable') &&
+        typeof makeWeaponRow === 'function' && typeof collectData === 'function' && typeof applyData === 'function';
+    };
+    api.rows = function(){ return Array.from(document.querySelectorAll('#weaponsBody tr')); };
+    api.isEquipped = function(tr){ return !!tr && tr.dataset.oe175 !== '0'; };
+    api.equipped = function(){ return api.rows().filter(api.isEquipped); };
+    const val = function(tr, sel){ const e = tr.querySelector(sel); return e ? String(e.value || '').trim() : ''; };
+    const dice = function(tr, sel){
+      const e = tr.querySelector(sel);
+      if(!e) return '';
+      const v = String(e.value || '').trim();
+      if(v) return v;
+      const ph = String(e.placeholder || '').trim();
+      return /^auto$/i.test(ph) ? '' : ph;
+    };
+    api.name = function(tr){ return val(tr, '.wp-name') || 'Unnamed weapon'; };
+    api.hand = function(tr){ return (typeof getRowHand === 'function') ? getRowHand(tr) : 'main'; };
+    api.handLabel = function(tr){ return api.hand(tr) === 'off' ? 'Off hand' : 'Main hand'; };
+    // "6k3 attack · 6k2 damage · Medium" (Equipped) and "Kenjutsu · Medium" (Weapons you own).
+    api.diceLine = function(tr){
+      return [dice(tr, '.wp-roll') ? dice(tr, '.wp-roll') + ' attack' : '', dice(tr, '.wp-dmg') ? dice(tr, '.wp-dmg') + ' damage' : '',
+        val(tr, '.wp-size')].filter(Boolean).join(' · ');
+    };
+    api.ownLine = function(tr){ return [val(tr, '.wp-skill'), val(tr, '.wp-size')].filter(Boolean).join(' · '); };
+
+    api.set = function(tr, on){
+      if(!tr) return false;
+      tr.dataset.oe175 = on ? '1' : '0';
+      if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows();
+      if(typeof recalcAll === 'function') recalcAll();
+      api.render();
+      return true;
+    };
+    api.equip = function(tr){ return api.set(tr, true); };
+    api.unequip = function(tr){ return api.set(tr, false); };
+
+    // ---- Drawing ----
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    api.button = function(text, fn, label){
+      const b = el('button', 'ghost oe175-btn', text);
+      b.type = 'button';
+      if(label) b.setAttribute('aria-label', label);
+      b.addEventListener('click', function(e){ e.preventDefault(); fn(); });
+      return b;
+    };
+    // One Equipped line: a small-capitals label, the item (name and a grey line), and the line's own buttons.
+    api.slotLine = function(key, label, name, sub, buttons){
+      const line = el('div', 'oe175-slot');
+      line.dataset.slot = key;
+      line.appendChild(el('span', 'oe175-k', label));
+      const nm = el('div', 'oe175-nm', name);
+      if(sub) nm.appendChild(el('small', '', sub));
+      line.appendChild(nm);
+      (buttons || []).forEach(function(b){ line.appendChild(b); });
+      return line;
+    };
+    // The Equipped card's lines. Unit 17.6 replaces the weapon lines with its two hand slots; unit 17.7 adds Worn.
+    api.slotLines = function(){
+      const eq = api.equipped();
+      if(!eq.length) return [api.slotLine('none', 'Weapons', 'Nothing equipped', 'Equip a weapon below to use it on Combat', [])];
+      return eq.map(function(tr, i){
+        return api.slotLine('weapon-' + i, api.handLabel(tr), api.name(tr), api.diceLine(tr),
+          [api.button('Unequip', function(){ api.unequip(tr); }, 'Unequip ' + api.name(tr))]);
+      });
+    };
+    api.notes = function(){
+      const out = [];
+      const eq = api.equipped();
+      if(eq.length >= 2 && typeof isDualWieldActive === 'function' && isDualWieldActive()){
+        const off = eq.find(function(tr){ return api.hand(tr) === 'off'; });
+        const ex = off ? off.querySelector('.wp-link-note .wp-note-exempt') : null;
+        const m = ex ? /waived by (.+)$/.exec(ex.textContent.trim()) : null;
+        out.push('Two weapons equipped: the sheet works out dual-wielding from them' + (m ? ' (' + m[1] + ' applies).' : '.'));
+      }
+      out.push('Only what is equipped appears on Combat.');
+      return out;
+    };
+    api.ownedRow = function(tr, i){
+      const on = api.isEquipped(tr);
+      const row = el('div', 'oe175-own' + (on ? ' oe175-on' : ''));
+      row.dataset.index = String(i);
+      const nm = el('div', 'oe175-nm', api.name(tr));
+      if(on) nm.appendChild(el('span', 'oe175-badge', api.handLabel(tr)));
+      const sub = api.ownLine(tr);
+      if(sub) nm.appendChild(el('small', '', sub));
+      row.appendChild(nm);
+      row.appendChild(on ? api.button('Unequip', function(){ api.unequip(tr); }, 'Unequip ' + api.name(tr))
+                         : api.button('Equip', function(){ api.equip(tr); }, 'Equip ' + api.name(tr)));
+      return row;
+    };
+    api.addWeapon = function(){
+      const card = document.getElementById('weaponsDetails');
+      if(card) card.open = true;
+      const q = document.getElementById('weaponQuickAdd');
+      if(q){ q.scrollIntoView({block: 'center', behavior: 'smooth'}); try { q.focus({preventScroll: true}); } catch(e){ q.focus(); } }
+    };
+    api.render = function(){
+      if(!api.installed) return false;
+      const rows = api.rows();
+      const s = rows.map(function(tr){
+        return [api.name(tr), api.isEquipped(tr) ? 1 : 0, api.hand(tr), api.diceLine(tr), api.ownLine(tr),
+          (tr.querySelector('.wp-link-note .wp-note-exempt') || {}).textContent || ''].join('~');
+      }).join('|') + '#' + api.slotDecorators.map(function(d){ try { return d.signature ? d.signature() : ''; } catch(e){ return ''; } }).join('|') +
+        '#' + ((typeof isDualWieldActive === 'function' && isDualWieldActive()) ? 1 : 0);
+      if(s === api.signature) return false;
+      api.signature = s;
+      const slots = api.box.querySelector('.oe175-slots');
+      slots.textContent = '';
+      api.slotLines().forEach(function(l){ slots.appendChild(l); });
+      api.slotDecorators.forEach(function(d){ try { d.lines(slots); } catch(e){ /* another unit's line never breaks the card */ } });
+      const notes = api.box.querySelector('.oe175-notes');
+      notes.textContent = '';
+      api.notes().forEach(function(t){ notes.appendChild(el('p', 'oe175-note', t)); });
+      const list = api.owned.querySelector('.oe175-list');
+      list.textContent = '';
+      rows.forEach(function(tr, i){ list.appendChild(api.ownedRow(tr, i)); });
+      if(!rows.length) list.appendChild(el('p', 'oe175-note', 'No weapons yet.'));
+      api.renders++;
+      return true;
+    };
+    api.schedule = function(){
+      if(api.scheduled) return;
+      api.scheduled = true;
+      requestAnimationFrame(function(){ api.scheduled = false; api.render(); });
+    };
+
+    api.build = function(){
+      const page = document.querySelector('.car-page[data-tab-label="Equipment"]:not([data-clone]) .section') ||
+        document.getElementById('equipTable').closest('.section');
+      const h2 = page.querySelector('h2');
+      const card = function(id, title){
+        const c = el('div', 'oe175-card');
+        c.id = id;
+        c.appendChild(el('div', 'oe175-head', title));
+        return c;
+      };
+      const box = card('oe175Equipped', 'Equipped');
+      box.appendChild(el('div', 'oe175-slots'));
+      box.appendChild(el('div', 'oe175-notes'));
+      const owned = card('oe175Owned', 'Weapons you own');
+      owned.appendChild(el('div', 'oe175-list'));
+      const add = api.button('+ Add Weapon', api.addWeapon, 'Add a weapon');
+      add.classList.add('add-row-btn', 'oe175-add');
+      owned.appendChild(add);
+      h2.after(box);
+      box.after(owned);
+      // The Weapons card, moved from Combat as it is (quick add, table, + Add Weapon), closed under Weapons you own.
+      const weapons = document.getElementById('weaponsDetails');
+      weapons.open = false;
+      weapons.classList.add('oe175-weapons');
+      owned.after(weapons);
+      api.box = box;
+      api.owned = owned;
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      // Saved with each weapon; a save from before this unit loads every weapon equipped (no flag means equipped).
+      const previousCollect = collectData;
+      collectData = function(){
+        const data = previousCollect.apply(this, arguments);
+        if(data && Array.isArray(data.weapons)){
+          const rows = api.rows();
+          data.weapons.forEach(function(w, i){ if(w && rows[i]) w.equipped = api.isEquipped(rows[i]); });
+        }
+        return data;
+      };
+      const previousMake = makeWeaponRow;
+      makeWeaponRow = function(data){
+        const tr = previousMake.apply(this, arguments);
+        if(tr) tr.dataset.oe175 = (data && data.equipped === false) ? '0' : '1';
+        return tr;
+      };
+      // Held weapons only: Part C Feature 7's pair, its Armor TN bonus and its penalties never count an owned-only one.
+      if(typeof weaponRows === 'function'){
+        const previousRows = weaponRows;
+        weaponRows = function(){ return previousRows.apply(this, arguments).filter(api.isEquipped); };
+      }
+      // Phase 16.8's Polearms bonus asks whether a polearm is listed; with this unit that means equipped. Its own test, a
+      // row's Skill box or else its library weapon's Skill, over the equipped rows only.
+      if(typeof IB168 === 'object' && IB168 && typeof IB168.polearmListed === 'function'){
+        IB168.polearmListed = function(){
+          return api.equipped().some(function(tr){
+            const box = tr.querySelector('.wp-skill'), key = tr.querySelector('.wp-key');
+            let skill = box ? String(box.value || '').trim() : '';
+            if(!skill && key && typeof findWeapon === 'function'){ const lib = findWeapon(key.value); skill = lib ? lib.skill : ''; }
+            return skill.toLowerCase() === 'polearms';
+          });
+        };
+      }
+      AC171.weaponFilter = api.isEquipped;
+      AC171.handsTarget = function(){
+        const C = window.__L5R_CAROUSEL__;
+        if(C && typeof C.goToTab === 'function') C.goToTab('Equipment');
+        if(api.box) setTimeout(function(){ api.box.scrollIntoView({block: 'start', behavior: 'smooth'}); }, 350);
+      };
+      api.rows().forEach(function(tr){ if(!tr.dataset.oe175) tr.dataset.oe175 = '1'; });
+      document.body.classList.add('oe175-on');
+      api.installed = true;
+      api.render();
+      AC171.signature = '';
+      AC171.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(OWNED_EQUIPPED_ENABLED && OE175.install()){
+    // The cards follow the sheet's refreshes and the Weapons table itself, as the Actions card does (unit 17.1).
+    const oe175After = function(previous){
+      return function(){
+        const result = previous.apply(this, arguments);
+        OE175.render();
+        return result;
+      };
+    };
+    if(typeof recalcAll === 'function') recalcAll = oe175After(recalcAll);
+    const oe175Table = document.getElementById('weaponsTable');
+    if(oe175Table){
+      oe175Table.addEventListener('input', function(){ OE175.schedule(); });
+      oe175Table.addEventListener('change', function(){ OE175.schedule(); });
+    }
+    if(typeof MutationObserver === 'function'){
+      new MutationObserver(function(){ OE175.schedule(); }).observe(document.getElementById('weaponsBody'), {childList: true});
+    }
+  }
+  // ============ END PART H PHASE 17.5 OE175 ============
+
+  // ============ PART H PHASE 17.6 — HAND SLOTS ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.6, approved by the owner on 12 December 2026 (the step 3
+  // board, round 1 card 7): the two hand slots decide which weapons are held.
+  //   The Equipped card shows Main hand and Off hand, each with Change (a window listing the weapons you own, and
+  //   Empty hand). At most one weapon is held in each hand. A two-handed weapon takes both: a bow (it uses arrows), or a
+  //   weapon the sheet's own weapon list calls two-handed (Dai Tsuchi, Ono, Tetsubo, Yari). Holding one empties the off
+  //   hand; choosing an off-hand weapon puts it away.
+  //   Equip (unit 17.5's Weapons you own) puts a weapon in a free hand; with both hands full it asks which to replace.
+  //   The Weapons table's Hand drop-down is hidden: the slots set it. Something that still sets it (an older harness, a
+  //   script) is treated as holding that weapon in that hand.
+  //   A save loads as saved: the first weapon in each hand stays held, a later weapon in a hand already taken loads as
+  //   owned only, and nothing is moved to the other hand (a character that was not dual-wielding never starts to).
+  //   A weapon added later goes to the main hand if it is free, otherwise it is owned only until you equip it.
+  //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Part C Feature 7 always has.
+  // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 17.5 it installs nothing.
+  const HAND_SLOTS_ENABLED = true;
+
+  const HS176 = (function(){
+    const api = {installed: false};
+    api.enabled = function(){
+      return HAND_SLOTS_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed === true &&
+        typeof getRowHand === 'function' && typeof applyData === 'function';
+    };
+    api.entry = function(tr){
+      const key = tr ? tr.querySelector('.wp-key') : null;
+      return (key && typeof findWeapon === 'function') ? findWeapon(key.value) : null;
+    };
+    api.twoHanded = function(tr){
+      const e = api.entry(tr);
+      if(e && typeof weaponUsesAmmo === 'function' && weaponUsesAmmo(e)) return true;
+      if(e && /^two-handed\b/i.test(String(e.notes || ''))) return true;
+      const skill = tr ? tr.querySelector('.wp-skill') : null;
+      return !!skill && /^kyujutsu$/i.test(String(skill.value || '').trim());
+    };
+    api.held = function(hand){
+      return OE175.equipped().find(function(tr){ return getRowHand(tr) === hand; }) || null;
+    };
+    const setHand = function(tr, hand){ const s = tr.querySelector('.wp-hand'); if(s) s.value = hand; };
+    const refresh = function(){
+      if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows();
+      if(typeof recalcAll === 'function') recalcAll();
+      OE175.render();
+    };
+    const say = function(t){ if(typeof setStatus === 'function') setStatus(t); };
+
+    // Hold a weapon in a hand, putting away whatever that leaves no room for.
+    api.place = function(tr, hand){
+      if(!tr) return false;
+      const two = api.twoHanded(tr);
+      hand = two ? 'main' : (hand === 'off' ? 'off' : 'main');
+      const away = [];
+      OE175.equipped().forEach(function(o){
+        if(o === tr) return;
+        const h = getRowHand(o);
+        if(h === hand || (two && h === 'off') || (hand === 'off' && h === 'main' && api.twoHanded(o))){
+          o.dataset.oe175 = '0';
+          away.push(OE175.name(o));
+        }
+      });
+      setHand(tr, hand);
+      tr.dataset.oe175 = '1';
+      refresh();
+      say(OE175.name(tr) + (two ? ' takes both hands' : ' in your ' + (hand === 'off' ? 'off' : 'main') + ' hand') +
+        (away.length ? '; ' + away.join(' and ') + ' put away.' : '.'));
+      return true;
+    };
+    api.empty = function(hand){
+      const tr = api.held(hand);
+      if(!tr) return false;
+      tr.dataset.oe175 = '0';
+      refresh();
+      say(OE175.name(tr) + ' put away.');
+      return true;
+    };
+
+    // ---- The windows: the sheet's own information window, with the choices as buttons above a short line ----
+    api.window = function(title, sub, text, choices){
+      if(typeof populateInfoOverlay !== 'function') return false;
+      populateInfoOverlay(title, sub, text);
+      const body = document.getElementById('stanceInfoBody');
+      if(!body) return false;
+      const list = document.createElement('div');
+      list.className = 'hs176-pick';
+      choices.forEach(function(c){
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'ghost hs176-choice' + (c.current ? ' hs176-current' : '');
+        b.dataset.choice = c.id;
+        b.textContent = c.label;
+        if(c.sub){ const s = document.createElement('small'); s.textContent = c.sub; b.appendChild(s); }
+        b.addEventListener('click', function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); c.fn(); });
+        list.appendChild(b);
+      });
+      body.prepend(list);
+      return true;
+    };
+    api.change = function(hand){
+      const now = api.held(hand);
+      const mainTwo = hand === 'off' && api.held('main') && api.twoHanded(api.held('main'));
+      const choices = OE175.rows().filter(function(tr){ return hand === 'main' || !api.twoHanded(tr); }).map(function(tr, i){
+        return {id: 'w' + i, label: OE175.name(tr), current: tr === now,
+          sub: [OE175.ownLine(tr), api.twoHanded(tr) ? 'Takes both hands' : ''].filter(Boolean).join(' · '),
+          fn: function(){ api.place(tr, hand); }};
+      });
+      choices.push({id: 'empty', label: 'Empty hand', current: !now && !mainTwo, sub: '', fn: function(){ api.empty(hand); }});
+      return api.window(hand === 'off' ? 'Off hand' : 'Main hand', 'Choose what to hold',
+        mainTwo ? 'Your ' + OE175.name(api.held('main')) + ' takes both hands: holding something here puts it away.' :
+          'One weapon in each hand. A bow, or a weapon the weapon list calls two-handed, takes both hands.', choices);
+    };
+    // Equip from Weapons you own: a free hand, or ask which to replace.
+    api.equip = function(tr){
+      if(!tr) return false;
+      if(api.twoHanded(tr)) return api.place(tr, 'main');
+      const main = api.held('main'), off = api.held('off');
+      if(!main) return api.place(tr, 'main');
+      if(!off && !api.twoHanded(main)) return api.place(tr, 'off');
+      if(api.twoHanded(main)) return api.place(tr, 'main');
+      return api.window('Equip ' + OE175.name(tr), 'Both hands are full', 'Choose which weapon to put away.', [
+        {id: 'main', label: 'Main hand', sub: 'Puts away ' + OE175.name(main), fn: function(){ api.place(tr, 'main'); }},
+        {id: 'off', label: 'Off hand', sub: 'Puts away ' + OE175.name(off), fn: function(){ api.place(tr, 'off'); }}
+      ]);
+    };
+
+    // ---- Settling: at most one held weapon per hand ----
+    // A save loads as saved; a weapon whose hand is already taken loads as owned only. Nothing moves hands.
+    api.settleLoad = function(){
+      const taken = {main: null, off: null};
+      OE175.rows().forEach(function(tr){
+        tr.dataset.hs176 = '1';
+        if(!OE175.isEquipped(tr)) return;
+        const h = getRowHand(tr), two = api.twoHanded(tr);
+        const blocked = taken[h] || (two && (h !== 'main' || taken.off)) || (h === 'off' && taken.main && api.twoHanded(taken.main));
+        if(blocked){ tr.dataset.oe175 = '0'; return; }
+        taken[h] = tr;
+        if(two) taken.off = tr;
+      });
+    };
+    // A weapon added later: the main hand if it is free, otherwise owned only.
+    api.settleNew = function(tr){
+      tr.dataset.hs176 = '1';
+      if(!OE175.isEquipped(tr)) return;
+      const h = getRowHand(tr), main = api.held('main'), off = api.held('off');
+      const others = function(x){ return x && x !== tr ? x : null; };
+      const m = others(main), o = others(off);
+      const two = api.twoHanded(tr);
+      let ok;
+      if(two) ok = !m && !o;
+      else if(h === 'off') ok = !o && !(m && api.twoHanded(m));
+      else ok = !m;
+      if(two && ok) setHand(tr, 'main');
+      if(!ok) tr.dataset.oe175 = '0';
+    };
+
+    // ---- The Equipped card's hand lines (replacing 17.5's plain list) ----
+    api.lines = function(){
+      const main = api.held('main'), off = api.held('off');
+      const line = function(hand, tr){
+        const label = hand === 'off' ? 'Off hand' : 'Main hand';
+        let name = 'Empty hand', sub = '';
+        if(tr){ name = OE175.name(tr); sub = OE175.diceLine(tr); }
+        else if(hand === 'off' && main && api.twoHanded(main)){ name = 'Both hands'; sub = OE175.name(main) + ' takes both hands'; }
+        return OE175.slotLine(hand, label, name, sub,
+          [OE175.button('Change', function(){ api.change(hand); }, 'Change what your ' + label.toLowerCase() + ' holds')]);
+      };
+      return [line('main', main), line('off', off)];
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      OE175.slotLines = api.lines;
+      OE175.equip = api.equip;
+      const previousApply = applyData;
+      applyData = function(){
+        const result = previousApply.apply(this, arguments);
+        api.settleLoad();
+        refresh();
+        return result;
+      };
+      api.settleLoad();
+      const body = document.getElementById('weaponsBody');
+      // The hidden Hand drop-down, if something still sets it, holds that weapon in that hand.
+      body.addEventListener('change', function(e){
+        const t = e.target;
+        if(!t || !t.classList || !t.classList.contains('wp-hand')) return;
+        const tr = t.closest('tr');
+        if(tr) api.place(tr, t.value);
+      });
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(function(records){
+          let any = false;
+          records.forEach(function(r){
+            Array.prototype.forEach.call(r.addedNodes, function(n){
+              if(n.nodeType === 1 && n.tagName === 'TR' && !n.dataset.hs176){ api.settleNew(n); any = true; }
+            });
+          });
+          if(any) refresh();
+        }).observe(body, {childList: true});
+      }
+      document.body.classList.add('hs176-on');
+      api.installed = true;
+      OE175.signature = '';
+      refresh();
+      return true;
+    };
+    return api;
+  })();
+
+  if(HAND_SLOTS_ENABLED) HS176.install();
+  // ============ END PART H PHASE 17.6 HS176 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -65593,6 +66179,12 @@ return fontkitCache=module.exports;}
   // PART H PHASE 17.4 BEGIN move-in-list-seam
   if(typeof MV174 === 'object' && MV174) Object.assign(window.__L5R_TEST__, {MV174, MOVE_IN_LIST_ENABLED});
   // END MV174 move-in-list-seam
+  // PART H PHASE 17.5 BEGIN owned-equipped-seam
+  if(typeof OE175 === 'object' && OE175) Object.assign(window.__L5R_TEST__, {OE175, OWNED_EQUIPPED_ENABLED});
+  // END OE175 owned-equipped-seam
+  // PART H PHASE 17.6 BEGIN hand-slots-seam
+  if(typeof HS176 === 'object' && HS176) Object.assign(window.__L5R_TEST__, {HS176, HAND_SLOTS_ENABLED});
+  // END HS176 hand-slots-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

@@ -1,0 +1,33 @@
+/* PART H PHASE 17.6 — Phase 17, unit 17.6: the hand slots. The Weapons table's Hand drop-down is hidden (the slots set
+   it); the Change and Equip windows list their choices as full-width buttons with a grey second line, the current one
+   drawn in ink. Every rule waits for body.hs176-on. */
+html body.hs176-on #weaponsBody .wp-hand-row {
+  display: none !important;
+}
+html body.hs176-on .hs176-pick {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 12px;
+  white-space: normal;
+}
+html body.hs176-on .hs176-choice {
+  min-height: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  text-align: left;
+}
+html body.hs176-on .hs176-choice small {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: .8;
+}
+html body.hs176-on .hs176-choice.hs176-current {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}

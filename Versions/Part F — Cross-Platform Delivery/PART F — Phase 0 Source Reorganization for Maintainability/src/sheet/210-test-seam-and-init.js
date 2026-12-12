@@ -1166,6 +1166,12 @@
   // PART H PHASE 17.4 BEGIN move-in-list-seam
   if(typeof MV174 === 'object' && MV174) Object.assign(window.__L5R_TEST__, {MV174, MOVE_IN_LIST_ENABLED});
   // END MV174 move-in-list-seam
+  // PART H PHASE 17.5 BEGIN owned-equipped-seam
+  if(typeof OE175 === 'object' && OE175) Object.assign(window.__L5R_TEST__, {OE175, OWNED_EQUIPPED_ENABLED});
+  // END OE175 owned-equipped-seam
+  // PART H PHASE 17.6 BEGIN hand-slots-seam
+  if(typeof HS176 === 'object' && HS176) Object.assign(window.__L5R_TEST__, {HS176, HAND_SLOTS_ENABLED});
+  // END HS176 hand-slots-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
