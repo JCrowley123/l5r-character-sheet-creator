@@ -1,6 +1,6 @@
 # Kickoff: build step 3 after Phase 15 — the Combat tab: actions and wounds
 
-Design agreed by the owner on 12 December 2026 on the board
+Design agreed by the owner on 12 December 2026 over two rounds on the board
 <https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr> (artifact `29d28466-66d5-45e6-a9e8-4d8b0a2ffaff`; answers in its
 `answers` collection). This folder's `README.md` has every card, answer, option weighed and measurement; the board
 copies are in `mockups/`, and `qa/mockup/cards.cjs` / `cards2.cjs` draw the agreed look in the sheet's own CSS
@@ -61,8 +61,8 @@ depend on an earlier one, declared both ways.
     opens today's −, slider and + and logs the correction. The log clears itself when Wounds return to 0, and **keeps
     no more than the 10 latest entries** (owner's change).
 13. **Rest** (cards 16, 17; round 2): a button in the header (phone: stats grid, third column, Void's row; laptop: after
-    the stats), drawn like Manage, **with the campfire icon if round 2 is approved** (`cards2.cjs`'s inline SVG, our own
-    drawing). The Rest window lists each change before anything happens. A night (8 hours): Wounds heal 2 × Stamina +
+    the stats), drawn like Manage, **with the campfire icon before the word** (round 2, approved; `cards2.cjs`'s inline SVG, our
+    own drawing, 18 px, also in the Rest window's title). The Rest window lists each change before anything happens. A night (8 hours): Wounds heal 2 × Stamina +
     Insight Rank, Void Points to full, each used spell slot back (check whether the shared Bonus pool refreshes too,
     and Quick Healer, in Core before building); session uses (Luck and the like) keep their own Reset buttons. Short
     (4 hours) only with Touch of the Spirit Realms (Yume-do): Void Points only. Undo straight afterwards. **Greyed
@@ -78,7 +78,6 @@ depend on an earlier one, declared both ways.
   `PART H PHASE 17`, units 17.1–17.14 in the order above.
 - One release or two. Recommendation: two — (a) units 1–10 (the list, equipment, attacks), (b) units 11–14 (wounds,
   Rest, the fight kept) — each with its own device round and qualification, as step 2 split the picture.
-- Round 2's answer (the campfire icon) if not yet given.
 
 ## Standing rules
 

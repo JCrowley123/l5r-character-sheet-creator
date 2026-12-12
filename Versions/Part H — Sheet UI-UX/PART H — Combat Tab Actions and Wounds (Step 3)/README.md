@@ -1,7 +1,7 @@
 # Step 3 after Phase 15 — the Combat tab: actions and wounds (design)
 
-**Status, 12 December 2026:** design stage. Round 1 (18 cards) answered by the owner on 12 December; round 2 (one
-card, the Rest button's campfire icon) published the same day, answer pending. Nothing is built. The build brief is
+**Status, 12 December 2026:** design agreed. Round 1 (18 cards) and round 2 (one card, the Rest button's campfire
+icon) both answered by the owner on 12 December. Nothing is built. The build brief is
 `KICKOFF-STEP3-BUILD.md`; building starts only on the owner's word.
 
 This folder follows step 2's (`PART H — Stats Header (Step 2)`): it is a design record, not a build folder. The build
@@ -51,11 +51,11 @@ gets its own folder and phase number at kickoff (see the brief). Work order: ste
 
 No "Anything else" note.
 
-## Round 2 (published 12 December 2026)
+## Round 2 (answered 12 December 2026)
 
 | # | Card | Recommended | Owner's answer |
 |---|---|---|---|
-| 1 | The Rest button carries a small campfire, drawn in the sheet's ink (our own drawing: a flame over two crossed logs, 18 px, the Armor TN shield's ink and line weight; greyed with the button in a fight; also in the Rest window's title) | Approve | *pending* |
+| 1 | The Rest button carries a small campfire, drawn in the sheet's ink (our own drawing: a flame over two crossed logs, 18 px, the Armor TN shield's ink and line weight; greyed with the button in a fight; also in the Rest window's title) | Approve | Approve ("I am happy with the icon") |
 
 ## The options weighed (the owner's choices, with the others kept)
 
@@ -77,7 +77,7 @@ No "Anything else" note.
 - **Question 4, part 1, Rest in a fight.** Chosen: greyed out while In a fight is ticked, the reason shown on tap.
   *Allowed after a confirm*: flexible for unusual scenes, but the book's rest is a night's sleep and Void returns after
   rest, not mid-fight; a confirm is easy to click through.
-- **Card 16's icon (round 2).** Proposed: icon and word together. *Icon only* saves width but is less clear on a
+- **Card 16's icon (round 2).** Chosen: icon and word together. *Icon only* saves width but is less clear on a
   phone; *no icon* is what round 1 drew.
 
 ## Measured (round 1, `qa/mockup/cards.json`)
