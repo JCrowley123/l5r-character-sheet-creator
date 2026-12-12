@@ -1154,6 +1154,18 @@
   // PART H PHASE 16.9 BEGIN character-picture-seam
   if(typeof CP169 === 'object' && CP169) Object.assign(window.__L5R_TEST__, {CP169, CHARACTER_PICTURE_ENABLED});
   // END CP169 character-picture-seam
+  // PART H PHASE 17.1 BEGIN actions-card-seam
+  if(typeof AC171 === 'object' && AC171) Object.assign(window.__L5R_TEST__, {AC171, ACTIONS_CARD_ENABLED});
+  // END AC171 actions-card-seam
+  // PART H PHASE 17.2 BEGIN spells-in-list-seam
+  if(typeof SP172 === 'object' && SP172) Object.assign(window.__L5R_TEST__, {SP172, SPELLS_IN_LIST_ENABLED});
+  // END SP172 spells-in-list-seam
+  // PART H PHASE 17.3 BEGIN kata-kiho-in-list-seam
+  if(typeof KK173 === 'object' && KK173) Object.assign(window.__L5R_TEST__, {KK173, KATA_KIHO_IN_LIST_ENABLED});
+  // END KK173 kata-kiho-in-list-seam
+  // PART H PHASE 17.4 BEGIN move-in-list-seam
+  if(typeof MV174 === 'object' && MV174) Object.assign(window.__L5R_TEST__, {MV174, MOVE_IN_LIST_ENABLED});
+  // END MV174 move-in-list-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

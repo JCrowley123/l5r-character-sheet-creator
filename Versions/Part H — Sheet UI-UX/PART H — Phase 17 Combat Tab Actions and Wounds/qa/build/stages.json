@@ -1,0 +1,36 @@
+[
+ {
+  "stage": 0,
+  "after": "Phase 16 (step 2 after Phase 15, as live)",
+  "sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+  "bytes": 18015070
+ },
+ {
+  "stage": 1,
+  "after": "17.1",
+  "marker": "PART H PHASE 17.1",
+  "sha256": "e133dd311d7d04b0fe327f7e4dafde072bb2c14b79ef92e894c98acbe5fe130c",
+  "bytes": 18033832
+ },
+ {
+  "stage": 2,
+  "after": "17.2",
+  "marker": "PART H PHASE 17.2",
+  "sha256": "56d7cfef5ea20b3d0d47c6e736cf806b541a579b819b65879e16284cd5b4a01e",
+  "bytes": 18038200
+ },
+ {
+  "stage": 3,
+  "after": "17.3",
+  "marker": "PART H PHASE 17.3",
+  "sha256": "a8c139d3939da8205b058a52df1d8d885eb69efc3cd09fe4c8f29f04bc9ddeb0",
+  "bytes": 18046506
+ },
+ {
+  "stage": 4,
+  "after": "17.4",
+  "marker": "PART H PHASE 17.4",
+  "sha256": "55feeef4fbaa89a7428cc1981c282d760adf0ac78a9447cbdd5682991027816c",
+  "bytes": 18050134
+ }
+]

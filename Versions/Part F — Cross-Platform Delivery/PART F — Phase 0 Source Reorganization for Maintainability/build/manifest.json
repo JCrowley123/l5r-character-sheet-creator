@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+  "expect_sha256": "2e7427bacacdf2f219e7d31bdd3b5947045a500b14d368b4938716b3693b7d07",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -226,6 +226,8 @@
     { "file": "src/css/1179-one-stance-i.css", "note": "PART H PHASE 16.6 - Phase 16 (stats header) 16.6, one i on the Stance heading, one window for all five stances" },
     { "file": "src/css/1180-initiative-bonuses.css", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/css/1181-character-picture.css", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
+    { "file": "src/css/1182-actions-card.css", "note": "PART H PHASE 17.1 - Phase 17 (Combat tab) 17.1, one Actions card on the Combat page: your weapons, Skills, Guard and the Void spends, by kind of action" },
+    { "file": "src/css/1184-kata-kiho-in-list.css", "note": "PART H PHASE 17.3 - Phase 17 (Combat tab) 17.3, Kata (Simple, Activate) and Kiho (Free, Use) in the Actions card" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -618,6 +620,10 @@
     { "file": "src/sheet/209.9999999999999999999998-feat-initiative-bonuses.js", "note": "PART H PHASE 16.8 - Phase 16 (stats header) 16.8, the always-on Initiative bonuses the sheet can see (audit question 7, option 1)" },
     { "file": "src/sheet/209.9999999999999999999999-feat-save-in-menu.js", "note": "PART H PHASE 16.10 - Phase 16 (stats header) 16.10, Save at the top of the ⋯ menu; a first blank sheet saves itself; the seal stamps on every save (device-round fixes board)" },
     { "file": "src/sheet/209.99999999999999999999991-feat-character-picture.js", "note": "PART H PHASE 16.9 - Phase 16 (stats header) 16.9, a picture of your character, shown only once chosen (its own release)" },
+    { "file": "src/sheet/209.9999999999999999999999201-feat-actions-card.js", "note": "PART H PHASE 17.1 - Phase 17 (Combat tab) 17.1, one Actions card on the Combat page: your weapons, Skills, Guard and the Void spends, by kind of action" },
+    { "file": "src/sheet/209.9999999999999999999999202-feat-spells-in-list.js", "note": "PART H PHASE 17.2 - Phase 17 (Combat tab) 17.2, a caster's spells in the Actions card, each with Cast" },
+    { "file": "src/sheet/209.9999999999999999999999203-feat-kata-kiho-in-list.js", "note": "PART H PHASE 17.3 - Phase 17 (Combat tab) 17.3, Kata (Simple, Activate) and Kiho (Free, Use) in the Actions card" },
+    { "file": "src/sheet/209.9999999999999999999999204-feat-move-in-list.js", "note": "PART H PHASE 17.4 - Phase 17 (Combat tab) 17.4, Free and Simple Move with your distances (audit question 9)" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 

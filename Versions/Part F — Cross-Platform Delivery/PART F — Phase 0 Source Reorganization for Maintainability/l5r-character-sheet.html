@@ -9234,6 +9234,185 @@ html body .cp169-crop .cp169-crop-buttons .cp169-crop-ok { background: var(--shu
   }
 }
 
+/* PART H PHASE 17.1 — Phase 17, unit 17.1: the Actions card on the Combat page, in the sheet's own materials (the step 3
+   board's round 1 card 1, drawn from the live sheet's own styles): a top line with In a fight, the round, Next Round and
+   Reset; "This turn" with one i; three groups (red small capitals, a hairline) of rows with the name in the sheet's
+   serif, a grey line under it, and framed dice buttons. The Void card, emptied into the card, is hidden. Every rule
+   waits for body.ac171-on. */
+html body.ac171-on #voidDetails {
+  display: none;
+}
+html body.ac171-on .ac171-turn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.ac171-on .ac171-turn .ac171-fight {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+html body.ac171-on .ac171-turn .combat-round-box {
+  display: contents;
+}
+html body.ac171-on .ac171-turn #combatRoundNote {
+  flex-basis: 100%;
+}
+html body.ac171-on .ac171-this {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 2px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-this .ac171-i {
+  margin-left: auto;
+  flex: none;
+}
+html body.ac171-on #ac171Info:not(.bn15-i)::after {
+  content: '\24D8';
+}
+html body.ac171-on .ac171-grp {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 14px 0 2px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #8f2e24;
+}
+html body.ac171-on .ac171-grp em {
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-void {
+  padding: 8px 0 4px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.ac171-on .ac171-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.ac171-on .ac171-nm {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 17px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+html body.ac171-on .ac171-nm small {
+  display: block;
+  margin-top: 2px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-nm small.ac171-why {
+  color: #8f2e24;
+}
+html body.ac171-on .ac171-d {
+  flex: none;
+  min-width: 62px;
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  line-height: 1.05;
+  border: 1px solid var(--ink-soft);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+html body.ac171-on .ac171-d span {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 9.5px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-d b {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 17px;
+  font-weight: 600;
+  text-transform: none;
+}
+html body.ac171-on .ac171-d.ac171-word b {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+html body.ac171-on .ac171-d:disabled {
+  opacity: .45;
+  cursor: default;
+}
+html body.ac171-on .ac171-row.ac171-off .ac171-nm {
+  color: var(--ink-soft);
+}
+@media print {
+  html body.ac171-on .ac171-card {
+    display: none;
+  }
+}
+
+/* PART H PHASE 17.3 — Phase 17, unit 17.3: Kata and Kiho in the Actions card. The active Kata's button is drawn filled
+   in the sheet's ink; a Kiho's Use window opens with its two ways to activate as buttons above its text. Every rule
+   waits for body.kk173-on. */
+html body.kk173-on .ac171-row.kk173-active .ac171-d {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+html body.kk173-on .ac171-row.kk173-active .ac171-d span,
+html body.kk173-on .ac171-row.kk173-active .ac171-d b {
+  color: var(--paper);
+}
+html body.kk173-on .kk173-use {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0 0 12px;
+  white-space: normal;
+}
+html body.kk173-on .kk173-way {
+  min-height: 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+html body.kk173-on .kk173-way small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: .8;
+}
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -63672,6 +63851,579 @@ return fontkitCache=module.exports;}
   if(CHARACTER_PICTURE_ENABLED) CP169.install();
   // ============ END PART H PHASE 16.9 CP169 ============
 
+  // ============ PART H PHASE 17.1 — THE ACTIONS CARD ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab: actions and wounds), unit 17.1, approved by the owner on 12 December
+  // 2026 (the step 3 board, round 1 cards 1 and 2): one Actions card, second on the Combat page under Armor & TN, with
+  // everything you can do in a fight grouped by kind of action.
+  //   Top line: In a fight (the Void card's own Combat active box, moved and renamed), the round, Next Round and Reset
+  //   (the Void card's own round box, moved as it is). Then "This turn: 1 Complex action, or 2 Simple, and any Free
+  //   actions" with one i explaining the three kinds in our own words.
+  //   Complex: each weapon (its Attack and Damage d10s call the sheet's own rollWeaponAttack / rollWeaponDamage), then
+  //   Use a Skill (opens Skills). Simple: draw or put away a weapon, and Guard as a reminder. Free: the Void card's own
+  //   spend buttons, reason line, damage box and note, moved as they are; then draw a small weapon or drop something.
+  //   No filter buttons (card 2). The emptied Void card is hidden.
+  // Other units add rows from their own fragments: AC171.register({id, group: 'complex'|'simple'|'free', order, rows})
+  // where rows() returns row specs ({name, sub, why, buttons: [{label, value, word, title, disabled, onClick}], cls,
+  // key}); AC171.weaponFilter decides which weapon rows are listed (unit 17.5: only equipped ones); AC171.weaponSub and
+  // AC171.weaponDecorators change a weapon row's spec (unit 17.10: arrows, Full Attack); AC171.handsTarget is where
+  // "Hands" goes (unit 17.5: the Equipment page). The list redraws only when what it shows has changed.
+  // Weapons stay in the Weapons card (its own table); unit 17.5 moves that card to the Equipment page.
+  const ACTIONS_CARD_ENABLED = true;
+
+  const AC171 = (function(){
+    const api = {installed: false, card: null, list: null, providers: [], weaponFilter: null, weaponDecorators: [],
+      handsTarget: null, signature: '', renders: 0, scheduled: false};
+    const GROUPS = [
+      {key: 'complex', title: 'Complex actions', note: 'one a turn'},
+      {key: 'simple', title: 'Simple actions', note: 'two a turn'},
+      {key: 'free', title: 'Free actions', note: 'any number'}
+    ];
+    api.GROUPS = GROUPS;
+    api.INFO = 'Each turn of a fight you may take one Complex action, or two Simple actions, and any number of Free ' +
+      'actions as well.\n\nA Complex action takes most of your turn: an attack, casting a spell, most Skill rolls.\n\n' +
+      'A Simple action is quick: drawing or putting away a weapon, guarding someone, moving.\n\n' +
+      'A Free action takes almost no time: a few words, dropping something, drawing a small weapon. Spending a Void ' +
+      'Point is a Free action too, once a Round.';
+    api.enabled = function(){
+      return ACTIONS_CARD_ENABLED === true && !!document.getElementById('armorTnDetails') &&
+        !!document.getElementById('voidDetails') && !!document.getElementById('weaponsBody') &&
+        !!document.getElementById('combatActiveToggle') && typeof rollWeaponAttack === 'function' &&
+        typeof rollWeaponDamage === 'function';
+    };
+
+    // ---- Rows ----
+    api.register = function(p){
+      if(!p || !p.id || typeof p.rows !== 'function') return false;
+      api.providers = api.providers.filter(function(x){ return x.id !== p.id; });
+      api.providers.push(p);
+      api.providers.sort(function(a, b){ return (a.order || 0) - (b.order || 0); });
+      api.render();
+      return true;
+    };
+    api.weapons = function(){
+      const rows = Array.from(document.querySelectorAll('#weaponsBody tr'));
+      return typeof api.weaponFilter === 'function' ? rows.filter(function(r){ return api.weaponFilter(r); }) : rows;
+    };
+    const val = function(tr, sel){
+      const e = tr.querySelector(sel);
+      if(!e) return '';
+      const v = String(e.value || '').trim();
+      if(v) return v;
+      // The computed dice, where the Weapons table shows them as the box's placeholder; never its "auto" hint.
+      const ph = String(e.placeholder || '').trim();
+      return /^auto$/i.test(ph) ? '' : ph;
+    };
+    // "Main hand · Kenjutsu". While two weapons are held, the hand's cost from the note the Weapons table already writes
+    // under each name: "Off hand · Way of the Dragon: no penalty", "Off hand · -5 to attack", "Main hand · Kenjutsu ·
+    // -5 to attack (two weapons)".
+    api.weaponSub = function(tr){
+      const hand = (typeof getRowHand === 'function') ? getRowHand(tr) : 'main';
+      const handTxt = hand === 'off' ? 'Off hand' : 'Main hand';
+      const skill = val(tr, '.wp-skill');
+      const plain = handTxt + (skill ? ' · ' + skill : '');
+      const note = tr.querySelector('.wp-link-note .wp-note-hand');
+      const cost = note ? /(-\d+) to attack/.exec(note.textContent) : null;
+      if(hand === 'off'){
+        const exempt = tr.querySelector('.wp-link-note .wp-note-exempt');
+        const m = exempt ? /waived by (.+)$/.exec(exempt.textContent.trim()) : null;
+        if(m) return handTxt + ' · ' + m[1] + ': no penalty';
+        if(cost) return handTxt + ' · ' + cost[1] + ' to attack';
+        return plain;
+      }
+      return cost ? plain + ' · ' + cost[1] + ' to attack (two weapons)' : plain;
+    };
+    api.weaponRow = function(tr, i){
+      const name = val(tr, '.wp-name') || 'Unnamed weapon';
+      const spec = {key: 'weapon-' + i, kind: 'weapon', row: tr, name: name, sub: api.weaponSub(tr), why: '', cls: 'ac171-weapon',
+        buttons: [
+          {label: 'Attack', value: val(tr, '.wp-roll') || '—', onClick: function(){ rollWeaponAttack(tr); }},
+          {label: 'Damage', value: val(tr, '.wp-dmg') || '—', onClick: function(){ rollWeaponDamage(tr); }}
+        ]};
+      api.weaponDecorators.forEach(function(fn){ try { fn(spec, tr); } catch(e){ /* a decorator never breaks the list */ } });
+      return spec;
+    };
+    const go = function(label){
+      const C = window.__L5R_CAROUSEL__;
+      if(C && typeof C.goToTab === 'function') C.goToTab(label);
+    };
+    api.hands = function(){
+      if(typeof api.handsTarget === 'function') return api.handsTarget();
+      const card = document.getElementById('weaponsDetails');
+      if(!card) return;
+      card.open = true;
+      card.scrollIntoView({block: 'start', behavior: 'smooth'});
+    };
+    api.ownRows = function(group){
+      const stance = (typeof getCurrentStance === 'function') ? getCurrentStance() : '';
+      if(group === 'complex'){
+        return api.weapons().map(api.weaponRow).concat([
+          {key: 'skill', name: 'Use a Skill', sub: 'Any other Skill roll', cls: 'ac171-skill',
+            buttons: [{label: 'Skills', value: '›', word: true, onClick: function(){ go('Skills'); }}]}
+        ]);
+      }
+      if(group === 'simple'){
+        return [
+          {key: 'draw', name: 'Draw or put away a weapon', sub: 'Medium or large; small ones are Free', cls: 'ac171-draw',
+            buttons: [{label: 'Hands', value: '›', word: true, onClick: function(){ api.hands(); }}]},
+          {key: 'guard', name: 'Guard someone', sub: 'An ally within 5 ft: their Armor TN +10, yours −5, until your next turn',
+            why: stance === 'Full Attack' ? 'Not in Full Attack stance' : '', cls: 'ac171-guard', buttons: []}
+        ];
+      }
+      return [{key: 'small', name: 'Draw a small weapon, or drop something', sub: '', cls: 'ac171-small', buttons: []}];
+    };
+    api.rowsFor = function(group){
+      let rows = api.ownRows(group);
+      api.providers.filter(function(p){ return p.group === group; }).forEach(function(p){
+        let more = [];
+        try { more = p.rows() || []; } catch(e){ more = []; }
+        if(p.before) rows = more.concat(rows);
+        else if(typeof p.at === 'number') rows = rows.slice(0, p.at).concat(more, rows.slice(p.at));
+        else if(p.beforeKey){
+          const i = rows.findIndex(function(r){ return r.key === p.beforeKey; });
+          rows = i < 0 ? rows.concat(more) : rows.slice(0, i).concat(more, rows.slice(i));
+        } else rows = rows.concat(more);
+      });
+      return rows;
+    };
+
+    // ---- Drawing ----
+    const sig = function(rows){
+      return rows.map(function(r){
+        return [r.key, r.name, r.sub, r.why, r.cls, (r.buttons || []).map(function(b){
+          return [b.label, b.value, b.word ? 1 : 0, b.disabled ? 1 : 0, b.title || ''].join('~');
+        }).join('|')].join('^');
+      }).join('\n');
+    };
+    api.drawRow = function(r){
+      const row = document.createElement('div');
+      row.className = 'ac171-row' + (r.cls ? ' ' + r.cls : '') + (r.off ? ' ac171-off' : '');
+      row.dataset.key = r.key || '';
+      const nm = document.createElement('div');
+      nm.className = 'ac171-nm';
+      nm.textContent = r.name;
+      if(r.sub){
+        const s = document.createElement('small');
+        s.textContent = r.sub;
+        nm.appendChild(s);
+      }
+      if(r.why){
+        const w = document.createElement('small');
+        w.className = 'ac171-why';
+        w.textContent = r.why;
+        nm.appendChild(w);
+      }
+      row.appendChild(nm);
+      (r.buttons || []).forEach(function(b){
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'ac171-d' + (b.word ? ' ac171-word' : '');
+        const l = document.createElement('span'); l.textContent = b.label;
+        const v = document.createElement('b'); v.textContent = b.value;
+        btn.append(l, v);
+        btn.setAttribute('aria-label', b.title || (b.label + ' ' + r.name));
+        if(b.disabled) btn.disabled = true;
+        btn.addEventListener('click', function(e){
+          e.preventDefault();
+          if(btn.disabled || typeof b.onClick !== 'function') return;
+          b.onClick(e);
+        });
+        row.appendChild(btn);
+      });
+      return row;
+    };
+    api.render = function(){
+      if(!api.installed || !api.list) return false;
+      const all = GROUPS.map(function(g){ return api.rowsFor(g.key); });
+      const s = all.map(sig).join('\n##\n');
+      if(s === api.signature) return false;
+      api.signature = s;
+      GROUPS.forEach(function(g, i){
+        const box = api.list.querySelector('.ac171-rows[data-group="' + g.key + '"]');
+        if(!box) return;
+        box.textContent = '';
+        all[i].forEach(function(r){ box.appendChild(api.drawRow(r)); });
+      });
+      api.renders++;
+      return true;
+    };
+    api.schedule = function(){
+      if(api.scheduled) return;
+      api.scheduled = true;
+      requestAnimationFrame(function(){ api.scheduled = false; api.render(); });
+    };
+
+    api.build = function(){
+      const card = document.createElement('details');
+      card.className = 'combat-details ac171-card';
+      card.id = 'ac171Actions';
+      card.open = true;
+      const summary = document.createElement('summary');
+      summary.className = 'combat-summary';
+      summary.textContent = 'Actions';
+      const body = document.createElement('div');
+      body.className = 'combat-details-body';
+      card.append(summary, body);
+
+      // The top line: In a fight, the round, Next Round and Reset (the Void card's own controls, moved).
+      const turn = document.createElement('div');
+      turn.className = 'ac171-turn';
+      const toggle = document.getElementById('combatActiveToggle');
+      const label = toggle.closest('label');
+      if(label){
+        Array.from(label.childNodes).forEach(function(n){ if(n.nodeType === 3) n.remove(); });
+        label.appendChild(document.createTextNode(' In a fight'));
+        label.classList.add('ac171-fight');
+        turn.appendChild(label);
+      }
+      const roundBox = document.querySelector('#voidDetails .combat-round-box');
+      if(roundBox) turn.appendChild(roundBox);
+      body.appendChild(turn);
+
+      const each = document.createElement('p');
+      each.className = 'ac171-this';
+      each.appendChild(document.createTextNode('This turn: 1 Complex action, or 2 Simple, and any Free actions'));
+      const proto = document.getElementById('combatTnInfoBtn');
+      const info = proto ? proto.cloneNode(true) : document.createElement('button');
+      info.id = 'ac171Info';
+      info.type = 'button';
+      info.removeAttribute('title');
+      info.textContent = '';
+      info.className = 'sk-info-btn combat-formula-info ac171-i';
+      info.setAttribute('aria-label', 'Kinds of action: information');
+      // The ring i of Release 15b B18 where that is in; otherwise this unit's stylesheet draws the glyph.
+      if(typeof BN15 === 'object' && BN15 && typeof BN15.ringI === 'function') BN15.ringI(info);
+      info.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        if(typeof populateInfoOverlay === 'function') populateInfoOverlay('Kinds of action', 'Complex, Simple and Free', api.INFO);
+      });
+      each.appendChild(info);
+      body.appendChild(each);
+
+      const list = document.createElement('div');
+      list.className = 'ac171-list';
+      GROUPS.forEach(function(g){
+        const h = document.createElement('div');
+        h.className = 'ac171-grp ac171-g-' + g.key;
+        h.textContent = g.title;
+        const em = document.createElement('em'); em.textContent = g.note;
+        h.appendChild(em);
+        const rows = document.createElement('div');
+        rows.className = 'ac171-rows';
+        rows.dataset.group = g.key;
+        list.append(h, rows);
+        if(g.key === 'free'){
+          // The Void card's own spend list, reason line, damage box and note, moved as they are, above the other Free rows.
+          const v = document.createElement('div');
+          v.className = 'ac171-void';
+          ['voidDisabledReason', 'voidSpendButtons', 'voidDamageRow', 'voidPanelNote'].forEach(function(id){
+            const e = document.getElementById(id);
+            if(e) v.appendChild(e);
+          });
+          list.insertBefore(v, rows);
+        }
+      });
+      body.appendChild(list);
+      api.card = card;
+      api.list = list;
+      document.getElementById('armorTnDetails').after(card);
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      document.body.classList.add('ac171-on');
+      api.installed = true;
+      api.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(ACTIONS_CARD_ENABLED && AC171.install()){
+    // The list follows the sheet's own refreshes: recalcAll() (a Trait, a stance, a weapon's hand), the round box, and
+    // the Weapons table itself (a name, a Skill or typed dice change without a recalc; rows added or removed).
+    const ac171After = function(previous){
+      return function(){
+        const result = previous.apply(this, arguments);
+        AC171.render();
+        return result;
+      };
+    };
+    if(typeof recalcAll === 'function') recalcAll = ac171After(recalcAll);
+    if(typeof renderCombatRoundUI === 'function') renderCombatRoundUI = ac171After(renderCombatRoundUI);
+    const ac171Table = document.getElementById('weaponsTable') || document.getElementById('weaponsBody');
+    if(ac171Table){
+      ac171Table.addEventListener('input', function(){ AC171.schedule(); });
+      ac171Table.addEventListener('change', function(){ AC171.schedule(); });
+    }
+    if(typeof MutationObserver === 'function'){
+      new MutationObserver(function(){ AC171.schedule(); }).observe(document.getElementById('weaponsBody'), {childList: true});
+    }
+  }
+  // ============ END PART H PHASE 17.1 AC171 ============
+
+  // ============ PART H PHASE 17.2 — SPELLS IN THE LIST ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.2, approved by the owner on 12 December 2026 (the step 3
+  // board, round 1 card 3): a caster's spells in the Actions card, each a Complex action with a Cast button, after the
+  // weapons and before Use a Skill. Cast presses the spell's own Cast button on the Techniques page, so the casting is
+  // exactly today's (the same slot and Ring questions, Maho and universal spells included).
+  // A caster with many spells (more than SP172.MANY) sees the ones marked Memorised, then "All spells ›", which opens
+  // the Techniques page. Spells stay on their own pages as today.
+  // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.
+  const SPELLS_IN_LIST_ENABLED = true;
+
+  const SP172 = (function(){
+    const api = {installed: false, MANY: 5};
+    api.enabled = function(){
+      return SPELLS_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true &&
+        !!document.getElementById('techList');
+    };
+    api.entries = function(){
+      return Array.from(document.querySelectorAll('#techList .entry')).filter(function(div){
+        return !!div.querySelector('.spell-cast-btn');
+      });
+    };
+    const cap = function(s){ return s ? s.charAt(0).toUpperCase() + s.slice(1) : ''; };
+    api.sub = function(div){
+      if(div.dataset.spellIsMaho === 'true') return 'Maho · no spell slot';
+      const el = div.dataset.spellElement || '';
+      const ring = el === 'universal' ? 'any Element' : cap(el);
+      const m = div.dataset.spellMastery;
+      return 'Spell · ' + ring + (m !== undefined && m !== '' ? ' · Mastery ' + m : '') + ' · uses a slot';
+    };
+    api.row = function(div, i){
+      const name = ((div.querySelector('.en-name') || {}).value || '').trim() || 'Unnamed spell';
+      return {key: 'spell-' + i + '-' + name, kind: 'spell', name: name, sub: api.sub(div), cls: 'sp172-spell',
+        buttons: [{label: 'Spell', value: 'Cast', word: true, title: 'Cast ' + name, onClick: function(){
+          const b = div.querySelector('.spell-cast-btn');
+          if(b) b.click();
+        }}]};
+    };
+    api.rows = function(){
+      const all = api.entries();
+      if(!all.length) return [];
+      const many = all.length > api.MANY;
+      const shown = many ? all.filter(function(d){ return d.dataset.isMemorised === 'true'; }) : all;
+      const rows = shown.map(api.row);
+      if(many){
+        rows.push({key: 'all-spells', kind: 'spell', name: 'All spells', cls: 'sp172-all',
+          sub: (all.length - shown.length) + ' more on the Techniques page',
+          buttons: [{label: 'Spells', value: '›', word: true, title: 'All spells, on the Techniques page', onClick: function(){
+            const C = window.__L5R_CAROUSEL__;
+            if(C && typeof C.goToTab === 'function') C.goToTab('Techniques');
+          }}]});
+      }
+      return rows;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      AC171.register({id: 'spells', group: 'complex', order: 20, beforeKey: 'skill', rows: api.rows});
+      const list = document.getElementById('techList');
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});
+      }
+      list.addEventListener('change', function(){ AC171.schedule(); });
+      list.addEventListener('input', function(){ AC171.schedule(); });
+      document.body.classList.add('sp172-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+  if(SPELLS_IN_LIST_ENABLED) SP172.install();
+  // ============ END PART H PHASE 17.2 SP172 ============
+
+  // ============ PART H PHASE 17.3 — KATA AND KIHO IN THE LIST ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.3, approved by the owner on 12 December 2026 (the step 3
+  // board, round 1 card 4): Kata and Kiho in the Actions card, under their own kind of action.
+  //   A Kata is a Simple action with Activate: it becomes your active Kata (one at a time; Activate on another moves
+  //   it, tapping Active again clears it) and its text opens. Leaving the fight clears it.
+  //   A Kiho is under Free actions with Use, which opens its ways to activate as the sheet's own Kiho rules give them
+  //   (050-kiho-rules.js): a Void Point (a Free action; the Void card's own Activate a Kiho button), or a Meditation /
+  //   Void roll against TN 15 (a Complex action) or TN 30 (a Simple action), which opens the Meditation Skill. An
+  //   Atemi Kiho activates as part of its attack.
+  // What a Kata or Kiho does to your rolls is step 6 (Techniques as modifiers): the row reminds you, nothing more.
+  // Entries are read from the Techniques list (the "[Kata — Ring N" / "[Kiho — Ring N, Type" line every library add
+  // writes). The active Kata is kept in memory only (unit 17.14 keeps the fight with the character).
+  // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.
+  const KATA_KIHO_IN_LIST_ENABLED = true;
+
+  const KK173 = (function(){
+    const api = {installed: false, active: ''};
+    const META = /^\[(Kata|Kiho) — (\w+) (\d+)(?:, ([^\]]*))?\]/;
+    api.enabled = function(){
+      return KATA_KIHO_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true &&
+        !!document.getElementById('techList');
+    };
+    api.parse = function(div){
+      const desc = ((div.querySelector('.en-desc') || {}).value || '').trim();
+      const m = META.exec(desc);
+      if(!m) return null;
+      const name = ((div.querySelector('.en-name') || {}).value || '').trim();
+      if(!name) return null;
+      const text = desc.replace(/^\[[^\]]*\]\s*/, '');
+      const rest = m[4] || '';
+      const type = m[1] === 'Kiho' ? rest.split(/\(|·|;|, /)[0].trim() : '';
+      return {kind: m[1], ring: m[2], mastery: m[3], type: type, atemi: /\(Atemi\)/.test(rest), name: name, text: text, div: div};
+    };
+    api.entries = function(kind){
+      return Array.from(document.querySelectorAll('#techList .entry')).map(api.parse).filter(function(e){
+        return e && e.kind === kind;
+      });
+    };
+    api.showKata = function(k){
+      if(typeof populateInfoOverlay === 'function') populateInfoOverlay(k.name, 'Your active Kata · ' + k.ring + ' ' + k.mastery, k.text);
+    };
+    api.activate = function(k){
+      api.active = (api.active === k.name) ? '' : k.name;
+      AC171.render();
+      if(api.active) api.showKata(k);
+    };
+    api.kataRows = function(){
+      const list = api.entries('Kata');
+      if(api.active && !list.some(function(k){ return k.name === api.active; })) api.active = '';
+      return list.map(function(k, i){
+        const on = api.active === k.name;
+        return {key: 'kata-' + i + '-' + k.name, kind: 'kata', name: k.name, cls: 'kk173-kata' + (on ? ' kk173-active' : ''),
+          sub: (on ? 'Your active Kata · ' : 'Kata · ') + k.ring + ' ' + k.mastery,
+          buttons: [{label: 'Kata', value: on ? 'Active' : 'Activate', word: true,
+            title: on ? k.name + ' is your active Kata: tap to clear it' : 'Activate ' + k.name, onClick: function(){ api.activate(k); }}]};
+      });
+    };
+    api.voidButton = function(){
+      return Array.from(document.querySelectorAll('#voidSpendButtons button')).find(function(b){
+        return /activate a kiho/i.test(b.textContent);
+      }) || null;
+    };
+    api.meditation = function(){
+      const row = (typeof findSkillRowByName === 'function') ? findSkillRowByName('Meditation') : null;
+      const btn = row ? row.querySelector('.sk-roll-btn, .dice-btn') : null;
+      if(btn){ btn.click(); return true; }
+      const C = window.__L5R_CAROUSEL__;
+      if(C && typeof C.goToTab === 'function') C.goToTab('Skills');
+      return false;
+    };
+    api.useKiho = function(k){
+      if(typeof populateInfoOverlay !== 'function') return;
+      populateInfoOverlay(k.name, 'Kiho · ' + k.ring + ' ' + k.mastery + (k.type ? ' · ' + k.type : ''),
+        (k.atemi ? 'An Atemi Kiho activates as part of its attack, and is a Free action either way.\n\n' : '') +
+        'Activate it with a Void Point (a Free action), or a Meditation / Void roll against TN 15 (a Complex action) or ' +
+        'TN 30 (a Simple action).\n\n' + k.text);
+      const body = document.getElementById('stanceInfoBody');
+      if(!body) return;
+      const bar = document.createElement('div');
+      bar.className = 'kk173-use';
+      const vb = api.voidButton();
+      const add = function(text, sub, fn, disabled, why){
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'ghost kk173-way';
+        b.textContent = text;
+        if(sub){ const s = document.createElement('small'); s.textContent = sub; b.appendChild(s); }
+        if(disabled){ b.disabled = true; if(why) b.title = why; }
+        b.addEventListener('click', function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); fn(); });
+        bar.appendChild(b);
+      };
+      add('Spend a Void Point', 'Free action', function(){ if(vb && !vb.disabled) vb.click(); }, !vb || vb.disabled,
+        vb ? (document.getElementById('voidDisabledReason') || {}).textContent : '');
+      add('Roll Meditation', 'TN 15 Complex · TN 30 Simple', function(){ api.meditation(); }, false);
+      body.prepend(bar);
+    };
+    api.kihoRows = function(){
+      return api.entries('Kiho').map(function(k, i){
+        return {key: 'kiho-' + i + '-' + k.name, kind: 'kiho', name: k.name, cls: 'kk173-kiho',
+          sub: 'Kiho · ' + k.ring + ' ' + k.mastery + (k.type ? ' · ' + k.type : '') + (k.atemi ? ' · part of an attack' : ''),
+          buttons: [{label: 'Kiho', value: 'Use', word: true, title: 'Use ' + k.name, onClick: function(){ api.useKiho(k); }}]};
+      });
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      AC171.register({id: 'kata', group: 'simple', order: 30, rows: api.kataRows});
+      AC171.register({id: 'kiho', group: 'free', order: 30, beforeKey: 'small', rows: api.kihoRows});
+      const list = document.getElementById('techList');
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});
+      }
+      list.addEventListener('change', function(){ AC171.schedule(); });
+      const fight = document.getElementById('combatActiveToggle');
+      if(fight) fight.addEventListener('change', function(){
+        if(!fight.checked && api.active){ api.active = ''; AC171.render(); }
+      });
+      document.body.classList.add('kk173-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+  if(KATA_KIHO_IN_LIST_ENABLED) KK173.install();
+  // ============ END PART H PHASE 17.3 KK173 ============
+
+  // ============ PART H PHASE 17.4 — MOVE ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.4, approved by the owner on 12 December 2026 (the step 3
+  // board, round 1 card 5, combat audit question 9, "Show Move with distances"): Move in the Actions card. A Simple
+  // Move covers Water × 10 ft, a Free Move Water × 5 ft, and no more than Water × 20 ft in one Round (Core p.86, which
+  // calls Move Actions optional). No map and no terrain: the sheet only says how far.
+  // The Water Ring counts lower for movement with the sheet's own Disadvantages, as their library text says: Lame (as
+  // 1), Blind (2 lower), Small (1 lower); with more than one, the lowest. Never below 0.
+  // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.
+  const MOVE_IN_LIST_ENABLED = true;
+
+  const MV174 = (function(){
+    const api = {installed: false};
+    api.enabled = function(){
+      return MOVE_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true;
+    };
+    api.water = function(){
+      const e = document.getElementById('ring_water');
+      const n = parseInt(e ? e.value : '', 10);
+      return isNaN(n) ? 0 : n;
+    };
+    api.has = function(name){
+      return Array.from(document.querySelectorAll('#disadvList .entry .en-name')).some(function(e){
+        return String(e.value || '').trim().toLowerCase() === name.toLowerCase();
+      });
+    };
+    // {water, counts, why}: the Ring itself, what it counts as for movement, and the Disadvantage that lowered it.
+    api.read = function(){
+      const water = api.water();
+      let counts = water, why = '';
+      const lower = function(n, name){ if(n < counts){ counts = n; why = name; } };
+      if(api.has('Lame')) lower(Math.min(water, 1), 'Lame');
+      if(api.has('Blind')) lower(water - 2, 'Blind');
+      if(api.has('Small')) lower(water - 1, 'Small');
+      counts = Math.max(0, counts);
+      return {water: water, counts: counts, why: why, simple: counts * 10, free: counts * 5, max: counts * 20};
+    };
+    api.ring = function(r, times){
+      return 'Water ' + r.water + (r.why ? ', counted as ' + r.counts + ' for ' + r.why : '') + ' × ' + times;
+    };
+    api.simpleRows = function(){
+      const r = api.read();
+      return [{key: 'move-simple', kind: 'move', name: 'Move', cls: 'mv174-move',
+        sub: 'Up to ' + r.simple + ' ft (' + api.ring(r, 10) + ')', buttons: []}];
+    };
+    api.freeRows = function(){
+      const r = api.read();
+      return [{key: 'move-free', kind: 'move', name: 'Move', cls: 'mv174-move',
+        sub: 'Up to ' + r.free + ' ft (' + api.ring(r, 5) + '); at most ' + r.max + ' ft a Round', buttons: []}];
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      AC171.register({id: 'move-simple', group: 'simple', order: 40, rows: api.simpleRows});
+      AC171.register({id: 'move-free', group: 'free', order: 40, beforeKey: 'small', rows: api.freeRows});
+      const list = document.getElementById('disadvList');
+      if(list && typeof MutationObserver === 'function'){
+        new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});
+      }
+      document.body.classList.add('mv174-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+  if(MOVE_IN_LIST_ENABLED) MV174.install();
+  // ============ END PART H PHASE 17.4 MV174 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -64828,6 +65580,18 @@ return fontkitCache=module.exports;}
   // PART H PHASE 16.9 BEGIN character-picture-seam
   if(typeof CP169 === 'object' && CP169) Object.assign(window.__L5R_TEST__, {CP169, CHARACTER_PICTURE_ENABLED});
   // END CP169 character-picture-seam
+  // PART H PHASE 17.1 BEGIN actions-card-seam
+  if(typeof AC171 === 'object' && AC171) Object.assign(window.__L5R_TEST__, {AC171, ACTIONS_CARD_ENABLED});
+  // END AC171 actions-card-seam
+  // PART H PHASE 17.2 BEGIN spells-in-list-seam
+  if(typeof SP172 === 'object' && SP172) Object.assign(window.__L5R_TEST__, {SP172, SPELLS_IN_LIST_ENABLED});
+  // END SP172 spells-in-list-seam
+  // PART H PHASE 17.3 BEGIN kata-kiho-in-list-seam
+  if(typeof KK173 === 'object' && KK173) Object.assign(window.__L5R_TEST__, {KK173, KATA_KIHO_IN_LIST_ENABLED});
+  // END KK173 kata-kiho-in-list-seam
+  // PART H PHASE 17.4 BEGIN move-in-list-seam
+  if(typeof MV174 === 'object' && MV174) Object.assign(window.__L5R_TEST__, {MV174, MOVE_IN_LIST_ENABLED});
+  // END MV174 move-in-list-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
