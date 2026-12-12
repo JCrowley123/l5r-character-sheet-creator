@@ -5,8 +5,8 @@ can do this turn, by kind of action; the Equipment page shows what you own and w
 window takes your Raises, and its result asks what the GM said. Built on branch `claude/step3-combat-tab-adb9ff`, cut
 from `main` after Phase 16 went live.
 
-- **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026.** Nothing is on `main`. The device round,
-  qualification and going live each wait for the owner's word.
+- **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round started the same day** (owner:
+  "start the device round for 17a"). Nothing is on `main`. Qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -149,3 +149,24 @@ None is relaxed. Each is listed in the unit's `ROLLBACK.md` and in the older pha
   10 7/7, 9 11/11, 8 13/13, 7 12/12, 6 13/13, 5 15/15, 4 7/7, 3 7/7, 2 6/6, 1 24/24: STAGES PASSED. So each unit's
   checks hold without the units after it.
 - Phase 17's own 116 checks are not yet in the flat suite; they join it at qualification.
+
+## The device round (release 17a)
+
+Started 12 December 2026 on the owner's word. The checklist is a Claude Doc, in the standard style (intro, How to
+check, one section per unit with Pass / Fail / Not run per device and a Decision): **Phase 17 Combat Tab Release 17a
+Device Round Checklist**, https://claude.ai/artifact/KDRyfpx3sGLRYfCH1mhgpZ, 56 checks (9 optional). `DEVICE-CHECKS.md`
+only mirrors it. Each of the nine "built differently" points above is a note under its unit's Decision.
+
+- **Previews.** One branch per unit, each holding every unit up to its own (`qa/build/previews.py`, Phase 16's, which
+  checks each build against `stages.json`): `claude/p17-1` … `claude/p17-10`, served at
+  `https://claude-p17-<n>.l5r-character-sheet-creator.pages.dev/` (all within Cloudflare's 28-character address).
+- **Test characters** (`qa/device/`, made by `qa/device/make-characters.cjs` with Phase 16's live build `3d01ae23`, so
+  they load in every preview the way a player's own saved character does): **P17 Mirumoto Kenji.json**, the design
+  board's Mirumoto with the Kata Striking as Fire and 20 Willow Leaf arrows; **P17 Kuni Shugenja (dense).json**, the
+  dense character with the Kiho Soul of the Four Winds. The Kata and Kiho are written as the sheet's own library add
+  writes them; the add list offers neither to a Rank 1 character. The Kiho is on the Shugenja because the sheet lets
+  only a Monk or Shugenja activate Kiho (its Void spends say so for the Mirumoto).
+- **Checked before sending** (the 17a build, phone): both files import with no errors; the Kuni's Kiho window offers
+  Spend a Void Point in a fight (greyed out of one, as the Void card always has); an Athletics roll in Light armour
+  lists "Light armour −5 to total — Athletics roll (TN +5)"; the Yumi, attacked after the range and arrow questions,
+  goes from 20 to 19 arrows left.
