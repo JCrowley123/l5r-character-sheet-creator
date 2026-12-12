@@ -1178,6 +1178,9 @@
   // PART H PHASE 17.8 BEGIN raises-seam
   if(typeof RA178 === 'object' && RA178) Object.assign(window.__L5R_TEST__, {RA178, RAISES_ENABLED});
   // END RA178 raises-seam
+  // PART H PHASE 17.9 BEGIN hit-or-miss-seam
+  if(typeof HM179 === 'object' && HM179) Object.assign(window.__L5R_TEST__, {HM179, HIT_OR_MISS_ENABLED});
+  // END HM179 hit-or-miss-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
