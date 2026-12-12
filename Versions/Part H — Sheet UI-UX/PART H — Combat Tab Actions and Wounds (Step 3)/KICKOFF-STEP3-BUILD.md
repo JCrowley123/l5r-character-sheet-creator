@@ -71,13 +71,15 @@ depend on an earlier one, declared both ways.
     called Raises are saved with the character (today's hidden inputs have no `f_` prefix, so `collectData()` drops
     them), with a format step for old saves; on opening, "Your fight was kept" with ✕.
 
-## Open at kickoff (for the owner)
+## Open at kickoff (for the owner) — answered 12 December 2026
 
 - Build folder and marker: the roadmap gives this work no phase number (raise it, as step 2 did). Recommendation:
   **Phase 17**, folder `PART H — Phase 17 Combat Tab Actions and Wounds` in `Part H — Sheet UI-UX/`, marker
   `PART H PHASE 17`, units 17.1–17.14 in the order above.
+  **Answer: "Yes, start building as Phase 17 in two releases"** (12 December 2026).
 - One release or two. Recommendation: two — (a) units 1–10 (the list, equipment, attacks), (b) units 11–14 (wounds,
   Rest, the fight kept) — each with its own device round and qualification, as step 2 split the picture.
+  **Answer: two releases**, as recommended (the same message).
 
 ## Standing rules
 
