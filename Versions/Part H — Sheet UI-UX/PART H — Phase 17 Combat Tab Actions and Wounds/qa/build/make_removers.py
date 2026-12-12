@@ -1,4 +1,4 @@
-"""Phase 16 (Part H): writes each unit's qa/remove-phase.py from Release 15b B13's remover (a unit that is one fragment
+"""Phase 17 (Part H): writes each unit's qa/remove-phase.py from Release 15b B13's remover (a unit that is one fragment
 pair and one seam block), changing its constants and docstring only. Asserts nothing of B13's is left.
    python -X utf8 make_removers.py"""
 import json, re
@@ -17,9 +17,9 @@ def sub1(text, old, new):
 def remover(u, i):
     t = TEMPLATE
     files = tuple(f for f in (u['js'], u['css']) if f)
-    doc = ('"""Surgical removal of Phase 16 (Part H), unit ' + u['id'] + ' (PART H PHASE ' + u['id'] + '): ' + u['note'] +
+    doc = ('"""Surgical removal of Phase 17 (Part H), unit ' + u['id'] + ' (PART H PHASE ' + u['id'] + '): ' + u['note'] +
            '. Refuses live trees and unsafe paths.\nRemoves this unit\'s fragment' + ('s' if len(files) > 1 else '') +
-           ', their manifest entries and its one marked seam\nblock, preserving all surrounding bytes. Written for Phase 16 from '
+           ', their manifest entries and its one marked seam\nblock, preserving all surrounding bytes. Written for Phase 17 from '
            'Release 15b B13\'s remover (constants only)."""')
     t = re.sub(r'^"""Surgical removal.*?"""', lambda m: doc, t, count=1, flags=re.S | re.M)
     t = sub1(t, 'MARKER = "PART H PHASE 15.2.25"', 'MARKER = "PART H PHASE ' + u['id'] + '"')

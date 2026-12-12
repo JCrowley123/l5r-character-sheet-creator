@@ -64829,7 +64829,7 @@ return fontkitCache=module.exports;}
   //   Each weapon row keeps a flag (data-oe175: 1 equipped, 0 owned only), saved as "equipped" on the row in the save.
   //   A save from before this unit has no flag: every weapon loads equipped, exactly as today. A new weapon starts
   //   equipped. An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and of everything that
-  //   reads which weapons are held: dual-wielding (Part C Feature 7's weaponRows) and Phase 16.8's Polearms bonus
+  //   reads which weapons are held: dual-wielding (Feature 7 (Part C)'s weaponRows) and Phase 16.8's Polearms bonus
   //   "while held" (its polearmListed, wrapped by property). Unit 17.6 adds the hand slots.
   // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this page. Without 17.1 this unit installs nothing.
   const OWNED_EQUIPPED_ENABLED = true;
@@ -65017,7 +65017,7 @@ return fontkitCache=module.exports;}
         if(tr) tr.dataset.oe175 = (data && data.equipped === false) ? '0' : '1';
         return tr;
       };
-      // Held weapons only: Part C Feature 7's pair, its Armor TN bonus and its penalties never count an owned-only one.
+      // Held weapons only: Feature 7 (Part C)'s pair, its Armor TN bonus and its penalties never count an owned-only one.
       if(typeof weaponRows === 'function'){
         const previousRows = weaponRows;
         weaponRows = function(){ return previousRows.apply(this, arguments).filter(api.isEquipped); };
@@ -65085,7 +65085,7 @@ return fontkitCache=module.exports;}
   //   A save loads as saved: the first weapon in each hand stays held, a later weapon in a hand already taken loads as
   //   owned only, and nothing is moved to the other hand (a character that was not dual-wielding never starts to).
   //   A weapon added later goes to the main hand if it is free, otherwise it is owned only until you equip it.
-  //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Part C Feature 7 always has.
+  //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Feature 7 (Part C) always has.
   // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 17.5 it installs nothing.
   const HAND_SLOTS_ENABLED = true;
 
@@ -65965,12 +65965,12 @@ return fontkitCache=module.exports;}
   // ============ PART H PHASE 17.10 — RANGED IN THE LIST ============
   // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.10, approved by the owner on 12 December 2026 (the step 3
   // board, round 1 card 11): a ranged weapon's line in the Actions card says what it shoots and what is left.
-  //   "Bow · Willow Leaf · 20 left · range asked when you attack": the arrow the bow is loaded with (Part C Feature 6's
+  //   "Bow · Willow Leaf · 20 left · range asked when you attack": the arrow the bow is loaded with (Feature 6 (Part C)'s
   //   own record), or else the one kind the Equipment list holds, and how many; with several kinds and none loaded, the
   //   total ("35 arrows, 2 kinds"); with no arrows tracked, "Bow · range asked when you attack". A thrown or other
   //   ranged weapon reads "Ranged" in place of "Bow".
   //   In the Full Attack stance the line is greyed, its buttons off, with the reason "Full Attack: no ranged attacks this
-  //   round" (Part C Feature 2's rule), so the refusal shows before the attack rather than as an alert after it. Which
+  //   round" (Feature 2 (Part C)'s rule), so the refusal shows before the attack rather than as an alert after it. Which
   //   weapons count as ranged is the sheet's own isRangedWeapon().
   // DEPENDS ON unit 17.1 (AC171): a weapon decorator of its Actions card. Without 17.1 it installs nothing. No
   // stylesheet: the greyed line is unit 17.1's own ac171-off look.
@@ -65983,7 +65983,7 @@ return fontkitCache=module.exports;}
       return (key && typeof findWeapon === 'function') ? findWeapon(key.value) : null;
     };
     api.ranged = function(tr){ const e = api.entry(tr); return !!e && typeof isRangedWeapon === 'function' && isRangedWeapon(e); };
-    // The kinds of arrow the Equipment list holds any of, by Part C Feature 6's own reading of a row's name.
+    // The kinds of arrow the Equipment list holds any of, by Feature 6 (Part C)'s own reading of a row's name.
     api.kinds = function(){
       const out = [];
       if(typeof arrowFromEquipLabel !== 'function') return out;

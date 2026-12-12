@@ -9,7 +9,7 @@
   //   Each weapon row keeps a flag (data-oe175: 1 equipped, 0 owned only), saved as "equipped" on the row in the save.
   //   A save from before this unit has no flag: every weapon loads equipped, exactly as today. A new weapon starts
   //   equipped. An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and of everything that
-  //   reads which weapons are held: dual-wielding (Part C Feature 7's weaponRows) and Phase 16.8's Polearms bonus
+  //   reads which weapons are held: dual-wielding (Feature 7 (Part C)'s weaponRows) and Phase 16.8's Polearms bonus
   //   "while held" (its polearmListed, wrapped by property). Unit 17.6 adds the hand slots.
   // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this page. Without 17.1 this unit installs nothing.
   const OWNED_EQUIPPED_ENABLED = true;
@@ -197,7 +197,7 @@
         if(tr) tr.dataset.oe175 = (data && data.equipped === false) ? '0' : '1';
         return tr;
       };
-      // Held weapons only: Part C Feature 7's pair, its Armor TN bonus and its penalties never count an owned-only one.
+      // Held weapons only: Feature 7 (Part C)'s pair, its Armor TN bonus and its penalties never count an owned-only one.
       if(typeof weaponRows === 'function'){
         const previousRows = weaponRows;
         weaponRows = function(){ return previousRows.apply(this, arguments).filter(api.isEquipped); };

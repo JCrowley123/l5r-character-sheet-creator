@@ -449,6 +449,28 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999999-feat-save-in-menu.js"),
     Release("PART H — Phase 16 Stats Header/16.9 — The Character Picture",
             fragment="src/sheet/209.99999999999999999999991-feat-character-picture.js"),
+    # Step 3 after Phase 15: Phase 17 (Part H), the Combat tab, release 17a. 17.2-17.5 and 17.10 depend on 17.1; 17.6 and
+    # 17.7 on 17.5; 17.8 on Feature 4.5.15 (Part I).
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.1 — The Actions Card",
+            fragment="src/sheet/209.9999999999999999999999201-feat-actions-card.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.2 — Spells in the List",
+            fragment="src/sheet/209.9999999999999999999999202-feat-spells-in-list.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.3 — Kata and Kiho in the List",
+            fragment="src/sheet/209.9999999999999999999999203-feat-kata-kiho-in-list.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.4 — Move",
+            fragment="src/sheet/209.9999999999999999999999204-feat-move-in-list.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.5 — Owned and Equipped",
+            fragment="src/sheet/209.9999999999999999999999205-feat-owned-equipped.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.6 — Hand Slots",
+            fragment="src/sheet/209.9999999999999999999999206-feat-hand-slots.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.7 — Armour With a Type",
+            fragment="src/sheet/209.9999999999999999999999207-feat-armour-type.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.8 — Raises Before the Roll",
+            fragment="src/sheet/209.9999999999999999999999208-feat-raises.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.9 — Hit or Miss",
+            fragment="src/sheet/209.9999999999999999999999209-feat-hit-or-miss.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.10 — Ranged in the List",
+            fragment="src/sheet/209.9999999999999999999999210-feat-ranged-in-list.js"),
 )
 
 

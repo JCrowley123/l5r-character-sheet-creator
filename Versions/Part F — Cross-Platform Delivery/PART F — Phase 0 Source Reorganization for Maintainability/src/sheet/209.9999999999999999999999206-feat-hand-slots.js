@@ -11,7 +11,7 @@
   //   A save loads as saved: the first weapon in each hand stays held, a later weapon in a hand already taken loads as
   //   owned only, and nothing is moved to the other hand (a character that was not dual-wielding never starts to).
   //   A weapon added later goes to the main hand if it is free, otherwise it is owned only until you equip it.
-  //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Part C Feature 7 always has.
+  //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Feature 7 (Part C) always has.
   // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 17.5 it installs nothing.
   const HAND_SLOTS_ENABLED = true;
 

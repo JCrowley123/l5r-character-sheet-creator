@@ -1,12 +1,12 @@
   // ============ PART H PHASE 17.10 — RANGED IN THE LIST ============
   // Phase 17 (step 3 after Phase 15, the Combat tab), unit 17.10, approved by the owner on 12 December 2026 (the step 3
   // board, round 1 card 11): a ranged weapon's line in the Actions card says what it shoots and what is left.
-  //   "Bow · Willow Leaf · 20 left · range asked when you attack": the arrow the bow is loaded with (Part C Feature 6's
+  //   "Bow · Willow Leaf · 20 left · range asked when you attack": the arrow the bow is loaded with (Feature 6 (Part C)'s
   //   own record), or else the one kind the Equipment list holds, and how many; with several kinds and none loaded, the
   //   total ("35 arrows, 2 kinds"); with no arrows tracked, "Bow · range asked when you attack". A thrown or other
   //   ranged weapon reads "Ranged" in place of "Bow".
   //   In the Full Attack stance the line is greyed, its buttons off, with the reason "Full Attack: no ranged attacks this
-  //   round" (Part C Feature 2's rule), so the refusal shows before the attack rather than as an alert after it. Which
+  //   round" (Feature 2 (Part C)'s rule), so the refusal shows before the attack rather than as an alert after it. Which
   //   weapons count as ranged is the sheet's own isRangedWeapon().
   // DEPENDS ON unit 17.1 (AC171): a weapon decorator of its Actions card. Without 17.1 it installs nothing. No
   // stylesheet: the greyed line is unit 17.1's own ac171-off look.
@@ -19,7 +19,7 @@
       return (key && typeof findWeapon === 'function') ? findWeapon(key.value) : null;
     };
     api.ranged = function(tr){ const e = api.entry(tr); return !!e && typeof isRangedWeapon === 'function' && isRangedWeapon(e); };
-    // The kinds of arrow the Equipment list holds any of, by Part C Feature 6's own reading of a row's name.
+    // The kinds of arrow the Equipment list holds any of, by Feature 6 (Part C)'s own reading of a row's name.
     api.kinds = function(){
       const out = [];
       if(typeof arrowFromEquipLabel !== 'function') return out;
