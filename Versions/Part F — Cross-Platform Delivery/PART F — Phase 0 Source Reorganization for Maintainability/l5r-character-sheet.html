@@ -63876,14 +63876,15 @@ return fontkitCache=module.exports;}
     const GROUPS = [
       {key: 'complex', title: 'Complex actions', note: 'one a turn'},
       {key: 'simple', title: 'Simple actions', note: 'two a turn'},
-      {key: 'free', title: 'Free actions', note: 'any number'}
+      {key: 'free', title: 'Free actions', note: 'each once a Round'}
     ];
     api.GROUPS = GROUPS;
-    api.INFO = 'Each turn of a fight you may take one Complex action, or two Simple actions, and any number of Free ' +
-      'actions as well.\n\nA Complex action takes most of your turn: an attack, casting a spell, most Skill rolls.\n\n' +
+    api.INFO = 'Each turn of a fight you may take one Complex action, or two Simple actions, and Free actions as ' +
+      'well.\n\nA Complex action takes most of your turn: an attack, casting a spell, most Skill rolls.\n\n' +
       'A Simple action is quick: drawing or putting away a weapon, guarding someone, moving.\n\n' +
-      'A Free action takes almost no time: a few words, dropping something, drawing a small weapon. Spending a Void ' +
-      'Point is a Free action too, once a Round.';
+      'A Free action takes almost no time: a few words, dropping something, drawing a small weapon, spending a Void ' +
+      'Point. You may take as many different Free actions as you like, but each one only once a Round unless its ' +
+      'own rule says otherwise (Core p.85).';
     api.enabled = function(){
       return ACTIONS_CARD_ENABLED === true && !!document.getElementById('armorTnDetails') &&
         !!document.getElementById('voidDetails') && !!document.getElementById('weaponsBody') &&
