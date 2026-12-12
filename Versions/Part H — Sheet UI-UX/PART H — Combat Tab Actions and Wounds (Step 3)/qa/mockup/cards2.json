@@ -1,0 +1,44 @@
+{
+ "source_sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+ "bytes": 18015070,
+ "captured_utc": "2026-12-12T00:18:40.984Z",
+ "measured": {
+  "phone": {
+   "w": 79,
+   "h": 36,
+   "icon": 18,
+   "right": 378,
+   "vw": 390,
+   "sameRowAsVoid": true,
+   "color": "rgb(42, 36, 32)",
+   "iconColor": "rgb(42, 36, 32)"
+  },
+  "phoneFight": {
+   "w": 79,
+   "h": 36,
+   "icon": 18,
+   "right": 378,
+   "vw": 390,
+   "sameRowAsVoid": true,
+   "color": "rgb(42, 36, 32)",
+   "iconColor": "rgb(42, 36, 32)"
+  },
+  "laptop": {
+   "w": 79,
+   "h": 36,
+   "icon": 18,
+   "right": 999,
+   "vw": 1440,
+   "sameRowAsVoid": true,
+   "color": "rgb(42, 36, 32)",
+   "iconColor": "rgb(42, 36, 32)"
+  }
+ },
+ "pictures": [
+  "r2-rest-phone",
+  "r2-rest-phone-fight",
+  "r2-rest-window",
+  "r2-rest-laptop"
+ ],
+ "errors": []
+}
