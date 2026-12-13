@@ -364,4 +364,6 @@ The double check (13 December):
 
 Outcome: 17.8 kept as built on the owner's word; every revised unit is now Accept. Noticed, not changed (trunk
 wording, not this phase): an unskilled weapon's damage window is titled "(Kyujutsu 0)" while its attack says
-"Unskilled".
+"Unskilled". Wording only (the Skill rank never changes the damage dice, which still explode). Parked on the owner's
+word as a tidy-up for later, in the ledger's part 4 ("Left from step 3"), for step 10 after Phase 15, the small-fixes
+pack.
