@@ -7,7 +7,8 @@ from `main` after Phase 16 went live.
 
 - **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round done 13 December** (all 56
   checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
-  below). Revision board round 1 published 13 December (owner: "Make the board"), answers awaited. Nothing is on
+  below). Revision board round 1 published and answered 13 December: all ten cards as recommended
+  (below). Nothing is on
   `main`. The revisions, qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
@@ -231,3 +232,11 @@ Files: `qa/mockup/cards-r1.cjs` (pictures and measurements, kept in `cards-r1.js
 (asserts every claim on the cards against those measurements before drawing), `mockups/17a-revisions-board.html`.
 Light checks (`check-board.cjs`, `board-checks-r1.json`): phone and laptop, light and dark, no errors, no sideways
 scroll, 26 pictures, 10 answer sets.
+
+**Answers, 13 December 2026** (read from the board's `answers` collection; no notes, no general note): every card
+answered as recommended. Cards 1 to 8 **Approve**. Card 9 **Fix it with these revisions**: the arrow given back on
+Cancel joins this round of revisions, although the bug is older than Phase 17. Card 10 **Its own phase, after Phase
+17**: starting equipment (the wizard's outfit choices, outfit lines routed to armour, koku and weapons, a Daisho as a
+Katana and a Wakizashi, older characters put right) becomes its own phase straight after Phase 17, with its own
+design round first; 17b is not held up, and step 4 (turn order and conditions) moves back by one. The roadmap and
+ledger take that order at this phase's records step. Building the revisions waits for the owner's word.
