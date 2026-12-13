@@ -7,7 +7,8 @@ from `main` after Phase 16 went live.
 
 - **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round done 13 December** (all 56
   checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
-  below). Nothing is on `main`. The revisions, qualification and going live each wait for the owner's word.
+  below). Revision board round 1 published 13 December (owner: "Make the board"), answers awaited. Nothing is on
+  `main`. The revisions, qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -205,3 +206,28 @@ the iPhone and the laptop** (row 9's laptop column Not run, as the row asks). De
    names it, to be put right in Manage mode; outfit lines should land where they belong (armour in Armour you own, koku
    in money, weapons in Weapons you own); and a Daisho should give a Katana and a Wakizashi in the weapons list. Item 1
    is the same work seen from an older save. Where it goes is the owner's call.
+
+## Revision board, round 1 (13 December 2026)
+
+Made on the owner's word ("Make the board"). **Phase 17 Release 17a Revisions Board**,
+https://claude.ai/artifact/2RCS72aRKB4C3fteBQ1i7n (artifact `0b7a08ed-3422-49f7-a614-73351ba6fdbd`; answers save to its
+`answers` collection). One change per card, Now beside After, as the owner asked of boards; "Now" is the 17a build
+(`eb33f007`) and "After" is drawn in the test browser only. Nothing is built until the owner answers.
+
+| Card | Unit | The change (recommended: Approve, unless said) |
+|---|---|---|
+| 1 | 17.1 | Next Round and Reset size themselves to the screen: one row at 390, 375 and 360 px, also at "Round 10"; height kept at 28 px |
+| 2 | 17.3 | Roll Meditation without the Skill rolls it untrained (the Untrained Skills list's own roll: Void rolled and kept, no exploding 10s), staying on Combat |
+| 3 | 17.5 | A weapon added with + Add Weapon is owned only (17.6's "free main hand" rule goes) |
+| 4 | 17.5 | Hands › opens a Hands window on Combat: each hand with Put away, other weapons with Draw, Draw greyed when both hands are full |
+| 5 | 17.1 | Skills › opens a Skills window on Combat: your Skills with their dice, then the Untrained Skills list |
+| 6 | 17.7 | Remove on each armour row (asks first); with three buttons the buttons sit under the name |
+| 7 | 17.5 | The same Remove on Weapons you own (one job, one look) |
+| 8 | 17.8 | A picked Raise takes the picked stance's look (measured from the page: Clan-coloured outline, light tint, bold name) |
+| 9 | 17.10 | Cancel in the roll window gives the arrow back (pre-existing); options: with these revisions (recommended), later on its own, keep |
+| 10 | — | Where starting equipment goes: its own phase after Phase 17 (recommended), before 17b, later, or something else |
+
+Files: `qa/mockup/cards-r1.cjs` (pictures and measurements, kept in `cards-r1.json`), `qa/mockup/build_board_r1.py`
+(asserts every claim on the cards against those measurements before drawing), `mockups/17a-revisions-board.html`.
+Light checks (`check-board.cjs`, `board-checks-r1.json`): phone and laptop, light and dark, no errors, no sideways
+scroll, 26 pictures, 10 answer sets.

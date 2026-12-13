@@ -1,0 +1,263 @@
+{
+ "source_sha256": "eb33f00715b2456a0d77fd4ec72f14f356c63eb96d4128edd8f0dcd537705be7",
+ "bytes": 18125856,
+ "captured_utc": "2026-12-13T12:31:57.812Z",
+ "measured": {
+  "top390now": {
+   "vw": 390,
+   "oneRow": false,
+   "widths": [
+    83,
+    54,
+    107,
+    63
+   ],
+   "nextFont": "12.48px",
+   "nextH": 28,
+   "right": 301,
+   "lineRight": 352
+  },
+  "top390after": {
+   "vw": 390,
+   "oneRow": true,
+   "widths": [
+    83,
+    54,
+    84,
+    48
+   ],
+   "nextFont": "10.725px",
+   "nextH": 28,
+   "right": 326,
+   "lineRight": 352
+  },
+  "top390round10": {
+   "vw": 390,
+   "oneRow": true,
+   "widths": [
+    83,
+    62,
+    84,
+    48
+   ],
+   "nextFont": "10.725px",
+   "nextH": 28,
+   "right": 333,
+   "lineRight": 352
+  },
+  "top375now": {
+   "vw": 375,
+   "oneRow": false,
+   "widths": [
+    82,
+    54,
+    107,
+    63
+   ],
+   "nextFont": "12.48px",
+   "nextH": 28,
+   "right": 287,
+   "lineRight": 323
+  },
+  "top375after": {
+   "vw": 375,
+   "oneRow": true,
+   "widths": [
+    82,
+    54,
+    81,
+    46
+   ],
+   "nextFont": "10.3125px",
+   "nextH": 28,
+   "right": 320,
+   "lineRight": 337
+  },
+  "top375round10": {
+   "vw": 375,
+   "oneRow": true,
+   "widths": [
+    82,
+    62,
+    81,
+    46
+   ],
+   "nextFont": "10.3125px",
+   "nextH": 28,
+   "right": 328,
+   "lineRight": 337
+  },
+  "top360now": {
+   "vw": 360,
+   "oneRow": false,
+   "widths": [
+    82,
+    54,
+    107,
+    63
+   ],
+   "nextFont": "12.48px",
+   "nextH": 28,
+   "right": 290,
+   "lineRight": 319
+  },
+  "top360after": {
+   "vw": 360,
+   "oneRow": true,
+   "widths": [
+    82,
+    54,
+    79,
+    45
+   ],
+   "nextFont": "10px",
+   "nextH": 28,
+   "right": 311,
+   "lineRight": 326
+  },
+  "top360round10": {
+   "vw": 360,
+   "oneRow": true,
+   "widths": [
+    82,
+    62,
+    79,
+    45
+   ],
+   "nextFont": "10px",
+   "nextH": 28,
+   "right": 319,
+   "lineRight": 326
+  },
+  "kihoRow": true,
+  "kihoWindow": "SPEND A VOID POINT Free action ROLL MEDITATION TN 15 Complex · TN 30 Simple Activate it with a Void Point (a Free action), or a Meditation / Void roll against TN 15 (a Complex action) or TN 30 (a Simple action). Armor TN increases by your Insight Rank plus your Air Ring while active. Activation: Voi",
+  "medNowTab": "Skills",
+  "medTrait": "Void",
+  "medPreview": "10 3 ROLLED 10 3 KEPT 3k3 Void 3 Stamina 2 Willpower 4 Reflexes 2 Awareness 2 Strength 3 Perception 3 Agility 3 Intelligence 3 Void 3 3k3 — the Trait sets the dice kept Unskilled no Skill Rank to add — the Trait rolls and keeps alone No modifiers apply to this roll. SPEND A VOID POINT ON THIS ROLL +",
+  "addOptions": [
+   "Tanto"
+  ],
+  "newNow": {
+   "name": "Tanto",
+   "on": true,
+   "hand": "Main hand"
+  },
+  "newAfter": {
+   "on": false
+  },
+  "hands": {
+   "full": true,
+   "lines": "Medium or large: a Simple action. Small: a Free action. IN YOUR HANDS MAIN HAND Katana 6k3 attack · 6k2 damage · Medium PUT AWAY OFF HAND Wakizashi 6k3 attack · 5k2 damage · Medium PUT AWAY ALSO YOURS Yumi Kyujutsu · Large Both hands are full: put one away first DRAW"
+  },
+  "skills": {
+   "trained": [
+    "Defense",
+    "Iaijutsu",
+    "Kenjutsu",
+    "Lore: Shugenja",
+    "Meditation",
+    "Lore: Theology"
+   ],
+   "untrainedGroups": 6
+  },
+  "armourNowH": [
+   123,
+   86
+  ],
+  "weaponNowH": [
+   55,
+   55,
+   55
+  ],
+  "armourAfterH": [
+   126,
+   126
+  ],
+  "weaponAfterH": [
+   74,
+   74,
+   55
+  ],
+  "removeFits": true,
+  "stanceLook": {
+   "border": "rgb(36, 137, 87)",
+   "bg": "rgba(123, 17, 19, 0.08)",
+   "shadow": "rgba(123, 17, 19, 0.2) 0px 0px 0px 2px inset",
+   "name": "rgb(27, 101, 64)"
+  },
+  "katanaRow": true,
+  "pickedNow": [
+   {
+    "t": "Limb 1",
+    "color": "rgb(42, 36, 32)",
+    "bg": "rgb(42, 36, 32)"
+   },
+   {
+    "t": "+1k0 1",
+    "color": "rgb(42, 36, 32)",
+    "bg": "rgb(42, 36, 32)"
+   }
+  ],
+  "pickedAfter": [
+   {
+    "t": "Limb 1",
+    "color": "rgb(27, 101, 64)",
+    "bg": "rgba(123, 17, 19, 0.08)"
+   },
+   {
+    "t": "+1k0 1",
+    "color": "rgb(27, 101, 64)",
+    "bg": "rgba(123, 17, 19, 0.08)"
+   }
+  ],
+  "arrowBefore": "Yumi Bow · Willow Leaf · 20 left · range asked when you attack ATTACK 2k2 DAMAGE 4k2",
+  "previewOpened": true,
+  "arrowAfterCancel": "Yumi Bow · Willow Leaf · 19 left · range asked when you attack ATTACK 2k2 DAMAGE 4k2",
+  "quiverAfterCancel": 19,
+  "quiverAfter": 20,
+  "arrowAfter": "Yumi Bow · Willow Leaf · 20 left · range asked when you attack ATTACK 2k2 DAMAGE 4k2",
+  "kakita": {
+   "okClan": true,
+   "okSchool": true
+  },
+  "items": [
+   "Light Armor",
+   "Sturdy Clothing",
+   "Daisho",
+   "any 1 weapon",
+   "Traveling Pack",
+   "10 koku"
+  ],
+  "kakitaArmour": "ARMOUR YOU OWN No armour yet. + ADD ARMOUR",
+  "kakitaWeapons": "WEAPONS YOU OWN No weapons yet. + ADD WEAPON"
+ },
+ "pictures": [
+  "c1-now-390",
+  "c1-after-390",
+  "c1-now-375",
+  "c1-after-375",
+  "c2-kiho-window",
+  "c2-now-skills",
+  "c2-after-roll",
+  "c3-now",
+  "c3-after",
+  "c4-now-row",
+  "c5-now-row",
+  "c4-now-goes",
+  "c5-now-goes",
+  "c4-after-window",
+  "c5-after-window",
+  "c6-now",
+  "c7-now",
+  "c6-after",
+  "c7-after",
+  "c8-stance",
+  "c8-now",
+  "c8-after",
+  "c9-now",
+  "c9-after",
+  "c10-cards",
+  "c10-items-laptop"
+ ],
+ "errors": []
+}
