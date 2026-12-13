@@ -1163,27 +1163,6 @@
   // PART H PHASE 17.3 BEGIN kata-kiho-in-list-seam
   if(typeof KK173 === 'object' && KK173) Object.assign(window.__L5R_TEST__, {KK173, KATA_KIHO_IN_LIST_ENABLED});
   // END KK173 kata-kiho-in-list-seam
-  // PART H PHASE 17.4 BEGIN move-in-list-seam
-  if(typeof MV174 === 'object' && MV174) Object.assign(window.__L5R_TEST__, {MV174, MOVE_IN_LIST_ENABLED});
-  // END MV174 move-in-list-seam
-  // PART H PHASE 17.5 BEGIN owned-equipped-seam
-  if(typeof OE175 === 'object' && OE175) Object.assign(window.__L5R_TEST__, {OE175, OWNED_EQUIPPED_ENABLED});
-  // END OE175 owned-equipped-seam
-  // PART H PHASE 17.6 BEGIN hand-slots-seam
-  if(typeof HS176 === 'object' && HS176) Object.assign(window.__L5R_TEST__, {HS176, HAND_SLOTS_ENABLED});
-  // END HS176 hand-slots-seam
-  // PART H PHASE 17.7 BEGIN armour-type-seam
-  if(typeof AR177 === 'object' && AR177) Object.assign(window.__L5R_TEST__, {AR177, ARMOUR_TYPE_ENABLED});
-  // END AR177 armour-type-seam
-  // PART H PHASE 17.8 BEGIN raises-seam
-  if(typeof RA178 === 'object' && RA178) Object.assign(window.__L5R_TEST__, {RA178, RAISES_ENABLED});
-  // END RA178 raises-seam
-  // PART H PHASE 17.9 BEGIN hit-or-miss-seam
-  if(typeof HM179 === 'object' && HM179) Object.assign(window.__L5R_TEST__, {HM179, HIT_OR_MISS_ENABLED});
-  // END HM179 hit-or-miss-seam
-  // PART H PHASE 17.10 BEGIN ranged-in-list-seam
-  if(typeof RG1710 === 'object' && RG1710) Object.assign(window.__L5R_TEST__, {RG1710, RANGED_IN_LIST_ENABLED});
-  // END RG1710 ranged-in-list-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
