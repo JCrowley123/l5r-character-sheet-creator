@@ -33,7 +33,7 @@ It adds no save field and no storage key. Its names: `KATA_KIHO_IN_LIST_ENABLED`
 
 **What it needs from other removable work:**
 
-- 17.1 (`AC171`): without it this unit installs nothing.
+- 17.1 (`AC171`): without it this unit installs nothing. From revision 1, Roll Meditation without a Rank in Meditation uses `AC171.rollUntrained` (guarded; without it, the Skills page as before).
 
 **Who depends on this unit:**
 

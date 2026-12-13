@@ -31,7 +31,7 @@ It adds the save field noted below and no storage key. Its names: `ARMOUR_TYPE_E
 
 ## Dependencies (declared)
 
-- **Trunk:** `f_armorName`, `f_armorTN`, `f_armorRed`, `applyData()`, `resetToBaseline()`, `recalcAll()`, `populateInfoOverlay()`, `ROLL_KINDS`.
+- **Trunk:** `f_armorName`, `f_armorTN`, `f_armorRed`, `applyData()`, `resetToBaseline()`, `recalcAll()`, `populateInfoOverlay()`, `ROLL_KINDS`; from revision 1 `appConfirm()`.
 
 **What it needs from other removable work:**
 

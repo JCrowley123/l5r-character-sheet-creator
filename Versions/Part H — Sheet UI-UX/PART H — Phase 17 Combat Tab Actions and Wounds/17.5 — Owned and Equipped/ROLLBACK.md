@@ -16,7 +16,7 @@
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `owned-equipped-seam` (a guarded `Object.assign`), before the Init line. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
 
-It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPED_ENABLED`, `OE175`, `oe175-on`, `#oe175Equipped`, `#oe175Owned` and the `oe175-*` classes; the save field `weapons[i].equipped`; the API `OE175.slotLines`, `OE175.slotDecorators`, `OE175.equip`, `OE175.button`, `OE175.slotLine`.
+It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPED_ENABLED`, `OE175`, `oe175-on`, `#oe175Equipped`, `#oe175Owned` and the `oe175-*` classes; the save field `weapons[i].equipped`; the API `OE175.slotLines`, `OE175.slotDecorators`, `OE175.equip`, `OE175.button`, `OE175.slotLine`, and from revision 1 `OE175.handsWindow`, `OE175.handLines`, `OE175.canDraw`, `OE175.askRemove`, `OE175.gotoEquipment`, `OE175.loading`.
 
 ## How to remove it
 
@@ -31,7 +31,7 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
 
 ## Dependencies (declared)
 
-- **Trunk:** `#weaponsDetails` (moved), `#weaponsBody`, `#weaponsTable`, `#weaponQuickAdd`, `collectData()`, `makeWeaponRow()`, `weaponRows()`, `recalcAll()`, `setStatus()`, the carousel's `goToTab()`.
+- **Trunk:** `#weaponsDetails` (moved), `#weaponsBody`, `#weaponsTable`, `#weaponQuickAdd`, `collectData()`, `makeWeaponRow()`, `weaponRows()`, `recalcAll()`, `setStatus()`, the carousel's `goToTab()`; from revision 1 `applyData()` (wrapped, to tell a load from an added weapon), `appConfirm()`, each Weapons row's own remove button (`.rm-btn`), `populateInfoOverlay()`, `#stanceInfoBody`.
 
 **What it needs from other removable work:**
 
@@ -40,7 +40,7 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
 
 **Who depends on this unit:**
 
-- 17.6 (sets `OE175.slotLines` and `OE175.equip`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.
+- 17.6 (sets `OE175.slotLines`, `OE175.equip`, and from revision 1 `OE175.handLines` and `OE175.canDraw`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 

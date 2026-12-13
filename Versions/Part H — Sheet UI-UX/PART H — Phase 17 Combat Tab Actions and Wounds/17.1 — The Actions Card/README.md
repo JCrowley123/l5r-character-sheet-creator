@@ -11,9 +11,15 @@ One Actions card on the Combat page, second, under Armor & TN. Its top line hold
 
 One card built at install, after `#armorTnDetails`. The toggle's label, the round box and the Void card's spend list, reason line, damage box and note are MOVED into it (the same elements, so every trunk handler still works). Rows come from `AC171.ownRows()` plus providers other units register (`AC171.register({id, group, order, rows})`); weapon rows pass through `AC171.weaponFilter` and `AC171.weaponDecorators`. It redraws on `recalcAll()`, `renderCombatRoundUI()` and the Weapons table's own input, change and row changes, only when the rows' signature changes. Attack and Damage call the trunk's `rollWeaponAttack()` and `rollWeaponDamage()`.
 
+## Revision 1 (13 December 2026)
+
+Approved on the 17a revision board (https://claude.ai/artifact/2RCS72aRKB4C3fteBQ1i7n), from the owner's device round. Card 1: on a phone, Next Round and Reset size themselves to the screen so the top line stays one row (measured at 390, 375 and 360 px wide, also at "Round 10"); their height stays 28 px, and the laptop is unchanged. Card 5: Use a Skill's › opens a "Use a Skill" window over Combat instead of going to the Skills page: Your Skills (each with its dice; Roll opens that Skill's own roll window, from the Skills table's own d10), then Untrained ("Rolled on the Trait alone: 10s are not rolled again, and no Raises.") with the sheet's own Untrained Skills list, each chip rolled by that list's own Unskilled Roll. The Skills page only if the window cannot open.
+
+Checks changed: `AC171-SKILL-GOES-TO-SKILLS` (the old rule) gives way to `AC171-SKILL-WINDOW`, `-SKILL-WINDOW-ROLLS` and `-SKILL-UNTRAINED-ROLLS`; added `AC171-PHONE-TOP-ONE-ROW`, `AC171-TOP-ONE-ROW-360` and `AC171-LAPTOP-TOP-FULL-SIZE`.
+
 ## Checks
 
-`qa/actions-card-harness.cjs` (24 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and laptop 1440 × 1000 on the step 3 board's Mirumoto Kenji. Run with the QA
+`qa/actions-card-harness.cjs` (29 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and laptop 1440 × 1000 on the step 3 board's Mirumoto Kenji. Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/actions-card-harness.cjs" [sheet.html]`. Checks marked `// guard` in
 `../qa/build/harness-core.cjs` must also pass with the unit removed.
 

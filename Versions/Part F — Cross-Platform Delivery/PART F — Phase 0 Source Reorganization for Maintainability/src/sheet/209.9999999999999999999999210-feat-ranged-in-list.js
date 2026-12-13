@@ -8,12 +8,17 @@
   //   In the Full Attack stance the line is greyed, its buttons off, with the reason "Full Attack: no ranged attacks this
   //   round" (Feature 2 (Part C)'s rule), so the refusal shows before the attack rather than as an alert after it. Which
   //   weapons count as ranged is the sheet's own isRangedWeapon().
+  //   Revision 1 (13 December 2026, the 17a revision board card 9; the owner chose to fix it with these revisions though
+  //   it is older than Phase 17): an attack whose roll window is cancelled gives back the arrow it spent. Feature 6
+  //   (Part C) spends the arrow when it is picked, before the roll window, so a cancelled window used to keep it spent.
+  //   An attack that is rolled still spends it, hit or miss (that feature's missed-shot rule). The arrow goes back
+  //   through Feature 6's own addArrowToEquipment(), and the arrow in flight is put back as it was.
   // DEPENDS ON unit 17.1 (AC171): a weapon decorator of its Actions card. Without 17.1 it installs nothing. No
   // stylesheet: the greyed line is unit 17.1's own ac171-off look.
   const RANGED_IN_LIST_ENABLED = true;
 
   const RG1710 = (function(){
-    const api = {installed: false};
+    const api = {installed: false, attack: null, givenBack: 0};
     api.entry = function(tr){
       const key = tr ? tr.querySelector('.wp-key') : null;
       return (key && typeof findWeapon === 'function') ? findWeapon(key.value) : null;
@@ -55,6 +60,19 @@
         (spec.buttons || []).forEach(function(b){ b.disabled = true; });
       }
     };
+    // An attack's spent arrows, given back when its roll window was cancelled.
+    api.giveBack = function(rec){
+      if(!rec || !rec.spent.length || typeof addArrowToEquipment !== 'function') return false;
+      const names = [];
+      rec.spent.forEach(function(s){
+        addArrowToEquipment(s.name, s.count);
+        if(names.indexOf(s.name) === -1) names.push(s.name);
+        api.givenBack += s.count;
+      });
+      if(typeof setLastArrowUsed === 'function') setLastArrowUsed(rec.last);
+      if(typeof setStatus === 'function') setStatus('Attack cancelled: ' + names.join(' and ') + ' back in your quiver.');
+      return true;
+    };
     api.install = function(){
       if(api.installed || RANGED_IN_LIST_ENABLED !== true || typeof AC171 !== 'object' || !AC171 || AC171.installed !== true) return false;
       AC171.weaponDecorators.push(api.decorate);
@@ -64,10 +82,29 @@
         eq.addEventListener('input', function(){ AC171.schedule(); });
         eq.addEventListener('change', function(){ AC171.schedule(); });
       }
+      // Each arrow spent during an attack is noted against that attack (the innermost, if one attack starts another).
+      if(typeof spendArrow === 'function'){
+        const previousSpend = spendArrow;
+        spendArrow = function(arrowName, count){
+          const ok = previousSpend.apply(this, arguments);
+          if(ok && api.attack){
+            const name = typeof arrowName === 'string' ? arrowName : (arrowName && arrowName.name);
+            if(name) api.attack.spent.push({name: name, count: Math.max(1, parseInt(count, 10) || 1)});
+          }
+          return ok;
+        };
+      }
       if(typeof performWeaponAttack === 'function'){
         const previousAttack = performWeaponAttack;
         performWeaponAttack = async function(){
-          const rolled = await previousAttack.apply(this, arguments);
+          const outer = api.attack;
+          const mine = {spent: [], last: typeof getLastArrowUsed === 'function' ? getLastArrowUsed() : null};
+          api.attack = mine;
+          let rolled;
+          try { rolled = await previousAttack.apply(this, arguments); }
+          finally { api.attack = outer; }
+          // false: nothing was rolled (the trunk's own contract), so an arrow spent on the way is given back.
+          if(rolled === false && mine.spent.length) api.giveBack(mine);
           AC171.schedule();
           return rolled;
         };

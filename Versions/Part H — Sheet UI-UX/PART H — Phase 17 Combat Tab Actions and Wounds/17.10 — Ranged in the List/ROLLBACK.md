@@ -28,7 +28,7 @@ It adds no save field and no storage key. Its names: `RANGED_IN_LIST_ENABLED`, `
 
 ## Dependencies (declared)
 
-- **Trunk:** `weaponUsesAmmo()`, `getRowArrowType()`, `arrowFromEquipLabel()`, `#equipTable`, `getCurrentStance()`, `performWeaponAttack()`.
+- **Trunk:** `weaponUsesAmmo()`, `getRowArrowType()`, `arrowFromEquipLabel()`, `#equipTable`, `getCurrentStance()`, `performWeaponAttack()`; from revision 1 `spendArrow()` (wrapped, to note an attack's arrows), `addArrowToEquipment()`, `getLastArrowUsed()`, `setLastArrowUsed()`, `setStatus()` (all Feature 6 (Part C) or older).
 
 **What it needs from other removable work:**
 

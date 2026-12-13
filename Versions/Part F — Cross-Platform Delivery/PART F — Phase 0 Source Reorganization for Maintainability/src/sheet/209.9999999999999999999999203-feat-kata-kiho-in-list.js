@@ -5,7 +5,8 @@
   //   it, tapping Active again clears it) and its text opens. Leaving the fight clears it.
   //   A Kiho is under Free actions with Use, which opens its ways to activate as the sheet's own Kiho rules give them
   //   (050-kiho-rules.js): a Void Point (a Free action; the Void card's own Activate a Kiho button), or a Meditation /
-  //   Void roll against TN 15 (a Complex action) or TN 30 (a Simple action), which opens the Meditation Skill. An
+  //   Void roll against TN 15 (a Complex action) or TN 30 (a Simple action), which opens the Meditation roll (untrained
+  //   when the character has no Rank in it: revision 1, 13 December 2026). An
   //   Atemi Kiho activates as part of its attack.
   // What a Kata or Kiho does to your rolls is step 6 (Techniques as modifiers): the row reminds you, nothing more.
   // Entries are read from the Techniques list (the "[Kata — Ring N" / "[Kiho — Ring N, Type" line every library add
@@ -60,10 +61,15 @@
         return /activate a kiho/i.test(b.textContent);
       }) || null;
     };
+    // Revision 1 (13 December 2026, the 17a revision board card 2): with a Rank in Meditation, that Skill's own roll; with
+    // none, the Untrained Skills list's own Unskilled Roll (Void rolled and kept, 10s not rolled again), through unit
+    // 17.1's AC171.rollUntrained. Either way the roll window opens over Combat. The Skills page only if neither can roll.
     api.meditation = function(){
       const row = (typeof findSkillRowByName === 'function') ? findSkillRowByName('Meditation') : null;
+      const rank = row ? (parseInt((row.querySelector('.sk-rank') || {}).value || '0', 10) || 0) : 0;
       const btn = row ? row.querySelector('.sk-roll-btn, .dice-btn') : null;
-      if(btn){ btn.click(); return true; }
+      if(btn && rank > 0){ btn.click(); return true; }
+      if(typeof AC171 === 'object' && AC171 && typeof AC171.rollUntrained === 'function' && AC171.rollUntrained('Meditation')) return true;
       const C = window.__L5R_CAROUSEL__;
       if(C && typeof C.goToTab === 'function') C.goToTab('Skills');
       return false;

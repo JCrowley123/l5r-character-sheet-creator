@@ -139,6 +139,52 @@ providers already are.
    needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
 }
 
+# Revision 1 (13 December 2026, the 17a revision board, from the owner's device round; all ten cards approved as
+# recommended the same day): what each revised unit gained. Kept apart from the table above so the units as first
+# approved stay readable; each README gains a "Revision 1" section from 'rev' and 'revchecks'.
+BOARD1 = 'https://claude.ai/artifact/2RCS72aRKB4C3fteBQ1i7n'
+REV1 = {
+ '17.1': dict(rev="Card 1: on a phone, Next Round and Reset size themselves to the screen so the top line stays one row (measured at 390, 375 and 360 px wide, also at \"Round 10\"); their height stays 28 px, and the laptop is unchanged. Card 5: Use a Skill's › opens a \"Use a Skill\" window over Combat instead of going to the Skills page: Your Skills (each with its dice; Roll opens that Skill's own roll window, from the Skills table's own d10), then Untrained (\"Rolled on the Trait alone: 10s are not rolled again, and no Raises.\") with the sheet's own Untrained Skills list, each chip rolled by that list's own Unskilled Roll. The Skills page only if the window cannot open.",
+   revchecks="Checks changed: `AC171-SKILL-GOES-TO-SKILLS` (the old rule) gives way to `AC171-SKILL-WINDOW`, `-SKILL-WINDOW-ROLLS` and `-SKILL-UNTRAINED-ROLLS`; added `AC171-PHONE-TOP-ONE-ROW`, `AC171-TOP-ONE-ROW-360` and `AC171-LAPTOP-TOP-FULL-SIZE`.",
+   add={'names': ", and from revision 1 `AC171.rollUntrained`, `AC171.skillsWindow`, `AC171.trainedSkills`",
+        'trunk': "; from revision 1 `showUntrainedSkillsModal()`, `#untrainedSkillsBody`, `#untrainedSkillsModalOverlay` and its `.untrained-chip` buttons, `#skillsBody` (`.sk-name`, `.sk-rank`, `.sk-trait`, `.sk-roll`), `getTraitValueByName()`, `closeStanceInfo()`"},
+   add_item={'needed_by': "17.3's Roll Meditation calls `AC171.rollUntrained` (revision 1, guarded; 17.3 already installs nothing without 17.1)."}),
+ '17.3': dict(rev="Card 2: a Kiho's Roll Meditation opens a roll window over Combat: with a Rank in Meditation, that Skill's own roll (as before); without one, an untrained Meditation roll (Void rolled and kept, 10s not rolled again), the Untrained Skills list's own roll through 17.1's `AC171.rollUntrained`. Before, without the Skill it went to the Skills page.",
+   revchecks="Checks added: `KK173-MEDITATION-RANKED`, `KK173-MEDITATION-UNTRAINED`.",
+   sub=[('needs', "- 17.1 (`AC171`): without it this unit installs nothing.", "- 17.1 (`AC171`): without it this unit installs nothing. From revision 1, Roll Meditation without a Rank in Meditation uses `AC171.rollUntrained` (guarded; without it, the Skills page as before).")]),
+ '17.5': dict(rev="Card 3: a weapon you add (+ Add Weapon, the quick add, or anything else that adds a row outside a load) is owned only: you equip it yourself. A load (a save, an import, an undo) keeps each weapon as saved. Card 4: Draw or put away a weapon's › opens a Hands window over Combat instead of going to the Equipment page: \"Medium or large: a Simple action. Small: a Free action.\", In your hands (each held weapon with Put away) and Also yours (the others with Draw; with 17.6, Draw is off with the reason when there is no free hand). Put away and Draw are this page's own Unequip and Equip; the window stays open and redraws. Card 7: each row of Weapons you own gets Remove, which asks first (the sheet's own confirm window) and then removes the weapon as the Weapons card's own remove button does.",
+   revchecks="Checks changed: `OE175-HANDS-GOES-TO-EQUIPMENT` (the old rule) gives way to `OE175-HANDS-WINDOW`, `-HANDS-PUT-AWAY` and `-HANDS-DRAW`; added `OE175-REMOVE-ON-EACH-ROW`, `-NEW-WEAPON-OWNED-ONLY`, `-REMOVE-ASKS` and `-REMOVE-REMOVES`. The clicks on a row's Equip or Unequip now name that button, since each row has two.",
+   add={'names': ", and from revision 1 `OE175.handsWindow`, `OE175.handLines`, `OE175.canDraw`, `OE175.askRemove`, `OE175.gotoEquipment`, `OE175.loading`",
+        'trunk': "; from revision 1 `applyData()` (wrapped, to tell a load from an added weapon), `appConfirm()`, each Weapons row's own remove button (`.rm-btn`), `populateInfoOverlay()`, `#stanceInfoBody`"},
+   sub=[('sees', "On Combat, Draw or put away a weapon's › goes to the Equipment page.", "On Combat, Draw or put away a weapon's › opens a Hands window over Combat (revision 1, below)."),
+        ('needed_by', "17.6 (sets `OE175.slotLines` and `OE175.equip`)", "17.6 (sets `OE175.slotLines`, `OE175.equip`, and from revision 1 `OE175.handLines` and `OE175.canDraw`)")]),
+ '17.6': dict(rev="Card 3 (with 17.5): a weapon added later is owned only, even with a free hand (before, it went to a free main hand). Card 4: 17.5's Hands window shows these two hand slots (\"Both hands\" when a bow takes them), and its Draw is off with the reason when there is no free hand: \"Both hands are full: put one away first\", or for a bow or other two-handed weapon \"Takes both hands: put away what you hold first\". So a third weapon is never drawn until one is put away.",
+   revchecks="Checks added: `HS176-HANDS-WINDOW-SLOTS`, `-DRAW-OFF-WHEN-FULL`, `-DRAW-ON-WHEN-FREE`, `-DRAW-INTO-FREE-HAND`, `-WINDOW-BOW-BOTH-HANDS`. The clicks on a row's Equip now name that button.",
+   sub=[('needs', "- 17.5 (`OE175`): without it this unit installs nothing.", "- 17.5 (`OE175`): without it this unit installs nothing. From revision 1 it also sets `OE175.handLines` and `OE175.canDraw` (17.5's Hands window).")]),
+ '17.7': dict(rev="Card 6: each piece of Armour you own has Remove on its row (before, only inside Edit's window). Remove asks first wherever it is pressed (\"Remove Old Plate? You are wearing it: it is taken off too.\"); removing the worn piece takes it off. With three buttons (Edit, Wear or Take off, Remove), the buttons sit on a line under the name, so the name and its numbers keep the row's full width.",
+   revchecks="Checks added: `AR177-REMOVE-ON-ROW`, `-REMOVE-ASKS`, `-REMOVE-WORN-TAKES-OFF`, `-EDIT-REMOVE-ASKS`.",
+   add={'trunk': "; from revision 1 `appConfirm()`"}),
+ '17.8': dict(rev="Card 8: a picked Raise takes the picked stance tile's look (the Clan colour's outline, a light tint, an inset ring and the name in bold) in place of solid ink, under which its name had turned ink on ink.",
+   revchecks="Check added: `RA178-PICKED-LOOKS-LIKE-STANCE` (the picked chip's colours read from the page and compared with the picked stance tile's)."),
+ '17.10': dict(rev="Card 9 (the owner chose to fix it with these revisions, though it is older than Phase 17): an attack whose roll window is cancelled gives back the arrow it spent (Feature 6 (Part C) spends it when it is picked, before the roll window). A rolled attack still spends it, hit or miss.",
+   revchecks="Checks added: `RG1710-CANCEL-GIVES-ARROW-BACK`, `RG1710-ROLLED-ARROW-SPENT`.",
+   add={'trunk': "; from revision 1 `spendArrow()` (wrapped, to note an attack's arrows), `addArrowToEquipment()`, `getLastArrowUsed()`, `setLastArrowUsed()`, `setStatus()` (all Feature 6 (Part C) or older)"}),
+}
+for k, r in REV1.items():
+    d = D[k]
+    d['rev'], d['revchecks'] = r['rev'], r['revchecks']
+    for f, extra in r.get('add', {}).items():
+        d[f] = d[f] + extra
+    for f, item in r.get('add_item', {}).items():
+        d[f] = list(d[f]) + [item]
+    for f, old, new in r.get('sub', []):
+        if isinstance(d[f], str):
+            assert d[f].count(old) == 1, (k, f, old); d[f] = d[f].replace(old, new)
+        else:
+            hits = [i for i, x in enumerate(d[f]) if old in ('- ' + x)]
+            assert len(hits) == 1, (k, f, old); i = hits[0]; d[f] = list(d[f]); d[f][i] = ('- ' + d[f][i]).replace(old, new)[2:]
+
+
 for u in U:
     d = D[u['id']]
     folder = PHASE_DIR / u['folder']
@@ -149,6 +195,7 @@ for u in U:
     pins = folder / 'qa' / 'expected-checks.json'
     n = len(json.loads(pins.read_text(encoding='utf-8'))['checks']) if pins.is_file() else None
     files = [f for f in (u['js'], u['css']) if f]
+    rev = (f"## Revision 1 (13 December 2026)\n\nApproved on the 17a revision board ({BOARD1}), from the owner's device round. {d['rev']}\n\n{d['revchecks']}\n\n") if d.get('rev') else ''
     readme = f"""# {u['folder']}
 
 Phase 17 (Part H), the Combat tab (step 3 after Phase 15), unit {u['id']}: approved by the owner on 12 December 2026 (the step 3 board, {d['card']}).
@@ -162,7 +209,7 @@ Release: 17a (actions). Marker `PART H PHASE {u['id']}`, switch `{u['switch']}`.
 
 {d['built']}
 
-## Checks
+{rev}## Checks
 
 `qa/{u['short']}-harness.cjs` ({str(n) + ' checks' if n is not None else 'checks'}, pinned in `qa/expected-checks.json`), {d['checks']}. Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/{u['short']}-harness.cjs" [sheet.html]`. Checks marked `// guard` in

@@ -33,7 +33,7 @@ It adds no save field and no storage key. Its names: `HAND_SLOTS_ENABLED`, `HS17
 
 **What it needs from other removable work:**
 
-- 17.5 (`OE175`): without it this unit installs nothing.
+- 17.5 (`OE175`): without it this unit installs nothing. From revision 1 it also sets `OE175.handLines` and `OE175.canDraw` (17.5's Hands window).
 
 **Who depends on this unit:**
 

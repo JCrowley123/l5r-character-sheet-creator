@@ -16,7 +16,7 @@
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `actions-card-seam` (a guarded `Object.assign`), before the Init line. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
 
-It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC171`, `ac171-on`, `#ac171Actions`, `#ac171Info` and the `ac171-*` classes; the API `AC171.register`, `AC171.weaponFilter`, `AC171.weaponDecorators`, `AC171.handsTarget`.
+It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC171`, `ac171-on`, `#ac171Actions`, `#ac171Info` and the `ac171-*` classes; the API `AC171.register`, `AC171.weaponFilter`, `AC171.weaponDecorators`, `AC171.handsTarget`, and from revision 1 `AC171.rollUntrained`, `AC171.skillsWindow`, `AC171.trainedSkills`.
 
 ## How to remove it
 
@@ -29,7 +29,7 @@ It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC
 
 ## Dependencies (declared)
 
-- **Trunk:** `#armorTnDetails`, `#voidDetails` (its `.combat-round-box`, `#voidDisabledReason`, `#voidSpendButtons`, `#voidDamageRow`, `#voidPanelNote`), `#combatActiveToggle`, `#weaponsBody`, `#combatTnInfoBtn` (copied), `rollWeaponAttack()`, `rollWeaponDamage()`, `getRowHand()`, `getCurrentStance()`, `populateInfoOverlay()`, `recalcAll()`, `renderCombatRoundUI()`, the carousel's `goToTab()`.
+- **Trunk:** `#armorTnDetails`, `#voidDetails` (its `.combat-round-box`, `#voidDisabledReason`, `#voidSpendButtons`, `#voidDamageRow`, `#voidPanelNote`), `#combatActiveToggle`, `#weaponsBody`, `#combatTnInfoBtn` (copied), `rollWeaponAttack()`, `rollWeaponDamage()`, `getRowHand()`, `getCurrentStance()`, `populateInfoOverlay()`, `recalcAll()`, `renderCombatRoundUI()`, the carousel's `goToTab()`; from revision 1 `showUntrainedSkillsModal()`, `#untrainedSkillsBody`, `#untrainedSkillsModalOverlay` and its `.untrained-chip` buttons, `#skillsBody` (`.sk-name`, `.sk-rank`, `.sk-trait`, `.sk-roll`), `getTraitValueByName()`, `closeStanceInfo()`.
 
 **What it needs from other removable work:**
 
@@ -39,6 +39,7 @@ It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC
 
 - 17.2, 17.3, 17.4 and 17.10 register rows or decorators with `AC171` and install nothing without it.
 - 17.5 sets `AC171.weaponFilter` and `AC171.handsTarget` (guarded: without 17.1 it still installs on the Equipment page).
+- 17.3's Roll Meditation calls `AC171.rollUntrained` (revision 1, guarded; 17.3 already installs nothing without 17.1).
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 

@@ -100,10 +100,15 @@ html body.ra178-on .ra178-s input {
   opacity: 0;
   pointer-events: none;
 }
-html body.ra178-on .ra178-s.ra178-son {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+/* Revision 1 (13 December 2026, the 17a revision board card 8): a picked Raise takes the picked stance tile's look (the
+   sheet's .stance-tile.selected: the Clan colour's outline, a light tint, the name in bold), in place of solid ink, whose
+   name the chip rule above turned ink on ink. The ID keeps it above that rule. */
+html body.ra178-on #rollPreviewBody .ra178-s.ra178-son {
+  border-color: var(--shu);
+  background: rgba(123, 17, 19, .08);
+  box-shadow: 0 0 0 2px rgba(123, 17, 19, .20) inset;
+  color: var(--shu-dark);
+  font-weight: 700;
 }
 html body.ra178-on .ra178-s.ra178-sno {
   opacity: .45;

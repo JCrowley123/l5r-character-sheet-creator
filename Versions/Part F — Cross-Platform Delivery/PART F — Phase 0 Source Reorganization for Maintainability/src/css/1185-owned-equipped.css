@@ -79,6 +79,24 @@ html body.oe175-on .oe175-note {
   line-height: 1.35;
   color: var(--ink-soft);
 }
+/* Revision 1 (13 December 2026): Remove beside Equip or Unequip; the Hands window over Combat (this unit's own lines,
+   headings with a little air, Draw greyed with its reason in red when there is no free hand). */
+html body.oe175-on .oe175-btn:disabled {
+  opacity: .45;
+  cursor: default;
+}
+html body.oe175-on .oe175-nm small.oe175-why {
+  color: #8f2e24;
+}
+html body.oe175-on .oe175-hw {
+  white-space: normal;
+}
+html body.oe175-on .oe175-hw .oe175-head {
+  margin-top: 12px;
+}
+html body.oe175-on .oe175-hw .oe175-note {
+  margin: 0 0 4px;
+}
 @media print {
   html body.oe175-on #oe175Equipped,
   html body.oe175-on #oe175Owned {

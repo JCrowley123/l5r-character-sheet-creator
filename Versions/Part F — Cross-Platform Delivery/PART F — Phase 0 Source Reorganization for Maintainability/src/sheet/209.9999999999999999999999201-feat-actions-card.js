@@ -6,7 +6,8 @@
   //   (the Void card's own round box, moved as it is). Then "This turn: 1 Complex action, or 2 Simple, and any Free
   //   actions" with one i explaining the three kinds in our own words.
   //   Complex: each weapon (its Attack and Damage d10s call the sheet's own rollWeaponAttack / rollWeaponDamage), then
-  //   Use a Skill (opens Skills). Simple: draw or put away a weapon, and Guard as a reminder. Free: the Void card's own
+  //   Use a Skill (a Skills window over Combat: revision 1 below). Simple: draw or put away a weapon, and Guard as a
+  //   reminder. Free: the Void card's own
   //   spend buttons, reason line, damage box and note, moved as they are; then draw a small weapon or drop something.
   //   No filter buttons (card 2). The emptied Void card is hidden.
   // Other units add rows from their own fragments: AC171.register({id, group: 'complex'|'simple'|'free', order, rows})
@@ -15,6 +16,11 @@
   // AC171.weaponDecorators change a weapon row's spec (unit 17.10: arrows, Full Attack); AC171.handsTarget is where
   // "Hands" goes (unit 17.5: the Equipment page). The list redraws only when what it shows has changed.
   // Weapons stay in the Weapons card (its own table); unit 17.5 moves that card to the Equipment page.
+  // Revision 1 (13 December 2026, the 17a revision board cards 1 and 5, from the owner's device round): Next Round and
+  // Reset fit one row on a phone (this unit's stylesheet); "Use a Skill" opens a "Use a Skill" window over Combat, so a
+  // fight never leaves the page: your Skills, each with its dice and the Skills table's own roll; then the sheet's own
+  // Untrained Skills list, each rolled by that list's own Unskilled Roll (AC171.rollUntrained, which unit 17.3's Roll
+  // Meditation also uses). The Skills page only when the window cannot open.
   const ACTIONS_CARD_ENABLED = true;
 
   const AC171 = (function(){
@@ -101,12 +107,82 @@
       card.open = true;
       card.scrollIntoView({block: 'start', behavior: 'smooth'});
     };
+    // ---- Use a Skill: a window over Combat (revision 1) ----
+    // The Untrained Skills list's own Unskilled Roll: its list filled as it fills it, and its own chip pressed, whose
+    // handler closes that list and rolls (the Trait rolled and kept, 10s not rolled again). False if it has no such Skill.
+    api.rollUntrained = function(name){
+      const body = document.getElementById('untrainedSkillsBody');
+      const overlay = document.getElementById('untrainedSkillsModalOverlay');
+      if(!body || !overlay || typeof showUntrainedSkillsModal !== 'function') return false;
+      showUntrainedSkillsModal();
+      const want = String(name || '').trim().toLowerCase();
+      const chip = Array.from(body.querySelectorAll('.untrained-chip')).find(function(c){
+        return String(c.dataset.skillName || '').trim().toLowerCase() === want;
+      });
+      if(chip){ chip.click(); return true; }
+      overlay.style.display = 'none';
+      return false;
+    };
+    // The Skills with a Rank, as the Skills table holds them.
+    api.trainedSkills = function(){
+      return Array.from(document.querySelectorAll('#skillsBody tr')).map(function(tr){
+        const name = String((tr.querySelector('.sk-name') || {}).value || '').trim();
+        const rank = parseInt((tr.querySelector('.sk-rank') || {}).value || '0', 10) || 0;
+        const trait = String((tr.querySelector('.sk-trait') || {}).value || '').trim();
+        return {tr: tr, name: name, rank: rank, trait: trait};
+      }).filter(function(s){ return s.name && s.rank > 0; });
+    };
+    api.SKILLS_NOTE = 'Rolled on the Trait alone: 10s are not rolled again, and no Raises.';
+    api.skillsWindow = function(){
+      const body = document.getElementById('stanceInfoBody');
+      if(typeof populateInfoOverlay !== 'function' || !body){ go('Skills'); return false; }
+      populateInfoOverlay('Use a Skill', 'Pick a Skill: its roll window opens', '');
+      const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+      const win = document.createElement('div');
+      win.className = 'ac171-win';
+      const head = function(t){ const h = document.createElement('div'); h.className = 'ac171-grp'; h.textContent = t; return h; };
+      win.appendChild(head('Your Skills'));
+      const trained = api.trainedSkills();
+      trained.forEach(function(s, i){
+        const tv = (typeof getTraitValueByName === 'function' ? getTraitValueByName(s.trait) : 0) || 0;
+        const roll = s.tr.querySelector('.sk-roll, .sk-roll-btn, .dice-btn');
+        const row = api.drawRow({key: 'skill-' + i, name: s.name, sub: (s.trait ? s.trait + ' · ' : '') + 'Rank ' + s.rank,
+          buttons: [{label: 'Roll', value: (s.rank + tv) + 'k' + tv, title: 'Roll ' + s.name, disabled: !roll,
+            onClick: function(){ close(); if(roll) roll.click(); }}]});
+        win.appendChild(row);
+      });
+      if(!trained.length){ const p = document.createElement('p'); p.className = 'ac171-wnote'; p.textContent = 'No Skills with a Rank yet.'; win.appendChild(p); }
+      // The sheet's own Untrained Skills list, filled by its own function and shown here; a chip rolls it untrained.
+      const listBody = document.getElementById('untrainedSkillsBody');
+      const overlay = document.getElementById('untrainedSkillsModalOverlay');
+      if(listBody && overlay && typeof showUntrainedSkillsModal === 'function'){
+        showUntrainedSkillsModal();
+        overlay.style.display = 'none';
+        win.appendChild(head('Untrained'));
+        const note = document.createElement('p'); note.className = 'ac171-wnote'; note.textContent = api.SKILLS_NOTE;
+        win.appendChild(note);
+        const copy = document.createElement('div');
+        copy.className = 'ac171-untrained';
+        copy.innerHTML = listBody.innerHTML;
+        copy.addEventListener('click', function(e){
+          const chip = e.target.closest('.untrained-chip');
+          if(!chip) return;
+          e.preventDefault();
+          close();
+          api.rollUntrained(chip.dataset.skillName);
+        });
+        win.appendChild(copy);
+      }
+      body.textContent = '';
+      body.appendChild(win);
+      return true;
+    };
     api.ownRows = function(group){
       const stance = (typeof getCurrentStance === 'function') ? getCurrentStance() : '';
       if(group === 'complex'){
         return api.weapons().map(api.weaponRow).concat([
           {key: 'skill', name: 'Use a Skill', sub: 'Any other Skill roll', cls: 'ac171-skill',
-            buttons: [{label: 'Skills', value: '›', word: true, onClick: function(){ go('Skills'); }}]}
+            buttons: [{label: 'Skills', value: '›', word: true, onClick: function(){ api.skillsWindow(); }}]}
         ]);
       }
       if(group === 'simple'){

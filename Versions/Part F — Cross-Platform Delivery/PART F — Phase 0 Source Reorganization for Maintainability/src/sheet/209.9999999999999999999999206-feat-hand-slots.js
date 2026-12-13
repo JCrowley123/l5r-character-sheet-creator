@@ -10,7 +10,12 @@
   //   script) is treated as holding that weapon in that hand.
   //   A save loads as saved: the first weapon in each hand stays held, a later weapon in a hand already taken loads as
   //   owned only, and nothing is moved to the other hand (a character that was not dual-wielding never starts to).
-  //   A weapon added later goes to the main hand if it is free, otherwise it is owned only until you equip it.
+  //   A weapon added later is owned only until you equip it (unit 17.5's revision 1, 13 December 2026; before it, a new
+  //   weapon went to a free main hand). One added already equipped (a script's equipped: true) still takes the main hand
+  //   only if it is free.
+  //   Revision 1 (13 December 2026, the 17a revision board card 4): unit 17.5's Hands window shows these two hand slots,
+  //   and its Draw is off with the reason when there is no free hand ("Both hands are full: put one away first"; a bow or
+  //   another two-handed weapon needs both hands free), so a third weapon is never drawn until one is put away.
   //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Feature 7 (Part C) always has.
   // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 17.5 it installs nothing.
   const HAND_SLOTS_ENABLED = true;
@@ -165,10 +170,27 @@
       return [line('main', main), line('off', off)];
     };
 
+    // ---- Unit 17.5's Hands window (revision 1): the two hand slots, and Draw only into a free hand ----
+    api.handLines = function(){
+      const main = api.held('main'), off = api.held('off');
+      const mainTwo = !!main && api.twoHanded(main);
+      return [{key: 'main', label: 'Main hand', tr: main},
+        {key: 'off', label: 'Off hand', tr: off, name: mainTwo ? 'Both hands' : 'Empty hand',
+          sub: mainTwo ? OE175.name(main) + ' takes both hands' : ''}];
+    };
+    api.canDraw = function(tr){
+      const main = api.held('main'), off = api.held('off');
+      if(api.twoHanded(tr)) return (main || off) ? {ok: false, why: 'Takes both hands: put away what you hold first'} : {ok: true, why: ''};
+      if(!main || (!off && !api.twoHanded(main))) return {ok: true, why: ''};
+      return {ok: false, why: 'Both hands are full: put one away first'};
+    };
+
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       OE175.slotLines = api.lines;
       OE175.equip = api.equip;
+      OE175.handLines = api.handLines;
+      OE175.canDraw = api.canDraw;
       const previousApply = applyData;
       applyData = function(){
         const result = previousApply.apply(this, arguments);

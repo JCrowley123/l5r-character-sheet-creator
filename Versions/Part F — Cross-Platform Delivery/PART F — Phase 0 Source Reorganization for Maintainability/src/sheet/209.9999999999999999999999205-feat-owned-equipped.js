@@ -8,14 +8,24 @@
   //   Belongings and money stay below as today.
   //   Each weapon row keeps a flag (data-oe175: 1 equipped, 0 owned only), saved as "equipped" on the row in the save.
   //   A save from before this unit has no flag: every weapon loads equipped, exactly as today. A new weapon starts
-  //   equipped. An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and of everything that
+  //   owned only (revision 1 below). An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and
+  //   of everything that
   //   reads which weapons are held: dual-wielding (Feature 7 (Part C)'s weaponRows) and Phase 16.8's Polearms bonus
   //   "while held" (its polearmListed, wrapped by property). Unit 17.6 adds the hand slots.
-  // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this page. Without 17.1 this unit installs nothing.
+  // Revision 1 (13 December 2026, the 17a revision board cards 3, 4 and 7, from the owner's device round):
+  //   A weapon added (+ Add Weapon, the quick add, or anything else that adds a row outside a load) is owned only: you
+  //   equip it yourself. A load (applyData: a save, an import, an undo) keeps each weapon as saved.
+  //   "Hands" in the Actions card opens a Hands window over Combat, so a fight never leaves the page: In your hands
+  //   (each held weapon with Put away) and Also yours (the others with Draw; Draw is off, with the reason, when there is
+  //   no free hand for it, unit 17.6's rule). Put away and Draw are this page's own Unequip and Equip.
+  //   Each row of Weapons you own gets Remove, which asks first, then removes the weapon as the Weapons card's own
+  //   remove button does (it is that button).
+  // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this unit's Hands window. Without 17.1 this unit installs nothing.
   const OWNED_EQUIPPED_ENABLED = true;
 
   const OE175 = (function(){
-    const api = {installed: false, box: null, owned: null, slotDecorators: [], renders: 0, scheduled: false, signature: ''};
+    const api = {installed: false, box: null, owned: null, slotDecorators: [], renders: 0, scheduled: false, signature: '',
+      loading: 0};
     api.enabled = function(){
       return OWNED_EQUIPPED_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true &&
         !!document.getElementById('weaponsDetails') && !!document.getElementById('equipTable') &&
@@ -111,7 +121,69 @@
       row.appendChild(nm);
       row.appendChild(on ? api.button('Unequip', function(){ api.unequip(tr); }, 'Unequip ' + api.name(tr))
                          : api.button('Equip', function(){ api.equip(tr); }, 'Equip ' + api.name(tr)));
+      row.appendChild(api.button('Remove', function(){ api.askRemove(tr); }, 'Remove ' + api.name(tr)));
       return row;
+    };
+    // Remove (revision 1): asks first, then the Weapons card's own remove button, so the row goes exactly as it always has.
+    api.askRemove = async function(tr){
+      if(!tr) return false;
+      const name = api.name(tr);
+      const ok = (typeof appConfirm === 'function')
+        ? await appConfirm('Remove ' + name + '? It leaves Weapons you own and the Weapons card.', 'Remove', 'danger') : true;
+      if(!ok || !tr.isConnected) return false;
+      const x = tr.querySelector('.rm-btn');
+      if(x) x.click();
+      else { tr.remove(); if(typeof recalcAll === 'function') recalcAll(); }
+      api.render();
+      return true;
+    };
+
+    // ---- The Hands window over Combat (revision 1) ----
+    // What is in your hands: each equipped weapon by hand. Unit 17.6 replaces it with its two hand slots.
+    api.handLines = function(){
+      return api.equipped().map(function(tr, i){ return {key: 'held-' + i, label: api.handLabel(tr), tr: tr}; });
+    };
+    // Whether a weapon can be drawn now, and why not. Unit 17.6 replaces it with its hand rule.
+    api.canDraw = function(){ return {ok: true, why: ''}; };
+    api.HANDS_NOTE = 'Medium or large: a Simple action. Small: a Free action.';
+    api.gotoEquipment = function(){
+      const C = window.__L5R_CAROUSEL__;
+      if(C && typeof C.goToTab === 'function') C.goToTab('Equipment');
+      if(api.box) setTimeout(function(){ api.box.scrollIntoView({block: 'start', behavior: 'smooth'}); }, 350);
+    };
+    api.handsWindow = function(){
+      const body = document.getElementById('stanceInfoBody');
+      if(typeof populateInfoOverlay !== 'function' || !body){ api.gotoEquipment(); return false; }
+      populateInfoOverlay('Hands', 'Draw or put away a weapon', '');
+      const win = el('div', 'oe175-hw');
+      win.appendChild(el('p', 'oe175-note', api.HANDS_NOTE));
+      win.appendChild(el('div', 'oe175-head', 'In your hands'));
+      const lines = api.handLines();
+      lines.forEach(function(l){
+        const btns = l.tr ? [api.button('Put away', function(){ api.unequip(l.tr); api.handsWindow(); }, 'Put away ' + api.name(l.tr))] : [];
+        win.appendChild(api.slotLine(l.key, l.label, l.tr ? api.name(l.tr) : (l.name || 'Empty hand'), l.tr ? api.diceLine(l.tr) : (l.sub || ''), btns));
+      });
+      if(!lines.length) win.appendChild(el('p', 'oe175-note', 'Nothing in your hands.'));
+      win.appendChild(el('div', 'oe175-head', 'Also yours'));
+      const rest = api.rows().filter(function(tr){ return !api.isEquipped(tr); });
+      rest.forEach(function(tr, i){
+        const can = api.canDraw(tr) || {ok: true, why: ''};
+        const row = el('div', 'oe175-own');
+        row.dataset.index = String(i);
+        const nm = el('div', 'oe175-nm', api.name(tr));
+        const sub = api.ownLine(tr);
+        if(sub) nm.appendChild(el('small', '', sub));
+        if(!can.ok && can.why) nm.appendChild(el('small', 'oe175-why', can.why));
+        row.appendChild(nm);
+        const b = api.button('Draw', function(){ api.equip(tr); api.handsWindow(); }, 'Draw ' + api.name(tr));
+        if(!can.ok) b.disabled = true;
+        row.appendChild(b);
+        win.appendChild(row);
+      });
+      if(!rest.length) win.appendChild(el('p', 'oe175-note', 'No other weapons.'));
+      body.textContent = '';
+      body.appendChild(win);
+      return true;
     };
     api.addWeapon = function(){
       const card = document.getElementById('weaponsDetails');
@@ -191,10 +263,20 @@
         }
         return data;
       };
+      // Revision 1: inside a load a weapon is as saved (no flag means equipped); any other new row is owned only.
+      const previousApply = applyData;
+      applyData = function(){
+        api.loading++;
+        try { return previousApply.apply(this, arguments); }
+        finally { api.loading--; }
+      };
       const previousMake = makeWeaponRow;
       makeWeaponRow = function(data){
         const tr = previousMake.apply(this, arguments);
-        if(tr) tr.dataset.oe175 = (data && data.equipped === false) ? '0' : '1';
+        if(tr){
+          const flag = data ? data.equipped : undefined;
+          tr.dataset.oe175 = flag === false ? '0' : (flag === true || api.loading > 0) ? '1' : '0';
+        }
         return tr;
       };
       // Held weapons only: Feature 7 (Part C)'s pair, its Armor TN bonus and its penalties never count an owned-only one.
@@ -215,11 +297,7 @@
         };
       }
       AC171.weaponFilter = api.isEquipped;
-      AC171.handsTarget = function(){
-        const C = window.__L5R_CAROUSEL__;
-        if(C && typeof C.goToTab === 'function') C.goToTab('Equipment');
-        if(api.box) setTimeout(function(){ api.box.scrollIntoView({block: 'start', behavior: 'smooth'}); }, 350);
-      };
+      AC171.handsTarget = function(){ return api.handsWindow(); };
       api.rows().forEach(function(tr){ if(!tr.dataset.oe175) tr.dataset.oe175 = '1'; });
       document.body.classList.add('oe175-on');
       api.installed = true;

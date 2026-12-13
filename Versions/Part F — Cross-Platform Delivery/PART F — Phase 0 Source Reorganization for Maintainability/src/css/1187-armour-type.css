@@ -61,6 +61,22 @@ html body.ar177-on .ar177-acts button {
   flex: 1 1 0;
   min-height: 46px;
 }
+/* Revision 1 (13 December 2026): an armour row's three buttons (Edit, Wear or Take off, Remove) on a line under the name,
+   which keeps the row's full width. */
+html body.ar177-on .ar177-own {
+  flex-wrap: wrap;
+}
+html body.ar177-on .ar177-own .oe175-nm {
+  flex: 1 1 100%;
+}
+html body.ar177-on .ar177-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+  margin-top: 6px;
+}
 @media print {
   html body.ar177-on #ar177Armour {
     display: none;

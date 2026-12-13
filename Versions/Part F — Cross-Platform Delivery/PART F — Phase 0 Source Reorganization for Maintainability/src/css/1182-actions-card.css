@@ -26,6 +26,20 @@ html body.ac171-on .ac171-turn .combat-round-box {
 html body.ac171-on .ac171-turn #combatRoundNote {
   flex-basis: 100%;
 }
+/* Revision 1 (13 December 2026, the 17a revision board card 1): on a phone Next Round and Reset size themselves to the
+   screen, so the top line stays one row (measured at 390, 375 and 360 px, also at "Round 10"); their height stays. */
+@media (max-width: 480px) {
+  html body.ac171-on .ac171-turn {
+    column-gap: clamp(4px, 1.6vw, 10px);
+  }
+  html body.ac171-on .ac171-turn #btnNextRound,
+  html body.ac171-on .ac171-turn #btnResetRounds {
+    padding: 2px clamp(4px, 1.5vw, 10px);
+    font-size: clamp(10px, 2.75vw, 12.48px);
+    letter-spacing: .04em;
+    white-space: nowrap;
+  }
+}
 html body.ac171-on .ac171-this {
   display: flex;
   align-items: center;
@@ -136,6 +150,32 @@ html body.ac171-on .ac171-d:disabled {
 }
 html body.ac171-on .ac171-row.ac171-off .ac171-nm {
   color: var(--ink-soft);
+}
+/* Revision 1: the "Use a Skill" window, in the sheet's information window. Your Skills are this card's own rows; the
+   untrained part is the Untrained Skills list's own chips, kept close together. */
+html body.ac171-on .ac171-win {
+  white-space: normal;
+}
+html body.ac171-on .ac171-win .ac171-grp + .ac171-row {
+  margin-top: 2px;
+}
+html body.ac171-on .ac171-win .ac171-row + .ac171-grp,
+html body.ac171-on .ac171-win .ac171-wnote + .ac171-grp {
+  margin-top: 16px;
+}
+html body.ac171-on .ac171-wnote {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-untrained .untrained-group {
+  margin: 10px 0 0;
+  padding: 0;
+  min-height: 0;
+}
+html body.ac171-on .ac171-untrained .untrained-group-title {
+  margin: 0 0 6px;
 }
 @media print {
   html body.ac171-on .ac171-card {

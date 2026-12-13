@@ -8,8 +8,8 @@ from `main` after Phase 16 went live.
 - **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round done 13 December** (all 56
   checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
   below). Revision board round 1 published and answered 13 December: all ten cards as recommended
-  (below). Nothing is on
-  `main`. The revisions, qualification and going live each wait for the owner's word.
+  (below). **The revisions are built and checked, 13 December** ("Revisions, round 1, built", below). Nothing is on
+  `main`. A device re-check of the revisions, qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -29,22 +29,23 @@ Each is removable on its own: its own fragment, marker, switch, body class, seam
 
 | Unit | What the player sees | Own checks |
 |---|---|---|
-| [17.1](17.1%20—%20The%20Actions%20Card/) The Actions card | Second on Combat, under Armor & TN: In a fight, the round, Next Round and Reset on its top line; "This turn: 1 Complex action, or 2 Simple, and any Free actions" with one i; Complex (each weapon's Attack and Damage, Use a Skill), Simple (Draw or put away a weapon, Guard someone), Free (the Void card's spends, moved; Draw a small weapon, or drop something). The Void card is no longer drawn | 24 |
+| [17.1](17.1%20—%20The%20Actions%20Card/) The Actions card | Second on Combat, under Armor & TN: In a fight, the round, Next Round and Reset on its top line; "This turn: 1 Complex action, or 2 Simple, and any Free actions" with one i; Complex (each weapon's Attack and Damage, Use a Skill), Simple (Draw or put away a weapon, Guard someone), Free (the Void card's spends, moved; Draw a small weapon, or drop something). The Void card is no longer drawn | 29 |
 | [17.2](17.2%20—%20Spells%20in%20the%20List/) Spells in the list | Each spell a Complex action with Cast (today's casting); more than five spells: the Memorised ones, then "All spells ›" | 6 |
-| [17.3](17.3%20—%20Kata%20and%20Kiho%20in%20the%20List/) Kata and Kiho | A Kata in Simple with Activate (your active Kata, one at a time, cleared when the fight ends); a Kiho in Free with Use (a Void Point, or a Meditation roll) | 7 |
+| [17.3](17.3%20—%20Kata%20and%20Kiho%20in%20the%20List/) Kata and Kiho | A Kata in Simple with Activate (your active Kata, one at a time, cleared when the fight ends); a Kiho in Free with Use (a Void Point, or a Meditation roll) | 9 |
 | [17.4](17.4%20—%20Move/) Move | Simple: up to Water × 10 ft; Free: Water × 5 ft, at most Water × 20 ft a Round; Lame, Blind and Small applied and named | 7 |
-| [17.5](17.5%20—%20Owned%20and%20Equipped/) Owned and equipped | Equipment opens with Equipped and Weapons you own (Equip/Unequip, + Add Weapon); the Weapons table moves there, closed; only equipped weapons reach Combat | 15 |
-| [17.6](17.6%20—%20Hand%20Slots/) Hand slots | Main hand and Off hand lines with Change; a bow or two-handed weapon takes both hands; Equip fills a free hand or asks which to replace; the Hand box is hidden | 13 |
-| [17.7](17.7%20—%20Armour%20With%20a%20Type/) Armour with a type | Armour you own (Light, Heavy, Other), Wear or Take off, edited in a window; a Worn line in Equipped; Light: Athletics and Stealth TN +5; Heavy: Agility and Reflexes Skill rolls TN +5, shown as −5 to the total | 12 |
-| [17.8](17.8%20—%20Raises%20Before%20the%20Roll/) Raises before the roll | A Raises section in a weapon attack's roll window: Knockdown, Feint, Called Shot, Increased Damage, Disarm, Extra Attack, each with its cost, capped by your Void Ring; too dear ones greyed with the reason | 13 |
+| [17.5](17.5%20—%20Owned%20and%20Equipped/) Owned and equipped | Equipment opens with Equipped and Weapons you own (Equip/Unequip, + Add Weapon); the Weapons table moves there, closed; only equipped weapons reach Combat | 21 |
+| [17.6](17.6%20—%20Hand%20Slots/) Hand slots | Main hand and Off hand lines with Change; a bow or two-handed weapon takes both hands; Equip fills a free hand or asks which to replace; the Hand box is hidden | 18 |
+| [17.7](17.7%20—%20Armour%20With%20a%20Type/) Armour with a type | Armour you own (Light, Heavy, Other), Wear or Take off, edited in a window; a Worn line in Equipped; Light: Athletics and Stealth TN +5; Heavy: Agility and Reflexes Skill rolls TN +5, shown as −5 to the total | 16 |
+| [17.8](17.8%20—%20Raises%20Before%20the%20Roll/) Raises before the roll | A Raises section in a weapon attack's roll window: Knockdown, Feint, Called Shot, Increased Damage, Disarm, Extra Attack, each with its cost, capped by your Void Ring; too dear ones greyed with the reason | 14 |
 | [17.9](17.9%20—%20Hit%20or%20Miss/) Hit or miss | Under the total, "N rolled, −X for k Raises (names)"; "What did the GM say?" Hit rolls the damage at once (Increased Damage's dice in it, Feint's bonus added, Disarm 2k1) and lists what comes next; Miss closes | 11 |
-| [17.10](17.10%20—%20Ranged%20in%20the%20List/) Ranged in the list | A bow's row: "Bow · Willow Leaf · 20 left · range asked when you attack"; greyed in Full Attack with the reason | 7 |
+| [17.10](17.10%20—%20Ranged%20in%20the%20List/) Ranged in the list | A bow's row: "Bow · Willow Leaf · 20 left · range asked when you attack"; greyed in Full Attack with the reason | 9 |
 
 **Declared dependencies.** 17.2, 17.3, 17.4 and 17.10 need 17.1 (each installs nothing without it). 17.6 and 17.7 need
 17.5. 17.5 uses 17.1 softly (the Combat filter and the Hands › target) and replaces Phase 16.8's (Part H) Polearm test
 by property, softly. 17.7 wraps Phase 4.5's (Part I) adv-config seat (the registry stays at seven seats). 17.8 needs
 Feature 4.5.15 (Part I), the roll declaration registry, and draws its own section by wrapping `rd4515PreviewHtml`.
-17.9 reads 17.8's `RA178.last` softly. Each is declared in both sides' `ROLLBACK.md` (16.8, Phase 4.5 and 4.5.15 gained
+17.9 reads 17.8's `RA178.last` softly. From revision 1, 17.3 calls 17.1's `AC171.rollUntrained` (guarded) and 17.6 sets
+17.5's `OE175.handLines` and `OE175.canDraw` for the Hands window. Each is declared in both sides' `ROLLBACK.md` (16.8, Phase 4.5 and 4.5.15 gained
 a note). All ten units are entered in `QA — Removal Chain Registry`.
 
 ## Where the build differs from the kickoff (to confirm at the device round)
@@ -86,22 +87,25 @@ From `qa/build/measure.cjs`.
 
 `qa/build/chain.py` copies the Phase 0 tree to a scratch folder and takes the units off newest first, each with its own
 `qa/remove-phase.py` (generated from Release 15b B13's by `qa/build/make_removers.py`), rebuilding after each. Taking
-all ten off rebuilds **byte-identical to Phase 16 as live** (`3d01ae23`, 18,015,070 bytes). Measured 12 December on
-the build below:
+all ten off rebuilds **byte-identical to Phase 16 as live** (`3d01ae23`, 18,015,070 bytes). Measured 13 December on
+the revised build (revision 1, below):
 
 | Stage | Units in, up to | SHA-256 | Bytes |
 |---|---|---|---|
 | 0 | none (Phase 16 as live) | `3d01ae23de51` | 18,015,070 |
-| 1 | 17.1 | `7b57ecac0080` | 18,034,570 |
-| 2 | 17.2 | `343d369be39c` | 18,038,521 |
-| 3 | 17.3 | `3f110a303f6f` | 18,046,827 |
-| 4 | 17.4 | `8c45f0ba86ec` | 18,050,455 |
-| 5 | 17.5 | `016086db489e` | 18,066,188 |
-| 6 | 17.6 | `153f6d71272d` | 18,077,729 |
-| 7 | 17.7 | `d440cfa891ea` | 18,095,028 |
-| 8 | 17.8 | `df16acc9e86a` | 18,108,968 |
-| 9 | 17.9 | `49ffd9dea622` | 18,120,953 |
-| 10 | 17.10 (the build) | `eb33f00715b2` | 18,125,856 |
+| 1 | 17.1 | `f2099067a2a9` | 18,040,730 |
+| 2 | 17.2 | `62dd0127ff36` | 18,044,681 |
+| 3 | 17.3 | `a80def03f1b4` | 18,053,692 |
+| 4 | 17.4 | `fffb1a4154b2` | 18,057,320 |
+| 5 | 17.5 | `7f0bd1fe9f3b` | 18,078,139 |
+| 6 | 17.6 | `b6b545a34a75` | 18,091,147 |
+| 7 | 17.7 | `e24d51a808c8` | 18,109,976 |
+| 8 | 17.8 | `0f3f3818593f` | 18,124,349 |
+| 9 | 17.9 | `1a7b626c7674` | 18,136,334 |
+| 10 | 17.10 (the build) | `6f47ff282c62` | 18,143,514 |
+
+On the 17a build (`eb33f007`, 18,125,856 bytes, 12 December) the same chain also reached `3d01ae23`; its stages are
+in this file's history (commit `7c8eef16`).
 
 The first chain run refused 17.10: its comments named Part C's features in marker order ("Part C Feature 6"), which
 the remover reads as another phase's marker. They now read "Feature 6 (Part C)" (in 17.5, 17.6 and 17.10); the
@@ -110,8 +114,10 @@ second run passed.
 `qa/build/dependencies.py` runs Phase 0's `qa/feature-dependencies.py` per unit with the names its `ROLLBACK.md` lists:
 
 - 17.2, 17.3, 17.4, 17.6, 17.7, 17.9 and 17.10 exit 0.
-- 17.1 exits 1, with 25 lines, every one inside 17.2's, 17.3's, 17.4's or 17.5's blocks: the declared dependencies.
-- 17.5 exits 1, with 46 lines, every one inside 17.6's or 17.7's blocks: the declared hard dependencies.
+- 17.1 exits 1, with 27 lines, every one inside 17.2's, 17.3's, 17.4's or 17.5's blocks: the declared dependencies
+  (25 on the 17a build; the two new lines are 17.3's guarded use of `AC171.rollUntrained`, from revision 1).
+- 17.5 exits 1, with 50 lines, every one inside 17.6's or 17.7's blocks: the declared hard dependencies (46 on the 17a
+  build; the four new lines are 17.6 setting `OE175.handLines` and `OE175.canDraw` and 17.7's Remove button).
 - 17.8 exits 1, with 3 lines, all inside 17.9's block: the declared soft dependency.
 - **A limit of the checker, not a gap:** it treats a block as a unit's own when the block's marker *starts with* the
   unit's, so 17.10's blocks count as 17.1's and 17.10's uses of `AC171` do not appear in 17.1's report. 17.10's need for
@@ -240,3 +246,48 @@ Cancel joins this round of revisions, although the bug is older than Phase 17. C
 Katana and a Wakizashi, older characters put right) becomes its own phase straight after Phase 17, with its own
 design round first; 17b is not held up, and step 4 (turn order and conditions) moves back by one. The roadmap and
 ledger take that order at this phase's records step. Building the revisions waits for the owner's word.
+
+## Revisions, round 1, built (13 December 2026)
+
+On the owner's word ("start building the approved revisions now"). Each approved card is built into the unit it
+belongs to; each unit's README has a "Revision 1" section (its text is kept in `qa/build/make_unitdocs.py`).
+
+| Card | Unit | Built |
+|---|---|---|
+| 1 | 17.1 | Next Round and Reset sized to the screen at 480 px wide or less: one row at 390 and 360 px, also at "Round 10"; 28 px high; the laptop unchanged |
+| 2 | 17.3 | Roll Meditation: the Skill's own roll with a Rank, otherwise the Untrained Skills list's own roll (through `AC171.rollUntrained`); the roll window opens over Combat |
+| 3 | 17.5, 17.6 | A weapon added outside a load is owned only; a load keeps each weapon as saved |
+| 4 | 17.5, 17.6 | Hands › opens a Hands window on Combat: In your hands, each with Put away; Also yours, each with Draw, off with the reason when no hand is free |
+| 5 | 17.1 | Use a Skill › opens a Use a Skill window on Combat: your Skills with their dice and Roll, then Untrained with its note and the sheet's own list |
+| 6 | 17.7 | Remove on each armour row, asking first (the worn piece: "it is taken off too"); Edit's Remove asks too; the buttons on a line under the name |
+| 7 | 17.5 | Remove on each row of Weapons you own, asking first, then the Weapons card's own remove |
+| 8 | 17.8 | A picked Raise in the picked stance tile's look |
+| 9 | 17.10 | Cancel in the roll window gives the spent arrow back; a rolled attack keeps it spent |
+| 10 | — | Nothing to build here: starting equipment is its own phase after Phase 17 (the records step writes it into the roadmap) |
+
+**Choices made while building** (none changes what the cards showed):
+
+- "Added" means added outside a load: + Add Weapon, the quick add, Sacred Weapon's weapon, anything that makes a
+  weapon row while no save, import or undo is loading. A save without the field still loads every weapon equipped, as
+  in 17a.
+- The Hand box in the Weapons table (hidden by 17.6) still equips a weapon when it is set, as before.
+- The arrow is given back only when the roll window is cancelled: Feature 6 (Part C) spends it once it is picked,
+  just before that window opens. A rolled attack, hit or miss, keeps it spent.
+- The windows reuse the sheet's own parts: the info window (`populateInfoOverlay`), the confirm window (`appConfirm`,
+  with the red Remove the sheet's other deletes use), the Skills table's d10 and the Untrained Skills list's chips.
+
+**Checks.** The own checks go from 116 to 140 (17.1 29, 17.3 9, 17.5 21, 17.6 18, 17.7 16, 17.8 14, 17.10 9; 17.2,
+17.4 and 17.9 unchanged), all passing and pinned. Two checks were replaced because the owner changed the behaviour
+they held; neither was relaxed:
+
+- `AC171-SKILL-GOES-TO-SKILLS` (Use a Skill went to the Skills page) by `AC171-SKILL-WINDOW`, `-SKILL-WINDOW-ROLLS`
+  and `-SKILL-UNTRAINED-ROLLS`;
+- `OE175-HANDS-GOES-TO-EQUIPMENT` (Hands went to the Equipment page) by `OE175-HANDS-WINDOW`, `-HANDS-PUT-AWAY` and
+  `-HANDS-DRAW`.
+
+In 17.5's and 17.6's checks, the clicks on a row's Equip or Unequip now name that button, since each row also has
+Remove.
+
+- The build: `6f47ff28` (18,143,514 bytes), pinned in the manifest.
+- Removal: all ten off, byte-identical to Phase 16 as live (`3d01ae23`); the stages are in "Removal" above.
+- Dependency check: every reported line is a declared dependency ("Removal" above).

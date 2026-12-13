@@ -14,6 +14,10 @@
   //   (Part I) does; the registry keeps its seven seats.
   //   Saved as one hidden field, f_armour177 (JSON), so the sheet's own save, load and reset carry it. A save from
   //   before this unit has no field: its armour fields become one owned, worn armour when it loads.
+  //   Revision 1 (13 December 2026, the 17a revision board card 6, from the owner's device round): each piece of Armour
+  //   you own has Remove on its row (before, only inside Edit's window, easy to miss). Remove asks first, wherever it is
+  //   pressed; removing the worn piece also takes it off. With three buttons the buttons sit on a line under the name,
+  //   so the name and its numbers keep the row's full width.
   // DEPENDS ON unit 17.5 (OE175) for the Equipment cards. Without 17.5 it installs nothing.
   const ARMOUR_TYPE_ENABLED = true;
 
@@ -96,6 +100,15 @@
       else if(api.state.worn > i) api.state.worn--;
       changed();
       return true;
+    };
+    // Remove, asking first (revision 1): the row's button and Edit's window both come here.
+    api.askRemove = async function(i){
+      const a = api.state.owned[i];
+      if(!a) return false;
+      const ok = (typeof appConfirm === 'function')
+        ? await appConfirm('Remove ' + a.name + '?' + (i === api.state.worn ? ' You are wearing it: it is taken off too.' : ''), 'Remove', 'danger') : true;
+      if(!ok || api.state.owned[i] !== a) return false;
+      return api.remove(i);
     };
     // Typing in the Armor & TN card's fields changes the worn armour (or starts one).
     api.syncFromFields = function(){
@@ -209,7 +222,7 @@
         if(i >= 0){
           const rm = el('button', 'ghost ar177-remove', 'Remove');
           rm.type = 'button';
-          rm.addEventListener('click', function(){ close(); api.remove(i); });
+          rm.addEventListener('click', function(){ close(); api.askRemove(i); });
           acts.appendChild(rm);
         }
         box.appendChild(acts);
@@ -227,9 +240,12 @@
         if(on) nm.appendChild(el('span', 'oe175-badge', 'Worn'));
         nm.appendChild(el('small', '', api.sub(a)));
         row.appendChild(nm);
-        row.appendChild(OE175.button('Edit', function(){ api.edit(i); }, 'Edit ' + a.name));
-        row.appendChild(on ? OE175.button('Take off', function(){ api.takeOff(); }, 'Take off ' + a.name)
-                           : OE175.button('Wear', function(){ api.wear(i); }, 'Wear ' + a.name));
+        const btns = el('div', 'ar177-btns');
+        btns.appendChild(OE175.button('Edit', function(){ api.edit(i); }, 'Edit ' + a.name));
+        btns.appendChild(on ? OE175.button('Take off', function(){ api.takeOff(); }, 'Take off ' + a.name)
+                            : OE175.button('Wear', function(){ api.wear(i); }, 'Wear ' + a.name));
+        btns.appendChild(OE175.button('Remove', function(){ api.askRemove(i); }, 'Remove ' + a.name));
+        row.appendChild(btns);
         list.appendChild(row);
       });
       if(!api.state.owned.length) list.appendChild(el('p', 'oe175-note', 'No armour yet.'));

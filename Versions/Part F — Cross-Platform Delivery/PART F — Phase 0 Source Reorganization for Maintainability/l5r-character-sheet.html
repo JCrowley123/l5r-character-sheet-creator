@@ -9262,6 +9262,20 @@ html body.ac171-on .ac171-turn .combat-round-box {
 html body.ac171-on .ac171-turn #combatRoundNote {
   flex-basis: 100%;
 }
+/* Revision 1 (13 December 2026, the 17a revision board card 1): on a phone Next Round and Reset size themselves to the
+   screen, so the top line stays one row (measured at 390, 375 and 360 px, also at "Round 10"); their height stays. */
+@media (max-width: 480px) {
+  html body.ac171-on .ac171-turn {
+    column-gap: clamp(4px, 1.6vw, 10px);
+  }
+  html body.ac171-on .ac171-turn #btnNextRound,
+  html body.ac171-on .ac171-turn #btnResetRounds {
+    padding: 2px clamp(4px, 1.5vw, 10px);
+    font-size: clamp(10px, 2.75vw, 12.48px);
+    letter-spacing: .04em;
+    white-space: nowrap;
+  }
+}
 html body.ac171-on .ac171-this {
   display: flex;
   align-items: center;
@@ -9372,6 +9386,32 @@ html body.ac171-on .ac171-d:disabled {
 }
 html body.ac171-on .ac171-row.ac171-off .ac171-nm {
   color: var(--ink-soft);
+}
+/* Revision 1: the "Use a Skill" window, in the sheet's information window. Your Skills are this card's own rows; the
+   untrained part is the Untrained Skills list's own chips, kept close together. */
+html body.ac171-on .ac171-win {
+  white-space: normal;
+}
+html body.ac171-on .ac171-win .ac171-grp + .ac171-row {
+  margin-top: 2px;
+}
+html body.ac171-on .ac171-win .ac171-row + .ac171-grp,
+html body.ac171-on .ac171-win .ac171-wnote + .ac171-grp {
+  margin-top: 16px;
+}
+html body.ac171-on .ac171-wnote {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+html body.ac171-on .ac171-untrained .untrained-group {
+  margin: 10px 0 0;
+  padding: 0;
+  min-height: 0;
+}
+html body.ac171-on .ac171-untrained .untrained-group-title {
+  margin: 0 0 6px;
 }
 @media print {
   html body.ac171-on .ac171-card {
@@ -9494,6 +9534,24 @@ html body.oe175-on .oe175-note {
   line-height: 1.35;
   color: var(--ink-soft);
 }
+/* Revision 1 (13 December 2026): Remove beside Equip or Unequip; the Hands window over Combat (this unit's own lines,
+   headings with a little air, Draw greyed with its reason in red when there is no free hand). */
+html body.oe175-on .oe175-btn:disabled {
+  opacity: .45;
+  cursor: default;
+}
+html body.oe175-on .oe175-nm small.oe175-why {
+  color: #8f2e24;
+}
+html body.oe175-on .oe175-hw {
+  white-space: normal;
+}
+html body.oe175-on .oe175-hw .oe175-head {
+  margin-top: 12px;
+}
+html body.oe175-on .oe175-hw .oe175-note {
+  margin: 0 0 4px;
+}
 @media print {
   html body.oe175-on #oe175Equipped,
   html body.oe175-on #oe175Owned {
@@ -9597,6 +9655,22 @@ html body.ar177-on .ar177-acts {
 html body.ar177-on .ar177-acts button {
   flex: 1 1 0;
   min-height: 46px;
+}
+/* Revision 1 (13 December 2026): an armour row's three buttons (Edit, Wear or Take off, Remove) on a line under the name,
+   which keeps the row's full width. */
+html body.ar177-on .ar177-own {
+  flex-wrap: wrap;
+}
+html body.ar177-on .ar177-own .oe175-nm {
+  flex: 1 1 100%;
+}
+html body.ar177-on .ar177-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+  margin-top: 6px;
 }
 @media print {
   html body.ar177-on #ar177Armour {
@@ -9706,10 +9780,15 @@ html body.ra178-on .ra178-s input {
   opacity: 0;
   pointer-events: none;
 }
-html body.ra178-on .ra178-s.ra178-son {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+/* Revision 1 (13 December 2026, the 17a revision board card 8): a picked Raise takes the picked stance tile's look (the
+   sheet's .stance-tile.selected: the Clan colour's outline, a light tint, the name in bold), in place of solid ink, whose
+   name the chip rule above turned ink on ink. The ID keeps it above that rule. */
+html body.ra178-on #rollPreviewBody .ra178-s.ra178-son {
+  border-color: var(--shu);
+  background: rgba(123, 17, 19, .08);
+  box-shadow: 0 0 0 2px rgba(123, 17, 19, .20) inset;
+  color: var(--shu-dark);
+  font-weight: 700;
 }
 html body.ra178-on .ra178-s.ra178-sno {
   opacity: .45;
@@ -64252,7 +64331,8 @@ return fontkitCache=module.exports;}
   //   (the Void card's own round box, moved as it is). Then "This turn: 1 Complex action, or 2 Simple, and any Free
   //   actions" with one i explaining the three kinds in our own words.
   //   Complex: each weapon (its Attack and Damage d10s call the sheet's own rollWeaponAttack / rollWeaponDamage), then
-  //   Use a Skill (opens Skills). Simple: draw or put away a weapon, and Guard as a reminder. Free: the Void card's own
+  //   Use a Skill (a Skills window over Combat: revision 1 below). Simple: draw or put away a weapon, and Guard as a
+  //   reminder. Free: the Void card's own
   //   spend buttons, reason line, damage box and note, moved as they are; then draw a small weapon or drop something.
   //   No filter buttons (card 2). The emptied Void card is hidden.
   // Other units add rows from their own fragments: AC171.register({id, group: 'complex'|'simple'|'free', order, rows})
@@ -64261,6 +64341,11 @@ return fontkitCache=module.exports;}
   // AC171.weaponDecorators change a weapon row's spec (unit 17.10: arrows, Full Attack); AC171.handsTarget is where
   // "Hands" goes (unit 17.5: the Equipment page). The list redraws only when what it shows has changed.
   // Weapons stay in the Weapons card (its own table); unit 17.5 moves that card to the Equipment page.
+  // Revision 1 (13 December 2026, the 17a revision board cards 1 and 5, from the owner's device round): Next Round and
+  // Reset fit one row on a phone (this unit's stylesheet); "Use a Skill" opens a "Use a Skill" window over Combat, so a
+  // fight never leaves the page: your Skills, each with its dice and the Skills table's own roll; then the sheet's own
+  // Untrained Skills list, each rolled by that list's own Unskilled Roll (AC171.rollUntrained, which unit 17.3's Roll
+  // Meditation also uses). The Skills page only when the window cannot open.
   const ACTIONS_CARD_ENABLED = true;
 
   const AC171 = (function(){
@@ -64347,12 +64432,82 @@ return fontkitCache=module.exports;}
       card.open = true;
       card.scrollIntoView({block: 'start', behavior: 'smooth'});
     };
+    // ---- Use a Skill: a window over Combat (revision 1) ----
+    // The Untrained Skills list's own Unskilled Roll: its list filled as it fills it, and its own chip pressed, whose
+    // handler closes that list and rolls (the Trait rolled and kept, 10s not rolled again). False if it has no such Skill.
+    api.rollUntrained = function(name){
+      const body = document.getElementById('untrainedSkillsBody');
+      const overlay = document.getElementById('untrainedSkillsModalOverlay');
+      if(!body || !overlay || typeof showUntrainedSkillsModal !== 'function') return false;
+      showUntrainedSkillsModal();
+      const want = String(name || '').trim().toLowerCase();
+      const chip = Array.from(body.querySelectorAll('.untrained-chip')).find(function(c){
+        return String(c.dataset.skillName || '').trim().toLowerCase() === want;
+      });
+      if(chip){ chip.click(); return true; }
+      overlay.style.display = 'none';
+      return false;
+    };
+    // The Skills with a Rank, as the Skills table holds them.
+    api.trainedSkills = function(){
+      return Array.from(document.querySelectorAll('#skillsBody tr')).map(function(tr){
+        const name = String((tr.querySelector('.sk-name') || {}).value || '').trim();
+        const rank = parseInt((tr.querySelector('.sk-rank') || {}).value || '0', 10) || 0;
+        const trait = String((tr.querySelector('.sk-trait') || {}).value || '').trim();
+        return {tr: tr, name: name, rank: rank, trait: trait};
+      }).filter(function(s){ return s.name && s.rank > 0; });
+    };
+    api.SKILLS_NOTE = 'Rolled on the Trait alone: 10s are not rolled again, and no Raises.';
+    api.skillsWindow = function(){
+      const body = document.getElementById('stanceInfoBody');
+      if(typeof populateInfoOverlay !== 'function' || !body){ go('Skills'); return false; }
+      populateInfoOverlay('Use a Skill', 'Pick a Skill: its roll window opens', '');
+      const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+      const win = document.createElement('div');
+      win.className = 'ac171-win';
+      const head = function(t){ const h = document.createElement('div'); h.className = 'ac171-grp'; h.textContent = t; return h; };
+      win.appendChild(head('Your Skills'));
+      const trained = api.trainedSkills();
+      trained.forEach(function(s, i){
+        const tv = (typeof getTraitValueByName === 'function' ? getTraitValueByName(s.trait) : 0) || 0;
+        const roll = s.tr.querySelector('.sk-roll, .sk-roll-btn, .dice-btn');
+        const row = api.drawRow({key: 'skill-' + i, name: s.name, sub: (s.trait ? s.trait + ' · ' : '') + 'Rank ' + s.rank,
+          buttons: [{label: 'Roll', value: (s.rank + tv) + 'k' + tv, title: 'Roll ' + s.name, disabled: !roll,
+            onClick: function(){ close(); if(roll) roll.click(); }}]});
+        win.appendChild(row);
+      });
+      if(!trained.length){ const p = document.createElement('p'); p.className = 'ac171-wnote'; p.textContent = 'No Skills with a Rank yet.'; win.appendChild(p); }
+      // The sheet's own Untrained Skills list, filled by its own function and shown here; a chip rolls it untrained.
+      const listBody = document.getElementById('untrainedSkillsBody');
+      const overlay = document.getElementById('untrainedSkillsModalOverlay');
+      if(listBody && overlay && typeof showUntrainedSkillsModal === 'function'){
+        showUntrainedSkillsModal();
+        overlay.style.display = 'none';
+        win.appendChild(head('Untrained'));
+        const note = document.createElement('p'); note.className = 'ac171-wnote'; note.textContent = api.SKILLS_NOTE;
+        win.appendChild(note);
+        const copy = document.createElement('div');
+        copy.className = 'ac171-untrained';
+        copy.innerHTML = listBody.innerHTML;
+        copy.addEventListener('click', function(e){
+          const chip = e.target.closest('.untrained-chip');
+          if(!chip) return;
+          e.preventDefault();
+          close();
+          api.rollUntrained(chip.dataset.skillName);
+        });
+        win.appendChild(copy);
+      }
+      body.textContent = '';
+      body.appendChild(win);
+      return true;
+    };
     api.ownRows = function(group){
       const stance = (typeof getCurrentStance === 'function') ? getCurrentStance() : '';
       if(group === 'complex'){
         return api.weapons().map(api.weaponRow).concat([
           {key: 'skill', name: 'Use a Skill', sub: 'Any other Skill roll', cls: 'ac171-skill',
-            buttons: [{label: 'Skills', value: '›', word: true, onClick: function(){ go('Skills'); }}]}
+            buttons: [{label: 'Skills', value: '›', word: true, onClick: function(){ api.skillsWindow(); }}]}
         ]);
       }
       if(group === 'simple'){
@@ -64634,7 +64789,8 @@ return fontkitCache=module.exports;}
   //   it, tapping Active again clears it) and its text opens. Leaving the fight clears it.
   //   A Kiho is under Free actions with Use, which opens its ways to activate as the sheet's own Kiho rules give them
   //   (050-kiho-rules.js): a Void Point (a Free action; the Void card's own Activate a Kiho button), or a Meditation /
-  //   Void roll against TN 15 (a Complex action) or TN 30 (a Simple action), which opens the Meditation Skill. An
+  //   Void roll against TN 15 (a Complex action) or TN 30 (a Simple action), which opens the Meditation roll (untrained
+  //   when the character has no Rank in it: revision 1, 13 December 2026). An
   //   Atemi Kiho activates as part of its attack.
   // What a Kata or Kiho does to your rolls is step 6 (Techniques as modifiers): the row reminds you, nothing more.
   // Entries are read from the Techniques list (the "[Kata — Ring N" / "[Kiho — Ring N, Type" line every library add
@@ -64689,10 +64845,15 @@ return fontkitCache=module.exports;}
         return /activate a kiho/i.test(b.textContent);
       }) || null;
     };
+    // Revision 1 (13 December 2026, the 17a revision board card 2): with a Rank in Meditation, that Skill's own roll; with
+    // none, the Untrained Skills list's own Unskilled Roll (Void rolled and kept, 10s not rolled again), through unit
+    // 17.1's AC171.rollUntrained. Either way the roll window opens over Combat. The Skills page only if neither can roll.
     api.meditation = function(){
       const row = (typeof findSkillRowByName === 'function') ? findSkillRowByName('Meditation') : null;
+      const rank = row ? (parseInt((row.querySelector('.sk-rank') || {}).value || '0', 10) || 0) : 0;
       const btn = row ? row.querySelector('.sk-roll-btn, .dice-btn') : null;
-      if(btn){ btn.click(); return true; }
+      if(btn && rank > 0){ btn.click(); return true; }
+      if(typeof AC171 === 'object' && AC171 && typeof AC171.rollUntrained === 'function' && AC171.rollUntrained('Meditation')) return true;
       const C = window.__L5R_CAROUSEL__;
       if(C && typeof C.goToTab === 'function') C.goToTab('Skills');
       return false;
@@ -64828,14 +64989,24 @@ return fontkitCache=module.exports;}
   //   Belongings and money stay below as today.
   //   Each weapon row keeps a flag (data-oe175: 1 equipped, 0 owned only), saved as "equipped" on the row in the save.
   //   A save from before this unit has no flag: every weapon loads equipped, exactly as today. A new weapon starts
-  //   equipped. An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and of everything that
+  //   owned only (revision 1 below). An owned-only weapon is left out of the Actions card (unit 17.1's weaponFilter) and
+  //   of everything that
   //   reads which weapons are held: dual-wielding (Feature 7 (Part C)'s weaponRows) and Phase 16.8's Polearms bonus
   //   "while held" (its polearmListed, wrapped by property). Unit 17.6 adds the hand slots.
-  // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this page. Without 17.1 this unit installs nothing.
+  // Revision 1 (13 December 2026, the 17a revision board cards 3, 4 and 7, from the owner's device round):
+  //   A weapon added (+ Add Weapon, the quick add, or anything else that adds a row outside a load) is owned only: you
+  //   equip it yourself. A load (applyData: a save, an import, an undo) keeps each weapon as saved.
+  //   "Hands" in the Actions card opens a Hands window over Combat, so a fight never leaves the page: In your hands
+  //   (each held weapon with Put away) and Also yours (the others with Draw; Draw is off, with the reason, when there is
+  //   no free hand for it, unit 17.6's rule). Put away and Draw are this page's own Unequip and Equip.
+  //   Each row of Weapons you own gets Remove, which asks first, then removes the weapon as the Weapons card's own
+  //   remove button does (it is that button).
+  // DEPENDS ON unit 17.1 (AC171): "Hands" there opens this unit's Hands window. Without 17.1 this unit installs nothing.
   const OWNED_EQUIPPED_ENABLED = true;
 
   const OE175 = (function(){
-    const api = {installed: false, box: null, owned: null, slotDecorators: [], renders: 0, scheduled: false, signature: ''};
+    const api = {installed: false, box: null, owned: null, slotDecorators: [], renders: 0, scheduled: false, signature: '',
+      loading: 0};
     api.enabled = function(){
       return OWNED_EQUIPPED_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed === true &&
         !!document.getElementById('weaponsDetails') && !!document.getElementById('equipTable') &&
@@ -64931,7 +65102,69 @@ return fontkitCache=module.exports;}
       row.appendChild(nm);
       row.appendChild(on ? api.button('Unequip', function(){ api.unequip(tr); }, 'Unequip ' + api.name(tr))
                          : api.button('Equip', function(){ api.equip(tr); }, 'Equip ' + api.name(tr)));
+      row.appendChild(api.button('Remove', function(){ api.askRemove(tr); }, 'Remove ' + api.name(tr)));
       return row;
+    };
+    // Remove (revision 1): asks first, then the Weapons card's own remove button, so the row goes exactly as it always has.
+    api.askRemove = async function(tr){
+      if(!tr) return false;
+      const name = api.name(tr);
+      const ok = (typeof appConfirm === 'function')
+        ? await appConfirm('Remove ' + name + '? It leaves Weapons you own and the Weapons card.', 'Remove', 'danger') : true;
+      if(!ok || !tr.isConnected) return false;
+      const x = tr.querySelector('.rm-btn');
+      if(x) x.click();
+      else { tr.remove(); if(typeof recalcAll === 'function') recalcAll(); }
+      api.render();
+      return true;
+    };
+
+    // ---- The Hands window over Combat (revision 1) ----
+    // What is in your hands: each equipped weapon by hand. Unit 17.6 replaces it with its two hand slots.
+    api.handLines = function(){
+      return api.equipped().map(function(tr, i){ return {key: 'held-' + i, label: api.handLabel(tr), tr: tr}; });
+    };
+    // Whether a weapon can be drawn now, and why not. Unit 17.6 replaces it with its hand rule.
+    api.canDraw = function(){ return {ok: true, why: ''}; };
+    api.HANDS_NOTE = 'Medium or large: a Simple action. Small: a Free action.';
+    api.gotoEquipment = function(){
+      const C = window.__L5R_CAROUSEL__;
+      if(C && typeof C.goToTab === 'function') C.goToTab('Equipment');
+      if(api.box) setTimeout(function(){ api.box.scrollIntoView({block: 'start', behavior: 'smooth'}); }, 350);
+    };
+    api.handsWindow = function(){
+      const body = document.getElementById('stanceInfoBody');
+      if(typeof populateInfoOverlay !== 'function' || !body){ api.gotoEquipment(); return false; }
+      populateInfoOverlay('Hands', 'Draw or put away a weapon', '');
+      const win = el('div', 'oe175-hw');
+      win.appendChild(el('p', 'oe175-note', api.HANDS_NOTE));
+      win.appendChild(el('div', 'oe175-head', 'In your hands'));
+      const lines = api.handLines();
+      lines.forEach(function(l){
+        const btns = l.tr ? [api.button('Put away', function(){ api.unequip(l.tr); api.handsWindow(); }, 'Put away ' + api.name(l.tr))] : [];
+        win.appendChild(api.slotLine(l.key, l.label, l.tr ? api.name(l.tr) : (l.name || 'Empty hand'), l.tr ? api.diceLine(l.tr) : (l.sub || ''), btns));
+      });
+      if(!lines.length) win.appendChild(el('p', 'oe175-note', 'Nothing in your hands.'));
+      win.appendChild(el('div', 'oe175-head', 'Also yours'));
+      const rest = api.rows().filter(function(tr){ return !api.isEquipped(tr); });
+      rest.forEach(function(tr, i){
+        const can = api.canDraw(tr) || {ok: true, why: ''};
+        const row = el('div', 'oe175-own');
+        row.dataset.index = String(i);
+        const nm = el('div', 'oe175-nm', api.name(tr));
+        const sub = api.ownLine(tr);
+        if(sub) nm.appendChild(el('small', '', sub));
+        if(!can.ok && can.why) nm.appendChild(el('small', 'oe175-why', can.why));
+        row.appendChild(nm);
+        const b = api.button('Draw', function(){ api.equip(tr); api.handsWindow(); }, 'Draw ' + api.name(tr));
+        if(!can.ok) b.disabled = true;
+        row.appendChild(b);
+        win.appendChild(row);
+      });
+      if(!rest.length) win.appendChild(el('p', 'oe175-note', 'No other weapons.'));
+      body.textContent = '';
+      body.appendChild(win);
+      return true;
     };
     api.addWeapon = function(){
       const card = document.getElementById('weaponsDetails');
@@ -65011,10 +65244,20 @@ return fontkitCache=module.exports;}
         }
         return data;
       };
+      // Revision 1: inside a load a weapon is as saved (no flag means equipped); any other new row is owned only.
+      const previousApply = applyData;
+      applyData = function(){
+        api.loading++;
+        try { return previousApply.apply(this, arguments); }
+        finally { api.loading--; }
+      };
       const previousMake = makeWeaponRow;
       makeWeaponRow = function(data){
         const tr = previousMake.apply(this, arguments);
-        if(tr) tr.dataset.oe175 = (data && data.equipped === false) ? '0' : '1';
+        if(tr){
+          const flag = data ? data.equipped : undefined;
+          tr.dataset.oe175 = flag === false ? '0' : (flag === true || api.loading > 0) ? '1' : '0';
+        }
         return tr;
       };
       // Held weapons only: Feature 7 (Part C)'s pair, its Armor TN bonus and its penalties never count an owned-only one.
@@ -65035,11 +65278,7 @@ return fontkitCache=module.exports;}
         };
       }
       AC171.weaponFilter = api.isEquipped;
-      AC171.handsTarget = function(){
-        const C = window.__L5R_CAROUSEL__;
-        if(C && typeof C.goToTab === 'function') C.goToTab('Equipment');
-        if(api.box) setTimeout(function(){ api.box.scrollIntoView({block: 'start', behavior: 'smooth'}); }, 350);
-      };
+      AC171.handsTarget = function(){ return api.handsWindow(); };
       api.rows().forEach(function(tr){ if(!tr.dataset.oe175) tr.dataset.oe175 = '1'; });
       document.body.classList.add('oe175-on');
       api.installed = true;
@@ -65084,7 +65323,12 @@ return fontkitCache=module.exports;}
   //   script) is treated as holding that weapon in that hand.
   //   A save loads as saved: the first weapon in each hand stays held, a later weapon in a hand already taken loads as
   //   owned only, and nothing is moved to the other hand (a character that was not dual-wielding never starts to).
-  //   A weapon added later goes to the main hand if it is free, otherwise it is owned only until you equip it.
+  //   A weapon added later is owned only until you equip it (unit 17.5's revision 1, 13 December 2026; before it, a new
+  //   weapon went to a free main hand). One added already equipped (a script's equipped: true) still takes the main hand
+  //   only if it is free.
+  //   Revision 1 (13 December 2026, the 17a revision board card 4): unit 17.5's Hands window shows these two hand slots,
+  //   and its Draw is off with the reason when there is no free hand ("Both hands are full: put one away first"; a bow or
+  //   another two-handed weapon needs both hands free), so a third weapon is never drawn until one is put away.
   //   Attacking is unchanged: with two weapons held the sheet asks which hand, as Feature 7 (Part C) always has.
   // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 17.5 it installs nothing.
   const HAND_SLOTS_ENABLED = true;
@@ -65239,10 +65483,27 @@ return fontkitCache=module.exports;}
       return [line('main', main), line('off', off)];
     };
 
+    // ---- Unit 17.5's Hands window (revision 1): the two hand slots, and Draw only into a free hand ----
+    api.handLines = function(){
+      const main = api.held('main'), off = api.held('off');
+      const mainTwo = !!main && api.twoHanded(main);
+      return [{key: 'main', label: 'Main hand', tr: main},
+        {key: 'off', label: 'Off hand', tr: off, name: mainTwo ? 'Both hands' : 'Empty hand',
+          sub: mainTwo ? OE175.name(main) + ' takes both hands' : ''}];
+    };
+    api.canDraw = function(tr){
+      const main = api.held('main'), off = api.held('off');
+      if(api.twoHanded(tr)) return (main || off) ? {ok: false, why: 'Takes both hands: put away what you hold first'} : {ok: true, why: ''};
+      if(!main || (!off && !api.twoHanded(main))) return {ok: true, why: ''};
+      return {ok: false, why: 'Both hands are full: put one away first'};
+    };
+
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       OE175.slotLines = api.lines;
       OE175.equip = api.equip;
+      OE175.handLines = api.handLines;
+      OE175.canDraw = api.canDraw;
       const previousApply = applyData;
       applyData = function(){
         const result = previousApply.apply(this, arguments);
@@ -65298,6 +65559,10 @@ return fontkitCache=module.exports;}
   //   (Part I) does; the registry keeps its seven seats.
   //   Saved as one hidden field, f_armour177 (JSON), so the sheet's own save, load and reset carry it. A save from
   //   before this unit has no field: its armour fields become one owned, worn armour when it loads.
+  //   Revision 1 (13 December 2026, the 17a revision board card 6, from the owner's device round): each piece of Armour
+  //   you own has Remove on its row (before, only inside Edit's window, easy to miss). Remove asks first, wherever it is
+  //   pressed; removing the worn piece also takes it off. With three buttons the buttons sit on a line under the name,
+  //   so the name and its numbers keep the row's full width.
   // DEPENDS ON unit 17.5 (OE175) for the Equipment cards. Without 17.5 it installs nothing.
   const ARMOUR_TYPE_ENABLED = true;
 
@@ -65380,6 +65645,15 @@ return fontkitCache=module.exports;}
       else if(api.state.worn > i) api.state.worn--;
       changed();
       return true;
+    };
+    // Remove, asking first (revision 1): the row's button and Edit's window both come here.
+    api.askRemove = async function(i){
+      const a = api.state.owned[i];
+      if(!a) return false;
+      const ok = (typeof appConfirm === 'function')
+        ? await appConfirm('Remove ' + a.name + '?' + (i === api.state.worn ? ' You are wearing it: it is taken off too.' : ''), 'Remove', 'danger') : true;
+      if(!ok || api.state.owned[i] !== a) return false;
+      return api.remove(i);
     };
     // Typing in the Armor & TN card's fields changes the worn armour (or starts one).
     api.syncFromFields = function(){
@@ -65493,7 +65767,7 @@ return fontkitCache=module.exports;}
         if(i >= 0){
           const rm = el('button', 'ghost ar177-remove', 'Remove');
           rm.type = 'button';
-          rm.addEventListener('click', function(){ close(); api.remove(i); });
+          rm.addEventListener('click', function(){ close(); api.askRemove(i); });
           acts.appendChild(rm);
         }
         box.appendChild(acts);
@@ -65511,9 +65785,12 @@ return fontkitCache=module.exports;}
         if(on) nm.appendChild(el('span', 'oe175-badge', 'Worn'));
         nm.appendChild(el('small', '', api.sub(a)));
         row.appendChild(nm);
-        row.appendChild(OE175.button('Edit', function(){ api.edit(i); }, 'Edit ' + a.name));
-        row.appendChild(on ? OE175.button('Take off', function(){ api.takeOff(); }, 'Take off ' + a.name)
-                           : OE175.button('Wear', function(){ api.wear(i); }, 'Wear ' + a.name));
+        const btns = el('div', 'ar177-btns');
+        btns.appendChild(OE175.button('Edit', function(){ api.edit(i); }, 'Edit ' + a.name));
+        btns.appendChild(on ? OE175.button('Take off', function(){ api.takeOff(); }, 'Take off ' + a.name)
+                            : OE175.button('Wear', function(){ api.wear(i); }, 'Wear ' + a.name));
+        btns.appendChild(OE175.button('Remove', function(){ api.askRemove(i); }, 'Remove ' + a.name));
+        row.appendChild(btns);
         list.appendChild(row);
       });
       if(!api.state.owned.length) list.appendChild(el('p', 'oe175-note', 'No armour yet.'));
@@ -65972,12 +66249,17 @@ return fontkitCache=module.exports;}
   //   In the Full Attack stance the line is greyed, its buttons off, with the reason "Full Attack: no ranged attacks this
   //   round" (Feature 2 (Part C)'s rule), so the refusal shows before the attack rather than as an alert after it. Which
   //   weapons count as ranged is the sheet's own isRangedWeapon().
+  //   Revision 1 (13 December 2026, the 17a revision board card 9; the owner chose to fix it with these revisions though
+  //   it is older than Phase 17): an attack whose roll window is cancelled gives back the arrow it spent. Feature 6
+  //   (Part C) spends the arrow when it is picked, before the roll window, so a cancelled window used to keep it spent.
+  //   An attack that is rolled still spends it, hit or miss (that feature's missed-shot rule). The arrow goes back
+  //   through Feature 6's own addArrowToEquipment(), and the arrow in flight is put back as it was.
   // DEPENDS ON unit 17.1 (AC171): a weapon decorator of its Actions card. Without 17.1 it installs nothing. No
   // stylesheet: the greyed line is unit 17.1's own ac171-off look.
   const RANGED_IN_LIST_ENABLED = true;
 
   const RG1710 = (function(){
-    const api = {installed: false};
+    const api = {installed: false, attack: null, givenBack: 0};
     api.entry = function(tr){
       const key = tr ? tr.querySelector('.wp-key') : null;
       return (key && typeof findWeapon === 'function') ? findWeapon(key.value) : null;
@@ -66019,6 +66301,19 @@ return fontkitCache=module.exports;}
         (spec.buttons || []).forEach(function(b){ b.disabled = true; });
       }
     };
+    // An attack's spent arrows, given back when its roll window was cancelled.
+    api.giveBack = function(rec){
+      if(!rec || !rec.spent.length || typeof addArrowToEquipment !== 'function') return false;
+      const names = [];
+      rec.spent.forEach(function(s){
+        addArrowToEquipment(s.name, s.count);
+        if(names.indexOf(s.name) === -1) names.push(s.name);
+        api.givenBack += s.count;
+      });
+      if(typeof setLastArrowUsed === 'function') setLastArrowUsed(rec.last);
+      if(typeof setStatus === 'function') setStatus('Attack cancelled: ' + names.join(' and ') + ' back in your quiver.');
+      return true;
+    };
     api.install = function(){
       if(api.installed || RANGED_IN_LIST_ENABLED !== true || typeof AC171 !== 'object' || !AC171 || AC171.installed !== true) return false;
       AC171.weaponDecorators.push(api.decorate);
@@ -66028,10 +66323,29 @@ return fontkitCache=module.exports;}
         eq.addEventListener('input', function(){ AC171.schedule(); });
         eq.addEventListener('change', function(){ AC171.schedule(); });
       }
+      // Each arrow spent during an attack is noted against that attack (the innermost, if one attack starts another).
+      if(typeof spendArrow === 'function'){
+        const previousSpend = spendArrow;
+        spendArrow = function(arrowName, count){
+          const ok = previousSpend.apply(this, arguments);
+          if(ok && api.attack){
+            const name = typeof arrowName === 'string' ? arrowName : (arrowName && arrowName.name);
+            if(name) api.attack.spent.push({name: name, count: Math.max(1, parseInt(count, 10) || 1)});
+          }
+          return ok;
+        };
+      }
       if(typeof performWeaponAttack === 'function'){
         const previousAttack = performWeaponAttack;
         performWeaponAttack = async function(){
-          const rolled = await previousAttack.apply(this, arguments);
+          const outer = api.attack;
+          const mine = {spent: [], last: typeof getLastArrowUsed === 'function' ? getLastArrowUsed() : null};
+          api.attack = mine;
+          let rolled;
+          try { rolled = await previousAttack.apply(this, arguments); }
+          finally { api.attack = outer; }
+          // false: nothing was rolled (the trunk's own contract), so an arrow spent on the way is given back.
+          if(rolled === false && mine.spent.length) api.giveBack(mine);
           AC171.schedule();
           return rolled;
         };
