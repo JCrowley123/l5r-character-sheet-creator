@@ -9,7 +9,8 @@ from `main` after Phase 16 went live.
   checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
   below). Revision board round 1 published and answered 13 December: all ten cards as recommended
   (below). **The revisions are built and checked, 13 December** ("Revisions, round 1, built", below). Nothing is on
-  `main`. A device re-check of the revisions, qualification and going live each wait for the owner's word.
+  `main`. The device re-check of the revisions started 13 December on the owner's word ("Device re-check of the
+  revisions", below); qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -323,3 +324,21 @@ the other Reset buttons" (option 1). B18.1's `RS-ONE-SIZE-PHONE` now holds those
 while 17.1 is installed, declared in both units' `ROLLBACK.md` and in "Checks in other phases' harnesses" above; every
 other Reset is held as before. B18.1's harness, run with the suite's preloads: 11 / 11 on `6f47ff28` and 11 / 11 on
 Phase 16 as live (`3d01ae23`). With that, every older check passes: the suite's 8,137 plus B18.1's re-run.
+
+## Device re-check of the revisions (13 December 2026)
+
+Started on the owner's word ("start the device re-check"). The checklist is a Claude Doc in the standard style: **Phase
+17 Combat Tab Release 17a Revision 1 Device Check**, https://claude.ai/artifact/SMvmNxMSXi2qvZcSF8g6Aj, 21 checks
+(3 optional), one section per revised unit (17.1, 17.3, 17.5, 17.6, 17.7, 17.8, 17.10). `DEVICE-CHECKS-REVISION-1.md`
+mirrors it; the 17a round's `DEVICE-CHECKS.md` is left as that round's record. Test characters: the 17a round's two,
+in `qa/device/`.
+
+Previews: `qa/build/previews.py --rev1` makes `claude/p17r-<n>` for each revised unit n (units 17.1 to 17.n, later
+units taken off by their removers, each build checked against its stage in `qa/build/stages.json`), so the 17a
+round's `claude/p17-<n>` stay as they were; each row compares a revision with its 17a preview. Only these seven
+preview branches were pushed; `main` is untouched.
+
+Checked once deployed, 13 December: each `claude-p17r-<n>` address serves stage n's build plus the deploy's 6,777
+bytes, with units 17.1 to 17.n only and that unit's revision in it (all seven). Check 7 (the Kuni's untrained
+Meditation) was also run in the test browser on `6f47ff28` with the device file: "Meditation (Unskilled)", 3k3 on
+Void, still on Combat, no page errors.

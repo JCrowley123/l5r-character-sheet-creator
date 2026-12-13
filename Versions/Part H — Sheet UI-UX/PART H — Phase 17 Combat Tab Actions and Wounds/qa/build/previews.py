@@ -5,6 +5,8 @@ separate, explicit step (--push), and only these preview branches are pushed, ne
    python -X utf8 previews.py            make the branches (local only)
    python -X utf8 previews.py --push     push them to origin (Cloudflare Pages builds each one)
    --only 17.3[,17.x]                    make or push only those units' branches
+   --rev1                                revision 1's device check (13 December 2026): branches claude/p17r-<n>, so the
+                                         17a round's claude/p17-<n> stay as that round's record
 Copied from Phase 16's (Part H) previews.py, 12 December 2026. Release 17b's units will join the list when they are
 built; the 17a branches are then left as they were, as this round's record."""
 import json, subprocess, sys, tempfile, shutil, hashlib
@@ -15,7 +17,9 @@ REPO = V.parent
 P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — Phase 0 Source Reorganization for Maintainability'
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
 units = [u for u in U if u.get('release') == '17a']   # 17.1-17.10, in chain order
-branches = ['claude/p17-' + u['id'].split('.')[1] for u in units]
+REV1 = '--rev1' in sys.argv
+PREFIX, ROUND = ('claude/p17r-', 'the 17a revision 1 device check') if REV1 else ('claude/p17-', 'the 17a device round')
+branches = [PREFIX + u['id'].split('.')[1] for u in units]
 only = None
 if '--only' in sys.argv:
     only = set(sys.argv[sys.argv.index('--only') + 1].split(','))
@@ -61,7 +65,7 @@ for n, (u, b) in enumerate(zip(units, branches), 1):
         assert stages[n]['after'] == u['id'] and got == want, (u['id'], got, want)
         if n < len(units):
             git('add', '-A', str(P0_REL), cwd=wt)
-            git('commit', '-q', '-m', f"Phase 17 (Part H) preview for the 17a device round: units 17.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
+            git('commit', '-q', '-m', f"Phase 17 (Part H) preview for {ROUND}: units 17.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
         print(b, git('rev-parse', '--short', 'HEAD', cwd=wt), got[:12], '->', 'https://' + alias(b) + '.l5r-character-sheet-creator.pages.dev/')
     finally:
         git('worktree', 'remove', '--force', str(wt), check=False)
