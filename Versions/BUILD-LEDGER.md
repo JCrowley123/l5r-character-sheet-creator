@@ -108,6 +108,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 13 | Combat extensions: the end-of-combat summary, Honor reminders, Iaijutsu duels (FT-53: a Duel button and its popup, designed with you on 10 December, part 6) | 67 (43–105) |
 | 14 | The career planner with future options | 55 (40–70) |
 | 15 | Everything else in the work order, when you choose | about 610 |
+| 16 | **Added 13 December, your idea.** A whole-project tidy-up: an audit of the whole sheet for small faults missed along the way (the same thing worded two ways, notes left as found but not fixed, checks that cannot fail), then the fixes you choose (part 6) | the audit about 40 (25–60); the fixes costed from what it finds |
 
 Steps 1 to 4 come to about 195 points, roughly two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Claude also suggested one group per stage, the 4 November combat mock-ups as the starting point and Codex for reading passes; those are for each step's kickoff, not agreed rules.
 
@@ -1701,6 +1702,20 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 13 December 2026 — Claude: two things for later (an unskilled weapon's damage label; a whole-project tidy-up as the last step)
+
+**13 December 2026 · the damage label (owner).** In the double check of step 3's revision device round, Claude noticed that an unskilled weapon's damage window reads "(Kyujutsu 0)" where its attack window reads "Unskilled". Wording only: the Skill rank never changes the damage dice, and they still explode. The owner: "note it in the project as a tidy-up for later". It is in part 4 ("Left from step 3"), for step 10, the small-fixes pack.
+
+**13 December 2026 · a tidy-up phase (owner).** "It might also be worth adding a project tidy up at the end as its own phase. Something that is designed to run an audit of the whole project and find and fix these sorts of bug fixes that might have been missed."
+
+**13 December 2026 · Claude's view (Claude).** Agreed, as step 16, the last: run once the features stop changing, its findings do not go stale. Step 10's small-fixes pack stays where it is; the tidy-up takes whatever is left by then. It works as Phase 15 and step 1 did, audit first:
+
+1. **The audit.** Every roll and window driven on the test characters, with every title, button and message listed side by side, to find the same thing worded two ways (as "Unskilled" and "Kyujutsu 0"). Every note in the project's files left as found but not fixed, or declared and not fixed, gathered into one list with what is still open in part 4. Checks and kill-switches that can never fail. Rule wording against the books where a rules read exists.
+2. **Your rulings,** one finding per card, Now beside After.
+3. **The fixes** in groups, each with its checks, a removal proof and a device round, as every release has had.
+
+Cost: the audit about 40 points (25–60, a rough figure); the fixes are costed from what it finds, as Phase 15's were. Nothing is built. The page source (`BUILD-LEDGER.html`) and the published page take this in with step 3's records.
 
 ### 11 December 2026 — Claude: Step 2 after Phase 15 (Phase 16, the stats header) qualified and live
 

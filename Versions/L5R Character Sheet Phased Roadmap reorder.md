@@ -1,5 +1,18 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- project-tidy-up-roadmap -->
+## A whole-project tidy-up, the last step after Phase 15 — 13 December 2026
+
+**13 December 2026 · added at the owner's request (owner and Claude).** The owner asked for a project tidy-up at the end,
+as its own phase: an audit of the whole project to find and fix small faults missed along the way, such as an unskilled
+weapon's damage window reading "(Kyujutsu 0)" where its attack reads "Unskilled" (that one is parked for step 10). It is
+step 16 of the order after Phase 15, the last. Audit first: every roll and window driven on the test characters to
+find the same thing worded two ways; every note left as found but not fixed gathered into one list; checks and
+kill-switches that can never fail; rule wording against the books. Then the owner's rulings, one finding per card, and
+the fixes in groups with their checks, removal proofs and device rounds. The audit about 40 points (25–60); the fixes
+costed from what it finds. Nothing is built.
+<!-- end-project-tidy-up-roadmap -->
+
 <!-- step2-after-p15-roadmap -->
 ## Step 2 after Phase 15, the stats header (Phase 16) — 11 December 2026
 
