@@ -5,8 +5,9 @@ can do this turn, by kind of action; the Equipment page shows what you own and w
 window takes your Raises, and its result asks what the GM said. Built on branch `claude/step3-combat-tab-adb9ff`, cut
 from `main` after Phase 16 went live.
 
-- **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round started the same day** (owner:
-  "start the device round for 17a"). Nothing is on `main`. Qualification and going live each wait for the owner's word.
+- **Release 17a (units 17.1 to 17.10): built and checked, 12 December 2026; device round done 13 December** (all 56
+  checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
+  below). Nothing is on `main`. The revisions, qualification and going live each wait for the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -177,3 +178,30 @@ three-sentence How to check, each "compared with" a link, one-line checks with n
   Spend a Void Point in a fight (greyed out of one, as the Void card always has); an Athletics roll in Light armour
   lists "Light armour −5 to total — Athletics roll (TN +5)"; the Yumi, attacked after the range and arrow questions,
   goes from 20 to 19 arrows left.
+
+## Device round results (13 December 2026)
+
+The owner filled in the Doc (revision 1503; `DEVICE-CHECKS.md` mirrors it). **Every one of the 56 checks passed on both
+the iPhone and the laptop** (row 9's laptop column Not run, as the row asks). Decisions: **Accept** 17.2, 17.4, 17.6,
+17.9 and 17.10; **Revise** 17.1, 17.3, 17.5, 17.7 and 17.8. The comments, and what was found looking into each:
+
+| Row | Unit | The owner's comment, in short | Found |
+|---|---|---|---|
+| 2 | 17.1 | On the iPhone, Reset drops to a second line; size the buttons to the screen so the top line fits one row | The top line wraps at the iPhone's width (the owner's screenshot) |
+| 18 | 17.3 | "Roll Meditation" should open a roll window, not the Skills page | It opens the Meditation row's own roll when the character has the Skill; without it, it goes to Skills. An untrained Meditation roll is the fix |
+| 26 | 17.5 | A newly added weapon should not be equipped straight away | 17.6 (accepted) already narrowed it to "a free main hand, otherwise owned only"; the owner asks for owned only |
+| 27 | 17.5 (and 17.1) | "Hands ›" should open a window on Combat listing your weapons to draw or put away, refusing a third when both hands are full; "Skills ›" likewise a window of Skills (trained and untrained) that open their roll window; players should not have to leave Combat in a fight | Both buttons change page today (Equipment, Skills) |
+| 35 | 17.7 | Armour should be removable from the list (sold, say) | A Remove button exists, but only inside the armour's Edit window, so it is easy to miss |
+| 40 | 17.8 | Check the rules: can two different manoeuvres be called on one attack? And a picked Raise turns solid black | Rules: Core p.79 caps the Raises on one roll at the Void Ring and says nothing else limits them; pp.85–87 never make a manoeuvre exclusive, and a search of nine books (Core, the Books of Earth and Fire, Sword and Fan, Emerald Empire, Great Clans, Secrets, Enemies and Strongholds of the Empire) for wording on several manoeuvres in one attack found none. So combining stays, as built. The black is a bug: a picked choice's label disappears (dark on dark, the owner's four screenshots) |
+| 54 | 17.10 (accepted) | Pick the arrow, then Cancel the roll window: the arrow stays spent | Not new in 17.10: the live app does the same. Part C Feature 6 spends the arrow when it is picked, which was the last step a player could back out of until Phase 3's (Part G) roll window added a Cancel after it; nothing gives the arrow back |
+
+**Outside the checks**, the owner also noted (13 December 2026):
+
+1. An older character, imported, did not show its light armour in Armour you own. Found: **Apply School has always put
+   the whole starting outfit into Items as plain lines** (`080-identity-build-ui.js`, "Starting outfit"), so "Light
+   Armor" sits in Items and the Armor & TN card's fields stay empty; 17.7 turns only those fields into owned armour.
+2. to 6. **Starting equipment** (a new idea, not part of 17a): the wizard should offer the outfit's choices (a Kakita's
+   "any 1 weapon"), as it does for Skills and Spells; a choice can be left open, and then the validation on Identity
+   names it, to be put right in Manage mode; outfit lines should land where they belong (armour in Armour you own, koku
+   in money, weapons in Weapons you own); and a Daisho should give a Katana and a Wakizashi in the weapons list. Item 1
+   is the same work seen from an older save. Where it goes is the owner's call.
