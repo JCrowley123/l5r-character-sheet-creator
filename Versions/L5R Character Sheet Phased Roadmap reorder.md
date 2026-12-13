@@ -13,6 +13,16 @@ the fixes in groups with their checks, removal proofs and device rounds. The aud
 costed from what it finds. Nothing is built.
 <!-- end-project-tidy-up-roadmap -->
 
+<!-- step4-action-tracking-roadmap -->
+## Action tracking, added to step 4 after Phase 15 — 13 December 2026
+
+**13 December 2026 · the owner's idea, placed in step 4 (owner and Claude).** The sheet keeps what the character has
+done this Turn, so after a Complex action only Free actions are left, and after one Simple action only a second Simple
+and Free ones. Step 4 brings turn order, so the sheet knows when a Turn starts and ends. A rules read of everything that
+changes what an action costs comes first. In full under "Action tracking" in the PLANNED Combat tab section, and in the
+ledger's 13 December entry (with the weapon-swap question answered from Core p.85). Nothing is built.
+<!-- end-step4-action-tracking-roadmap -->
+
 <!-- step2-after-p15-roadmap -->
 ## Step 2 after Phase 15, the stats header (Phase 16) — 11 December 2026
 
@@ -1980,6 +1990,13 @@ rules. Mock-ups: [Combat Tab Mock-ups](https://claude.ai/artifact/3xjspD1SqtVrRz
   - Needs Raises (step 3), rounds, Initiative and Dazed (step 4) and the dueling Schools' Techniques (step 6).
     Taryu-jiai needs a short read first: Core p.87's sidebar only (Spellcraft for Iaijutsu, damage from the Affinity
     Ring); the Book of Fire's taryu-jiai sections (pp.61 and 184) are unread.
+- **Action tracking (the owner, 13 December 2026): step 4 of the order after Phase 15.** The sheet keeps what the
+  character has done this Turn: after a Complex action only Free actions are left; after one Simple action, only a
+  second Simple and Free ones; each Free action once a Round. Today (Phase 17) the Actions card only reminds ("This
+  turn: 1 Complex action, or 2 Simple, and any Free actions"). A rules read first of everything that changes what an
+  action costs: School Techniques that attack as a Simple Action, Kyujutsu's Rank 3 mastery (string a bow as a Simple
+  Action), the Master Bowman path, thrown weapons, and the stances and conditions that limit actions (Center, Full
+  Defense, Dazed, Down). About 30 points (20–45). Step 1's audit row M01.
 - **FT-54 — Grappling and mounted combat** as actions in the list, with their own rules (Jiujutsu control,
   Horsemanship). Later; the layout needs no change.
 - **FT-55 — Mass battles.** A different scale of rules; left out unless the owner asks.

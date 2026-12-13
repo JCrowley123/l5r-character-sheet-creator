@@ -96,7 +96,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 1 | **Done 9 December.** Combat groundwork: Claude read combat's rules and audited them (your change: Codex had no usage left that week); the Search keystroke-speed fix, B19.1, live; your answers to resistance questions 5, 6, 8, 9 and 10 | 25 (14–43); about 55 (35–80) once Claude took the read too; used at most about 16 |
 | 2 | **Done 11 December.** The stats header, Phase 16 (ten units): your stats under your name on every page, each a shortcut to its card; Quick Access gone; the fight line; the Combat page's i's at the end of their headings and one Stance i; the audit's questions 2 and 7 answered (wounds leave Initiative alone; the always-on bonuses the sheet can see); Save in the ⋯ menu; the character picture | 35 (25–50); used at most about 66 |
 | 3 | The Combat tab: actions and wounds; the audit's questions on Rest during combat, the wound log, armour and Move Actions | 75 (50–110) |
-| 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls; the audit's questions on turn order, Center Stance, how a condition ends and Dazed's recovery roll | 60 (40–90) |
+| 4 | The Combat tab: rounds and conditions, with Dazed and the rest applied to rolls; the audit's questions on turn order, Center Stance, how a condition ends and Dazed's recovery roll; **action tracking** (your idea, added 13 December: the sheet keeps what you have done this Turn, so after a Complex action only Free actions are left, and after one Simple action only a second Simple and Free ones; a rules read first of everything that changes what an action costs, part 6) | 90 (60–135), with action tracking's 30 (20–45) |
 | 5 | The resistance phase (its rules read is complete, 245 rows; questions 5, 6, 8, 9 and 10 answered on 9 December) | 55 (40–85) |
 | 6 | School Techniques, Kata and Kiho as modifiers, with Phase 6's SynergyEngine and Hotei's full scope | 100 (60–160) |
 | 7 | Roll odds in the roll preview | 30 (20–45) |
@@ -110,7 +110,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 15 | Everything else in the work order, when you choose | about 610 |
 | 16 | **Added 13 December, your idea.** A whole-project tidy-up: an audit of the whole sheet for small faults missed along the way (the same thing worded two ways, notes left as found but not fixed, checks that cannot fail), then the fixes you choose (part 6) | the audit about 40 (25–60); the fixes costed from what it finds |
 
-Steps 1 to 4 come to about 195 points, roughly two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Claude also suggested one group per stage, the 4 November combat mock-ups as the starting point and Codex for reading passes; those are for each step's kickoff, not agreed rules.
+Steps 1 to 4 come to about 225 points with action tracking (195 before it was added on 13 December), roughly two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Claude also suggested one group per stage, the 4 November combat mock-ups as the starting point and Codex for reading passes; those are for each step's kickoff, not agreed rules.
 
 **Resistance question 9, if you change your mind.** You chose to leave out all 40 effects others put on a character (allies' spells, curses, a commander's help); the player types the bonus into "Something else…". The four options not chosen, with their pros and cons, are in the 9 December entry on step 1 in part 6 and in [the answers file](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md#question-9-the-options-weighed-and-the-owners-choice-9-december-2026>). The one worth its cost if players find themselves typing the same effect again and again: switch that effect on once, like a condition, on the Combat tab (step 4).
 
@@ -1703,7 +1703,7 @@ until that evening.)
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
 
-### 13 December 2026 — Claude: two things for later (an unskilled weapon's damage label; a whole-project tidy-up as the last step)
+### 13 December 2026 — Claude: three things for later (an unskilled weapon's damage label; a whole-project tidy-up as the last step; action tracking in step 4)
 
 **13 December 2026 · the damage label (owner).** In the double check of step 3's revision device round, Claude noticed that an unskilled weapon's damage window reads "(Kyujutsu 0)" where its attack window reads "Unskilled". Wording only: the Skill rank never changes the damage dice, and they still explode. The owner: "note it in the project as a tidy-up for later". It is in part 4 ("Left from step 3"), for step 10, the small-fixes pack.
 
@@ -1716,6 +1716,14 @@ Every update as it was written, newest first. Since 23 November 2026 each update
 3. **The fixes** in groups, each with its checks, a removal proof and a device round, as every release has had.
 
 Cost: the audit about 40 points (25–60, a rough figure); the fixes are costed from what it finds, as Phase 15's were. Nothing is built. The page source (`BUILD-LEDGER.html`) and the published page take this in with step 3's records.
+
+**13 December 2026 · action tracking (owner).** "Expanding the combat tracker", keeping track of what you have done, "so when you make a complete complex action you can no longer do any simple actions, same with simple actions once you have completed one action you can no longer do a complex action only your second simple actions and/or free actions." It "might require additional reading of the rules in case there are some advantages/abilities/skills/techniques that let you take extra actions". With it, a question: swapping a katana and a knife for a bow, does it take two Simple actions to put both away, a Round to draw the bow and a third to shoot, or can each weapon be dropped as a Free action?
+
+**13 December 2026 · Claude's answer (Claude).** Not built and not planned: step 1's audit lists it (M01), and Phase 17 built only the Actions card's reminder ("This turn: 1 Complex action, or 2 Simple, and any Free actions", each Free action once a Round). Best in step 4, which brings turn order, so the sheet knows when a Turn starts and ends. The rules read would gather everything that changes an action's cost. The sheet's own data already has School Techniques that attack as a Simple Action (Master of Steel, Speed of Heaven, Shark Smells Blood and others), Kyujutsu's Rank 3 mastery (string a bow as a Simple Action), the Master Bowman path (a bow attack as a Simple Action, stringing as a Free Action), thrown weapons thrown as a Simple Action, and the stances and conditions that limit actions (Center, Full Defense, Dazed, Down); many overlap step 6. Cost about 30 points (20–45), the rules read included.
+
+The swap, by Core p.85's table as step 1's rules read records it: dropping a weapon is Free, drawing a small weapon Free, drawing a medium or large one Simple, stringing a bow Complex, an attack Complex, and each Free action once a Round. Putting a weapon away is not in the table; the sheet treats it like drawing (small Free, medium or large Simple), a GM's call. So, with an unstrung bow and no special abilities: Turn 1, drop the katana (Free), put the knife away (Free), draw the bow (Simple); Turn 2, string it (Complex); Turn 3, shoot. The owner's shortcut is right, with two catches: dropping both weapons in one Round is a GM's call (one drop a Round), and the bow must be strung (with it already strung, or with Kyujutsu Rank 3 stringing it with the second Simple action on Turn 1, the shot is on Turn 2).
+
+**13 December 2026 · placed (owner).** "add action tracking to step 4". Step 4 in part 2 now includes it.
 
 ### 11 December 2026 — Claude: Step 2 after Phase 15 (Phase 16, the stats header) qualified and live
 
