@@ -9885,6 +9885,433 @@ html body.hm179-on #rollModalBody .hm179-line {
   color: var(--ink);
 }
 
+/* PART H PHASE 17.11 — Phase 17, unit 17.11: the Wounds window (Take damage and Heal) in the sheet's information window,
+   and the Take damage and Heal buttons in the Combat page's Wounds section, in the sheet's own materials (the step 3
+   board's round 1 cards 12 and 13): ghost buttons, red small-capital headings over a hairline, the name in the sheet's
+   serif with a grey line under it. Every rule waits for body.wd1711-on. */
+html body.wd1711-on .wd1711-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+html body.wd1711-on .wd1711-two .wd1711-open {
+  min-height: 44px;
+}
+html body.wd1711-on .wd1711-win {
+  white-space: normal;
+}
+/* The sheet's field labels are small capitals; the window's two labels hold a whole line, so they read as text. */
+html body.wd1711-on .wd1711-win label {
+  font-family: inherit;
+  font-size: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  color: inherit;
+}
+html body.wd1711-on .wd1711-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 2px 0 10px;
+}
+html body.wd1711-on .wd1711-tab {
+  min-height: 40px;
+}
+html body.wd1711-on .wd1711-tab.wd1711-on {
+  border-color: var(--shu, #8f2e24);
+  color: var(--shu, #8f2e24);
+  font-weight: 700;
+  box-shadow: inset 0 -2px 0 var(--shu, #8f2e24);
+}
+html body.wd1711-on .wd1711-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 6px 0;
+}
+html body.wd1711-on .wd1711-k {
+  flex: 0 0 100%;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+html body.wd1711-on .wd1711-in {
+  width: 84px;
+  min-height: 40px;
+  font-size: 17px;
+}
+html body.wd1711-on .wd1711-calc,
+html body.wd1711-on .wd1711-nt {
+  flex: 1 1 140px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+html body.wd1711-on .wd1711-void {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 10px 0 4px;
+  cursor: pointer;
+}
+html body.wd1711-on .wd1711-void input {
+  margin-top: 4px;
+  flex: none;
+}
+html body.wd1711-on .wd1711-nm {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+html body.wd1711-on .wd1711-nm small {
+  display: block;
+  margin-top: 2px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+html body.wd1711-on .wd1711-void.wd1711-off .wd1711-nm {
+  color: var(--ink-soft);
+}
+html body.wd1711-on .wd1711-grp {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 14px 0 2px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #8f2e24;
+}
+html body.wd1711-on .wd1711-grp em {
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+html body.wd1711-on .wd1711-lv {
+  display: grid;
+  grid-template-columns: 1fr auto 76px;
+  gap: 8px;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+html body.wd1711-on .wd1711-lvr,
+html body.wd1711-on .wd1711-lvp {
+  text-align: right;
+  white-space: nowrap;
+}
+html body.wd1711-on .wd1711-lv.wd1711-now {
+  color: var(--ink);
+  font-weight: 700;
+}
+html body.wd1711-on .wd1711-lv.wd1711-after {
+  color: #8f2e24;
+  font-weight: 700;
+  background: rgba(143, 46, 36, .07);
+}
+html body.wd1711-on .wd1711-kill {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #8f2e24;
+}
+html body.wd1711-on .wd1711-destiny-btn {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+}
+html body.wd1711-on .wd1711-go {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 10px;
+}
+html body.wd1711-on .wd1711-night {
+  margin-top: 14px;
+}
+@media print {
+  html body.wd1711-on .wd1711-two {
+    display: none;
+  }
+}
+
+/* PART H PHASE 17.12 — Phase 17, unit 17.12: the wound log in the Combat page's Wounds section (the step 3 board's round
+   1 card 14): the sheet's −, slider, number box and + are hidden on screen until "Adjust total" is pressed (print keeps them); the log is a red
+   small-capital heading over a hairline, one line per change, Undo on the latest. Every rule waits for body.wl1712-on. */
+@media screen {
+  html body.wl1712-on .wound-section:not(.wl1712-adjusting) .wound-controls {
+    display: none;
+  }
+}
+html body.wl1712-on .wl1712-box {
+  margin-top: 6px;
+}
+html body.wl1712-on .wl1712-grp {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 14px 0 2px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #8f2e24;
+}
+html body.wl1712-on .wl1712-grp em {
+  font-style: normal;
+}
+html body.wl1712-on .wl1712-link {
+  min-height: 32px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: var(--shu, #8f2e24);
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+html body.wl1712-on .wl1712-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.wl1712-on .wl1712-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+html body.wl1712-on .wl1712-row + .wl1712-row .wl1712-t {
+  color: var(--ink-soft);
+}
+html body.wl1712-on .wl1712-undo {
+  flex: none;
+  min-height: 36px;
+}
+html body.wl1712-on .wl1712-note {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+@media print {
+  html body.wl1712-on .wl1712-box {
+    display: none;
+  }
+}
+
+/* PART H PHASE 17.13 — Phase 17, unit 17.13: Rest (the step 3 board, round 1 cards 16 and 17, and round 2's icon).
+   The header button is drawn like Manage (a ghost button, 34 px high, the same lettering) with a small campfire before
+   the word. Phone: the stats grid's third column, on Void's row. Laptop: after the stats. Greyed while In a fight is
+   ticked. The Rest window uses the sheet's information window in the Wounds window's materials. Every rule waits for
+   body.rs1713-on. Screen only. */
+html body.rs1713-on #rs1713Rest.rs1713-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 4px 12px 4px 10px;
+  font-size: .8rem;
+  letter-spacing: .06em;
+  white-space: nowrap;
+  flex: none;
+  align-self: center;
+  margin-left: 16px;
+}
+html body.rs1713-on #rs1713Rest.rs1713-btn.rs1713-in-grid {
+  grid-column: 3;
+  justify-self: end;
+  align-self: center;
+  margin-left: 0;
+}
+html body.rs1713-on #rs1713Rest .rs1713-fire {
+  flex: none;
+  display: block;
+}
+html body.rs1713-on #rs1713Rest.rs1713-off {
+  opacity: .45;
+  cursor: default;
+}
+html body.rs1713-on .rs1713-why {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+html body.rs1713-on .rs1713-why[hidden] {
+  display: none;
+}
+html body.rs1713-on #stanceInfoTitle.rs1713-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+html body.rs1713-on #stanceInfoTitle.rs1713-title svg {
+  flex: none;
+}
+html body.rs1713-on .rs1713-win {
+  white-space: normal;
+}
+html body.rs1713-on .rs1713-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 2px 0 10px;
+}
+html body.rs1713-on .rs1713-tab {
+  min-height: 40px;
+}
+html body.rs1713-on .rs1713-tab.rs1713-on {
+  border-color: var(--shu, #8f2e24);
+  color: var(--shu, #8f2e24);
+  font-weight: 700;
+  box-shadow: inset 0 -2px 0 var(--shu, #8f2e24);
+}
+html body.rs1713-on .rs1713-line {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--car-hairline, var(--line));
+}
+html body.rs1713-on .rs1713-k {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #8f2e24;
+}
+html body.rs1713-on .rs1713-v {
+  font-size: 14.5px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+html body.rs1713-on .rs1713-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+html body.rs1713-on .rs1713-two button {
+  min-height: 48px;
+}
+html body.rs1713-on .rs1713-go {
+  background: #27231f;
+  border-color: #27231f;
+  color: #fbf7ec;
+  font-weight: 700;
+}
+html body.rs1713-on .rs1713-note,
+html body.rs1713-on .rs1713-said {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+html body.rs1713-on .rs1713-said {
+  font-size: 14.5px;
+  color: var(--ink);
+}
+html body.rs1713-on .rs1713-link {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  font: inherit;
+  color: var(--shu, #8f2e24);
+  text-decoration: underline;
+  cursor: pointer;
+}
+@media print {
+  html body.rs1713-on #rs1713Rest,
+  html body.rs1713-on .rs1713-why {
+    display: none !important;
+  }
+}
+
+/* PART H PHASE 17.14 — Phase 17, unit 17.14: "Your fight was kept" at the top of the Combat page after a fight comes
+   back (the step 3 board, round 1 card 18): a quiet green-edged note in the sheet's hairline, with a ✕. Every rule
+   waits for body.fk1714-on. Screen only. */
+html body.fk1714-on .fk1714-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 8px 0;
+  padding: 8px 4px 8px 10px;
+  border: 1px solid var(--car-hairline, var(--line));
+  border-left: 4px solid #2f6b45;
+  border-radius: 8px;
+  background: rgba(47, 107, 69, .06);
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+html body.fk1714-on .fk1714-banner[hidden] {
+  display: none;
+}
+html body.fk1714-on .fk1714-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 2px;
+}
+html body.fk1714-on .fk1714-text b {
+  display: block;
+  font-size: 15px;
+}
+html body.fk1714-on .fk1714-x {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: -6px 0 -6px 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  font-size: 17px;
+  line-height: 1;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+@media print {
+  html body.fk1714-on .fk1714-banner {
+    display: none !important;
+  }
+}
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -66362,6 +66789,915 @@ return fontkitCache=module.exports;}
   if(RANGED_IN_LIST_ENABLED) RG1710.install();
   // ============ END PART H PHASE 17.10 RG1710 ============
 
+  // ============ PART H PHASE 17.11 — THE WOUNDS WINDOW ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab: actions and wounds), release 17b, unit 17.11, approved by the owner
+  // on 12 December 2026 (the step 3 board, round 1 cards 12 and 13): a Wounds window with two tabs, opened from Wounds
+  // in the header (the tap of unit 16.2 (Part H)) and from Take damage and Heal in the Combat page's Wounds section.
+  //   Take damage: type the damage rolled; the worn armour's Reduction (#f_armorRed) is taken off; "Spend a Void Point:
+  //   10 fewer" by the Void card's own rules (canSpendVoid('damage'): one Void spend a Round in a fight); the wound track
+  //   with Now and After and each level's penalty from the sheet's own track (computeWoundThresholds, WOUND_LEVELS). A
+  //   hit that would take you past the track's end offers Great Destiny or Dark Fate's own Use (Feature 4.5.32 (Part I),
+  //   DSX4532.useDestiny, soft) when you have it. The Void card's "Reduce damage by 10" opens Take damage with the Void
+  //   Point ticked, so its Damage announced box no longer opens (replaced, as agreed).
+  //   Heal: type how much (Medicine, a spell, a potion); a night's rest is shown with what it heals, 2 x Stamina +
+  //   Insight Rank (Core p.84; Quick Healer counts Stamina two higher, Core p.152).
+  // WD1711.change(after, entry) is the one place the window writes Wounds taken; each change is handed to the functions
+  // in WD1711.listeners (unit 17.12 logs them). WD1711.revert(entry) takes a change back by its own size, and
+  // WD1711.reverters[kind] puts back anything else that change did (a Take's Void Point; unit 17.13 a rest's).
+  // WD1711.nightLinks lets a later unit add to the night's rest line (unit 17.13: Rest ›). Screen only; nothing saved.
+  const WOUNDS_WINDOW_ENABLED = true;
+
+  const WD1711 = (function(){
+    const api = {installed: false, listeners: [], reverters: {}, nightLinks: [], last: null, opened: 0, previousToggle: null};
+    const $ = function(id){ return document.getElementById(id); };
+    const int = function(v){ const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
+    api.enabled = function(){
+      return WOUNDS_WINDOW_ENABLED === true && !!$('f_woundsTaken') && !!$('ring_earth') && !!$('stanceInfoBody') &&
+        !!document.querySelector('.wound-section') && typeof computeWoundThresholds === 'function' &&
+        typeof renderWounds === 'function' && typeof populateInfoOverlay === 'function' && typeof WOUND_LEVELS !== 'undefined';
+    };
+
+    // ---- The track, read the way renderWounds() reads it ----
+    api.taken = function(){ return Math.max(0, int(($('f_woundsTaken') || {}).value)); };
+    api.thresholds = function(){ return computeWoundThresholds(int(($('ring_earth') || {}).value || '2') || 2); };
+    api.limit = function(){ const t = api.thresholds(); return t[t.length - 1]; };
+    api.levelIndex = function(n){ const i = api.thresholds().findIndex(function(t){ return n <= t; }); return i < 0 ? WOUND_LEVELS.length - 1 : i; };
+    api.levelName = function(n){ return WOUND_LEVELS[api.levelIndex(n)].name; };
+    api.penalty = function(lvl){
+      if(lvl.pen === '—') return 'no penalty';
+      if(/^-\d+$/.test(lvl.pen)) return 'TN +' + lvl.pen.slice(1);
+      return lvl.pen;
+    };
+    api.track = function(){
+      const t = api.thresholds();
+      return WOUND_LEVELS.map(function(l, i){ return {name: l.name, from: i ? t[i - 1] + 1 : 0, to: t[i], pen: api.penalty(l)}; });
+    };
+    api.reduction = function(){ return Math.max(0, int(($('f_armorRed') || {}).value)); };
+    api.voidCheck = function(){ return typeof canSpendVoid === 'function' ? canSpendVoid('damage') : {ok: false, reason: 'Void Points are not available.'}; };
+    api.inFight = function(){ return typeof isCombatActive === 'function' && isCombatActive(); };
+    api.round = function(){ return api.inFight() && typeof getCombatRound === 'function' ? getCombatRound() : 0; };
+
+    // ---- A night's rest (Core p.84), with Quick Healer (Core p.152) ----
+    api.has = function(name){
+      const want = String(name).toLowerCase();
+      return Array.from(document.querySelectorAll('#advList .entry .en-name')).some(function(n){
+        return String(n.value || '').trim().replace(/\s+/g, ' ').toLowerCase() === want;
+      });
+    };
+    api.night = function(){
+      const stamina = int(($('trait_stamina') || {}).value), insight = int(($('f_insightRank') || {}).value);
+      const quick = api.has('Quick Healer');
+      const amount = 2 * (stamina + (quick ? 2 : 0)) + insight;
+      const how = quick ? '2 × (Stamina ' + stamina + ' + 2 for Quick Healer) + Insight Rank ' + insight
+        : '2 × Stamina ' + stamina + ' + Insight Rank ' + insight;
+      return {stamina: stamina, insight: insight, quick: quick, amount: amount, how: how};
+    };
+
+    // ---- Changing Wounds ----
+    api.record = function(entry){
+      const e = Object.assign({kind: 'change', text: ''}, entry);
+      e.level = api.levelName(e.after);
+      e.round = api.round();
+      api.last = e;
+      api.listeners.forEach(function(fn){ try { fn(e); } catch(x){ /* a listener never stops a change */ } });
+      return e;
+    };
+    api.write = function(n){
+      const el = $('f_woundsTaken');
+      el.value = String(Math.max(0, Math.min(api.limit(), Math.round(n))));
+      if(typeof renderWounds === 'function') renderWounds();
+      if(typeof recalcAll === 'function') recalcAll();
+      return api.taken();
+    };
+    api.change = function(after, entry){
+      const before = api.taken();
+      const now = api.write(after);
+      return api.record(Object.assign({}, entry || {}, {before: before, after: now}));
+    };
+    api.revert = function(entry){
+      if(!entry) return false;
+      const target = api.taken() - (int(entry.after) - int(entry.before));
+      const fn = api.reverters[entry.kind];
+      if(typeof fn === 'function'){ try { fn(entry); } catch(x){ /* the Wounds still go back */ } }
+      api.write(target);
+      api.listeners.forEach(function(l){ try { l({kind: 'undo', of: entry}); } catch(x){ /* as above */ } });
+      return true;
+    };
+    // A Take that spent a Void Point gives it back, and clears that Round's Void spend if it is still this one.
+    api.reverters.take = function(entry){
+      if(!entry.void) return;
+      const pts = $('void_current'), ring = Math.max(1, int(($('ring_void') || {}).value));
+      if(pts){ pts.value = String(Math.min(ring, int(pts.value) + 1)); if(typeof renderVoidPips === 'function') renderVoidPips(); }
+      if(entry.voidRound && typeof getRoundSpend === 'function' && getRoundSpend('void', entry.voidRound) === 'damage' &&
+         typeof clearRoundSpend === 'function') clearRoundSpend('void', entry.voidRound);
+      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+    };
+
+    // ---- The window ----
+    const el = function(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text !== undefined) e.textContent = text; return e; };
+    const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+    const status = function(t){ if(typeof setStatus === 'function') setStatus(t); };
+    api.subtitle = function(){ const n = api.taken(); return n + ' of ' + api.limit() + ' · ' + api.levelName(n); };
+    api.trackRows = function(box, now, after){
+      box.textContent = '';
+      const a = api.levelIndex(now), b = api.levelIndex(after);
+      api.track().forEach(function(l, i){
+        const row = el('div', 'wd1711-lv' + (i === a ? ' wd1711-now' : '') + (i === b ? ' wd1711-after' : ''));
+        row.append(el('span', 'wd1711-lvn', l.name + (i === a ? ' · now' : '') + (i === b && b !== a ? ' · after this' : '')),
+          el('span', 'wd1711-lvr', l.from + '–' + l.to), el('span', 'wd1711-lvp', l.pen));
+        box.appendChild(row);
+      });
+    };
+    api.destiny = function(){
+      if(typeof DSX4532 !== 'object' || !DSX4532 || typeof DSX4532.useDestiny !== 'function' || typeof DSX4532.rows !== 'function') return null;
+      const keys = ['great destiny', 'dark fate'];
+      for(let i = 0; i < keys.length; i++){
+        const div = DSX4532.rows(keys[i])[0];
+        if(div){
+          const used = typeof DSX4532.state === 'function' && DSX4532.state(div).used === true;
+          return {div: div, key: keys[i], name: DSX4532.DESTINY[keys[i]].name, used: used};
+        }
+      }
+      return null;
+    };
+    api.takePane = function(opts){
+      const pane = el('div', 'wd1711-pane');
+      pane.dataset.pane = 'take';
+      const before = api.taken(), limit = api.limit(), red = api.reduction();
+      const line = el('label', 'wd1711-line');
+      const input = el('input', 'wd1711-in'); input.type = 'number'; input.min = '0'; input.step = '1'; input.inputMode = 'numeric';
+      input.id = 'wd1711Damage';
+      input.setAttribute('aria-label', 'Damage rolled');
+      if(opts && opts.damage) input.value = String(opts.damage);
+      const calc = el('span', 'wd1711-calc');
+      line.append(el('span', 'wd1711-k', 'Damage rolled'), input, calc);
+      pane.appendChild(line);
+      const check = api.voidCheck();
+      const v = el('label', 'wd1711-void' + (check.ok ? '' : ' wd1711-off'));
+      const tick = el('input'); tick.type = 'checkbox'; tick.id = 'wd1711Void'; tick.disabled = !check.ok;
+      tick.checked = !!(opts && opts.void) && check.ok;
+      const pts = typeof getVoidPoints === 'function' ? getVoidPoints() : 0;
+      const vn = el('span', 'wd1711-nm', 'Spend a Void Point: 10 fewer');
+      vn.appendChild(el('small', '', check.ok ? (api.inFight() ? 'One Void spend a Round; ' : '') + pts + ' Void Point' + (pts === 1 ? '' : 's') + ' left' : check.reason));
+      v.append(tick, vn);
+      pane.appendChild(v);
+      const head = el('div', 'wd1711-grp', 'Wound track');
+      const headNote = el('em');
+      head.appendChild(headNote);
+      const track = el('div', 'wd1711-track');
+      const kill = el('p', 'wd1711-kill'); kill.hidden = true;
+      const destiny = el('div', 'wd1711-destiny'); destiny.hidden = true;
+      const go = el('button', 'ghost wd1711-go'); go.type = 'button'; go.id = 'wd1711Take';
+      pane.append(head, track, kill, destiny, go);
+      const sums = function(){
+        const rolled = Math.max(0, int(input.value));
+        const off = red + (tick.checked ? 10 : 0);
+        const dealt = Math.max(0, rolled - off);
+        return {rolled: rolled, dealt: dealt, raw: before + dealt, after: Math.min(limit, before + dealt)};
+      };
+      const draw = function(){
+        const s = sums();
+        calc.textContent = '';
+        if(red) calc.appendChild(document.createTextNode('− Reduction ' + red + (tick.checked ? ' − Void 10' : '') + ' = '));
+        else if(tick.checked) calc.appendChild(document.createTextNode('− Void 10 = '));
+        else calc.appendChild(document.createTextNode('= '));
+        calc.appendChild(el('b', '', s.dealt + (s.dealt === 1 ? ' Wound' : ' Wounds')));
+        headNote.textContent = before + ' now → ' + s.after;
+        api.trackRows(track, before, s.after);
+        const dies = s.raw > limit;
+        kill.hidden = !dies;
+        kill.textContent = dies ? 'This hit takes you past ' + limit + ' Wounds: it would kill you.' : '';
+        destiny.textContent = '';
+        const d = dies ? api.destiny() : null;
+        destiny.hidden = !d;
+        if(d){
+          const b = el('button', 'ghost wd1711-destiny-btn'); b.type = 'button';
+          b.textContent = d.used ? d.name + ' is used this session' : 'Use ' + d.name + ': 1 Wound from death instead';
+          b.disabled = d.used;
+          b.addEventListener('click', async function(){
+            const was = api.taken();
+            close();
+            const ok = await DSX4532.useDestiny(d.div, d.key);
+            if(ok) api.record({kind: 'destiny', before: was, after: api.taken(), text: d.name + ': a killing blow left you 1 Wound from death'});
+          });
+          destiny.appendChild(b);
+        }
+        go.disabled = s.rolled <= 0;
+        go.textContent = s.rolled <= 0 ? 'Type the damage rolled' : s.dealt ? 'Take ' + s.dealt + (s.dealt === 1 ? ' Wound' : ' Wounds') : 'Take no Wounds';
+      };
+      input.addEventListener('input', draw);
+      tick.addEventListener('change', draw);
+      go.addEventListener('click', function(){
+        const s = sums();
+        if(s.rolled <= 0) return;
+        let spent = false, voidRound = 0;
+        if(tick.checked){
+          const c = api.voidCheck();
+          if(!c.ok){ if(typeof appAlert === 'function') appAlert(c.reason); return; }
+          if(typeof consumeVoidPoint === 'function' && consumeVoidPoint()){
+            spent = true;
+            if(api.inFight() && typeof recordRoundSpend === 'function'){ voidRound = getCombatRound(); recordRoundSpend('void', 'damage'); }
+            if(typeof renderVoidPanel === 'function') renderVoidPanel();
+          }
+        }
+        const dealt = Math.max(0, s.rolled - red - (spent ? 10 : 0));
+        const how = (red || spent) ? ' (' + s.rolled + (red ? ' − Reduction ' + red : '') + (spent ? ' − Void 10' : '') + ')' : '';
+        const e = api.change(before + dealt, {kind: 'take', rolled: s.rolled, red: red, void: spent, voidRound: voidRound,
+          text: (dealt ? 'took ' + dealt : 'took no Wounds') + how});
+        close();
+        status('Took ' + dealt + (dealt === 1 ? ' Wound' : ' Wounds') + ': ' + e.after + ' of ' + limit + ', ' + e.level + '.');
+      });
+      draw();
+      return pane;
+    };
+    api.healPane = function(){
+      const pane = el('div', 'wd1711-pane');
+      pane.dataset.pane = 'heal';
+      const before = api.taken();
+      const line = el('label', 'wd1711-line');
+      const input = el('input', 'wd1711-in'); input.type = 'number'; input.min = '0'; input.step = '1'; input.inputMode = 'numeric';
+      input.id = 'wd1711Heal';
+      input.setAttribute('aria-label', 'Wounds healed');
+      line.append(el('span', 'wd1711-k', 'Healing'), input, el('span', 'wd1711-calc', 'Medicine, a spell, a potion'));
+      const go = el('button', 'ghost wd1711-go'); go.type = 'button'; go.id = 'wd1711HealGo';
+      const draw = function(){
+        const n = Math.max(0, int(input.value)), h = Math.min(n, before);
+        go.disabled = h <= 0;
+        go.textContent = !before ? 'No Wounds to heal' : h ? 'Heal ' + h + (h === 1 ? ' Wound' : ' Wounds') : 'Type how much';
+      };
+      input.addEventListener('input', draw);
+      go.addEventListener('click', function(){
+        const n = Math.max(0, int(input.value)), h = Math.min(n, before);
+        if(h <= 0) return;
+        const e = api.change(before - h, {kind: 'heal', amount: h, text: 'healed ' + h + (n > h ? ' (all your Wounds)' : '')});
+        close();
+        status('Healed ' + h + (h === 1 ? ' Wound' : ' Wounds') + ': ' + e.after + ' of ' + api.limit() + ', ' + e.level + '.');
+      });
+      const night = api.night();
+      const nl = el('div', 'wd1711-line wd1711-night');
+      const txt = el('span', 'wd1711-nt', 'Heals ' + night.amount + ' (' + night.how + ')');
+      nl.append(el('span', 'wd1711-k', 'A night’s rest'), txt);
+      api.nightLinks.forEach(function(fn){ try { fn(txt, night); } catch(x){ /* the line stands without it */ } });
+      pane.append(line, go, nl);
+      draw();
+      return pane;
+    };
+    api.open = function(tab, opts){
+      if(!api.installed) return false;
+      populateInfoOverlay('Wounds', api.subtitle(), '');
+      const body = $('stanceInfoBody');
+      const win = el('div', 'wd1711-win');
+      const tabs = el('div', 'wd1711-tabs');
+      const panes = [api.takePane(opts || {}), api.healPane()];
+      [['take', 'Take damage'], ['heal', 'Heal']].forEach(function(t){
+        const b = el('button', 'ghost wd1711-tab', t[1]); b.type = 'button'; b.dataset.tab = t[0];
+        b.addEventListener('click', function(){ api.show(win, t[0]); });
+        tabs.appendChild(b);
+      });
+      win.appendChild(tabs);
+      panes.forEach(function(p){ win.appendChild(p); });
+      body.textContent = '';
+      body.appendChild(win);
+      api.show(win, tab === 'heal' ? 'heal' : 'take');
+      api.opened++;
+      return true;
+    };
+    api.show = function(win, tab){
+      win.querySelectorAll('.wd1711-tab').forEach(function(b){ const on = b.dataset.tab === tab; b.classList.toggle('wd1711-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      win.querySelectorAll('.wd1711-pane').forEach(function(p){ p.hidden = p.dataset.pane !== tab; });
+      const first = win.querySelector('.wd1711-pane:not([hidden]) .wd1711-in');
+      if(first && !(window.matchMedia && window.matchMedia('(hover: none)').matches)) first.focus({preventScroll: true});
+    };
+    // The trunk's own Damage announced row, for the older harnesses that still measure it (declared in ROLLBACK.md).
+    api.showOldRow = function(){ if(typeof api.previousToggle === 'function') api.previousToggle(true); };
+
+    // ---- The Wounds section: Take damage and Heal ----
+    api.build = function(){
+      const bar = $('woundBar');
+      const two = el('div', 'wd1711-two print-hide');
+      two.id = 'wd1711Buttons';
+      [['take', 'Take damage'], ['heal', 'Heal']].forEach(function(t){
+        const b = el('button', 'ghost wd1711-open', t[1]); b.type = 'button'; b.dataset.tab = t[0];
+        b.id = t[0] === 'take' ? 'wd1711OpenTake' : 'wd1711OpenHeal';
+        b.addEventListener('click', function(){ api.open(t[0]); });
+        two.appendChild(b);
+      });
+      if(bar) bar.after(two); else document.querySelector('.wound-section').appendChild(two);
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      document.body.classList.add('wd1711-on');
+      api.installed = true;
+      // The Void card's "Reduce damage by 10" opens Take damage with the Void Point ticked (its Damage announced box goes).
+      if(typeof toggleVoidDamageRow === 'function'){
+        api.previousToggle = toggleVoidDamageRow;
+        toggleVoidDamageRow = function(show){
+          if(show && api.installed){ api.open('take', {void: true}); return; }
+          return api.previousToggle.apply(this, arguments);
+        };
+      }
+      // Wounds in the header (unit 16.2's tap) opens this window where you are.
+      if(typeof TS162 === 'object' && TS162 && typeof TS162.go === 'function'){
+        const previousGo = TS162.go;
+        TS162.go = function(key){
+          if(key === 'wounds' && api.installed){ api.open('take'); return Promise.resolve(true); }
+          return previousGo.apply(this, arguments);
+        };
+        const cell = typeof SH161 === 'object' && SH161 && SH161.cells ? SH161.cells.wounds : null;
+        if(cell) cell.setAttribute('aria-description', 'Opens the Wounds window');
+      }
+      return true;
+    };
+    return api;
+  })();
+  if(WOUNDS_WINDOW_ENABLED) WD1711.install();
+  // ============ END PART H PHASE 17.11 WD1711 ============
+
+  // ============ PART H PHASE 17.12 — THE WOUND LOG ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab: actions and wounds), release 17b, unit 17.12, approved by the owner
+  // on 12 December 2026 (the step 3 board, round 1 cards 14 and 15, with the owner's change to card 15): in the Combat
+  // page's Wounds section, unit 17.11's Take damage and Heal buttons replace the slider, and each change to your Wounds
+  // is a line: the round (in a fight), what was taken or healed and how it was worked out, and the Wound level it left.
+  //   Undo takes back the latest entry only (WD1711.revert: its Wounds, and a Void Point it spent). "Adjust total" (a
+  //   link) opens the sheet's own −, slider, number box and + for a correction; pressing Done logs it as one entry.
+  //   The log clears itself when you are back to no Wounds: it then keeps only the line that brought you there (so Undo
+  //   still covers the latest entry), and your next Wound starts a new log. It keeps no more than the 10 latest entries
+  //   (the owner's cap). Opening another character, or a new one, starts with an empty log; unit 17.14 keeps it in the save.
+  // DEPENDS ON unit 17.11 (WD1711: its changes, revert and listeners). Without it this unit installs nothing.
+  const WOUND_LOG_ENABLED = true;
+
+  const WL1712 = (function(){
+    const api = {installed: false, entries: [], MAX: 10, box: null, adjusting: null, renders: 0};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return WOUND_LOG_ENABLED === true && typeof WD1711 === 'object' && !!WD1711 && WD1711.installed === true &&
+        !!document.querySelector('.wound-section .wound-controls');
+    };
+    const keep = function(e){
+      const out = {kind: e.kind, text: String(e.text || ''), before: e.before, after: e.after, level: e.level, round: e.round || 0};
+      if(e.void){ out.void = true; out.voidRound = e.voidRound || 0; }
+      if(e.restore) out.restore = e.restore;
+      return out;
+    };
+    api.latest = function(){ return api.entries.length ? api.entries[api.entries.length - 1] : null; };
+    api.add = function(e){
+      const entry = keep(e);
+      if(entry.before === 0) api.entries = [];
+      api.entries.push(entry);
+      if(entry.after === 0) api.entries = [entry];
+      while(api.entries.length > api.MAX) api.entries.shift();
+      api.render();
+      return entry;
+    };
+    // WD1711 hands every change here; an undo of the latest entry takes it off the log.
+    api.listen = function(e){
+      if(!e) return;
+      if(e.kind === 'undo'){
+        let i = api.entries.indexOf(e.of);
+        if(i < 0 && e.of){
+          const o = e.of, last = api.latest();
+          if(last && last.kind === o.kind && last.before === o.before && last.after === o.after && last.text === String(o.text || '')) i = api.entries.length - 1;
+        }
+        if(i >= 0) api.entries.splice(i, 1);
+        api.render();
+        return;
+      }
+      api.add(e);
+    };
+    api.undo = function(){
+      const last = api.latest();
+      if(!last) return false;
+      api.commit();
+      return WD1711.revert(last);
+    };
+    api.clear = function(){ api.entries = []; api.render(); };
+    // For unit 17.14: a saved log, as it was.
+    api.load = function(list){
+      api.entries = Array.isArray(list) ? list.filter(function(e){ return e && typeof e === 'object' && Number.isFinite(e.before) && Number.isFinite(e.after); })
+        .slice(-api.MAX).map(keep) : [];
+      api.render();
+    };
+    api.line = function(e){ return (e.round ? 'Round ' + e.round + ' · ' : '') + e.text + ' → ' + e.level; };
+
+    // ---- Adjust total: the sheet's own controls, logged as one entry on Done ----
+    api.adjust = function(open){
+      const section = document.querySelector('.wound-section');
+      if(open && api.adjusting === null){
+        api.adjusting = WD1711.taken();
+        section.classList.add('wl1712-adjusting');
+      } else if(!open && api.adjusting !== null){
+        api.commit();
+        api.adjusting = null;
+        section.classList.remove('wl1712-adjusting');
+      }
+      api.render();
+      return api.adjusting !== null;
+    };
+    api.commit = function(){
+      if(api.adjusting === null) return null;
+      const was = api.adjusting, now = WD1711.taken();
+      api.adjusting = now;
+      if(now === was) return null;
+      return WD1711.record({kind: 'adjust', before: was, after: now, text: 'total set to ' + now + ' (was ' + was + ')'});
+    };
+
+    // ---- Drawing ----
+    const el = function(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text !== undefined) e.textContent = text; return e; };
+    api.build = function(){
+      const box = el('div', 'wl1712-box print-hide');
+      box.id = 'wl1712Log';
+      const head = el('div', 'wl1712-grp', 'Wound log');
+      const em = el('em');
+      const link = el('button', 'wl1712-link'); link.type = 'button'; link.id = 'wl1712Adjust';
+      link.addEventListener('click', function(){ api.adjust(api.adjusting === null); });
+      em.appendChild(link);
+      head.appendChild(em);
+      const rows = el('div', 'wl1712-rows');
+      const note = el('p', 'wl1712-note');
+      box.append(head, rows, note);
+      const after = $('wd1711Buttons');
+      if(after) after.after(box); else document.querySelector('.wound-section').appendChild(box);
+      api.box = box;
+    };
+    api.render = function(){
+      if(!api.box) return;
+      const link = $('wl1712Adjust');
+      const text = api.adjusting === null ? 'Adjust total' : 'Done';
+      if(link.textContent !== text) link.textContent = text;
+      link.setAttribute('aria-expanded', api.adjusting === null ? 'false' : 'true');
+      const rows = api.box.querySelector('.wl1712-rows');
+      rows.textContent = '';
+      const list = api.entries.slice().reverse();
+      list.forEach(function(e, i){
+        const row = el('div', 'wl1712-row');
+        row.appendChild(el('span', 'wl1712-t', api.line(e)));
+        if(i === 0){
+          const b = el('button', 'ghost wl1712-undo', 'Undo'); b.type = 'button'; b.id = 'wl1712Undo';
+          b.setAttribute('aria-label', 'Undo: ' + api.line(e));
+          b.addEventListener('click', function(){ api.undo(); });
+          row.appendChild(b);
+        }
+        rows.appendChild(row);
+      });
+      const note = api.box.querySelector('.wl1712-note');
+      note.textContent = !list.length ? 'No Wounds logged yet.' : list.length > 1 ? 'Only the latest entry can be undone.' : '';
+      note.hidden = list.length === 1;
+      api.renders++;
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      document.body.classList.add('wl1712-on');
+      api.installed = true;
+      WD1711.listeners.push(api.listen);
+      // A correction still open is logged before the window makes another change.
+      const previousOpen = WD1711.open;
+      WD1711.open = function(){ api.commit(); return previousOpen.apply(this, arguments); };
+      api.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(WOUND_LOG_ENABLED && WL1712.install()){
+    // Another character, or a new one, starts with an empty log (unit 17.14 then puts a kept log back).
+    const wl1712Fresh = function(previous){
+      return function(){
+        const result = previous.apply(this, arguments);
+        if(result !== false){ WL1712.adjusting = null; const s = document.querySelector('.wound-section'); if(s) s.classList.remove('wl1712-adjusting'); WL1712.clear(); }
+        return result;
+      };
+    };
+    if(typeof applyData === 'function') applyData = wl1712Fresh(applyData);
+    if(typeof resetToBaseline === 'function') resetToBaseline = wl1712Fresh(resetToBaseline);
+  }
+  // ============ END PART H PHASE 17.12 WL1712 ============
+
+  // ============ PART H PHASE 17.13 — REST ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab: actions and wounds), release 17b, unit 17.13, approved by the owner
+  // on 12 December 2026 (the step 3 board, round 1 cards 16 and 17, and round 2's icon): a Rest button in the header,
+  // drawn like Manage, with a small campfire before the word (our own drawing: a flame over two crossed logs, 18 px, in
+  // the ink and line weight of the header's Armor TN shield; also in the Rest window's title). Phone: the stats grid's
+  // third column, on Void's row. Laptop: after the stats.
+  //   The Rest window lists each change before anything happens. A night (8 hours): Wounds heal 2 x Stamina + Insight
+  //   Rank (Core p.84; Quick Healer counts Stamina two higher, Core p.152), Void Points back to the Void Ring (Core p.78),
+  //   and every used spell slot back, the shared Bonus slots included (slots are a day's casting, Core p.163). Uses once a
+  //   session (Luck and the like) keep their own Reset buttons. A short rest (4 hours) only with Touch of the Spirit
+  //   Realms (Yume-do), Core p.155: Void Points only (Feature 4.5.24 (Part I), TR4524, soft). Undo straight afterwards,
+  //   in the window; with unit 17.12 the rest is also a line in the wound log, whose Undo puts all of it back.
+  //   Greyed while In a fight is ticked (question 4 part 1); tapping it then says why, under the header.
+  // DEPENDS ON unit 17.11 (WD1711: the Wounds change, the night's rest, revert) and unit 16.1 (Part H) (SH161: the
+  // header). Without either this unit installs nothing.
+  const REST_ENABLED = true;
+
+  const RS1713 = (function(){
+    const api = {installed: false, button: null, why: null, whyTimer: null, last: null, opened: 0};
+    const $ = function(id){ return document.getElementById(id); };
+    const int = function(v){ const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
+    api.ICON = '<svg class="rs1713-fire" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M12 2.8c1.9 2.5 4.2 4.4 4.2 7.4A4.2 4.2 0 0 1 12 14.4a4.2 4.2 0 0 1-4.2-4c0-1.7.8-2.8 1.9-3.9.2 1.4.9 2.2 1.8 2.5-.4-2.3 0-4.3.5-6.2Z"/>' +
+      '<path d="M12 14.4c-1.1 0-1.8-.8-1.8-1.8 0-1 .8-1.7 1.8-2.6 1 .9 1.8 1.6 1.8 2.6 0 1-.7 1.8-1.8 1.8Z"/>' +
+      '<path d="M3.8 21 20.2 16.6M3.8 16.6 20.2 21"/></svg>';
+    api.WHY = 'Rest waits until the fight ends: untick In a fight first.';
+    api.enabled = function(){
+      return REST_ENABLED === true && typeof WD1711 === 'object' && !!WD1711 && WD1711.installed === true &&
+        typeof SH161 === 'object' && !!SH161 && SH161.installed === true && !!SH161.stats && !!SH161.band && !!SH161.wrap;
+    };
+    api.inFight = function(){ return typeof isCombatActive === 'function' && isCombatActive(); };
+    api.yumedo = function(){ return typeof TR4524 === 'object' && !!TR4524 && typeof TR4524.first === 'function' && !!TR4524.first('Yume-do'); };
+
+    // ---- What a rest brings back ----
+    api.elements = function(){ return (typeof SPELL_ELEMENTS !== 'undefined' ? SPELL_ELEMENTS : []).map(function(e){ return e.key; }).filter(function(k){ return !!$('spell_used_' + k); }); };
+    api.snapshot = function(){
+      const s = {void: int(($('void_current') || {}).value), used: {}, bonus: int(($('spell_bonus_used_shared') || {}).value), visual: {}};
+      api.elements().forEach(function(k){ s.used[k] = int($('spell_used_' + k).value); const v = $('spell_bonus_used_visual_' + k); s.visual[k] = v ? int(v.value) : 0; });
+      return s;
+    };
+    api.voidRing = function(){ return Math.max(1, Math.min(10, int(($('ring_void') || {}).value || '1'))); };
+    api.caster = function(){
+      const cell = SH161.cells && SH161.cells.slots;
+      return !!cell && !cell.hidden;
+    };
+    api.plan = function(kind){
+      const s = api.snapshot(), ring = api.voidRing(), taken = WD1711.taken();
+      const night = WD1711.night();
+      const heal = kind === 'night' ? Math.min(taken, night.amount) : 0;
+      const slots = api.elements().map(function(k){
+        const max = Math.max(0, Math.min(10, int(($('ring_' + k) || {}).value)));
+        return {key: k, name: k.charAt(0).toUpperCase() + k.slice(1), max: max, left: Math.max(0, max - s.used[k])};
+      }).filter(function(x){ return x.left < x.max; });
+      const bonusLeft = Math.max(0, ring - s.bonus);
+      return {kind: kind, before: s, ring: ring, taken: taken, night: night, heal: heal, after: taken - heal, slots: slots,
+        bonus: s.bonus > 0 ? {left: bonusLeft, max: ring} : null};
+    };
+    api.apply = function(plan){
+      const pts = $('void_current');
+      if(pts){ pts.value = String(plan.ring); if(typeof renderVoidPips === 'function') renderVoidPips(); }
+      if(plan.kind === 'night'){
+        api.elements().forEach(function(k){ $('spell_used_' + k).value = '0'; const v = $('spell_bonus_used_visual_' + k); if(v) v.value = '0'; });
+        const b = $('spell_bonus_used_shared'); if(b) b.value = '0';
+        if(typeof renderAllSpellSlots === 'function') renderAllSpellSlots();
+      }
+      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+      let entry = null;
+      if(plan.heal > 0){
+        entry = WD1711.change(plan.taken - plan.heal, {kind: 'rest', text: 'a night’s rest: healed ' + plan.heal, restore: plan.before});
+      } else if(typeof recalcAll === 'function') recalcAll();
+      api.last = {plan: plan, entry: entry};
+      return api.last;
+    };
+    // Puts back what a rest changed: its Void Points and spell slots (and, through WD1711.revert, its Wounds).
+    api.restore = function(s){
+      if(!s) return;
+      const pts = $('void_current');
+      if(pts && Number.isFinite(s.void)){ pts.value = String(s.void); if(typeof renderVoidPips === 'function') renderVoidPips(); }
+      api.elements().forEach(function(k){
+        if(s.used && Number.isFinite(s.used[k])) $('spell_used_' + k).value = String(s.used[k]);
+        const v = $('spell_bonus_used_visual_' + k); if(v && s.visual && Number.isFinite(s.visual[k])) v.value = String(s.visual[k]);
+      });
+      const b = $('spell_bonus_used_shared'); if(b && Number.isFinite(s.bonus)) b.value = String(s.bonus);
+      if(typeof renderAllSpellSlots === 'function') renderAllSpellSlots();
+      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+    };
+    api.undo = function(){
+      const last = api.last;
+      if(!last) return false;
+      api.last = null;
+      if(last.entry) WD1711.revert(last.entry);
+      else { api.restore(last.plan.before); if(typeof recalcAll === 'function') recalcAll(); }
+      return true;
+    };
+
+    // ---- The window ----
+    const el = function(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text !== undefined) e.textContent = text; return e; };
+    const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+    const line = function(k, v){ const d = el('div', 'rs1713-line'); d.append(el('span', 'rs1713-k', k), el('span', 'rs1713-v', v)); return d; };
+    api.title = function(){
+      const t = $('stanceInfoTitle');
+      if(!t) return;
+      t.textContent = '';
+      t.classList.add('rs1713-title');
+      const holder = el('span', 'rs1713-ticon'); holder.innerHTML = api.ICON.replace('width="18" height="18"', 'width="24" height="24"');
+      t.append(holder.firstChild, el('span', '', 'Rest'));
+    };
+    api.pane = function(kind){
+      const p = api.plan(kind);
+      const pane = el('div', 'rs1713-pane');
+      pane.dataset.pane = kind;
+      if(kind === 'night'){
+        pane.appendChild(line('Wounds', p.taken ? 'Heals ' + p.heal + ' (' + p.night.how + '): ' + p.taken + ' → ' + p.after + ', ' +
+          WD1711.levelName(p.taken) + ' → ' + WD1711.levelName(p.after) : 'No Wounds to heal'));
+      }
+      pane.appendChild(line('Void Points', p.before.void < p.ring ? p.before.void + ' → ' + p.ring + ' of ' + p.ring + (kind === 'short' ? ' (Yume-do)' : '')
+        : 'Already full (' + p.ring + ' of ' + p.ring + ')'));
+      if(kind === 'night' && (api.caster() || p.slots.length || p.bonus)){
+        const bits = p.slots.map(function(x){ return x.name + ' ' + x.left + ' → ' + x.max; });
+        if(p.bonus) bits.push('Bonus ' + p.bonus.left + ' → ' + p.bonus.max);
+        pane.appendChild(line('Spell slots', bits.length ? bits.join(' · ') + ' · the rest are full' : 'All full'));
+      }
+      if(kind === 'night') pane.appendChild(line('Not reset', 'Uses once a session (Luck, for example) keep their own Reset buttons'));
+      else pane.appendChild(line('Not changed', 'Wounds and spell slots wait for a night’s rest'));
+      const two = el('div', 'rs1713-two');
+      const cancel = el('button', 'ghost rs1713-cancel', 'Cancel'); cancel.type = 'button';
+      cancel.addEventListener('click', close);
+      const go = el('button', 'ghost rs1713-go', kind === 'night' ? 'Rest 8 hours' : 'Rest 4 hours'); go.type = 'button';
+      go.id = kind === 'night' ? 'rs1713Night' : 'rs1713Short';
+      go.addEventListener('click', function(){ api.done(api.apply(api.plan(kind))); });
+      two.append(cancel, go);
+      pane.appendChild(two);
+      pane.appendChild(el('p', 'rs1713-note', 'You can undo a rest straight afterwards.'));
+      return pane;
+    };
+    // After a rest: what it did, with Undo.
+    api.done = function(last){
+      const body = $('stanceInfoBody'), p = last.plan;
+      const sub = $('stanceInfoRing'); if(sub) sub.textContent = p.kind === 'night' ? 'A night’s rest (8 hours)' : 'A short rest (4 hours)';
+      const win = el('div', 'rs1713-win rs1713-done');
+      const bits = [];
+      if(p.heal) bits.push('healed ' + p.heal + (p.heal === 1 ? ' Wound' : ' Wounds'));
+      bits.push('Void Points ' + p.ring + ' of ' + p.ring);
+      if(p.kind === 'night' && (p.slots.length || p.bonus)) bits.push('spell slots full');
+      win.appendChild(el('p', 'rs1713-said', 'Rested: ' + bits.join(' · ') + '.'));
+      const two = el('div', 'rs1713-two');
+      const undo = el('button', 'ghost rs1713-undo', 'Undo rest'); undo.type = 'button'; undo.id = 'rs1713Undo';
+      undo.addEventListener('click', function(){ api.undo(); close(); if(typeof setStatus === 'function') setStatus('Rest undone.'); });
+      const ok = el('button', 'ghost rs1713-close', 'Close'); ok.type = 'button';
+      ok.addEventListener('click', close);
+      two.append(undo, ok);
+      win.appendChild(two);
+      body.textContent = '';
+      body.appendChild(win);
+      if(typeof setStatus === 'function') setStatus('Rested: ' + bits.join(', ') + '.');
+    };
+    api.open = function(tab){
+      if(typeof populateInfoOverlay !== 'function' || !$('stanceInfoBody')) return false;
+      populateInfoOverlay('Rest', 'Nothing is spent until you press Rest', '');
+      api.title();
+      const body = $('stanceInfoBody');
+      const win = el('div', 'rs1713-win');
+      const kinds = api.yumedo() ? [['night', 'A night · 8 hours'], ['short', 'Short · 4 hours']] : [['night', 'A night · 8 hours']];
+      if(kinds.length > 1){
+        const tabs = el('div', 'rs1713-tabs');
+        kinds.forEach(function(k){
+          const b = el('button', 'ghost rs1713-tab', k[1]); b.type = 'button'; b.dataset.tab = k[0];
+          b.addEventListener('click', function(){ api.show(win, k[0]); });
+          tabs.appendChild(b);
+        });
+        win.appendChild(tabs);
+      }
+      kinds.forEach(function(k){ win.appendChild(api.pane(k[0])); });
+      body.textContent = '';
+      body.appendChild(win);
+      api.show(win, tab === 'short' && kinds.length > 1 ? 'short' : 'night');
+      api.opened++;
+      return true;
+    };
+    api.show = function(win, kind){
+      win.querySelectorAll('.rs1713-tab').forEach(function(b){ const on = b.dataset.tab === kind; b.classList.toggle('rs1713-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      win.querySelectorAll('.rs1713-pane').forEach(function(p){ p.hidden = p.dataset.pane !== kind; });
+    };
+    // The button: in a fight it only says why.
+    api.press = function(){
+      if(api.inFight()){ api.say(); return false; }
+      api.hush();
+      return api.open('night');
+    };
+    api.say = function(){
+      if(!api.why) return;
+      api.why.hidden = false;
+      clearTimeout(api.whyTimer);
+      api.whyTimer = setTimeout(api.hush, 8000);
+    };
+    api.hush = function(){ clearTimeout(api.whyTimer); if(api.why) api.why.hidden = true; };
+
+    // ---- The header ----
+    api.build = function(){
+      const b = el('button', 'ghost rs1713-btn print-hide');
+      b.type = 'button';
+      b.id = 'rs1713Rest';
+      b.innerHTML = api.ICON + '<span>Rest</span>';
+      b.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); api.press(); });
+      api.button = b;
+      const why = el('p', 'rs1713-why', api.WHY);
+      why.id = 'rs1713Why';
+      why.setAttribute('role', 'status');
+      why.hidden = true;
+      api.why = why;
+    };
+    api.place = function(){
+      const b = api.button;
+      if(!b) return;
+      const phone = typeof SH161.phone === 'function' && SH161.phone();
+      const host = phone ? SH161.stats : SH161.band;
+      if(b.parentElement !== host || (!phone && b.previousElementSibling !== SH161.stats)){
+        if(phone) host.appendChild(b); else SH161.stats.after(b);
+      }
+      b.classList.toggle('rs1713-in-grid', phone);
+      if(api.why.parentElement !== SH161.wrap || api.why !== SH161.wrap.lastElementChild) SH161.wrap.appendChild(api.why);
+    };
+    api.render = function(){
+      if(!api.button) return;
+      api.place();
+      const fight = api.inFight();
+      api.button.classList.toggle('rs1713-off', fight);
+      api.button.setAttribute('aria-disabled', fight ? 'true' : 'false');
+      api.button.setAttribute('aria-label', fight ? 'Rest: waits until the fight ends' : 'Rest');
+      if(!fight) api.hush();
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      document.body.classList.add('rs1713-on');
+      api.installed = true;
+      SH161.onRender.push(api.render);
+      // The Wounds window's night's rest line points here.
+      WD1711.nightLinks.push(function(txt){
+        txt.appendChild(document.createTextNode(' and brings back Void Points and spell slots: '));
+        const a = el('button', 'rs1713-link', 'Rest ›'); a.type = 'button'; a.id = 'rs1713FromHeal';
+        a.addEventListener('click', function(){ close(); api.press(); });
+        txt.appendChild(a);
+      });
+      // A rest in the wound log is taken back whole: its Void Points and spell slots too.
+      WD1711.reverters.rest = function(entry){ api.restore(entry.restore); if(api.last && api.last.entry && api.last.entry.before === entry.before && api.last.entry.after === entry.after) api.last = null; };
+      if(window.matchMedia){
+        const mq = window.matchMedia(SH161.PHONE);
+        if(typeof mq.addEventListener === 'function') mq.addEventListener('change', api.render);
+        else if(typeof mq.addListener === 'function') mq.addListener(api.render);
+      }
+      api.render();
+      return true;
+    };
+    return api;
+  })();
+  if(REST_ENABLED) RS1713.install();
+  // ============ END PART H PHASE 17.13 RS1713 ============
+
+  // ============ PART H PHASE 17.14 — YOUR FIGHT KEPT ============
+  // Phase 17 (step 3 after Phase 15, the Combat tab: actions and wounds), release 17b, unit 17.14, approved by the owner
+  // on 12 December 2026 (the step 3 board, round 1 card 18): a fight survives the app closing or the page reloading.
+  //   While In a fight is ticked, or while the wound log (unit 17.12) has lines, the save carries the fight under its
+  //   own key: the Round, the stance, Full Defense's bonus, the Void spent this Round (the Round's ledger), the Void
+  //   effects waiting for a roll, In a fight, the wound log and the Raises called for the latest attack (unit 17.8).
+  //   The sheet's own autosave (Phase 11, Part K) writes it as you play, so reopening the character brings the fight
+  //   back, with "Your fight was kept" and a ✕ at the top of the Combat page. It goes away on ✕, when the fight ends,
+  //   or when another character is opened.
+  //   A save without the key (every save from before this unit) loads exactly as today. Nothing else in the save
+  //   changes, so no save-format step is needed: the key is simply absent from an older save.
+  // Trunk only: the Round and stance state of Part C (prerequisite P1, Features 2 and 4). Soft: unit 17.12 (WL1712)
+  // for the wound log, unit 17.8 (RA178) for the called Raises; without either, the rest is still kept.
+  const FIGHT_KEPT_ENABLED = true;
+
+  const FK1714 = (function(){
+    const api = {installed: false, KEY: 'fight1714', VERSION: 1, banner: null, restored: null};
+    const $ = function(id){ return document.getElementById(id); };
+    const int = function(v){ const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
+    api.enabled = function(){
+      return FIGHT_KEPT_ENABLED === true && typeof collectData === 'function' && typeof applyData === 'function' &&
+        typeof isCombatActive === 'function' && typeof getCombatRound === 'function' && typeof getRoundLedger === 'function' &&
+        typeof getCurrentStance === 'function' && !!$('combatRoundNumber') && !!$('combatRoundLedger') && !!$('combatStance');
+    };
+    api.log = function(){ return (typeof WL1712 === 'object' && WL1712 && WL1712.installed === true) ? WL1712 : null; };
+    api.raises = function(){ return (typeof RA178 === 'object' && RA178 && RA178.installed === true) ? RA178 : null; };
+
+    // ---- What is kept ----
+    api.state = function(){
+      const log = api.log(), ra = api.raises();
+      const entries = log ? log.entries.slice() : [];
+      const active = isCombatActive();
+      if(!active && !entries.length) return null;
+      const s = {v: api.VERSION, active: active, round: getCombatRound(), stance: getCurrentStance(), ledger: getRoundLedger(),
+        fdBonus: int(($('fullDefenseBonus') || {}).value), fdRound: int(($('fullDefenseRound') || {}).value),
+        pending: String(($('voidPendingEffects') || {}).value || '{}'), init: String(($('voidInitSkirmish') || {}).value || '0')};
+      if(entries.length) s.log = JSON.parse(JSON.stringify(entries));
+      const called = ra && ra.last && ra.last.raises;
+      if(active && called && called.total) s.raises = JSON.parse(JSON.stringify(called));
+      return s;
+    };
+    api.valid = function(s){
+      return !!s && typeof s === 'object' && s.v === api.VERSION && typeof s.active === 'boolean';
+    };
+    // Puts a kept fight back. A kept wound log alone (no fight) brings back the log only.
+    api.restore = function(s){
+      const log = api.log(), ra = api.raises();
+      if(log && Array.isArray(s.log)) log.load(s.log);
+      if(!s.active) return false;
+      $('combatRoundNumber').value = String(Math.max(1, int(s.round) || 1));
+      $('combatRoundLedger').value = JSON.stringify(s.ledger && typeof s.ledger === 'object' ? s.ledger : {});
+      const stance = (typeof STANCE_LIBRARY !== 'undefined' && STANCE_LIBRARY.some(function(x){ return x.name === s.stance; })) ? s.stance : getCurrentStance();
+      $('combatStance').value = stance;
+      if($('fullDefenseBonus')) $('fullDefenseBonus').value = String(Math.max(0, int(s.fdBonus)));
+      if($('fullDefenseRound')) $('fullDefenseRound').value = String(Math.max(0, int(s.fdRound)));
+      if($('voidPendingEffects')){
+        let pending = '{}';
+        try { const o = JSON.parse(s.pending || '{}'); if(o && typeof o === 'object') pending = JSON.stringify(o); } catch(e){ /* kept as none */ }
+        $('voidPendingEffects').value = pending;
+      }
+      if($('voidInitSkirmish')) $('voidInitSkirmish').value = String(Math.max(0, int(s.init)));
+      if(typeof setCombatActive === 'function') setCombatActive(true); else $('isCombatActive').value = '1';
+      if(ra) ra.last = (s.raises && typeof s.raises === 'object') ? {context: null, raises: s.raises} : null;
+      if(typeof renderCombatRoundUI === 'function') renderCombatRoundUI();
+      if(typeof recalcAll === 'function') recalcAll();
+      if(typeof renderStanceTiles === 'function') renderStanceTiles();
+      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+      return true;
+    };
+    // The banner's second line: what came back, in the order the card names them.
+    api.said = function(s){
+      const bits = ['Round ' + Math.max(1, int(s.round) || 1), (s.stance || 'Attack') + ' stance'];
+      if(s.stance === 'Full Defense' && int(s.fdBonus) && int(s.fdRound) === int(s.round)) bits.push('Full Defense’s +' + int(s.fdBonus));
+      const spent = s.ledger && s.ledger[String(s.round)];
+      if(spent && spent.void !== undefined) bits.push('the Void you spent this Round');
+      if(s.raises && s.raises.total) bits.push('the Raises you called');
+      if(Array.isArray(s.log) && s.log.length) bits.push('the wound log');
+      const last = bits.pop();
+      return bits.join(', ') + ' and ' + last + '.';
+    };
+
+    // ---- The banner ----
+    api.build = function(){
+      const b = document.createElement('div');
+      b.className = 'fk1714-banner print-hide';
+      b.id = 'fk1714Kept';
+      b.setAttribute('role', 'status');
+      b.hidden = true;
+      const text = document.createElement('div');
+      text.className = 'fk1714-text';
+      const head = document.createElement('b');
+      head.textContent = 'Your fight was kept';
+      const line = document.createElement('span');
+      line.className = 'fk1714-line';
+      text.append(head, line);
+      const x = document.createElement('button');
+      x.type = 'button';
+      x.className = 'fk1714-x';
+      x.id = 'fk1714Close';
+      x.setAttribute('aria-label', 'Close: your fight was kept');
+      x.textContent = '✕';
+      x.addEventListener('click', function(){ api.hide(); });
+      b.append(text, x);
+      api.banner = b;
+    };
+    api.place = function(){
+      const h = document.querySelector('.car-page[data-tab-label="Combat"]:not([data-clone]) .section h2');
+      if(h && api.banner && h.nextElementSibling !== api.banner) h.after(api.banner);
+      return !!h;
+    };
+    api.show = function(s){
+      if(!api.banner || !api.place()) return;
+      api.banner.querySelector('.fk1714-line').textContent = api.said(s);
+      api.banner.hidden = false;
+    };
+    api.hide = function(){ if(api.banner) api.banner.hidden = true; api.restored = null; };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.build();
+      api.place();
+      document.body.classList.add('fk1714-on');
+      api.installed = true;
+      const previousCollect = collectData;
+      collectData = function(){
+        const data = previousCollect.apply(this, arguments);
+        if(data && typeof data === 'object'){
+          const s = api.state();
+          if(s) data[api.KEY] = s; else delete data[api.KEY];
+        }
+        return data;
+      };
+      const previousApply = applyData;
+      applyData = function(data){
+        const result = previousApply.apply(this, arguments);
+        if(result !== false){
+          api.hide();
+          const s = data && data[api.KEY];
+          if(api.valid(s) && api.restore(s)){ api.restored = s; api.show(s); }
+        }
+        return result;
+      };
+      const previousReset = resetToBaseline;
+      resetToBaseline = function(){
+        const result = previousReset.apply(this, arguments);
+        api.hide();
+        return result;
+      };
+      // The fight ending (In a fight unticked) takes the banner with it.
+      if(typeof setCombatActive === 'function'){
+        const previousActive = setCombatActive;
+        setCombatActive = function(on){
+          const result = previousActive.apply(this, arguments);
+          if(!on) api.hide();
+          return result;
+        };
+      }
+      return true;
+    };
+    return api;
+  })();
+  if(FIGHT_KEPT_ENABLED) FK1714.install();
+  // ============ END PART H PHASE 17.14 FK1714 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -67548,6 +68884,18 @@ return fontkitCache=module.exports;}
   // PART H PHASE 17.10 BEGIN ranged-in-list-seam
   if(typeof RG1710 === 'object' && RG1710) Object.assign(window.__L5R_TEST__, {RG1710, RANGED_IN_LIST_ENABLED});
   // END RG1710 ranged-in-list-seam
+  // PART H PHASE 17.11 BEGIN wounds-window-seam
+  if(typeof WD1711 === 'object' && WD1711) Object.assign(window.__L5R_TEST__, {WD1711, WOUNDS_WINDOW_ENABLED});
+  // END WD1711 wounds-window-seam
+  // PART H PHASE 17.12 BEGIN wound-log-seam
+  if(typeof WL1712 === 'object' && WL1712) Object.assign(window.__L5R_TEST__, {WL1712, WOUND_LOG_ENABLED});
+  // END WL1712 wound-log-seam
+  // PART H PHASE 17.13 BEGIN rest-seam
+  if(typeof RS1713 === 'object' && RS1713) Object.assign(window.__L5R_TEST__, {RS1713, REST_ENABLED});
+  // END RS1713 rest-seam
+  // PART H PHASE 17.14 BEGIN fight-kept-seam
+  if(typeof FK1714 === 'object' && FK1714) Object.assign(window.__L5R_TEST__, {FK1714, FIGHT_KEPT_ENABLED});
+  // END FK1714 fight-kept-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

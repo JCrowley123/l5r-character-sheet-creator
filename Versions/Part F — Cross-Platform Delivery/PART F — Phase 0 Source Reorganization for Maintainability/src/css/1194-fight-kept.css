@@ -1,0 +1,49 @@
+/* PART H PHASE 17.14 — Phase 17, unit 17.14: "Your fight was kept" at the top of the Combat page after a fight comes
+   back (the step 3 board, round 1 card 18): a quiet green-edged note in the sheet's hairline, with a ✕. Every rule
+   waits for body.fk1714-on. Screen only. */
+html body.fk1714-on .fk1714-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 8px 0;
+  padding: 8px 4px 8px 10px;
+  border: 1px solid var(--car-hairline, var(--line));
+  border-left: 4px solid #2f6b45;
+  border-radius: 8px;
+  background: rgba(47, 107, 69, .06);
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+html body.fk1714-on .fk1714-banner[hidden] {
+  display: none;
+}
+html body.fk1714-on .fk1714-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 2px;
+}
+html body.fk1714-on .fk1714-text b {
+  display: block;
+  font-size: 15px;
+}
+html body.fk1714-on .fk1714-x {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: -6px 0 -6px 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  font-size: 17px;
+  line-height: 1;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+@media print {
+  html body.fk1714-on .fk1714-banner {
+    display: none !important;
+  }
+}

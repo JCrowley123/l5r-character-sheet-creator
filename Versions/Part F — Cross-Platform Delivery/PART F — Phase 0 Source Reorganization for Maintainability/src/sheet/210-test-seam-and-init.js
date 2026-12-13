@@ -1184,6 +1184,18 @@
   // PART H PHASE 17.10 BEGIN ranged-in-list-seam
   if(typeof RG1710 === 'object' && RG1710) Object.assign(window.__L5R_TEST__, {RG1710, RANGED_IN_LIST_ENABLED});
   // END RG1710 ranged-in-list-seam
+  // PART H PHASE 17.11 BEGIN wounds-window-seam
+  if(typeof WD1711 === 'object' && WD1711) Object.assign(window.__L5R_TEST__, {WD1711, WOUNDS_WINDOW_ENABLED});
+  // END WD1711 wounds-window-seam
+  // PART H PHASE 17.12 BEGIN wound-log-seam
+  if(typeof WL1712 === 'object' && WL1712) Object.assign(window.__L5R_TEST__, {WL1712, WOUND_LOG_ENABLED});
+  // END WL1712 wound-log-seam
+  // PART H PHASE 17.13 BEGIN rest-seam
+  if(typeof RS1713 === 'object' && RS1713) Object.assign(window.__L5R_TEST__, {RS1713, REST_ENABLED});
+  // END RS1713 rest-seam
+  // PART H PHASE 17.14 BEGIN fight-kept-seam
+  if(typeof FK1714 === 'object' && FK1714) Object.assign(window.__L5R_TEST__, {FK1714, FIGHT_KEPT_ENABLED});
+  // END FK1714 fight-kept-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

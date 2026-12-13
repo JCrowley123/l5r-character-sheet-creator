@@ -79,6 +79,18 @@ unit(id='17.9', folder='17.9 — Hit or Miss', tag='HM179', switch='HIT_OR_MISS_
 unit(id='17.10', folder='17.10 — Ranged in the List', tag='RG1710', switch='RANGED_IN_LIST_ENABLED', short='ranged-in-list',
      js=J + '10-feat-ranged-in-list.js', css=None,
      note="a bow's arrows in the Actions card, greyed in Full Attack with the reason", release='17a')
+unit(id='17.11', folder='17.11 — The Wounds Window', tag='WD1711', switch='WOUNDS_WINDOW_ENABLED', short='wounds-window',
+     js=J + '11-feat-wounds-window.js', css='src/css/1191-wounds-window.css',
+     note='a Wounds window: Take damage (Reduction off, Void offered) and Heal (a night\'s rest shown)', release='17b')
+unit(id='17.12', folder='17.12 — The Wound Log', tag='WL1712', switch='WOUND_LOG_ENABLED', short='wound-log',
+     js=J + '12-feat-wound-log.js', css='src/css/1192-wound-log.css',
+     note='a wound log with Undo for the latest entry, cleared at no Wounds, at most 10 entries', release='17b')
+unit(id='17.13', folder='17.13 — Rest', tag='RS1713', switch='REST_ENABLED', short='rest',
+     js=J + '13-feat-rest.js', css='src/css/1193-rest.css',
+     note='Rest in the header with a campfire; its window shows what a rest brings back; greyed in a fight', release='17b')
+unit(id='17.14', folder='17.14 — The Fight Kept', tag='FK1714', switch='FIGHT_KEPT_ENABLED', short='fight-kept',
+     js=J + '14-feat-fight-kept.js', css='src/css/1194-fight-kept.css',
+     note='your fight kept if the app closes or the page reloads', release='17b')
 
 
 def by_id(uid):
