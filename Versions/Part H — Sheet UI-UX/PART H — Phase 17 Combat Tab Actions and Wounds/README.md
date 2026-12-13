@@ -11,8 +11,9 @@ from `main` after Phase 16 went live.
   (below). **The revisions are built and checked, 13 December** ("Revisions, round 1, built", below). Nothing is on
   `main`. The device re-check of the revisions is done (13 December, "Device re-check of the revisions", below): all
   seven revised units kept, 17.8 on the owner's word after a double check. **Qualified, 13 December 2026** (chain 1,
-  17:27-21:54Z: every stage passed the first time, no failure allowed; "Qualification" below). Going live waits for
-  the owner's word.
+  17:27-21:54Z: every stage passed the first time, no failure allowed; "Qualification" below). **Live, 13 December
+  2026** on the owner's word ("put 17a live now"): `main` fast-forwarded to `38abbab2`; production 7,804/7,804, smoke
+  22/22 ("Production" below).
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -383,4 +384,31 @@ The owner's word, 13 December: "start qualification for 17a now". It followed Ph
 - **Two full passes:** each 8,278/8,278 checks in 258 test files with the units, then 8,065/8,065 in 246 with them
   removed (Phase 16 as live, restored exactly).
 
-Going live is a fast-forward of `main` (`d8a579c1`, this branch's merge base) to this branch, on the owner's word only.
+Going live was a fast-forward of `main` (`d8a579c1`, this branch's merge base) to this branch, on the owner's word
+("Production", below).
+
+## Production
+
+**13 December 2026 · Release 17a live (Claude).** On the owner's word ("put 17a live now"), `main` was fast-forwarded
+from `d8a579c1` to `38abbab2` at 22:00:48 UTC (34 commits, no new merge commit, no force). `38abbab2` adds only this
+phase's live check (`qa/verify-live.py`) to the qualified records; the application is unchanged.
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`).
+  The deploy was current at 22:03:14 UTC, about two and a half minutes after the push; the check's first four fetches
+  still found the old page (four "waiting" lines).
+  - Application `6f47ff28…ce9ce3c`; deployed page `bdf06f9d…10de9d`, 18,150,291 bytes (the application plus the
+    installable web app's 6,777); service worker build `5b4f3445b699a724`.
+- **Harnesses:** 234 application harnesses passed **7,804/7,804** on the downloaded production files: Phase 16's
+  go-live set (224 harnesses, 7,664 checks; its lists read from the earlier folders, as Phase 16's script reads them)
+  and the ten units' own harnesses (140 checks). The nine older harnesses Phase 17 changed were all already in the set,
+  and all passed (4.5.15 53/53, 4.5.16 91/91, 16.8 16/16, B12.6 11/11, B18.1 11/11, A19.1 9/9, 11.1 33/33, Printed
+  Weapon Text 15/15, Printed Weapon Columns 17/17). The keystroke checks passed (14.1 44/44, B19.1 16/16).
+- **Browser/offline smoke:** **22/22**, no page errors.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
+[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+
+**How they ran:** `qa/verify-live.py` (Phase 16's script with Phase 17 added) and the Older School Choices browser
+smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
+
+The ledger, the roadmap and `Versions/CLAUDE.md` are updated when these records reach `main`, on the owner's word.
