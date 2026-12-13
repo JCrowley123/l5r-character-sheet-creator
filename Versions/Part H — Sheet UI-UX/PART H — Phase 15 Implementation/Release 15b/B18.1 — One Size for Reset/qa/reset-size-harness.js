@@ -9,6 +9,11 @@
 // Pressing a Reset by its spoken name still gives its uses back. The unit's own state is read only to say whether it is
 // there (the seam). Characters: the inventory's (qa/inventory/fixtures.cjs in B18's folder: A03's dense Kuni Shugenja
 // with every once-a-session entry) and its Seppun variant, written to a scratch folder and opened by Import.
+// Phase 17 (Part H), unit 17.1, revision 1 (the owner, 13 December 2026): on a phone (480 px wide or less) the round
+// counter's Next Round and Reset get smaller so the Actions card's top line stays one row, and the owner ruled they may
+// be smaller than the other Resets. Only while 17.1 is on the seam (AC171.installed) and only at that width, those two
+// are held to each other instead of to the other Resets: 28 px tall, in capitals, in the same letters, at least 10 px.
+// Every other Reset is held exactly as before; without 17.1, or on a laptop, nothing changes.
 const path = require('path'), fs = require('fs'), os = require('os'), {pathToFileURL} = require('url');
 const {chromium} = require('playwright');
 const pins = require('./expected-checks.json');
@@ -90,13 +95,18 @@ async function resets(page) {
   await page.evaluate(() => { const d = document.getElementById('voidDetails'); if (d) d.open = true; });
   await settle(page);
   const rounds = await page.evaluate(P => [window.RSH.look(document.getElementById('btnResetRounds'), P), window.RSH.look(document.getElementById('btnNextRound'), P)], LETTERS);
-  const all = out.map(x => x[1]).concat([anc, rounds[0]]);
+  // 17.1's phone ruling (13 December 2026, header): the round counter's two buttons are held to each other.
+  const small = await page.evaluate(() => { const T = window.__L5R_TEST__; return !!(T && T.AC171 && T.AC171.installed === true) && window.innerWidth <= 480; });
+  const all = out.map(x => x[1]).concat(small ? [anc] : [anc, rounds[0]]);
+  const roundsOk = small
+    ? rounds.every(r => r && near(r.h, 28) && r.textTransform === 'uppercase' && parseFloat(r.fontSize) >= 10) && sameLetters(rounds[0], rounds[1])
+    : near(rounds[1].h, 28) && sameLetters(rounds[1], all[0]);
   // The same width for the same word: with B18 every Reset reads "Reset", so all are one width; with B18 removed the
   // round counter reads "Reset" and the others "Reset session", and each word keeps one width (29 November 2026).
   const sameWord = r => all.find(x => x && x.text === r.text && !x.nested) || r;
   const ok = out.every(([, r, c]) => r && r.shown && near(r.h, 28) && r.textTransform === 'uppercase' && sameLetters(r, c)) &&
-    all.every(r => r && near(r.h, 28) && (r.nested || near(r.w, sameWord(r).w)) && sameLetters(r, all[0])) && near(rounds[1].h, 28) && sameLetters(rounds[1], all[0]);
-  return [ok, {out, anc, rounds}];
+    all.every(r => r && near(r.h, 28) && (r.nested || near(r.w, sameWord(r).w)) && sameLetters(r, all[0])) && roundsOk;
+  return [ok, {out, anc, rounds, small}];
 }
 // The other buttons on the same rows take the same look.
 async function sameRow(page) {

@@ -44,10 +44,11 @@ It adds no save field and no storage key. Its names: `ACTIONS_CARD_ENABLED`, `AC
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 
 Each asks the seam whether this unit is installed (`window.__L5R_TEST__.AC171.installed`); if not, it runs exactly as
-before. None is relaxed.
+before. None is relaxed; the one marked as the owner's ruling follows a behaviour the owner changed.
 
 | Harness | Checks | With this unit installed, the check requires |
 |---|---|---|
 | Release 15a A19.1, `damage-row-harness.js` | every check (its measure) | the damage row measured against the Actions card's Void section, where it now sits, instead of `.void-panel`; every bound as before |
 | Phase 11.1 (Part K), `pdf-harness.js` | `PDF-COMBAT-EXPANDED` | five Combat cards, all opened for print (the Actions card is the fifth), instead of four |
 | Release 15b B12.6, `no-empty-panels-harness.js` | `EP-SCREEN-UNCHANGED-LAPTOP`, `EP-SCREEN-UNCHANGED-PHONE`, `EP-CLASS-IS-THE-CHANGE` | the Void panel at exactly 0 characters on screen and on paper (the card is no longer drawn); everything else as before |
+| Release 15b B18.1, `reset-size-harness.js` | `RS-ONE-SIZE-PHONE` | the owner's ruling of 13 December 2026 (revision 1, card 1): on a phone (480 px wide or less) the round counter's Next Round and Reset are held to each other (28 px tall, capitals, the same letters, at least 10 px) instead of to the other Resets, which are held exactly as before; on a laptop nothing changes |

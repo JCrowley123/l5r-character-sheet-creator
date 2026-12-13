@@ -127,7 +127,8 @@ second run passed.
 ## Checks in other phases' harnesses (declared)
 
 Each change below asks the seam whether the Phase 17 unit is installed; without it the check runs exactly as before.
-None is relaxed. Each is listed in the unit's `ROLLBACK.md` and in the older phase's own `ROLLBACK.md`.
+None is relaxed; B18.1's row follows a behaviour the owner changed (13 December). Each is listed in the unit's
+`ROLLBACK.md` and in the older phase's own `ROLLBACK.md`.
 
 | Older harness | Check(s) | Unit | Why, and what it now requires while the unit is installed |
 |---|---|---|---|
@@ -135,6 +136,7 @@ None is relaxed. Each is listed in the unit's `ROLLBACK.md` and in the older pha
 | Feature 4.5.16 (Part I), `heart-vengeance-harness.js` | its provider-list check | 17.8 | the same |
 | Phase 16 (Part H) 16.8, `qa/build/harness-core.cjs` | `IB168-POLEARMS-ROUND-1` | 17.5 | only a held polearm counts: the added Nagamaki gives no bonus while only owned, then +5 in Round 1 once equipped as a player does |
 | Release 15b B12.6, `no-empty-panels-harness.js` | `EP-SCREEN-UNCHANGED-LAPTOP`, `-PHONE`, `EP-CLASS-IS-THE-CHANGE` | 17.1 | the Void card is no longer drawn (its spends moved to the Actions card): the Void panel at exactly 0 characters |
+| Release 15b B18.1, `reset-size-harness.js` | `RS-ONE-SIZE-PHONE` | 17.1 (revision 1) | the owner's ruling of 13 December: on a phone (480 px wide or less) the round counter's Next Round and Reset are held to each other (28 px tall, capitals, the same letters, at least 10 px) instead of to the other Resets; every other Reset as before; the laptop unchanged |
 | Release 15a A19.1, `damage-row-harness.js` | every check (its measure) | 17.1 | the damage row is measured inside the Actions card's Void section, where it now sits; every bound as before |
 | Phase 11.1 (Part K), `pdf-harness.js` | `PDF-COMBAT-EXPANDED` | 17.1 | five Combat cards opened for print (the Actions card is the fifth) instead of four |
 | BUGFIX — Printed Weapon Text, `printed-weapons-harness.js` | `PW-DATA-UNCHANGED` | 17.6 | the data snapshot is taken after 17.6 settles the added rows (held or owned), before any print; the print still changes nothing |
@@ -315,3 +317,9 @@ labels made smaller and the gaps tightened. The options weighed:
 | 1. Keep card 1 as approved (recommended) | B18.1's phone check excepts the round counter's two buttons while 17.1 is in: they keep 28 px and capitals and still match each other; declared in both units' `ROLLBACK.md` | what the owner saw and approved; one row on every phone; the other Resets untouched | on a phone, Combat's Reset reads a little smaller than the other Reset buttons |
 | 2. Two tidy rows on a phone | "In a fight" and the round on the first row, Next Round and Reset together under them, at the one size | B18.1 kept whole; nothing wraps raggedly | two rows, where the owner asked for one |
 | 3. Every Reset smaller on a phone | B18.1's whole family (every Reset, and the buttons beside them) takes the smaller size on narrow screens | one size kept everywhere, one row | changes seven Reset buttons on two other tabs (six Advantage and Disadvantage cards, the Ancestor card) and the buttons beside them, which nobody asked to change; its own board card first |
+
+**The owner's answer, 13 December 2026:** "On phones, have the fight counter's Next Round and Reset stay smaller than
+the other Reset buttons" (option 1). B18.1's `RS-ONE-SIZE-PHONE` now holds those two buttons to each other on a phone
+while 17.1 is installed, declared in both units' `ROLLBACK.md` and in "Checks in other phases' harnesses" above; every
+other Reset is held as before. B18.1's harness, run with the suite's preloads: 11 / 11 on `6f47ff28` and 11 / 11 on
+Phase 16 as live (`3d01ae23`). With that, every older check passes: the suite's 8,137 plus B18.1's re-run.

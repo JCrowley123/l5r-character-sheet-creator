@@ -50,3 +50,13 @@ It does not depend on B18: with B18 removed it still sizes the same buttons (the
 ## This unit's harness with B18 removed (29 November 2026)
 
 Found by the group's qualification pre-run (`../B18 — One Name per Button Job/qa/qualify/pre-run-group-removal.log`): with B18 removed and this unit kept, the harness found Luck's Reset by B18's spoken name (several Resets then share the words “Reset session”) and expected every Reset to be one width, which holds only when they share B18's word. Now Luck's Reset is found on its card, and the width is compared among Resets with the same word; the 28 px height, the capitals and the letters are checked as before. The unit itself does not depend on B18. The harness now finds its controls either way, with the same ids and count, and passes with B18 removed, on the tip and with all of Release 15a removed.
+
+## Phase 17 (Part H), unit 17.1, revision 1 (13 December 2026)
+
+17.1's revision 1 makes the round counter's Next Round and Reset smaller on a phone (480 px wide or less) so the
+Actions card's top line stays one row, and the owner ruled on 13 December that those two may be smaller than the other
+Resets. This unit's harness asks the seam whether 17.1 is installed (`AC171.installed`); only then, and only at that
+width, `RS-ONE-SIZE-PHONE` holds the round counter's two buttons to each other (28 px tall, in capitals, in the same
+letters, at least 10 px) instead of to the other Resets. Every other Reset is held exactly as before, the laptop check
+is unchanged, and without 17.1 the check runs exactly as before. Declared in 17.1's `ROLLBACK.md`. Measured 13 December:
+11 / 11 on the build with 17.1 (`6f47ff28`) and 11 / 11 on Phase 16 as live (`3d01ae23`).
