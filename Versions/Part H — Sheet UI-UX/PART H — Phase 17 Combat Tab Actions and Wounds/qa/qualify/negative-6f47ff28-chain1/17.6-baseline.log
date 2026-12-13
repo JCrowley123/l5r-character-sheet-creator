@@ -1,0 +1,13 @@
+Phase 17 (Part H) 17.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-zvx5oaih\index.html 7f0bd1fe9f3b61d49f5fb145015e4d9ee438e5cd2e5f938090beb579849b0544 18078139
+FAIL HS176-INSTALLED
+FAIL HS176-LOAD-AS-SAVED {"eq":["Katana:main","Wakizashi:off","Yumi:main"],"dual":true,"slots":["weapon-0=Katana","weapon-1=Wakizashi","weapon-2=Yumi"]}
+FAIL HS176-HAND-BOX-HIDDEN
+FAIL HS176-BOW-TAKES-BOTH {"eq":["Katana:main","Wakizashi:off"],"dual":true,"slots":["weapon-0=Katana","weapon-1=Wakizashi"]}
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#oe175Equipped .oe175-slot[data-slot="off"] button')[22m
+
+    at SECTIONS.17.6 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:295:11)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:551:9)
+FAIL EXPECTED-IDS {"missing":["HS176-OFF-CHOICES","HS176-OFF-PUTS-BOW-AWAY","HS176-EQUIP-FREE-HAND","HS176-NEW-WEAPON-OWNED-WHEN-FULL","HS176-FULL-ASKS","HS176-REPLACE-OFF","HS176-OLD-SAVE-NO-DUAL","HS176-HAND-BOX-STILL-WORKS","HS176-HANDS-WINDOW-SLOTS","HS176-DRAW-OFF-WHEN-FULL","HS176-DRAW-ON-WHEN-FREE","HS176-DRAW-INTO-FREE-HAND","HS176-WINDOW-BOW-BOTH-HANDS","HS176-NO-ERRORS"],"extra":[],"count":4,"want":18}
+0/5 checks passed

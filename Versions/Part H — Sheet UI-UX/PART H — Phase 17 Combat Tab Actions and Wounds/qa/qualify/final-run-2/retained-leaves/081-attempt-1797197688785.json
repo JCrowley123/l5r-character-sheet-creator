@@ -1,0 +1,20 @@
+{
+  "fingerprint": "7b630aac79b3c40ee996261f4fb465fc276280795d7e860278ad3d110cf23145",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\BUGFIX — Moon Resist Label\\qa\\moon-label-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-13T21:34:48.784Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS MR-ENABLED\nPASS MR-LABEL\nPASS MR-FOLLOWS-LEVEL\nPASS MR-SAME-ROLL\nPASS MR-NO-ERRORS\n5/5 checks passed\n",
+    "stderr": ""
+  }
+}

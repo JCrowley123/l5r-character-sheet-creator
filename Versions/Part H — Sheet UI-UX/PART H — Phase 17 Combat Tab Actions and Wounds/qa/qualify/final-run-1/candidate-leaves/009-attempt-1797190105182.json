@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e6836af3dbb9e5e2c09ea0ddb5b54b79c3926848c727027ca3a013d85d97ce91",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.9 — Hit or Miss\\qa\\hit-or-miss-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-13T19:28:25.182Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.9: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c 18143514\nPASS HM179-INSTALLED\nPASS HM179-ASKS\nPASS HM179-RAISES-LINE\nPASS HM179-HIT-ROLLS-DAMAGE\nPASS HM179-FEINT-ADDED\nPASS HM179-FOLLOWS-KEPT-DICE\nPASS HM179-INCREASED-DAMAGE-DICE\nPASS HM179-DICE-ONE-ROLL-ONLY\nPASS HM179-MISS-CLOSES\nPASS HM179-NOT-ON-SKILLS\nPASS HM179-NO-ERRORS\n11/11 checks passed\n",
+    "stderr": ""
+  }
+}

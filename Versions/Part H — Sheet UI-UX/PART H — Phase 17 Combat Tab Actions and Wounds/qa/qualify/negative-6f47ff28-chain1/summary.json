@@ -1,0 +1,468 @@
+{
+  "checked_utc": "2026-12-13T17:37:13.545814+00:00",
+  "cases": [
+    {
+      "id": "17.1:baseline",
+      "expected_failures": [
+        "AC171-PHONE-INSTALLED",
+        "AC171-PHONE-SECOND-UNDER-ARMOR",
+        "AC171-PHONE-SIMPLE-ROWS",
+        "AC171-PHONE-THREE-GROUPS",
+        "AC171-PHONE-TURN-LINE",
+        "AC171-PHONE-USE-A-SKILL",
+        "AC171-PHONE-VOID-IN-FREE",
+        "AC171-PHONE-WEAPON-ROW",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "AC171-PHONE-INSTALLED",
+        "AC171-PHONE-SECOND-UNDER-ARMOR",
+        "AC171-PHONE-SIMPLE-ROWS",
+        "AC171-PHONE-THREE-GROUPS",
+        "AC171-PHONE-TURN-LINE",
+        "AC171-PHONE-USE-A-SKILL",
+        "AC171-PHONE-VOID-IN-FREE",
+        "AC171-PHONE-WEAPON-ROW",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.2:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SP172-BEFORE-SKILL",
+        "SP172-INSTALLED",
+        "SP172-ROWS",
+        "SP172-SUB-AND-CAST"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SP172-BEFORE-SKILL",
+        "SP172-INSTALLED",
+        "SP172-ROWS",
+        "SP172-SUB-AND-CAST"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.3:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "KK173-INSTALLED",
+        "KK173-KATA-SIMPLE",
+        "KK173-KIHO-FREE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "KK173-INSTALLED",
+        "KK173-KATA-SIMPLE",
+        "KK173-KIHO-FREE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.4:baseline",
+      "expected_failures": [
+        "MV174-DENSE-FREE",
+        "MV174-DENSE-SIMPLE",
+        "MV174-INSTALLED",
+        "MV174-MIRUMOTO-FREE",
+        "MV174-MIRUMOTO-SIMPLE"
+      ],
+      "actual_failures": [
+        "MV174-DENSE-FREE",
+        "MV174-DENSE-SIMPLE",
+        "MV174-INSTALLED",
+        "MV174-MIRUMOTO-FREE",
+        "MV174-MIRUMOTO-SIMPLE"
+      ],
+      "counts": [
+        2,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.5:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OE175-PHONE-CARDS-ON-EQUIPMENT",
+        "OE175-PHONE-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OE175-PHONE-CARDS-ON-EQUIPMENT",
+        "OE175-PHONE-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.6:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HS176-BOW-TAKES-BOTH",
+        "HS176-HAND-BOX-HIDDEN",
+        "HS176-INSTALLED",
+        "HS176-LOAD-AS-SAVED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HS176-BOW-TAKES-BOTH",
+        "HS176-HAND-BOX-HIDDEN",
+        "HS176-INSTALLED",
+        "HS176-LOAD-AS-SAVED"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.7:baseline",
+      "expected_failures": [
+        "AR177-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "AR177-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.8:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RA178-INSTALLED",
+        "RA178-SECTION",
+        "RA178-TOO-DEAR-GREYED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RA178-INSTALLED",
+        "RA178-SECTION",
+        "RA178-TOO-DEAR-GREYED"
+      ],
+      "counts": [
+        1,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.9:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HM179-ASKS",
+        "HM179-INSTALLED",
+        "HM179-RAISES-LINE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HM179-ASKS",
+        "HM179-INSTALLED",
+        "HM179-RAISES-LINE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.10:baseline",
+      "expected_failures": [
+        "RG1710-ARROWS-LEFT",
+        "RG1710-BOW-LINE",
+        "RG1710-CANCEL-GIVES-ARROW-BACK",
+        "RG1710-FULL-ATTACK-GREYED",
+        "RG1710-INSTALLED",
+        "RG1710-ROLLED-ARROW-SPENT"
+      ],
+      "actual_failures": [
+        "RG1710-ARROWS-LEFT",
+        "RG1710-BOW-LINE",
+        "RG1710-CANCEL-GIVES-ARROW-BACK",
+        "RG1710-FULL-ATTACK-GREYED",
+        "RG1710-INSTALLED",
+        "RG1710-ROLLED-ARROW-SPENT"
+      ],
+      "counts": [
+        3,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.1:disabled",
+      "expected_failures": [
+        "AC171-PHONE-INSTALLED",
+        "AC171-PHONE-SECOND-UNDER-ARMOR",
+        "AC171-PHONE-SIMPLE-ROWS",
+        "AC171-PHONE-THREE-GROUPS",
+        "AC171-PHONE-TURN-LINE",
+        "AC171-PHONE-USE-A-SKILL",
+        "AC171-PHONE-VOID-IN-FREE",
+        "AC171-PHONE-WEAPON-ROW",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "AC171-PHONE-INSTALLED",
+        "AC171-PHONE-SECOND-UNDER-ARMOR",
+        "AC171-PHONE-SIMPLE-ROWS",
+        "AC171-PHONE-THREE-GROUPS",
+        "AC171-PHONE-TURN-LINE",
+        "AC171-PHONE-USE-A-SKILL",
+        "AC171-PHONE-VOID-IN-FREE",
+        "AC171-PHONE-WEAPON-ROW",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.2:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SP172-BEFORE-SKILL",
+        "SP172-INSTALLED",
+        "SP172-ROWS",
+        "SP172-SUB-AND-CAST"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SP172-BEFORE-SKILL",
+        "SP172-INSTALLED",
+        "SP172-ROWS",
+        "SP172-SUB-AND-CAST"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.3:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "KK173-INSTALLED",
+        "KK173-KATA-SIMPLE",
+        "KK173-KIHO-FREE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "KK173-INSTALLED",
+        "KK173-KATA-SIMPLE",
+        "KK173-KIHO-FREE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.4:disabled",
+      "expected_failures": [
+        "MV174-DENSE-FREE",
+        "MV174-DENSE-SIMPLE",
+        "MV174-INSTALLED",
+        "MV174-MIRUMOTO-FREE",
+        "MV174-MIRUMOTO-SIMPLE"
+      ],
+      "actual_failures": [
+        "MV174-DENSE-FREE",
+        "MV174-DENSE-SIMPLE",
+        "MV174-INSTALLED",
+        "MV174-MIRUMOTO-FREE",
+        "MV174-MIRUMOTO-SIMPLE"
+      ],
+      "counts": [
+        2,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.5:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OE175-PHONE-CARDS-ON-EQUIPMENT",
+        "OE175-PHONE-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OE175-PHONE-CARDS-ON-EQUIPMENT",
+        "OE175-PHONE-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.6:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HS176-BOW-TAKES-BOTH",
+        "HS176-HAND-BOX-HIDDEN",
+        "HS176-INSTALLED",
+        "HS176-LOAD-AS-SAVED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HS176-BOW-TAKES-BOTH",
+        "HS176-HAND-BOX-HIDDEN",
+        "HS176-INSTALLED",
+        "HS176-LOAD-AS-SAVED"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.7:disabled",
+      "expected_failures": [
+        "AR177-INSTALLED",
+        "AR177-OLD-ARMOUR-WORN",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "AR177-INSTALLED",
+        "AR177-OLD-ARMOUR-WORN",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.8:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RA178-INSTALLED",
+        "RA178-SECTION",
+        "RA178-TOO-DEAR-GREYED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RA178-INSTALLED",
+        "RA178-SECTION",
+        "RA178-TOO-DEAR-GREYED"
+      ],
+      "counts": [
+        1,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.9:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HM179-ASKS",
+        "HM179-INSTALLED",
+        "HM179-RAISES-LINE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "HM179-ASKS",
+        "HM179-INSTALLED",
+        "HM179-RAISES-LINE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.10:disabled",
+      "expected_failures": [
+        "RG1710-ARROWS-LEFT",
+        "RG1710-BOW-LINE",
+        "RG1710-CANCEL-GIVES-ARROW-BACK",
+        "RG1710-FULL-ATTACK-GREYED",
+        "RG1710-INSTALLED",
+        "RG1710-ROLLED-ARROW-SPENT"
+      ],
+      "actual_failures": [
+        "RG1710-ARROWS-LEFT",
+        "RG1710-BOW-LINE",
+        "RG1710-CANCEL-GIVES-ARROW-BACK",
+        "RG1710-FULL-ATTACK-GREYED",
+        "RG1710-INSTALLED",
+        "RG1710-ROLLED-ARROW-SPENT"
+      ],
+      "counts": [
+        3,
+        9
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": true
+}

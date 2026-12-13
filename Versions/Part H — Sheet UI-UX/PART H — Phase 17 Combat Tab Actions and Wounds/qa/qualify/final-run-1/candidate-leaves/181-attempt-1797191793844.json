@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e6836af3dbb9e5e2c09ea0ddb5b54b79c3926848c727027ca3a013d85d97ce91",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\BUGFIX — Rank 0 Skill Rolls Explode\\qa\\rank-zero-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 3600000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-13T19:56:33.843Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS R0-table-DICE\nPASS R0-table-NOTE\nPASS R0-list-DICE\nPASS R0-list-NOTE\nPASS R0-direct-DICE\nPASS R0-direct-NOTE\nPASS R0-ATTACK-DICE\nPASS R0-TRAINED-DICE\nPASS R0-VOID-table\nPASS R0-VOID-list\nPASS R0-VOID-weapon\nPASS R0-SOUL\nPASS R0-CANCEL-VOID\nPASS R0-OTHER-TRAIT\nPASS R0-OTHER-RING\nPASS R0-OTHER-SPELL\nPASS R0-OTHER-MANUAL\nPASS R0-DAMAGE-UNCHANGED\nPASS NO-PAGE-ERRORS\n19/19 checks passed\n",
+    "stderr": ""
+  }
+}

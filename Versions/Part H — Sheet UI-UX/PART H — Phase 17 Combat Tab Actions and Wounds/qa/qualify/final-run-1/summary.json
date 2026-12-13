@@ -1,0 +1,71 @@
+{
+  "started_utc": "2026-12-13T19:27:14.966887+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8278,
+      "total": 8278,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8278,
+        "passed": 8278,
+        "total": 8278,
+        "leafTotal": 8278,
+        "wrapperCount": 128,
+        "leafCount": 258,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 258,
+        "fingerprint": "e6836af3dbb9e5e2c09ea0ddb5b54b79c3926848c727027ca3a013d85d97ce91",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 38.3
+    },
+    {
+      "label": "04-retained",
+      "passed": 8065,
+      "total": 8065,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8065,
+        "passed": 8065,
+        "total": 8065,
+        "leafTotal": 8065,
+        "wrapperCount": 113,
+        "leafCount": 246,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 246,
+        "fingerprint": "23e45add1761085043825239a654b695a721ef522858dab2a5ac128b550a6136",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 34.56
+    }
+  ],
+  "source_sha256": "6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c",
+  "source_bytes": 18143514,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.10 \u2014 Ranged in the List",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.9 \u2014 Hit or Miss",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.8 \u2014 Raises Before the Roll",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.7 \u2014 Armour With a Type",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.6 \u2014 Hand Slots",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.5 \u2014 Owned and Equipped",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.4 \u2014 Move",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.3 \u2014 Kata and Kiho in the List",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.2 \u2014 Spells in the List",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.1 \u2014 The Actions Card"
+  ],
+  "restoration": {
+    "sha256": "3d01ae23de51464317c8c7412496b9afa35b4d3ba2c056f0a31cb757a110fdc5",
+    "bytes": 18015070,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-13T20:40:41.261590+00:00"
+}

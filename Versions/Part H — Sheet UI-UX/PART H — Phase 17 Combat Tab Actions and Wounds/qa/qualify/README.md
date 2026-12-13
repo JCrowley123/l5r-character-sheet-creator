@@ -92,4 +92,24 @@ Then, only if every stage passed, `run-final-twice.py 1` runs both full passes (
 
 ## Results
 
-Not started.
+### Chain 1 (13 December 2026, 17:27-21:54Z, build `6f47ff28`): passed. Release 17a is qualified
+
+Every stage passed the first time, and no failure was allowed anywhere. The record is `qualification-6f47ff28-chain1.json`
+(`"passed": true`); the launch log is `qualify-launch-6f47ff28-chain1.log`, and the full passes' output is
+`run-final-twice-6f47ff28-chain1.log`.
+
+| Stage | Time (UTC) | Result |
+|---|---|---|
+| `removal-final` | 17:27-17:28 | All ten units removed newest first, every rebuild verified; all ten off BYTE-IDENTICAL to Phase 16 as live (`3d01ae23`) |
+| `chain-final` | 17:28-17:37 | The registry's test: 11 tests OK |
+| `variants-final` | 17:37-17:47 | All 20 variants matched their pins; every baseline exact |
+| `dependencies` | 17:47 | Every unit matches its pin |
+| `under-load-final` | 17:47-19:27 | **231/231** at CPU x4: 17.1 29/29, 17.5 21/21, 17.8 14/14, 16.9 70/70, A03 37/37, B08.1 21/21 |
+| Full pass 1 (`final-run-1/`) | 19:27-20:40 | Candidate **8,278/8,278** in 258 files (38.3 min); retained **8,065/8,065** in 246 (34.6 min) |
+| Full pass 2 (`final-run-2/`) | 20:40-21:54 | Candidate **8,278/8,278** in 258 files (38.3 min); retained **8,065/8,065** in 246 (34.5 min) |
+
+In both full passes the scratch build matched the frozen candidate, and removing the ten units restored `3d01ae23`
+exactly (18,015,070 bytes). Every count matches its pin. `full-launched.txt` (19:27:14Z) is the single-use lock, now spent.
+
+Going live is a fast-forward of `main` to this branch, on the owner's word only. `origin/main` (`d8a579c1`) is this
+branch's merge base, so nothing needs merging, and the qualified build stays `6f47ff28`.

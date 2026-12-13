@@ -10,7 +10,8 @@ from `main` after Phase 16 went live.
   below). Revision board round 1 published and answered 13 December: all ten cards as recommended
   (below). **The revisions are built and checked, 13 December** ("Revisions, round 1, built", below). Nothing is on
   `main`. The device re-check of the revisions is done (13 December, "Device re-check of the revisions", below): all
-  seven revised units kept, 17.8 on the owner's word after a double check; qualification and going live each wait for
+  seven revised units kept, 17.8 on the owner's word after a double check. **Qualified, 13 December 2026** (chain 1,
+  17:27-21:54Z: every stage passed the first time, no failure allowed; "Qualification" below). Going live waits for
   the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
@@ -161,7 +162,8 @@ None is relaxed; B18.1's row follows a behaviour the owner changed (13 December)
   units removed newest first; before each removal the build holds 17.1 to 17.n and unit n's harness runs on it. Stage
   10 7/7, 9 11/11, 8 13/13, 7 12/12, 6 13/13, 5 15/15, 4 7/7, 3 7/7, 2 6/6, 1 24/24: STAGES PASSED. So each unit's
   checks hold without the units after it.
-- Phase 17's own 116 checks are not yet in the flat suite; they join it at qualification.
+- Phase 17's own checks (116 at build, 140 after revision 1) joined the flat suite at qualification ("Qualification",
+  below).
 
 ## The device round (release 17a)
 
@@ -367,3 +369,18 @@ wording, not this phase): an unskilled weapon's damage window is titled "(Kyujut
 "Unskilled". Wording only (the Skill rank never changes the damage dice, which still explode). Parked on the owner's
 word as a tidy-up for later, in the ledger's part 4 ("Left from step 3"), for step 10 after Phase 15, the small-fixes
 pack.
+
+## Qualification (13 December 2026)
+
+The owner's word, 13 December: "start qualification for 17a now". It followed Phase 16's procedure
+(`qa/qualify/README.md` has the pins, the trials and the full results). The build qualified is `6f47ff28`
+(18,143,514 bytes), chain 1. Every stage passed the first time, and no failure was allowed anywhere:
+
+- **Removal:** all ten units removed newest first, every rebuild verified; all ten off byte-identical to Phase 16 as
+  live (`3d01ae23`). **Registry test:** 11 tests OK. **Variants:** all 20 matched their pins, every baseline exact.
+  **Dependencies:** every unit matches its pin (17.1 27 lines, 17.5 50, 17.8 3: the declared dependencies).
+- **The 4x CPU screen:** 231/231 test files (Phase 16's 221 plus the ten units').
+- **Two full passes:** each 8,278/8,278 checks in 258 test files with the units, then 8,065/8,065 in 246 with them
+  removed (Phase 16 as live, restored exactly).
+
+Going live is a fast-forward of `main` (`d8a579c1`, this branch's merge base) to this branch, on the owner's word only.

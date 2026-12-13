@@ -1,0 +1,12 @@
+Phase 17 (Part H) 17.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-f9szei21\index.html 62dd0127ff368010dd81447141be4c1eb8dba3cc96d5a7423d09e5f2fe2a175c 18044681
+FAIL KK173-INSTALLED
+FAIL KK173-KATA-SIMPLE
+FAIL KK173-KIHO-FREE
+FAIL HARNESS-ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#ac171Actions .ac171-row').filter({ hasText: 'Striking as Earth' }).locator('button')[22m
+
+    at SECTIONS.17.3 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:160:104)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-cor
+FAIL EXPECTED-IDS {"missing":["KK173-ACTIVATE","KK173-KIHO-TWO-WAYS","KK173-MEDITATION-RANKED","KK173-MEDITATION-UNTRAINED","KK173-FIGHT-END-CLEARS","KK173-NO-ERRORS"],"extra":[],"count":3,"want":9}
+0/4 checks passed

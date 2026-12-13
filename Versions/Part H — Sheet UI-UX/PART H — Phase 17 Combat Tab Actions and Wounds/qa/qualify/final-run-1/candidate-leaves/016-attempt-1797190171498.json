@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e6836af3dbb9e5e2c09ea0ddb5b54b79c3926848c727027ca3a013d85d97ce91",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.6 — One Stance i\\qa\\one-stance-i-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-13T19:29:31.498Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.6: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-combat-tab-adb9ff\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c 18143514\nPASS SI166-PHONE-ONE-I-ON-THE-HEADING\nPASS SI166-PHONE-NO-I-UNDER-THE-TILES\nPASS SI166-PHONE-WINDOW-LISTS-ALL-FIVE\nPASS SI166-PHONE-CURRENT-MARKED\nPASS SI166-PHONE-OTHER-WINDOWS-PLAIN\nPASS SI166-PHONE-NO-ERRORS\nPASS SI166-LAPTOP-ONE-I-ON-THE-HEADING\nPASS SI166-LAPTOP-NO-I-UNDER-THE-TILES\nPASS SI166-LAPTOP-WINDOW-LISTS-ALL-FIVE\nPASS SI166-LAPTOP-CURRENT-MARKED\nPASS SI166-LAPTOP-OTHER-WINDOWS-PLAIN\nPASS SI166-LAPTOP-NO-ERRORS\n12/12 checks passed\n",
+    "stderr": ""
+  }
+}

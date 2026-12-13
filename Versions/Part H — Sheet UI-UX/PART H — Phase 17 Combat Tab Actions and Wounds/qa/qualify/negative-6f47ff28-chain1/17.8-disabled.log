@@ -1,0 +1,13 @@
+Phase 17 (Part H) 17.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-iyqhnv97\index.html c1b3446e7b11e52b1dbf49b1f10c38f8b51184f54e6f1fe24a85893d636913b9 18143515
+FAIL RA178-INSTALLED
+PASS RA178-PREVIEW-OPENS
+FAIL RA178-SECTION {"head":"","pool":"6k3","off":[],"on":[],"moves":[],"all":0,"inside":0}
+FAIL RA178-TOO-DEAR-GREYED []
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.ra178-mv[data-move="knockdown"] .ra178-s:first-child')[22m
+
+    at SECTIONS.17.8 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:422:11)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:551:9)
+FAIL EXPECTED-IDS {"missing":["RA178-KNOCKDOWN-TAKES-10","RA178-FOUR-LEGS-OVER-CAP","RA178-ONE-PER-MOVE","RA178-PICKED-LOOKS-LIKE-STANCE","RA178-ROLLS","RA178-KEPT-ON-CONTEXT","RA178-REOPEN","RA178-FRESH-EACH-ROLL","RA178-NOT-ON-SKILLS","RA178-NO-ERRORS"],"extra":[],"count":4,"want":14}
+1/5 checks passed

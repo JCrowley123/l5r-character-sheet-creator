@@ -1,0 +1,12 @@
+Phase 17 (Part H) 17.9: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-h93vbduj\index.html 246d4d4ee512490a595ba6245833de8b06361ebb1ad85a1040b34db57f8c5c3b 18143515
+FAIL HM179-INSTALLED
+FAIL HM179-ASKS {"total":8,"sub":"","ask":"","tn":false}
+FAIL HM179-RAISES-LINE {"total":8,"sub":"","ask":"","tn":false}
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.hm179-hit')[22m
+
+    at SECTIONS.17.9 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:472:11)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:551:9)
+FAIL EXPECTED-IDS {"missing":["HM179-HIT-ROLLS-DAMAGE","HM179-FEINT-ADDED","HM179-FOLLOWS-KEPT-DICE","HM179-INCREASED-DAMAGE-DICE","HM179-DICE-ONE-ROLL-ONLY","HM179-MISS-CLOSES","HM179-NOT-ON-SKILLS","HM179-NO-ERRORS"],"extra":[],"count":3,"want":11}
+0/4 checks passed
