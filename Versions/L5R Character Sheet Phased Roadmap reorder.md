@@ -1,5 +1,51 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- step3-after-p15-roadmap -->
+## Step 3 after Phase 15, the Combat tab (Phase 17): release 17a — 13 December 2026
+
+**13 December 2026 · release 17a live (Claude).** On the owner's word ("put 17a live now"), `main` was fast-forwarded
+from `d8a579c1` to `38abbab2` at 22:00:48 UTC without force. Production: all seven deployed files match the qualified
+build (application `6f47ff28…ce9ce3c`); 234 application harnesses passed 7,804/7,804 on the downloaded production
+files; the browser and offline test passed 22/22.
+
+**12–13 December 2026 · release 17a built (Claude).** Phase 17 (Part H), `PART H — Phase 17 Combat Tab Actions and
+Wounds`, ten removable units, markers `PART H PHASE 17.1` to `17.10`: the Actions card (17.1), with spells (17.2),
+Kata and Kiho (17.3) and Move (17.4) in it; weapons owned and equipped (17.5), hand slots (17.6) and armour with a type
+(17.7) on the Equipment page; Raises before the roll (17.8); hit or miss (17.9); a bow's arrows in the list (17.10).
+Release 17b (17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept) is designed and agreed, and not
+started.
+
+**12 December 2026 · the owner's answers in step 3's design (owner).** The audit's question 4: Rest greyed out in a
+fight, and the wound log clears itself at no Wounds and keeps at most 10 entries; question 8: armour as an item with a
+type; question 9: Move with your distances. Rest is a header button with a small campfire. The options weighed are in
+`Part H — Sheet UI-UX/PART H — Combat Tab Actions and Wounds (Step 3)/README.md`.
+
+**13 December 2026 · the device rounds, the revisions and qualification (owner and Claude).** All 56 device checks
+passed; five units revised on the owner's board (ten cards, all as recommended, among them the arrow given back when an
+attack's roll window is cancelled, a fault older than Phase 17); the re-check kept all seven revised units. Chain 1
+passed every stage the first time: 4× CPU 231/231, two full passes of 8,278/8,278 with the units and 8,065/8,065 without.
+
+**13 December 2026 · after release 17a (Claude).** Release 17b on the owner's word; then starting equipment (below);
+then step 4. Step 3 has used at most about 47 weekly points so far, against 75 (50–110) for both releases.
+<!-- end-step3-after-p15-roadmap -->
+
+<!-- starting-equipment-roadmap -->
+## Starting equipment, its own phase straight after Phase 17 — 13 December 2026
+
+**13 December 2026 · the owner's idea and answer (owner).** From 17a's device round: the creation wizard offers the
+starting outfit's choices (a Kakita's "any 1 weapon"), as it does for Skills and Spells; a choice can be left open, and
+the check on Identity then names it, to put right in Manage mode; outfit lines go where they belong (armour into Armour
+you own, koku into money, weapons into Weapons you own); a Daisho gives a Katana and a Wakizashi. Older characters are
+put right too: Apply School has always put the whole outfit into Items as plain lines, so an older character's light
+armour does not reach Armour you own. On 17a's revision board (card 10) the owner placed it as its own phase straight
+after Phase 17, with its own design round first (every School's outfit line read for its choices); release 17b is not
+held up, and step 4 moves back by one (starting equipment is numbered 3.5 in the ledger, so the later steps keep
+their numbers). The
+options not chosen: before 17b (older characters put right sooner; 17b waits for a design round) and later, after the
+agreed steps (nothing moves; the outfit stays plain text). About 40 points (25–60), a rough figure until its design
+round. Nothing is built.
+<!-- end-starting-equipment-roadmap -->
+
 <!-- project-tidy-up-roadmap -->
 ## A whole-project tidy-up, the last step after Phase 15 — 13 December 2026
 

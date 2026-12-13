@@ -411,4 +411,5 @@ phase's live check (`qa/verify-live.py`) to the qualified records; the applicati
 **How they ran:** `qa/verify-live.py` (Phase 16's script with Phase 17 added) and the Older School Choices browser
 smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
 
-The ledger, the roadmap and `Versions/CLAUDE.md` are updated when these records reach `main`, on the owner's word.
+The ledger, the roadmap and `Versions/CLAUDE.md` took these records on 13 December 2026, on the owner's word
+("Update records"), and they reached `main` with them.
