@@ -291,3 +291,27 @@ Remove.
 - The build: `6f47ff28` (18,143,514 bytes), pinned in the manifest.
 - Removal: all ten off, byte-identical to Phase 16 as live (`3d01ae23`); the stages are in "Removal" above.
 - Dependency check: every reported line is a declared dependency ("Removal" above).
+- Each unit's checks on its own stage (`qa/build/stages-check.py`): stage 10 9/9, 9 11/11, 8 14/14, 7 16/16, 6 18/18,
+  5 21/21, 4 7/7, 3 9/9, 2 6/6, 1 29/29: STAGES PASSED.
+- Every older check (Phase 16's flat suite runner, candidate mode, 248 files) on `6f47ff28`: **8,137 / 8,138**. Every
+  declared change from 17a still holds, and "a weapon you add is owned only" broke no older check. The one failure is
+  below; the run is kept as it was.
+
+**The one older check that fails: B18.1's `RS-ONE-SIZE-PHONE` (Release 15b, "One Size for Reset").** On 25 November
+the owner ruled that every Reset on the sheet is one size: 28 px tall, in capitals, in the letters of the Change
+button on its card, every Reset the same width, and the round counter's Next Round in the same letters. Revision
+card 1 makes the round counter's Next Round and Reset smaller on a phone (10 to 10.7 px letters instead of 12.48 px),
+so on a phone they no longer match the Reset buttons on the Adv & Disadv and Clan & School tabs (the laptop check still passes). Card 1
+said the two buttons get smaller; it did not say this parts them from B18.1's rule. That was missed when the card was
+drawn, so the choice goes back to the owner. Nothing is changed in B18.1's harness until the owner answers.
+
+Measured in the test browser on `6f47ff28` with the Mirumoto Kenji (`probe-top2.cjs` in the scratch folder): at the
+one size the two buttons alone take 170 px of a 292 to 314 px line, and "In a fight" with "Round 10" need about 130 px
+more, so the line cannot be one row at 375 or 360 px, nor at 390 px once the round reaches 10, even with the two
+labels made smaller and the gaps tightened. The options weighed:
+
+| Option | What changes | For | Against |
+|---|---|---|---|
+| 1. Keep card 1 as approved (recommended) | B18.1's phone check excepts the round counter's two buttons while 17.1 is in: they keep 28 px and capitals and still match each other; declared in both units' `ROLLBACK.md` | what the owner saw and approved; one row on every phone; the other Resets untouched | on a phone, Combat's Reset reads a little smaller than the other Reset buttons |
+| 2. Two tidy rows on a phone | "In a fight" and the round on the first row, Next Round and Reset together under them, at the one size | B18.1 kept whole; nothing wraps raggedly | two rows, where the owner asked for one |
+| 3. Every Reset smaller on a phone | B18.1's whole family (every Reset, and the buttons beside them) takes the smaller size on narrow screens | one size kept everywhere, one row | changes seven Reset buttons on two other tabs (six Advantage and Disadvantage cards, the Ancestor card) and the buttons beside them, which nobody asked to change; its own board card first |
