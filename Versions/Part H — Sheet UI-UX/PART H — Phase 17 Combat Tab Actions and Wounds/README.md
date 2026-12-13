@@ -9,8 +9,9 @@ from `main` after Phase 16 went live.
   checks Pass; Accept 17.2, 17.4, 17.6, 17.9, 17.10; Revise 17.1, 17.3, 17.5, 17.7, 17.8; see "Device round results"
   below). Revision board round 1 published and answered 13 December: all ten cards as recommended
   (below). **The revisions are built and checked, 13 December** ("Revisions, round 1, built", below). Nothing is on
-  `main`. The device re-check of the revisions started 13 December on the owner's word ("Device re-check of the
-  revisions", below); qualification and going live each wait for the owner's word.
+  `main`. The device re-check of the revisions is done (13 December, "Device re-check of the revisions", below): all
+  seven revised units kept, 17.8 on the owner's word after a double check; qualification and going live each wait for
+  the owner's word.
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
@@ -342,3 +343,25 @@ Checked once deployed, 13 December: each `claude-p17r-<n>` address serves stage 
 bytes, with units 17.1 to 17.n only and that unit's revision in it (all seven). Check 7 (the Kuni's untrained
 Meditation) was also run in the test browser on `6f47ff28` with the device file: "Meditation (Unskilled)", 3k3 on
 Void, still on Combat, no page errors.
+
+**Results (13 December, Doc revision 286), mirrored in `DEVICE-CHECKS-REVISION-1.md`:** 20 of 21 checks Pass (rows 1-3
+Not run on the device each names, as asked); check 19 Fail on both devices. Accept 17.1, 17.3, 17.5, 17.6, 17.7,
+17.10; Revise 17.8, with the owner's comments: "The test should have been for called shots etc." "Their pips are
+correct but feint seems broken": rolling with Feint did not ask for the TN and the roll could not go on (screenshots in
+the Doc, on preview 8). The owner then found Feint asking for the TN and Hit or Miss with the Yumi on preview 10, and
+wrote: if preview 10 is the latest build and Feint works there, keep 17.8 and treat the Feint question as resolved,
+after a double check.
+
+The double check (13 December):
+
+| What | Result |
+|---|---|
+| Why the two previews differ | Feint's Armor TN box and Hit or Miss are unit 17.9's (Hit or miss). Preview 8 holds units 17.1-17.8 only, so a Feint attack ends at the total there (reproduced on the deployed preview 8: no TN box, no Hit or Miss, no page errors). Not a fault: the stage build is right. The check was wrong twice: it named Feint, which has a tick box (the picked look is for the chips, such as Called Shot), and it did not say where preview 8's roll stops |
+| Preview 10 is the full build | The deployed file is the local build `6f47ff28` with only Phase 0.6's (Part F) installable-web-app block added (6,777 bytes, one insertion; every other byte identical) |
+| Feint on preview 10, as played | The device file's Mirumoto, the Actions card. Katana: "20 rolled, −10 for 2 Raises (Feint)", "What did the GM say?" with the Armor TN box, Hit rolls 6k2 with the Feint line. Yumi: the range and arrow questions, the same result, Hit rolls 4k2, Willow Leaf 20 to 19. No page errors |
+| All 140 of the phase's own checks on the deployed preview 10 | 140/140 (17.1 29, 17.2 6, 17.3 9, 17.4 7, 17.5 21, 17.6 18, 17.7 16, 17.8 14, 17.9 11, 17.10 9), including HM179-RAISES-LINE and HM179-FEINT-ADDED (Feint's bonus worked out) and RA178-PICKED-LOOKS-LIKE-STANCE |
+| The 17a round | Feint with the Katana was checked then on preview 9 (checks 46, 47 and 52): Pass on both devices |
+
+Outcome: 17.8 kept as built on the owner's word; every revised unit is now Accept. Noticed, not changed (trunk
+wording, not this phase): an unskilled weapon's damage window is titled "(Kyujutsu 0)" while its attack says
+"Unskilled".
