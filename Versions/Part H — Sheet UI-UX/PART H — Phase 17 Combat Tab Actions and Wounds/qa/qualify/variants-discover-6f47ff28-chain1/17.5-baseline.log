@@ -1,0 +1,13 @@
+Phase 17 (Part H) 17.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-veafog09\index.html fffb1a4154b2277d61981be96fc3398130258366c22639e67839e16d9735271b 18057320
+FAIL OE175-PHONE-INSTALLED
+FAIL OE175-PHONE-CARDS-ON-EQUIPMENT {"onPage":false,"order":false,"wClosed":true,"notOnCombat":false}
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of null (reading 'scrollWidth')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:101)
+    at Array.every (<anonymous>)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:39)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at T (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:22:29)
+    at SECTIONS.17.5 (C:\Users\jcrow\l5r-character-sheet-c
+FAIL EXPECTED-IDS {"missing":["OE175-PHONE-FITS","OE175-OWNED-LIST","OE175-REMOVE-ON-EACH-ROW","OE175-UNEQUIP","OE175-COMBAT-EQUIPPED-ONLY","OE175-RELOAD-KEEPS","OE175-OLD-SAVE-EQUIPPED","OE175-NEW-WEAPON","OE175-NEW-WEAPON-OWNED-ONLY","OE175-REMOVE-ASKS","OE175-REMOVE-REMOVES","OE175-HANDS-WINDOW","OE175-HANDS-PUT-AWAY","OE175-HANDS-DRAW","OE175-PHONE-NO-ERRORS","OE175-LAPTOP-INSTALLED","OE175-LAPTOP-CARDS-ON-EQUIPMENT","OE175-LAPTOP-FITS","OE175-LAPTOP-NO-ERRORS"],"extra":[],"count":2,"want":21}
+0/3 checks passed

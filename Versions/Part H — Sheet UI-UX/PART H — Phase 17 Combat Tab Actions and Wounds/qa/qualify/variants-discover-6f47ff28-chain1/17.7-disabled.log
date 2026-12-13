@@ -1,0 +1,11 @@
+Phase 17 (Part H) 17.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-4m8l0uoi\index.html cef20026f8ff68e4b1001b401ed0d3b96cfe15d1c197af86892dee5743c77929 18143515
+FAIL AR177-INSTALLED
+FAIL AR177-OLD-ARMOUR-WORN {"state":{"owned":[],"worn":-1},"fields":["Light Armor","5","3"],"worn":""}
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of null (reading 'textContent')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:62)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at T (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:22:29)
+    at SECTIONS.17.7 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase
+FAIL EXPECTED-IDS {"missing":["AR177-OWN-LINE","AR177-HEAVY-BOOK-NUMBERS","AR177-WEAR-WRITES-FIELDS","AR177-HEAVY-TN-RULE","AR177-LIGHT-TN-RULE","AR177-TYPED-FIELD-UPDATES","AR177-RELOAD-KEEPS","AR177-OLD-SAVE-HEAVY","AR177-TAKE-OFF","AR177-REMOVE-ON-ROW","AR177-REMOVE-ASKS","AR177-REMOVE-WORN-TAKES-OFF","AR177-EDIT-REMOVE-ASKS","AR177-NO-ERRORS"],"extra":[],"count":2,"want":16}
+0/3 checks passed

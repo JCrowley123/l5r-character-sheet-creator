@@ -1,0 +1,9 @@
+Phase 17 (Part H) 17.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-8odzsotd\index.html a80def03f1b4ccc61993309f1bc3a0284cb0143d2043a654c13ecb0c87ded2b4 18053692
+FAIL MV174-INSTALLED
+FAIL MV174-MIRUMOTO-SIMPLE {"w":2,"eff":2,"dis":[]}
+FAIL MV174-MIRUMOTO-FREE
+PASS MV174-MIRUMOTO-NO-ERRORS
+FAIL MV174-DENSE-SIMPLE {"w":3,"eff":1,"dis":["Lord Moon’s Curse","Seven Fortunes’ Curse","Blind","Missing Limb","Brash","Overconfident","Can’t Lie","Contrary","Rumormonger","Soft-Hearted","Lost Love"]}
+FAIL MV174-DENSE-FREE
+PASS MV174-DENSE-NO-ERRORS
+2/7 checks passed

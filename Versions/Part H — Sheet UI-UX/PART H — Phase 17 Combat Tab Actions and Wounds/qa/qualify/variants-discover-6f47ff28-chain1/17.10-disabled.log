@@ -1,0 +1,11 @@
+Phase 17 (Part H) 17.10: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-4i303b6g\index.html af7ca934bb5ad7707ab5db033de52a07d615ccb55152b957d00c91e10f6876f3 18143515
+FAIL RG1710-INSTALLED
+FAIL RG1710-BOW-LINE {"name":"Yumi","text":"Yumi Main hand · Kyujutsu ATTACK 2k2 DAMAGE 4k2","off":false,"cls":"ac171-row ac171-weapon","buttons":[{"l":"Attack","v":"2k2","dis":false},{"l":"Damage","v":"4k2","dis":false}]}
+FAIL RG1710-ARROWS-LEFT {"name":"Yumi","text":"Yumi Main hand · Kyujutsu ATTACK 2k2 DAMAGE 4k2","off":false,"cls":"ac171-row ac171-weapon","buttons":[{"l":"Attack","v":"2k2","dis":false},{"l":"Damage","v":"4k2","dis":false}]}
+FAIL RG1710-FULL-ATTACK-GREYED {"name":"Yumi","text":"Yumi Main hand · Kyujutsu ATTACK 2k2 DAMAGE 4k2","off":false,"cls":"ac171-row ac171-weapon","buttons":[{"l":"Attack","v":"2k2","dis":false},{"l":"Damage","v":"4k2","dis":false}]}
+PASS RG1710-MELEE-UNTOUCHED
+PASS RG1710-BACK-IN-ATTACK
+FAIL RG1710-CANCEL-GIVES-ARROW-BACK {"on":true,"mid":19,"after":19,"line":"Yumi Main hand · Kyujutsu ATTACK 2k2 DAMAGE 4k2"}
+FAIL RG1710-ROLLED-ARROW-SPENT {"on":true,"mid":18,"after":18,"line":"Yumi Main hand · Kyujutsu ATTACK 2k2 DAMAGE 4k2"}
+PASS RG1710-NO-ERRORS
+3/9 checks passed

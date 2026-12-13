@@ -1,0 +1,10 @@
+Phase 17 (Part H) 17.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-wcm1bd5n\index.html b6b545a34a7506724bf1afe4dbfdae7d017416a84e0a03203f3ded79f19b9b8c 18091147
+FAIL AR177-INSTALLED
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of undefined (reading 'state')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:108)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at T (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core.cjs:22:29)
+    at st (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-combat-tab-adb9ff\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat 
+FAIL EXPECTED-IDS {"missing":["AR177-OLD-ARMOUR-WORN","AR177-OWN-LINE","AR177-HEAVY-BOOK-NUMBERS","AR177-WEAR-WRITES-FIELDS","AR177-HEAVY-TN-RULE","AR177-LIGHT-TN-RULE","AR177-TYPED-FIELD-UPDATES","AR177-RELOAD-KEEPS","AR177-OLD-SAVE-HEAVY","AR177-TAKE-OFF","AR177-REMOVE-ON-ROW","AR177-REMOVE-ASKS","AR177-REMOVE-WORN-TAKES-OFF","AR177-EDIT-REMOVE-ASKS","AR177-NO-ERRORS"],"extra":[],"count":1,"want":16}
+0/2 checks passed

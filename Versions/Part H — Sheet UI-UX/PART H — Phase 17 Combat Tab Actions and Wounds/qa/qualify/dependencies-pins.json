@@ -1,0 +1,183 @@
+{
+  "17.1": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 8 [PART H PHASE 17.2 +7] // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.",
+      ">>NOT 14 [PART H PHASE 17.2 +13] return SPELLS_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installe",
+      ">>NOT 56 [PART H PHASE 17.2 +55] AC171.register({id: 'spells', group: 'complex', order: 20, beforeKey: 'skill', rows: api.rows});",
+      ">>NOT 59 [PART H PHASE 17.2 +58] new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});",
+      ">>NOT 61 [PART H PHASE 17.2 +60] list.addEventListener('change', function(){ AC171.schedule(); });",
+      ">>NOT 62 [PART H PHASE 17.2 +61] list.addEventListener('input', function(){ AC171.schedule(); });",
+      ">>NOT 14 [PART H PHASE 17.3 +13] // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.",
+      ">>NOT 21 [PART H PHASE 17.3 +20] return KATA_KIHO_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.insta",
+      ">>NOT 45 [PART H PHASE 17.3 +44] AC171.render();",
+      ">>NOT 66 [PART H PHASE 17.3 +65] // 17.1's AC171.rollUntrained. Either way the roll window opens over Combat. The Skills page onl",
+      ">>NOT 72 [PART H PHASE 17.3 +71] if(typeof AC171 === 'object' && AC171 && typeof AC171.rollUntrained === 'function' && AC171.roll",
+      ">>NOT 112 [PART H PHASE 17.3 +111] AC171.register({id: 'kata', group: 'simple', order: 30, rows: api.kataRows});",
+      ">>NOT 113 [PART H PHASE 17.3 +112] AC171.register({id: 'kiho', group: 'free', order: 30, beforeKey: 'small', rows: api.kihoRows});",
+      ">>NOT 116 [PART H PHASE 17.3 +115] new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});",
+      ">>NOT 118 [PART H PHASE 17.3 +117] list.addEventListener('change', function(){ AC171.schedule(); });",
+      ">>NOT 121 [PART H PHASE 17.3 +120] if(!fight.checked && api.active){ api.active = ''; AC171.render(); }",
+      ">>NOT 8 [PART H PHASE 17.4 +7] // DEPENDS ON unit 17.1 (AC171). Without it this unit installs nothing.",
+      ">>NOT 14 [PART H PHASE 17.4 +13] return MOVE_IN_LIST_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installed",
+      ">>NOT 52 [PART H PHASE 17.4 +51] AC171.register({id: 'move-simple', group: 'simple', order: 40, rows: api.simpleRows});",
+      ">>NOT 53 [PART H PHASE 17.4 +52] AC171.register({id: 'move-free', group: 'free', order: 40, beforeKey: 'small', rows: api.freeRow",
+      ">>NOT 56 [PART H PHASE 17.4 +55] new MutationObserver(function(){ AC171.schedule(); }).observe(list, {childList: true});",
+      ">>NOT 23 [PART H PHASE 17.5 +22] // DEPENDS ON unit 17.1 (AC171): \"Hands\" there opens this unit's Hands window. Without 17.1 this",
+      ">>NOT 30 [PART H PHASE 17.5 +29] return OWNED_EQUIPPED_ENABLED === true && typeof AC171 === 'object' && !!AC171 && AC171.installe",
+      ">>NOT 299 [PART H PHASE 17.5 +298] AC171.weaponFilter = api.isEquipped;",
+      ">>NOT 300 [PART H PHASE 17.5 +299] AC171.handsTarget = function(){ return api.handsWindow(); };",
+      ">>NOT 305 [PART H PHASE 17.5 +304] AC171.signature = '';",
+      ">>NOT 306 [PART H PHASE 17.5 +305] AC171.render();"
+    ],
+    "also": [
+      "ACTIONS_CARD_ENABLED",
+      "AC171",
+      "ac171-on",
+      "ac171Actions",
+      "ac171Info"
+    ]
+  },
+  "17.2": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "SPELLS_IN_LIST_ENABLED",
+      "SP172",
+      "sp172-on"
+    ]
+  },
+  "17.3": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "KATA_KIHO_IN_LIST_ENABLED",
+      "KK173",
+      "kk173-on"
+    ]
+  },
+  "17.4": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "MOVE_IN_LIST_ENABLED",
+      "MV174",
+      "mv174-on"
+    ]
+  },
+  "17.5": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 20 [PART H PHASE 17.6 +19] // DEPENDS ON unit 17.5 (OE175), which owns the equipped flag and the Equipment cards. Without 1",
+      ">>NOT 26 [PART H PHASE 17.6 +25] return HAND_SLOTS_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed ==",
+      ">>NOT 41 [PART H PHASE 17.6 +40] return OE175.equipped().find(function(tr){ return getRowHand(tr) === hand; }) || null;",
+      ">>NOT 47 [PART H PHASE 17.6 +46] OE175.render();",
+      ">>NOT 57 [PART H PHASE 17.6 +56] OE175.equipped().forEach(function(o){",
+      ">>NOT 62 [PART H PHASE 17.6 +61] away.push(OE175.name(o));",
+      ">>NOT 68 [PART H PHASE 17.6 +67] say(OE175.name(tr) + (two ? ' takes both hands' : ' in your ' + (hand === 'off' ? 'off' : 'main'",
+      ">>NOT 77 [PART H PHASE 17.6 +76] say(OE175.name(tr) + ' put away.');",
+      ">>NOT 105 [PART H PHASE 17.6 +104] const choices = OE175.rows().filter(function(tr){ return hand === 'main' || !api.twoHanded(tr);",
+      ">>NOT 106 [PART H PHASE 17.6 +105] return {id: 'w' + i, label: OE175.name(tr), current: tr === now,",
+      ">>NOT 107 [PART H PHASE 17.6 +106] sub: [OE175.ownLine(tr), api.twoHanded(tr) ? 'Takes both hands' : ''].filter(Boolean).join(' · '",
+      ">>NOT 112 [PART H PHASE 17.6 +111] mainTwo ? 'Your ' + OE175.name(api.held('main')) + ' takes both hands: holding something here pu",
+      ">>NOT 123 [PART H PHASE 17.6 +122] return api.window('Equip ' + OE175.name(tr), 'Both hands are full', 'Choose which weapon to put",
+      ">>NOT 124 [PART H PHASE 17.6 +123] {id: 'main', label: 'Main hand', sub: 'Puts away ' + OE175.name(main), fn: function(){ api.place",
+      ">>NOT 125 [PART H PHASE 17.6 +124] {id: 'off', label: 'Off hand', sub: 'Puts away ' + OE175.name(off), fn: function(){ api.place(tr",
+      ">>NOT 133 [PART H PHASE 17.6 +132] OE175.rows().forEach(function(tr){",
+      ">>NOT 135 [PART H PHASE 17.6 +134] if(!OE175.isEquipped(tr)) return;",
+      ">>NOT 146 [PART H PHASE 17.6 +145] if(!OE175.isEquipped(tr)) return;",
+      ">>NOT 165 [PART H PHASE 17.6 +164] if(tr){ name = OE175.name(tr); sub = OE175.diceLine(tr); }",
+      ">>NOT 166 [PART H PHASE 17.6 +165] else if(hand === 'off' && main && api.twoHanded(main)){ name = 'Both hands'; sub = OE175.name(ma",
+      ">>NOT 167 [PART H PHASE 17.6 +166] return OE175.slotLine(hand, label, name, sub,",
+      ">>NOT 168 [PART H PHASE 17.6 +167] [OE175.button('Change', function(){ api.change(hand); }, 'Change what your ' + label.toLowerCase",
+      ">>NOT 179 [PART H PHASE 17.6 +178] sub: mainTwo ? OE175.name(main) + ' takes both hands' : ''}];",
+      ">>NOT 190 [PART H PHASE 17.6 +189] OE175.slotLines = api.lines;",
+      ">>NOT 191 [PART H PHASE 17.6 +190] OE175.equip = api.equip;",
+      ">>NOT 192 [PART H PHASE 17.6 +191] OE175.handLines = api.handLines;",
+      ">>NOT 193 [PART H PHASE 17.6 +192] OE175.canDraw = api.canDraw;",
+      ">>NOT 223 [PART H PHASE 17.6 +222] OE175.signature = '';",
+      ">>NOT 21 [PART H PHASE 17.7 +20] // DEPENDS ON unit 17.5 (OE175) for the Equipment cards. Without 17.5 it installs nothing.",
+      ">>NOT 32 [PART H PHASE 17.7 +31] return ARMOUR_TYPE_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed =",
+      ">>NOT 84 [PART H PHASE 17.7 +83] OE175.signature = '';",
+      ">>NOT 85 [PART H PHASE 17.7 +84] OE175.render();",
+      ">>NOT 128 [PART H PHASE 17.7 +127] OE175.signature = '';",
+      ">>NOT 129 [PART H PHASE 17.7 +128] OE175.render();",
+      ">>NOT 237 [PART H PHASE 17.7 +236] const row = el('div', 'oe175-own ar177-own' + (on ? ' oe175-on' : ''));",
+      ">>NOT 244 [PART H PHASE 17.7 +243] btns.appendChild(OE175.button('Edit', function(){ api.edit(i); }, 'Edit ' + a.name));",
+      ">>NOT 245 [PART H PHASE 17.7 +244] btns.appendChild(on ? OE175.button('Take off', function(){ api.takeOff(); }, 'Take off ' + a.nam",
+      ">>NOT 246 [PART H PHASE 17.7 +245] : OE175.button('Wear', function(){ api.wear(i); }, 'Wear ' + a.name));",
+      ">>NOT 247 [PART H PHASE 17.7 +246] btns.appendChild(OE175.button('Remove', function(){ api.askRemove(i); }, 'Remove ' + a.name));",
+      ">>NOT 260 [PART H PHASE 17.7 +259] slots.appendChild(OE175.slotLine('worn', 'Worn', a ? a.name : 'No armour', a ? '+' + a.tn + ' Ar",
+      ">>NOT 261 [PART H PHASE 17.7 +260] [OE175.button('Change', api.change, 'Change what you wear')]));",
+      ">>NOT 275 [PART H PHASE 17.7 +274] const add = OE175.button('+ Add Armour', function(){ api.edit(-1); }, 'Add armour');",
+      ">>NOT 278 [PART H PHASE 17.7 +277] OE175.owned.after(card);",
+      ">>NOT 293 [PART H PHASE 17.7 +292] OE175.signature = '';",
+      ">>NOT 294 [PART H PHASE 17.7 +293] OE175.render();",
+      ">>NOT 305 [PART H PHASE 17.7 +304] OE175.signature = '';",
+      ">>NOT 306 [PART H PHASE 17.7 +305] OE175.render();",
+      ">>NOT 320 [PART H PHASE 17.7 +319] OE175.slotDecorators.push(api.slot);",
+      ">>NOT 324 [PART H PHASE 17.7 +323] OE175.signature = '';",
+      ">>NOT 325 [PART H PHASE 17.7 +324] OE175.render();"
+    ],
+    "also": [
+      "OWNED_EQUIPPED_ENABLED",
+      "OE175",
+      "oe175-on",
+      "oe175Equipped",
+      "oe175Owned"
+    ]
+  },
+  "17.6": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "HAND_SLOTS_ENABLED",
+      "HS176",
+      "hs176-on"
+    ]
+  },
+  "17.7": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "ARMOUR_TYPE_ENABLED",
+      "AR177",
+      "ar177-on",
+      "ar177Armour",
+      "f_armour177"
+    ]
+  },
+  "17.8": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 13 [PART H PHASE 17.9 +12] // Reads unit 17.8's RA178.last for what was called (soft: without 17.8 it still asks Hit or Mis",
+      ">>NOT 30 [PART H PHASE 17.9 +29] const last = (typeof RA178 === 'object' && RA178) ? RA178.last : null;",
+      ">>NOT 176 [PART H PHASE 17.9 +175] if(typeof RA178 === 'object' && RA178) RA178.last = null;"
+    ],
+    "also": [
+      "RAISES_ENABLED",
+      "RA178",
+      "ra178-on"
+    ]
+  },
+  "17.9": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "HIT_OR_MISS_ENABLED",
+      "HM179",
+      "hm179-on",
+      "hm179Ask",
+      "hm179Next"
+    ]
+  },
+  "17.10": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "RANGED_IN_LIST_ENABLED",
+      "RG1710",
+      "rg1710-on"
+    ]
+  }
+}
