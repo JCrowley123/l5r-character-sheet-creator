@@ -61,8 +61,12 @@ async function open(browser, opts) {
 }
 const press = async (page, phone, selector) => { const b = page.locator(selector).first(); await b.scrollIntoViewIfNeeded(); if (phone) await b.tap(); else await b.click(); await settle(page); };
 // The row as a player opens it: "Reduce damage by 10", then 25 typed.
+// Phase 17 (Part H), unit 17.11 (release 17b), a declared conditional: with the Wounds window in the build, "Reduce
+// damage by 10" opens that window instead of this row. The row itself is unchanged and is reached through the seam
+// (WD1711.showOldRow). Without 17.11 the button is pressed exactly as before.
 async function openRow(page, phone) {
-  await press(page, phone, '#voidSpendButtons button[data-void="damage"]');
+  if (await page.evaluate(() => !!(window.__L5R_TEST__.WD1711 && window.__L5R_TEST__.WD1711.installed))) { await page.evaluate(() => window.__L5R_TEST__.WD1711.showOldRow()); await settle(page); }
+  else await press(page, phone, '#voidSpendButtons button[data-void="damage"]');
   await page.fill('#voidDamageInput', '25');
   await settle(page);
   return page.evaluate(() => window.DRH.measure());

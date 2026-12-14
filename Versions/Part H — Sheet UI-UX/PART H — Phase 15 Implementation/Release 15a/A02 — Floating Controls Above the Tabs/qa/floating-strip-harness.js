@@ -180,6 +180,9 @@ async function session(browser, opts, body) {
 
       // Combat's Wounds +: the dice used to lie over it at the end of the page.
       await tabs(page, 'play'); await go(page, 'Combat');
+      // Phase 17 (Part H), unit 17.12 (release 17b), a declared conditional: with the wound log in the build the sheet's own
+      // -, slider and + sit behind its "Adjust total" link, so it is opened first. Without 17.12 nothing changes.
+      await page.evaluate(() => { const W = window.__L5R_TEST__.WL1712; if (W && W.installed) W.adjust(true); });
       await page.evaluate(() => { const b = document.getElementById('woundStepUp'); b.scrollIntoView({block: 'end'}); window.__fc.scroll('end'); });
       await settle(page);
       const before = await page.evaluate(() => window.__L5R_TEST__ && document.getElementById('woundStepUp') ? window.__fc.hits(document.getElementById('woundStepUp')) : null);

@@ -39,3 +39,7 @@ With nothing later present, the rebuild is exactly A20 on A19 revision 1: 17,716
 longer drawn. While 17.1 is installed (`AC171.installed`), this unit's harness measures the row against the Actions
 card's Void section (`#ac171Actions .ac171-void`) instead of `.void-panel`; every check and bound is unchanged, and
 without 17.1 it runs exactly as before. Declared in 17.1's `ROLLBACK.md`.
+
+## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
+
+- `qa/damage-row-harness.js`, `openRow()`: with unit 17.11 (the Wounds window) in the build, the row is opened through the seam (`WD1711.showOldRow()`) instead of the button, which now opens the Wounds window; the row's measurements are unchanged. Without 17.11 as before. Counts unchanged.

@@ -157,10 +157,15 @@ async function main() {
 
     await section('IS-SAFE', async () => {
       await setup(page);
-      const before = await page.evaluate(() => JSON.stringify(window.__L5R_TEST__.collectData()));
+      // Phase 17 (Part H), unit 17.14 (release 17b), a declared conditional: with the fight kept, the save carries the fight
+      // itself under its own key (fight1714: the Round, its ledger and stance) while In a fight is ticked, and this roll is
+      // part of that Round. That one key is set aside; everything else must still be unchanged. Without 17.14 as before.
+      const saved = () => page.evaluate(() => { const T = window.__L5R_TEST__, d = T.collectData();
+        if (T.FK1714 && T.FK1714.installed) delete d[T.FK1714.KEY]; return JSON.stringify(d); });
+      const before = await saved();
       await dice(page, [4, 4, 4, 4, 4, 4]);
       await rollInitiative(page);
-      check('IS-NOTHING-SAVED', await page.evaluate(() => JSON.stringify(window.__L5R_TEST__.collectData())) === before);
+      check('IS-NOTHING-SAVED', await saved() === before);
       check('IS-PLAY-VISIBLE', await page.evaluate(async () => { window.__L5R_CAROUSEL__?.goToTab?.('Combat'); await window.__L5R_CAROUSEL__?.whenSettled?.();
         document.getElementById('armorTnDetails').open = true;
         const l = document.getElementById('is4535Line'); return !!l && l.getClientRects().length > 0 && !document.getElementById('is4535Input').disabled; }));

@@ -30,3 +30,7 @@ Switching it off instead: set `FLOATING_STRIP_ENABLED = false`. No class is set,
 - **Reads a class of Phase 11.3 (Part K), the app bar:** `ab113-top` / `ab113-bottom` and `--ab113-h`, only to add the app bar's height when it sits at the bottom and to cap the Quick Access panel's height under it. Without the app bar the classes are absent and the defaults apply. Declared here; the app bar does not depend on A02.
 - **A01:** none either way. A01 can be removed with A02 kept (proved: the A01-removed build passes A02's 23 checks), and A02 with A01 kept.
 - **Nothing depends on A02.** No later unit may call `FC15` or read `fc15-on` or the `--fc15-*` properties without declaring it here first. The Combat tab plan's "Rest in the floating action strip" (roadmap) assumed revision 1's band; it now needs its own home and must not reuse A02 without declaring it.
+
+## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
+
+- `qa/floating-strip-harness.js`, `COMBAT-WOUND-PLUS-REACHABLE`: with unit 17.12 (the wound log) in the build, Wounds + sits behind "Adjust total", so the harness opens it (`WL1712.adjust(true)`) before measuring that the floating controls leave + reachable. Without 17.12 nothing changes. Counts unchanged.

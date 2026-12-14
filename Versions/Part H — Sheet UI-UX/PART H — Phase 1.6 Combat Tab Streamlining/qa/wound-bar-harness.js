@@ -156,6 +156,9 @@ async function main() {
   check('slider mirrors the number box', s7.slider, campaignWounds ? '17' : '7');
   check('current segment aria-label is not colour-only', s7.aria, 'Grazed — TN of all rolls +5');
 
+  // Phase 17 (Part H), unit 17.12 (release 17b), a declared conditional: with the wound log in the build the sheet's own
+  // -, slider and + sit behind its "Adjust total" link, so it is opened first. Without 17.12 nothing changes.
+  await page.evaluate(() => { const W = window.__L5R_TEST__.WL1712; if (W && W.installed) W.adjust(true); });
   await page.click('#woundStepUp');
   await page.waitForTimeout(30);
   const afterStep = await page.evaluate(() => ({

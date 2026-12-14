@@ -149,6 +149,15 @@ SECTIONS['16.2'] = async (b, sheet, check) => {
       await tab(p, 'Skills');
       await p.evaluate(() => { const d = document.getElementById('armorTnDetails'); if (d) d.open = false; if (document.activeElement) document.activeElement.blur(); });
       await p.locator(`.sh161-s[data-stat="${stat}"]`).click();
+      // Phase 17 (Part H), unit 17.11 (release 17b), a declared conditional: with the Wounds window in the build, Wounds
+      // opens that window over the page you are on (Skills here) instead of turning to Combat. Without 17.11 as before.
+      if (stat === 'wounds' && await p.evaluate(() => !!(window.__L5R_TEST__.WD1711 && window.__L5R_TEST__.WD1711.installed))) {
+        const on = await p.waitForFunction(() => getComputedStyle(document.getElementById('stanceInfoOverlay')).display !== 'none', null, {timeout: 6000}).then(() => true, () => false);
+        const w = await p.evaluate(() => ({tab: window.__L5R_CAROUSEL__.getActiveTab().label, title: document.getElementById('stanceInfoTitle').textContent}));
+        await p.evaluate(() => document.getElementById('stanceInfoClose').click());
+        check(`TS162-${D}-${id}`, on && w.tab === 'Skills' && w.title === 'Wounds', w);
+        continue;
+      }
       await p.waitForFunction(pg => window.__L5R_CAROUSEL__.getActiveTab().label === pg, page, {timeout: 6000}).catch(() => {});
       await p.waitForFunction(() => document.activeElement && document.activeElement !== document.body && !document.activeElement.closest('#sh161Header'), null, {timeout: 6000}).catch(() => {});
       const r = await p.evaluate(() => { const a = document.activeElement; const t = window.__L5R_CAROUSEL__.getActiveTab();

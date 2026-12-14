@@ -100,3 +100,7 @@ figure of **227** (this phase added 13 new ids and removed one — `woundTrack`
 If a restored build's `element_id_count` or seam key count lands anywhere
 other than the "before" row above, a fragment copy was missed — recheck the
 seven-file list.
+
+## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
+
+- `qa/wound-bar-harness.js`: with unit 17.12 (the wound log) in the build, the − slider + controls sit behind its "Adjust total" link, so the harness opens it (`WL1712.adjust(true)`) before pressing +. Without 17.12 nothing changes. Counts unchanged.

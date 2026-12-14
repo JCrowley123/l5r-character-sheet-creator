@@ -78,6 +78,13 @@ async function open(browser, opts) {
 }
 // A player's tap (phone) or click (laptop).
 const press = async (page, phone, selector) => { const b = page.locator(selector).first(); await b.scrollIntoViewIfNeeded(); if (phone) await b.tap(); else await b.click(); await settle(page); };
+// Phase 17 (Part H), unit 17.11 (release 17b), a declared conditional: with the Wounds window in the build, "Reduce
+// damage by 10" opens that window instead of this row. The row itself is unchanged and is reached through the seam
+// (WD1711.showOldRow). Without 17.11 the button is pressed exactly as before.
+const openDamageRow = async (page, phone) => {
+  if (await page.evaluate(() => !!(window.__L5R_TEST__.WD1711 && window.__L5R_TEST__.WD1711.installed))) { await page.evaluate(() => window.__L5R_TEST__.WD1711.showOldRow()); await settle(page); }
+  else await press(page, phone, '#voidSpendButtons button[data-void="damage"]');
+};
 const spend = (page, phone, key) => press(page, phone, `#voidSpendButtons button[data-void="${key}"]`);
 // Without the unit there is no button: nothing is pressed, and the checks then read the values as they are.
 const undo = async (page, phone) => { if (await page.locator('#vu15Line button').count()) await press(page, phone, '#vu15Line button'); };
@@ -202,7 +209,7 @@ async function intimidation(page, phone, {roll = true, voidOnRoll = false} = {})
       // Revision 1 (the owner's device round, 19 November 2026): Touch of the Void's own save, rolled, keeps Undo.
       await check('VU-TOUCH-SAVE-KEEPS-UNDO-PHONE', async () => {
         await fresh(page, P, true);
-        await press(page, P, '#voidSpendButtons button[data-void="damage"]');
+        await openDamageRow(page, P);
         await page.fill('#voidDamageInput', '25');
         await press(page, P, '#voidDamageApply');
         const touch = await rollTouch(page, P);
@@ -277,7 +284,7 @@ async function intimidation(page, phone, {roll = true, voidOnRoll = false} = {})
       });
       await check('VU-DAMAGE-UNDO-DESKTOP', async () => {
         await fresh(page, P, true);
-        await press(page, P, '#voidSpendButtons button[data-void="damage"]');
+        await openDamageRow(page, P);
         await page.fill('#voidDamageInput', '25');
         await press(page, P, '#voidDamageApply');
         await cancelTouch(page, P);

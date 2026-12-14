@@ -37,3 +37,7 @@ With nothing later present, the rebuild is exactly A08 (G5 as live): 17,685,928 
 - **The round tracker (Part C P1) — soft.** Only for putting the Round's Void entries back.
 - **The roll preview (Part G Phase 3) and the roll result window — soft.** Read only: a preview being open, and a roll being made.
 - **A08 and every other 15a unit — none.** Nothing depends on this unit.
+
+## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
+
+- `qa/void-spend-undo-harness.js`, `VU-TOUCH-SAVE-KEEPS-UNDO-PHONE` and `VU-DAMAGE-UNDO-DESKTOP`: with unit 17.11 (the Wounds window) in the build, "Reduce damage by 10" opens that window, so these two checks open the old damage row through the seam (`WD1711.showOldRow()`); the row and this unit's Undo are unchanged. Without 17.11 the button is pressed as before. Counts unchanged.
