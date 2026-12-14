@@ -17,8 +17,14 @@ REPO = V.parent
 P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — Phase 0 Source Reorganization for Maintainability'
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
 units = [u for u in U if u.get('release') == '17a']   # 17.1-17.10, in chain order
+# --r17b: release 17b's device round (14 December 2026): claude/p17-11 ... claude/p17-14, each holding 17.1 to 17.n of
+# the whole chain (17a's ten and 17b's four), checked against stages.json's stage n. 17a's branches are left as they were.
+R17B = '--r17b' in sys.argv
+chain = list(U) if R17B else units
+if R17B:
+    units = [u for u in U if u.get('release') == '17b']
 REV1 = '--rev1' in sys.argv
-PREFIX, ROUND = ('claude/p17r-', 'the 17a revision 1 device check') if REV1 else ('claude/p17-', 'the 17a device round')
+PREFIX, ROUND = ('claude/p17r-', 'the 17a revision 1 device check') if REV1 else ('claude/p17-', 'the 17b device round' if R17B else 'the 17a device round')
 branches = [PREFIX + u['id'].split('.')[1] for u in units]
 only = None
 if '--only' in sys.argv:
@@ -47,14 +53,15 @@ if '--push' in sys.argv:
 
 head = git('rev-parse', 'HEAD')
 tmp = Path(tempfile.mkdtemp(prefix='p17-previews-'))
-for n, (u, b) in enumerate(zip(units, branches), 1):
+for u, b in zip(units, branches):
+    n = chain.index(u) + 1
     if only and u['id'] not in only:
         continue
     wt = tmp / ('wt' + str(n))
     git('worktree', 'add', '--force', '-B', b, str(wt), head)
     try:
         p0 = wt / P0_REL
-        for later in reversed(units[n:]):
+        for later in reversed(chain[n:]):
             r = subprocess.run([sys.executable, '-B', str(PHASE_DIR / later['folder'] / 'qa' / 'remove-phase.py'), str(p0)],
                                capture_output=True, text=True, encoding='utf-8')
             assert r.returncode == 0, (later['id'], r.stdout, r.stderr)
@@ -63,7 +70,7 @@ for n, (u, b) in enumerate(zip(units, branches), 1):
         got = hashlib.sha256((p0 / 'l5r-character-sheet.html').read_bytes()).hexdigest()
         want = stages[n]['sha256']
         assert stages[n]['after'] == u['id'] and got == want, (u['id'], got, want)
-        if n < len(units):
+        if n < len(chain):
             git('add', '-A', str(P0_REL), cwd=wt)
             git('commit', '-q', '-m', f"Phase 17 (Part H) preview for {ROUND}: units 17.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
         print(b, git('rev-parse', '--short', 'HEAD', cwd=wt), got[:12], '->', 'https://' + alias(b) + '.l5r-character-sheet-creator.pages.dev/')
