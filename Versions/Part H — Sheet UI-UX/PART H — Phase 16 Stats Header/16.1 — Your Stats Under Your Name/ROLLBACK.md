@@ -49,3 +49,8 @@ Asked for after the device round (all checks passed; the owner commented on the 
 - **Long names (card 2, "C. Both" chosen):** the name shrinks in half-pixel steps until it fits, never below 75% (`SH161.NAME_FLOOR`), and only then ends in "…". It is refitted when its text changes (a MutationObserver on `#headerName`) and when its place changes width (a ResizeObserver; turning the phone, or Save leaving the row). Only the name's own inline font size is written. With unit 16.10 (Save in the ⋯ menu) a phone fits about 26 letters; this unit alone, about 19.
 
 Options not chosen for long names, kept with their pros and cons in the phase README: A (shrink only), B (Save into ⋯ only), D (wrap to two lines), E (the name on its own line).
+
+## Later dependants: Phase 17 (Part H), release 17b (14 December 2026)
+
+- **Unit 17.13 (Phase 17 (Part H), Rest) depends on this unit** (hard): the Rest button goes into `SH161.stats` (phone) or after it in `SH161.band` (laptop), re-placed on each `SH161.onRender`, with its "in a fight" note in `SH161.wrap`; without the header it installs nothing. Remove it first (the removal chain does).
+- **Unit 17.11 (Phase 17 (Part H), the Wounds window)** soft: it gives `SH161.cells.wounds` an `aria-description`; without the header the Wounds window still opens from its own buttons.

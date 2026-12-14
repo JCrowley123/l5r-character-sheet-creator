@@ -46,3 +46,7 @@ Release 15a A16 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Rele
 **A later unit now reads this release.** Release 15b B14 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B14 — Jigoku's Total, Then Its Arithmetic/`) wraps `TR4524.modifiers` and `TR4524.refresh` to word Jigoku's total first ("+8 to total — Taint Rank 4 × 2 (Lost)"; "Adding +8 — Taint Rank 4 × 2 (Lost)."). The figures are this release's own. This release's remover matches `TR4524` as its surface, so it refuses while B14 is present: **remove B14 first**; the removal chain does this in order.
 
 **Declared fixture correction.** `qa/spirit-realms-harness.js` is conditional on B14: while `JK15` is on the seam, `TR-JIGOKU-LOST` and `TR-LOST-TICK` expect B14's card line. It has the same ids and count, and with B14 removed every line runs as before.
+
+## Later dependants: Phase 17 (Part H), release 17b (14 December 2026)
+
+- **Unit 17.13 (Phase 17 (Part H), Rest)** soft: it reads `TR4524.first('Yume-do')` to offer a short rest (4 hours, Void Points only). Without this release Rest offers the night's rest only.

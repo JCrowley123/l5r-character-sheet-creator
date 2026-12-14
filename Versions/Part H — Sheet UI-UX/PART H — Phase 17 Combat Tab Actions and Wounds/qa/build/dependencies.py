@@ -16,7 +16,7 @@ for u in U:
         if '*' in name or ' ' in name or not re.fullmatch(r'[A-Za-z0-9_-]+', name) or name in also: continue
         also.append(name)
     args = [sys.executable, '-B', 'qa/feature-dependencies.py', u['js'], 'PART H PHASE ' + u['id']] + (['--also'] + also if also else [])
-    r = subprocess.run(args, capture_output=True, text=True, encoding='utf-8', cwd=P0)
+    r = subprocess.run(args, capture_output=True, text=True, encoding='utf-8', errors='replace', cwd=P0)
     nots = [re.sub(r'\s+', ' ', l.strip()) for l in r.stdout.splitlines() if l.lstrip().startswith('>>NOT')]
     print('== ' + u['id'] + ' exit ' + str(r.returncode) + ', ' + str(len(nots)) + ' line(s) outside its blocks (names: ' + ', '.join(also) + ')', flush=True)
     for l in nots: print('   ' + l[:240])

@@ -113,7 +113,7 @@ before. None is relaxed.
    checks='phone 390 × 844 on the Mirumoto Kenji (Void 2)',
    names='the `ra178-*` classes; the provider id `"raises"`; `RA178.last`, `context.raises178`', trunk='`#ring_void`, `ROLL_KINDS`, `#rollPreviewBody`',
    needs=['Feature 4.5.15 (Part I), the roll declaration registry (`RD4515`): without it this unit installs nothing.'],
-   needed_by=['17.9 reads `RA178.last` (guarded): without 17.8 the result shows Hit or Miss with no Raises line.'],
+   needed_by=['17.9 reads `RA178.last` (guarded): without 17.8 the result shows Hit or Miss with no Raises line.', '17.14 (release 17b) keeps `RA178.last`\'s called Raises with a kept fight and puts them back (guarded): without 17.8 the fight is kept without them.'],
    extra="""## Checks in other phases' harnesses made conditional on this unit (declared)
 
 Each asks the seam whether this unit is installed (`window.__L5R_TEST__.RA178`); if not, it runs exactly as before. None
@@ -137,6 +137,39 @@ providers already are.
    checks='phone 390 × 844 on the Mirumoto Kenji, holding the Yumi',
    names='the `rg1710-*` classes', trunk='`weaponUsesAmmo()`, `getRowArrowType()`, `arrowFromEquipLabel()`, `#equipTable`, `getCurrentStance()`, `performWeaponAttack()`',
    needs=['17.1 (`AC171`): without it this unit installs nothing.'], needed_by=[]),
+ '17.11': dict(card='round 1 cards 12 (Take damage) and 13 (Heal)',
+   sees="Two buttons in the Combat page's Wounds section, Take damage and Heal (44 px high). Each opens the Wounds window (the sheet's information window, \"Wounds\", with \"N of 38 · Level\" under it) on its own tab. Take damage: type the damage rolled; your armour's Reduction comes off (\"− Reduction 3 = 9 Wounds\"), a Void Point is offered (\"Spend a Void Point: 10 fewer\", greyed with the reason when you cannot), the Wound track shows where you are and where the hit leaves you, a hit past the track's end says it would kill you (with Great Destiny's button when you have it), and \"Take 9 Wounds\" applies it. Heal: type how much (Medicine, a spell, a potion); under it a night's rest, \"Heals 7 (2 × Stamina 3 + Insight Rank 1)\" (Core p.84; Quick Healer counts Stamina two higher, Core p.152). Tapping Wounds in the header, or the Void card's Reduce damage by 10, opens the same window over the page you are on (Void ticked from the Void card).",
+   built="The window is drawn into the trunk's `#stanceInfoOverlay` through `populateInfoOverlay()`. Taking damage writes `#f_woundsTaken` and calls `renderWounds()` and `recalcAll()`; the Void Point goes through the trunk's own `canSpendVoid('damage')`, `consumeVoidPoint()` and, in a fight, `recordRoundSpend('void', 'damage')`. Every change is an entry (`WD1711.change`) passed to `WD1711.listeners` (unit 17.12's log listens); `WD1711.revert(entry)` takes one back, with `WD1711.reverters` per kind (a damage entry gives its Void Point back). It wraps the trunk's `toggleVoidDamageRow()` (showing the old damage row opens the window instead) and 16.2's `TS162.go` (the header's Wounds opens the window, no page turn). `WD1711.showOldRow()` shows the old row for older checks.",
+   checks='phone 390 × 844 and laptop 1440 × 1000 on the step 3 board\'s Mirumoto Kenji (38 Wounds, Reduction 3, Void Ring 2)',
+   names='`#wd1711Buttons`, `#wd1711OpenTake`, `#wd1711OpenHeal`, `#wd1711Damage`, `#wd1711Void`, `#wd1711Take`, `#wd1711Heal`, `#wd1711HealGo` and the `wd1711-*` classes; the API `WD1711.change`, `WD1711.revert`, `WD1711.listeners`, `WD1711.reverters`, `WD1711.nightLinks`, `WD1711.night`',
+   trunk='`#f_woundsTaken`, `#woundBar`, `.wound-section`, `renderWounds()`, `computeWoundThresholds()`, `WOUND_LEVELS`, `#f_armorRed`, `#f_insightRank`, `trait_stamina`, `#advList`, `canSpendVoid()`, `consumeVoidPoint()`, `recordRoundSpend()`, `getRoundSpend()`, `clearRoundSpend()`, `isCombatActive()`, `getCombatRound()`, `renderVoidPanel()`, `renderVoidPips()`, `toggleVoidDamageRow()` (wrapped), `populateInfoOverlay()`, `closeStanceInfo()`, `recalcAll()`, `setStatus()`',
+   needs=['16.1 (Part H) (`SH161`) and 16.2 (Part H) (`TS162`), soft: without them the header does not open the window; the buttons still do.', 'Feature 4.5.32 (Part I) (`DSX4532`), soft: the Great Destiny button.'],
+   needed_by=['17.12 (`WL1712`), 17.13 (`RS1713`): both install nothing without this unit.', 'Release 15a A19 and A19.1, Phase 16 16.2: their checks ask the seam whether this unit is in the build (declared changes).']),
+ '17.12': dict(card='round 1 cards 14 (the log) and 15 (Undo), with the owner\'s cap of 10 entries',
+   sees="Under Take damage and Heal, a Wound log: one line for each change, newest first, \"Round 2 · took 9 (12 − Reduction 3) → Hurt\" (the Round only in a fight). Undo on the latest line only (\"Only the latest entry can be undone.\"); undoing a hit that spent a Void Point gives the Void Point back. \"Adjust total\" (a link) opens today's −, slider and +; Done logs one line, \"total set to 11 (was 9)\". Back to no Wounds, the log keeps only the line that brought you there; the next Wound starts a new log. At most 10 lines. The slider and its − and + are no longer shown on screen (the printed sheet keeps them).",
+   built="Listens to unit 17.11's `WD1711.listeners` and keeps its own list (`WL1712.entries`, 10 at most); Undo calls `WD1711.revert()`. Adjust total shows the trunk's own `.wound-controls` (a class on `.wound-section`) and records one entry when it closes or before the next window change (it wraps `WD1711.open`). It wraps `applyData()` and `resetToBaseline()` so another character starts with an empty log. `WL1712.load(list)` is unit 17.14's way in.",
+   checks='phone 390 × 844 on the Mirumoto Kenji, and the print view',
+   names='`#wl1712Log`, `#wl1712Adjust`, `#wl1712Undo` and the `wl1712-*` classes; the API `WL1712.entries`, `WL1712.load`, `WL1712.clear`, `WL1712.adjust`',
+   trunk='`.wound-section`, `.wound-controls`, `#woundStepUp`, `#woundStepDown`, `#woundsTakenSlider`, `#f_woundsTaken`, `applyData()` and `resetToBaseline()` (wrapped)',
+   needs=['17.11 (`WD1711`): without it this unit installs nothing.'],
+   needed_by=['17.14 (`FK1714`), soft: without this unit the fight is kept without its log.', 'Phase 1.6 (Part H) and Release 15a A02: their checks open Adjust total first when this unit is in the build (declared changes).']),
+ '17.13': dict(card='round 1 cards 16 and 17, and round 2\'s icon',
+   sees="A Rest button in the header, drawn like Manage, with a small campfire (a flame over two crossed logs, 18 px) before the word. On a phone it sits at the end of the stats' second row, beside Void; on a laptop it comes after the stats. It opens the Rest window (the campfire at 24 px in its title, \"Nothing is spent until you press Rest\"): A night (8 hours) lists Wounds (healed 2 × Stamina + Insight Rank, as the Wounds window says), Void Points (back to your Void Ring), Spell slots (every used one back, Bonus slots too, for a caster) and Not reset (uses once a session, Luck for example, keep their own Reset buttons); Cancel and Rest 8 hours. With Touch of the Spirit Realms (Yume-do) a Short (4 hours) tab brings back Void Points only. After a rest: what it did, with Undo rest. While In a fight is ticked the button is greyed; a tap says \"Rest waits until the fight ends: untick In a fight first.\" under the header. The Wounds window's night's rest line ends \"Rest ›\".",
+   built="The button is placed in 16.1's `SH161.stats` (phone, grid column 3) or after it in `SH161.band` (laptop), again on each `SH161.onRender`. Wounds go through unit 17.11's `WD1711.change()` (kind `rest`, so unit 17.12 logs it and its Undo takes all of the rest back through `WD1711.reverters.rest`); Void Points and spell slots are written to the trunk's own fields (`void_current`, `spell_used_<element>`, `spell_bonus_used_shared`, `spell_bonus_used_visual_<element>`) and redrawn with `renderVoidPips()`, `renderAllSpellSlots()` and `renderVoidPanel()`.",
+   checks='phone 390 × 844 and laptop 1440 × 1000 on the Mirumoto Kenji (with Touch of the Spirit Realms, Yume-do, added for the short rest), and the dense test character (a caster) on a phone',
+   names='`#rs1713Rest`, `#rs1713Why`, `#rs1713Night`, `#rs1713Short`, `#rs1713Undo`, `#rs1713FromHeal` and the `rs1713-*` classes',
+   trunk='`#void_current`, `#ring_void`, `ring_<element>`, `SPELL_ELEMENTS`, `spell_used_<element>`, `spell_bonus_used_shared`, `spell_bonus_used_visual_<element>`, `renderVoidPips()`, `renderAllSpellSlots()`, `renderVoidPanel()`, `isCombatActive()`, `populateInfoOverlay()`, `#stanceInfoTitle`, `closeStanceInfo()`, `recalcAll()`, `setStatus()`',
+   needs=['17.11 (`WD1711`): without it this unit installs nothing.', '16.1 (Part H) (`SH161`): without the header this unit installs nothing.', 'Feature 4.5.24 (Part I) (`TR4524`), soft: the short rest.'],
+   needed_by=[]),
+ '17.14': dict(card='round 1 card 18',
+   sees="A fight survives the app closing or the page reloading. Opening the character again brings back the Round, the stance, Full Defense's bonus, the Void spent this Round, the Void effects waiting for a roll, In a fight, the wound log and the Raises called for the latest attack, with \"Your fight was kept\" at the top of the Combat page (\"Round 3, Defense stance, the Void you spent this Round and the wound log.\") and a ✕. The note goes on ✕, when the fight ends, or when another character is opened.",
+   built="It wraps `collectData()`, `applyData()` and `resetToBaseline()` (as 16.9 does for the picture): while In a fight is ticked, or while unit 17.12's log has lines, the save carries `fight1714` (version 1); the sheet's own autosave (Phase 11 (Part K)) writes it as you play. Loading a save with an active kept fight writes the trunk's own hidden fight fields back (`#combatRoundNumber`, `#combatRoundLedger`, `#combatStance`, `#fullDefenseBonus`, `#fullDefenseRound`, `#voidPendingEffects`, `#voidInitSkirmish`, `setCombatActive(true)`) and redraws. It also wraps `setCombatActive()` (the fight ending hides the note).",
+   checks='phone 390 × 844 on the Mirumoto Kenji: saved into the Characters list, the page reloaded, opened from the list',
+   names='`#fk1714Kept`, `#fk1714Close` and the `fk1714-*` classes; the save key `fight1714`',
+   trunk='`collectData()`, `applyData()`, `resetToBaseline()` and `setCombatActive()` (wrapped), `isCombatActive()`, `getCombatRound()`, `getRoundLedger()`, `getCurrentStance()`, `STANCE_LIBRARY`, the hidden fight fields above, `renderCombatRoundUI()`, `renderStanceTiles()`, `renderVoidPanel()`, `recalcAll()`',
+   needs=['17.12 (`WL1712`), soft: the wound log.', '17.8 (`RA178`), soft: the called Raises (kept in `RA178.last`; nothing on screen reads them after reopening until the duel).'],
+   needed_by=[],
+   extra="## The save key\n\nA save made with this unit may carry `fight1714`. Without the unit the sheet ignores it and loads the character as it did before (the fight is not brought back). A save from before this unit has no key and loads as today; nothing else in the save changed, so no save-format step (Phase 7 (Part J)) is needed.\n"),
 }
 
 # Revision 1 (13 December 2026, the 17a revision board, from the owner's device round; all ten cards approved as
@@ -193,7 +226,10 @@ for u in U:
     (folder / 'qa').mkdir(parents=True, exist_ok=True)
     name = u['folder'].split(' — ', 1)[1]
     harness = folder / 'qa' / (u['short'] + '-harness.cjs')
-    harness.write_bytes(HARNESS.format(id=u['id'], name=name, short=u['short']).encode('utf-8'))
+    text = HARNESS.format(id=u['id'], name=name, short=u['short'])
+    if u.get('release') == '17b':
+        text = text.replace('harness-core.cjs', 'harness-core-17b.cjs')
+    harness.write_bytes(text.encode('utf-8'))
     pins = folder / 'qa' / 'expected-checks.json'
     n = len(json.loads(pins.read_text(encoding='utf-8'))['checks']) if pins.is_file() else None
     files = [f for f in (u['js'], u['css']) if f]
@@ -201,7 +237,7 @@ for u in U:
     readme = f"""# {u['folder']}
 
 Phase 17 (Part H), the Combat tab (step 3 after Phase 15), unit {u['id']}: approved by the owner on 12 December 2026 (the step 3 board, {d['card']}).
-Release: 17a (actions). Marker `PART H PHASE {u['id']}`, switch `{u['switch']}`.
+Release: {'17b (wounds and rest)' if u.get('release') == '17b' else '17a (actions)'}. Marker `PART H PHASE {u['id']}`, switch `{u['switch']}`.
 
 ## What the player sees
 
@@ -215,7 +251,7 @@ Release: 17a (actions). Marker `PART H PHASE {u['id']}`, switch `{u['switch']}`.
 
 `qa/{u['short']}-harness.cjs` ({str(n) + ' checks' if n is not None else 'checks'}, pinned in `qa/expected-checks.json`), {d['checks']}. Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/{u['short']}-harness.cjs" [sheet.html]`. Checks marked `// guard` in
-`../qa/build/harness-core.cjs` must also pass with the unit removed.
+`../qa/build/{'harness-core-17b.cjs' if u.get('release') == '17b' else 'harness-core.cjs'}` must also pass with the unit removed.
 
 Removal proof, the device round and qualification follow the grouped QA process and are recorded in the phase README
 when run.
@@ -243,7 +279,7 @@ when run.
 |---|---|
 {rows}
 
-{'It adds the save field noted below and no storage key.' if u['id'] in ('17.5', '17.7') else 'It adds no save field and no storage key.'} Its names: `{u['switch']}`, `{u['tag']}`, `{u['cls']}`, {d['names']}.
+{'It adds the save field noted below and no storage key.' if u['id'] in ('17.5', '17.7') else 'It adds one top-level save key (`fight1714`, below) and no storage key.' if u['id'] == '17.14' else 'It adds no save field and no storage key.'} Its names: `{u['switch']}`, `{u['tag']}`, `{u['cls']}`, {d['names']}.
 
 ## How to remove it
 

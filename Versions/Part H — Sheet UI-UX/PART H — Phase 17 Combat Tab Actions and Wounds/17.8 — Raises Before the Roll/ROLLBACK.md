@@ -38,6 +38,7 @@ It adds no save field and no storage key. Its names: `RAISES_ENABLED`, `RA178`, 
 **Who depends on this unit:**
 
 - 17.9 reads `RA178.last` (guarded): without 17.8 the result shows Hit or Miss with no Raises line.
+- 17.14 (release 17b) keeps `RA178.last`'s called Raises with a kept fight and puts them back (guarded): without 17.8 the fight is kept without them.
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 

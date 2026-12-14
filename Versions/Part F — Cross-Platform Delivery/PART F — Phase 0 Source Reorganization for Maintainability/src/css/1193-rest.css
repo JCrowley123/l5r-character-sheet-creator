@@ -1,5 +1,5 @@
 /* PART H PHASE 17.13 — Phase 17, unit 17.13: Rest (the step 3 board, round 1 cards 16 and 17, and round 2's icon).
-   The header button is drawn like Manage (a ghost button, 34 px high, the same lettering) with a small campfire before
+   The header button is drawn like Manage (the same ghost button, as round 2's card copied it) with a small campfire before
    the word. Phone: the stats grid's third column, on Void's row. Laptop: after the stats. Greyed while In a fight is
    ticked. The Rest window uses the sheet's information window in the Wounds window's materials. Every rule waits for
    body.rs1713-on. Screen only. */
@@ -7,10 +7,8 @@ html body.rs1713-on #rs1713Rest.rs1713-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 34px;
-  padding: 4px 12px 4px 10px;
-  font-size: .8rem;
-  letter-spacing: .06em;
+  padding-left: 10px;
+  padding-right: 12px;
   white-space: nowrap;
   flex: none;
   align-self: center;

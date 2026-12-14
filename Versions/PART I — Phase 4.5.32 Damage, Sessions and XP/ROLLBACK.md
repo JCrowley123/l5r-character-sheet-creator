@@ -70,3 +70,7 @@ Release 15a A11 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Rele
 ## Release 15b B18.1 — one size for Reset (26 November 2026)
 
 **A later unit now styles this release's buttons.** Release 15b B18.1 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Release 15b/B18.1 — One Size for Reset/`) gives Great Destiny's, Dark Fate's and Haunted's buttons (`.dsx4532-btn`) the one Reset size the owner approved (28 px tall, capitals, .78rem; round 2 of B18, 25 November 2026), from its stylesheet under `body.rs15-on`. It calls nothing here. This release's remover finds `dsx4532-btn` in B18.1's stylesheet, so it refuses while B18.1 is present: **remove B18.1 first**; the removal chain does this in order.
+
+## Later dependants: Phase 17 (Part H), release 17b (14 December 2026)
+
+- **Unit 17.11 (Phase 17 (Part H), the Wounds window)** soft: when a hit would kill and Great Destiny is unused, the Wounds window offers its button, which calls `DSX4532.useDestiny()`. Without this release the window only says the hit would kill you.

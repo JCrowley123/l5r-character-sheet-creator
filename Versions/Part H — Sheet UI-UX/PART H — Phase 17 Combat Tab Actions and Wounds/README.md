@@ -14,7 +14,9 @@ from `main` after Phase 16 went live.
   17:27-21:54Z: every stage passed the first time, no failure allowed; "Qualification" below). **Live, 13 December
   2026** on the owner's word ("put 17a live now"): `main` fast-forwarded to `38abbab2`; production 7,804/7,804, smoke
   22/22 ("Production" below).
-- **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): not started.**
+- **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): built and checked,
+  14 December 2026**, on branch `claude/p17-release-17b-cf0a4e` ("Release 17b", at the end). Nothing is on `main`; the
+  device round waits for the owner's word.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -413,3 +415,49 @@ smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
 
 The ledger, the roadmap and `Versions/CLAUDE.md` took these records on 13 December 2026, on the owner's word
 ("Update records"), and they reached `main` with them.
+
+## Release 17b (units 17.11 to 17.14), built 14 December 2026
+
+Branch `claude/p17-release-17b-cf0a4e`, cut from `main` at `618a1899` (17a live, build `6f47ff28`). Built as 17a was:
+each unit has its own fragment under Phase 0's `src/sheet/` (with its stylesheet), marker `PART H PHASE 17.1x`, switch,
+body class, guarded seam block, harness with pinned `expected-checks.json`, `ROLLBACK.md`, remover and removal chain
+registry entry. Its checks live in `qa/build/harness-core-17b.cjs` (17a's `harness-core.cjs` is kept as it was
+qualified). Build **`7e069ceb94732ba3624f6d6026f7e204bfe157e3a787896a812f370df4de8bd5`**, 18,205,745 bytes.
+
+### The units (release 17b)
+
+| Unit | What the player sees | Own checks |
+|---|---|---|
+| [17.11](17.11%20—%20The%20Wounds%20Window/) The Wounds window | Take damage and Heal buttons in the Wounds section open the Wounds window ("N of 38 · Level"). Take damage: type the damage; Reduction comes off, a Void Point is offered (10 fewer, once a Round in a fight, greyed with the reason), the track shows where the hit leaves you, a hit past the end says it would kill you (with Great Destiny's button when you have it). Heal: type how much; a night's rest under it, "Heals 7 (2 × Stamina 3 + Insight Rank 1)". Wounds in the header and the Void card's Reduce damage by 10 open the same window over the page you are on | 18 |
+| [17.12](17.12%20—%20The%20Wound%20Log/) The wound log | Under the buttons, newest first: "Round 2 · took 9 (12 − Reduction 3) → Hurt". Undo on the latest line only (gives back a Void Point it spent). "Adjust total" opens today's −, slider and +, logged as one line on Done. Back to no Wounds it keeps only the line that brought you there; at most 10 lines. The slider is no longer shown on screen (print keeps it) | 16 |
+| [17.13](17.13%20—%20Rest/) Rest | A Rest button in the header with an 18 px campfire, drawn like Manage (phone: end of the stats' second row, beside Void; laptop: after the stats). The Rest window (campfire in its title) says what a night (8 hours) brings back before anything is spent: Wounds, Void Points, every used spell slot (Bonus too), and what is not reset; Cancel and Rest 8 hours; Undo rest straight afterwards. A Short (4 hours) tab, Void Points only, with Touch of the Spirit Realms (Yume-do). Greyed in a fight; a tap says why | 22 |
+| [17.14](17.14%20—%20The%20Fight%20Kept/) The fight kept | Close the app or reload in a fight: opening the character brings back the Round, stance, Full Defense, the Void spent this Round, In a fight, the wound log and the called Raises, with "Your fight was kept" and a ✕ at the top of Combat | 15 |
+
+Dependencies, declared in both units' `ROLLBACK.md`: 17.12 and 17.13 need 17.11 (hard); 17.13 needs 16.1's header
+(hard); 17.11 wraps 16.2's `TS162.go` (soft) and offers 4.5.32's Great Destiny (soft); 17.13 reads 4.5.24's Yume-do
+(soft); 17.14 keeps 17.12's log and 17.8's called Raises (both soft). 16.1's, 16.2's, 4.5.24's, 4.5.32's and 17.8's
+`ROLLBACK.md` files name them.
+
+### Where the build differs from the kickoff (to confirm at the device round)
+
+1. **No Phase 7 (Part J) format step for the kept fight** (unit 17.14). The kickoff says "with a format step for old
+   saves". The save gains one optional key, `fight1714`, written only while In a fight is ticked or the log has lines; a
+   save from before 17b has no key and loads exactly as today, so a format step would have nothing to change (16.9's
+   picture key set the same precedent). Phase 7's chain is unchanged.
+2. **The kept called Raises come back but are not shown** (17.14): the attack's result window is not kept, so after
+   reopening nothing on screen reads them; they are there for the duel (FT-53).
+3. **Back to no Wounds, the log keeps the line that brought you there** (17.12), with its Undo, so a heal to zero can
+   still be taken back; the next Wound starts a new log. The kickoff says it "clears itself".
+4. **Adjust total is one line on Done** (or before the next Take damage or Heal), "total set to 11 (was 9)", not one
+   line per tap of − or +.
+5. **A hit past the track's end says it would kill you** and the Wounds stop at the track's last box (38 for Earth 2).
+6. **Rest gives back the shared Bonus slots too** (Core p.163: slots are a day's casting) and **counts Quick Healer**
+   (Stamina two higher for recovering Wounds, Core p.152), in the Heal tab's line and the Rest window alike.
+7. **A rest is also a line in the wound log** ("a night’s rest: healed 7"), whose Undo puts back the Void Points and
+   spell slots as well as the Wounds. The Rest window's own Undo rest does the same straight afterwards.
+8. **The Short (4 hours) tab shows only with Touch of the Spirit Realms (Yume-do)**; without it the Rest window has
+   the night alone.
+9. **Opening a save that kept a log but no fight** brings back the log only, with no note.
+10. **Wounds in the header opens the window where you are** (no turn to Combat); the other stats still turn the page.
+11. **The Rest button is the same ghost button round 2's card copied from Manage** (its class, not its ID), so on a
+    phone its lettering is the sheet's own button size rather than Manage's smaller phone size.

@@ -471,6 +471,16 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999999209-feat-hit-or-miss.js"),
     Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.10 — Ranged in the List",
             fragment="src/sheet/209.9999999999999999999999210-feat-ranged-in-list.js"),
+    # Phase 17 (Part H), release 17b: 17.12 and 17.13 depend on 17.11; 17.13 on 16.1 (Part H) too; 17.14 uses 17.12 and
+    # 17.8 softly.
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.11 — The Wounds Window",
+            fragment="src/sheet/209.9999999999999999999999211-feat-wounds-window.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.12 — The Wound Log",
+            fragment="src/sheet/209.9999999999999999999999212-feat-wound-log.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.13 — Rest",
+            fragment="src/sheet/209.9999999999999999999999213-feat-rest.js"),
+    Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.14 — The Fight Kept",
+            fragment="src/sheet/209.9999999999999999999999214-feat-fight-kept.js"),
 )
 
 

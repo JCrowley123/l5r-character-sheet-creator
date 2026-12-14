@@ -35,3 +35,7 @@ It adds no save field and no storage key. Its names: `STAT_TAP_ENABLED`, `TS162`
 **Who depends on this unit:**
 
 - None.
+
+## Later dependants: Phase 17 (Part H), release 17b (14 December 2026)
+
+- **Unit 17.11 (Phase 17 (Part H), the Wounds window)** soft: it wraps `TS162.go` so that tapping Wounds opens the Wounds window over the page you are on instead of turning to Combat. Without this unit the window still opens from its own buttons. This unit's own check of the Wounds tap (TS162-PHONE-WOUNDS / -LAPTOP-WOUNDS) asks the seam whether 17.11 is installed (declared there).
