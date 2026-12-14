@@ -20,7 +20,8 @@ from `main` after Phase 16 went live.
   check 32 Fail; Accept 17.11, Revise 17.12, 17.13 and 17.14 ("Device round results (release 17b)"). **Revision
   board published 14 December** (five cards, "Revision board (release 17b), round 1"): **cards 1 to 4 answered as
   recommended; card 5 answered later the same day, also as recommended.** Revision 1 is built on
-  `codex/p17-17b-rev1` and awaits the device re-check. Release 17a remains live.
+  `codex/p17-17b-rev1` and passed the device re-check on 14 December. **All four 17b units accepted.**
+  Qualification is pending. Release 17a remains live.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -728,7 +729,7 @@ qualification and going live await the owner’s decisions.
 1,100, 1,180, 1,280 and 1,440. No sideways scroll, clipped rows, dialogs or page errors. On the phone the three
 tabs measured 124, 83 and 83 px in one row, 40 px high. The Log window with three entries and Adjust total open
 measured 350 × 434 px. Each of the Kuni’s example lines fitted on one line. The test used Chromium emulation.
-The iPhone Safari and laptop Edge checks remain open.
+The owner’s results on iPhone Safari and laptop Edge follow below.
 
 **Evidence.** [Revision results](qa/build/17b-revision-1/) include the original character switch, the failing
 autosave check, the final check logs, measurements and per-file suite results. Import JSON in Characters was also
@@ -738,8 +739,25 @@ import sequence and remains outside these revisions.
 ### Device re-check of the revisions (release 17b)
 
 The [24-row checklist](DEVICE-CHECKS-17B-REVISION-1.md) compares each revised stage with its original 17b preview.
-17.12 stops before Rest. 17.13 stops before keeping a fight on reload. 17.14 includes the whole group. The checklist
-is ready for publication as a Claude Doc. No device results or decisions have been entered.
+17.12 stops before Rest. 17.13 stops before keeping a fight on reload. 17.14 includes the whole group.
+
+**Device results, 14 December 2026.** The owner returned the completed interactive checklist in this chat.
+All 47 applicable device checks passed, including both optional Rest checks on both devices. The owner
+marked the laptop cell for the iPhone-only row 3 "Not run" as requested. There were no comments.
+
+| Unit | iPhone Safari | Laptop Edge | Decision |
+|---|---|---|---|
+| 17.12 The wound log | 9/9 | 8/8 applicable | Accept |
+| 17.13 Rest | 7/7 | 7/7 | Accept |
+| 17.14 The fight kept | 8/8 | 8/8 | Accept |
+
+The original round’s failed check 32 is resolved on both devices. In rows 17–24, the Shugenja opened
+out of combat at Round 1 and stayed that way. Kenji retained his own Round 3, Defense stance, 7 Wounds,
+Void spend and log. The owner also confirmed reload, Import JSON and Create New Character.
+The separate crash involving the older import sequence remains an open observation.
+
+The owner already accepted 17.11 in the first round. All four units now have device acceptance.
+The next decision is whether to begin qualification. Deploying to production is a separate decision.
 
 Only the three new preview branches were pushed, with the owner’s approval. The remote `main` stayed at
 `618a1899`. Each served page matched the verified stage plus the 6,777-byte deployment header, with exactly
@@ -758,4 +776,4 @@ all three files and export at 390 and 1,440 px. The form does not sync between d
 
 **Codex usage.** Account-wide readings on 14 December 2026, separate from Claude usage. GPT-6 Codex, effort setting
 unavailable. At 15:51 UTC the five-hour meter showed 1% used and the weekly meter 79%. Before the older run at
-16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. At 18:18 UTC after preview verification they showed 69% and 89%. Other sessions can contribute to these readings.
+16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. At 18:18 UTC after preview verification they showed 69% and 89%. At 19:15 UTC when recording the owner’s results, the readings were 90% and 92%. Other sessions can contribute to these readings.
