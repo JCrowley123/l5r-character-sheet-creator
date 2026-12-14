@@ -19,8 +19,8 @@ from `main` after Phase 16 went live.
   **Device round done 14 December 2026** (17.9's Feint check fixed first): 31 of 32 checks Pass on both devices,
   check 32 Fail; Accept 17.11, Revise 17.12, 17.13 and 17.14 ("Device round results (release 17b)"). **Revision
   board published 14 December** (five cards, "Revision board (release 17b), round 1"): **cards 1 to 4 answered as
-  recommended; card 5 answered later the same day, also as recommended.** Nothing is built: building waits for the
-  owner's word after the weekly reset.
+  recommended; card 5 answered later the same day, also as recommended.** Revision 1 is built on
+  `codex/p17-17b-rev1` and awaits the device re-check. Release 17a remains live.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -661,3 +661,86 @@ pictures, 5 answer sets.
 - **Importing a file into a character that is already saved, then opening it from the Characters list, crashed the
   test browser's page.** The same happens on 17a as live (`6f47ff28`), so it predates 17b; 17.14's checks avoid it.
   It may be the test browser only or a real fault; it wants its own look.
+
+### Revisions, round 1, built (release 17b)
+
+14 December 2026. Branch `codex/p17-17b-rev1` starts from `1d67e21a`. Application commit `1f0d9239` implements the
+five choices recorded above. The verified build is **`bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf`**,
+18,211,009 bytes. The original device round, comparisons and options remain above.
+
+| Cards | Unit | What changed |
+|---|---|---|
+| 1 | 17.11 and 17.12 | The Wounds window accepts another tab. 17.12 adds Log after Take damage and Heal. The Combat page keeps the track and its two buttons. Log shows the latest ten entries, newest first. Only the latest has Undo. |
+| 2 | 17.12 | Correct the total sits below the log. Adjust total moves the existing controls into the window. Done, switching tabs or closing the window records one changed total. The original controls return to the sheet for print. |
+| 3 and 4 | 17.13 | The preview and Rested summary give both counts, for example “Air 0 of 2 left → 2 of 2 · the others are already full” and “Void Points 2 of 3 left → 3 of 3”. Bonus uses its own count. The other-slots message is omitted when every pool changes. |
+| 5 | 17.14 | Characters, Import and New restore a valid active fight or start out of combat at Round 1 in Attack. They clear the Round ledger, Full Defense, pending Void effects, the initiative flag and called Raises. A log alone returns without a fight or note. |
+
+**Implementation choices.** Undo is disabled while editing a correction. After Done or Undo the window recalculates
+both previews with the new Wounds and Void while keeping any amounts already typed. Removing 17.12 leaves the
+two original tabs. A malformed active record with a missing or invalid Round or stance cannot borrow the previous
+character’s state. A fight already saved to the wrong character on an old preview cannot be told apart from a genuine
+fight. Use the supplied clean files in the new previews.
+
+**Checks and review.** 93/93 checks on the candidate, up from 71. Every original ID remains pinned. New IDs were
+specified before testing. 17.11 has 19, 17.12 has 23, 17.13 has 24 and 17.14 has 27. The log checks, including
+`FK1714-LOG-BACK` and Rest Undo, read the Log tab. The Rest checks require the new counts and exact examples.
+The first test run revealed two uppercase labels and two attempts to open Combat in Manage mode after Import.
+Those checks now compare the displayed capitals and explicitly return to Play. The timeouts are unchanged.
+
+The read-only code review found that moving the number field changed JSON key order. The pinned
+`WL1712-NO-EMPTY-SAVE` check reproduced two unnecessary autosaves without editing the total. Keeping that field
+in its original save position during adjustment reduced the count to zero. The test compares the complete save and
+the number of writes, both with Adjust total open and after closing.
+
+Only two older harnesses changed. Phase 1.6 and A02 open Log, tap Adjust total and close the window after checking
+the original controls. Each passed 23/23 on 17a and on the revision before the save-order change, then again on
+the final candidate in the complete suite. The change is declared in both older ROLLBACKs and 17.12’s. A19, A19.1,
+16.2 and 4.5.35 are unchanged from `1d67e21a`.
+
+**Removal and stages.** Recombination matched the manifest. The removal chain verified each rebuild. All fourteen
+harnesses also passed on their own stage. Stages 0 to 10 are unchanged. The complete hashes are in
+[stages.json](qa/build/stages.json).
+
+| Last unit | SHA-256 prefix | Bytes |
+|---|---|---|
+| Phase 16 | `3d01ae23de51` | 18,015,070 |
+| 17.10, exactly 17a as live | `6f47ff282c62` | 18,143,514 |
+| 17.11 | `4e84ce1ffbdf` | 18,168,233 |
+| 17.12 | `8337b54cc955` | 18,181,012 |
+| 17.13 | `410dd0421f1f` | 18,200,011 |
+| 17.14 | `bc6fff009a98` | 18,211,009 |
+
+The dependency report has 26 references to 17.11, all from 17.12 (16) and 17.13 (10). Both references to 17.12
+come from 17.14. The five references to 17.8 remain in 17.9 (three) and 17.14 (two). There are no outside references
+to 17.13 or 17.14. The reports for 17.1 and 17.5 match the earlier declared dependencies.
+
+**Earlier checks.** The first candidate run of qa/qualify/flat-suite-runner.js (16:18 to 17:10 UTC) reported
+8,018 of 8,205 with 258 files attempted. Windows resolved python to the Store shortcut in three subprocesses.
+The Library stopped before its 187 checks. Service worker and update notice could not build their fixtures, so their
+73 checks were absent. The run and three errors remain in the evidence. For the test processes only, the installed
+Python 3.14 directory was put first on PATH and L5R_PYTHON was set to its full executable path. All three files
+passed on their own. No source, expectation or timeout changed. The fresh full run finished at
+18:10 UTC. All 8,278/8,278 passed. The 258 files match the first 17b flat run in order and name,
+all executed fresh, fingerprint `abf300b1579f`. The 93 revision checks are counted separately. Full release
+qualification and going live await the owner’s decisions.
+
+**Measurements.** Both light and dark browser preferences passed at 390 × 844 and at widths 821, 844, 926, 1,024,
+1,100, 1,180, 1,280 and 1,440. No sideways scroll, clipped rows, dialogs or page errors. On the phone the three
+tabs measured 124, 83 and 83 px in one row, 40 px high. The Log window with three entries and Adjust total open
+measured 350 × 434 px. Each of the Kuni’s example lines fitted on one line. The test used Chromium emulation.
+The iPhone Safari and laptop Edge checks remain open.
+
+**Evidence.** [Revision results](qa/build/17b-revision-1/) include the original character switch, the failing
+autosave check, the final check logs, measurements and per-file suite results. Import JSON in Characters was also
+tested with the three supplied files and repeated switches. The earlier crash reported above concerns a separate
+import sequence and remains outside these revisions.
+
+### Device re-check of the revisions (release 17b)
+
+The [24-row checklist](DEVICE-CHECKS-17B-REVISION-1.md) compares each revised stage with its original 17b preview.
+17.12 stops before Rest. 17.13 stops before keeping a fight on reload. 17.14 includes the whole group. The checklist
+is ready for publication as a Claude Doc. No device results or decisions have been entered.
+
+**Codex usage.** Account-wide readings on 14 December 2026, separate from Claude usage. GPT-6 Codex, effort setting
+unavailable. At 15:51 UTC the five-hour meter showed 1% used and the weekly meter 79%. Before the older run at
+16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. Other sessions can contribute to these readings.

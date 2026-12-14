@@ -1,0 +1,8 @@
+ids c_1797263574862_86cg8s c_1797263574929_oc9b92 true
+Kenji in a fight : {"name":"Mirumoto Kenji","active":"1","toggle":true,"round":"3","stance":"Defense","ledger":"{/"3/":{/"stance/":/"Defense/",/"void/":/"damage/"}}","wounds":"7","log":["Round 3 · took 7 (20 − Reduction 3 − Void 10) → HealthyUndo"],"banner":null}
+Kuni opened     : {"name":"Phase 15 dense audit","active":"1","toggle":true,"round":"3","stance":"Defense","ledger":"{/"3/":{/"stance/":/"Defense/",/"void/":/"damage/"}}","wounds":"0","log":[],"banner":null}
+Kuni would save  : {"active":true,"round":3,"stance":"Defense","ledger":{"3":{"stance":"Defense","void":"damage"}}}
+Kuni as saved   : {"fight":{"active":true,"round":3}}
+Kenji reopened  : {"name":"Mirumoto Kenji","active":"1","toggle":true,"round":"3","stance":"Defense","ledger":"{/"3/":{/"stance/":/"Defense/",/"void/":/"damage/"}}","wounds":"7","log":["Round 3 · took 7 (20 − Reduction 3 − Void 10) → HealthyUndo"],"banner":"Your fight was keptRound 3, Defense stance, the Void you spent this Round and th"}
+Kuni again      : {"name":"Phase 15 dense audit","active":"1","toggle":true,"round":"3","stance":"Defense","ledger":"{/"3/":{/"stance/":/"Defense/",/"void/":/"damage/"}}","wounds":"0","log":[],"banner":"Your fight was keptRound 3, Defense stance and the Void you spent this Round.✕"}
+errors 0 0

@@ -1,0 +1,15 @@
+{
+  "expected": 8278,
+  "passed": 8278,
+  "total": 8278,
+  "leafTotal": 8278,
+  "wrapperCount": 128,
+  "leafCount": 258,
+  "leafFailures": 0,
+  "reused": 0,
+  "executed": 258,
+  "fingerprint": "abf300b1579f25020a426eefc23fb076d6877423b70c49fd37ca17c1cb3092d6",
+  "navigationTimeoutMs": 60000,
+  "pass": true,
+  "allowedFailure": null
+}

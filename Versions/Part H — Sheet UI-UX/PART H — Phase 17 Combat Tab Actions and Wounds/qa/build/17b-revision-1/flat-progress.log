@@ -1,0 +1,517 @@
+FLAT START 1 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.1 — The Actions Card\qa\actions-card-harness.cjs
+FLAT END 1 PASS 29/29 10376ms
+FLAT START 2 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.2 — Spells in the List\qa\spells-in-list-harness.cjs
+FLAT END 2 PASS 6/6 4218ms
+FLAT START 3 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.3 — Kata and Kiho in the List\qa\kata-kiho-in-list-harness.cjs
+FLAT END 3 PASS 9/9 5574ms
+FLAT START 4 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.4 — Move\qa\move-in-list-harness.cjs
+FLAT END 4 PASS 7/7 7653ms
+FLAT START 5 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.5 — Owned and Equipped\qa\owned-equipped-harness.cjs
+FLAT END 5 PASS 21/21 13401ms
+FLAT START 6 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.6 — Hand Slots\qa\hand-slots-harness.cjs
+FLAT END 6 PASS 18/18 9809ms
+FLAT START 7 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.7 — Armour With a Type\qa\armour-type-harness.cjs
+FLAT END 7 PASS 16/16 9723ms
+FLAT START 8 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.8 — Raises Before the Roll\qa\raises-harness.cjs
+FLAT END 8 PASS 14/14 7351ms
+FLAT START 9 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.9 — Hit or Miss\qa\hit-or-miss-harness.cjs
+FLAT END 9 PASS 11/11 7624ms
+FLAT START 10 Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\17.10 — Ranged in the List\qa\ranged-in-list-harness.cjs
+FLAT END 10 PASS 9/9 9405ms
+FLAT START 11 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.1 — Your Stats Under Your Name\qa\stats-header-harness.cjs
+FLAT END 11 PASS 34/34 13225ms
+FLAT START 12 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.2 — Tap a Stat to Reach Its Card\qa\stat-tap-harness.cjs
+FLAT END 12 PASS 16/16 21159ms
+FLAT START 13 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.3 — Quick Access Goes\qa\quick-access-goes-harness.cjs
+FLAT END 13 PASS 10/10 6766ms
+FLAT START 14 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.4 — In a Fight\qa\fight-line-harness.cjs
+FLAT END 14 PASS 13/13 9023ms
+FLAT START 15 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.5 — The Combat i's at the End of Their Headings\qa\combat-i-end-harness.cjs
+FLAT END 15 PASS 8/8 9104ms
+FLAT START 16 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.6 — One Stance i\qa\one-stance-i-harness.cjs
+FLAT END 16 PASS 12/12 10513ms
+FLAT START 17 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.7 — Wounds Leave Initiative Alone\qa\initiative-without-wounds-harness.cjs
+FLAT END 17 PASS 7/7 3863ms
+FLAT START 18 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.8 — Always-On Initiative Bonuses\qa\initiative-bonuses-harness.cjs
+FLAT END 18 PASS 16/16 6310ms
+FLAT START 19 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.10 — Save in the Menu\qa\save-in-menu-harness.cjs
+FLAT END 19 PASS 23/23 30224ms
+FLAT START 20 Part H — Sheet UI-UX\PART H — Phase 16 Stats Header\16.9 — The Character Picture\qa\character-picture-harness.cjs
+FLAT END 20 PASS 70/70 78843ms
+FLAT START 21 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B19.1 — Search Keeps Up with Typing\qa\keeps-pace-harness.js
+FLAT END 21 PASS 16/16 23516ms
+FLAT START 22 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12 — The Rings Row Fits the Page\qa\rings-fit-harness.js
+FLAT END 22 PASS 14/14 7281ms
+FLAT START 23 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.1 — No Buttons on Paper\qa\no-buttons-harness.js
+FLAT END 23 PASS 20/20 9907ms
+FLAT START 24 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.2 — No Roll Column on Paper\qa\no-roll-column-harness.js
+FLAT END 24 PASS 13/13 7233ms
+FLAT START 25 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.3 — Screen Instructions Stay on Screen\qa\screen-hints-harness.js
+FLAT END 25 PASS 13/13 7763ms
+FLAT START 26 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.4 — Advantages Beside Disadvantages\qa\advantages-top-harness.js
+FLAT END 26 PASS 11/11 10209ms
+FLAT START 27 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.5 — Sections Run On\qa\sections-run-on-harness.js
+FLAT END 27 PASS 12/12 8107ms
+FLAT START 28 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B12.6 — No Empty Panels on Paper\qa\no-empty-panels-harness.js
+FLAT END 28 PASS 11/11 6943ms
+FLAT START 29 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B13 — The Footer Goes\qa\no-footer-harness.js
+FLAT END 29 PASS 10/10 10175ms
+FLAT START 30 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B13.1 — The Mon Leaves the Tab Bar\qa\no-tab-bar-mon-harness.js
+FLAT END 30 PASS 12/12 13794ms
+FLAT START 31 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B19 — Search's Bar at the Top\qa\search-bar-harness.js
+FLAT END 31 PASS 21/21 30352ms
+FLAT START 32 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B07 — Filters in Search's Bar\qa\filters-bar-harness.js
+FLAT END 32 PASS 17/17 17724ms
+FLAT START 33 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B08 — More Filters\qa\more-filters-harness.js
+FLAT END 33 PASS 18/18 21385ms
+FLAT START 34 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B08.1 — Clans or Families\qa\clans-families-harness.js
+FLAT END 34 PASS 21/21 13974ms
+FLAT START 35 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B06 — The School in One Line\qa\school-line-harness.js
+FLAT END 35 PASS 14/14 5736ms
+FLAT START 36 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B10 — Old Spell Names Kept for Search Only\qa\old-names-harness.js
+FLAT END 36 PASS 11/11 4925ms
+FLAT START 37 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B11 — Blackmail on Four Different People\qa\blackmail-words-harness.js
+FLAT END 37 PASS 10/10 5751ms
+FLAT START 38 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B11.1 — Every Counted Requirement in Search\qa\counted-requirements-harness.js
+FLAT END 38 PASS 14/14 5601ms
+FLAT START 39 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B16 — One Link for a Page Range\qa\page-range-harness.js
+FLAT END 39 PASS 12/12 4925ms
+FLAT START 40 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B06.1 — The Clan Picker in Line and the Badges' Ring i\qa\line-ring-harness.js
+FLAT END 40 PASS 15/15 6553ms
+FLAT START 41 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18 — One Name per Button Job\qa\button-names-harness.js
+FLAT END 41 PASS 35/35 50945ms
+FLAT START 42 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18.1 — One Size for Reset\qa\reset-size-harness.js
+FLAT END 42 PASS 11/11 15261ms
+FLAT START 43 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18.2 — The i at the End of Its Row\qa\info-row-end-harness.js
+FLAT END 43 PASS 11/11 11405ms
+FLAT START 44 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18.3 — Luck Without Its i\qa\luck-without-i-harness.js
+FLAT END 44 PASS 12/12 8356ms
+FLAT START 45 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B18.4 — One Look for Rank Windows\qa\rank-windows-harness.js
+FLAT END 45 PASS 13/13 14766ms
+FLAT START 46 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B01 — Check Buttons Named for What They Do\qa\check-names-harness.js
+FLAT END 46 PASS 23/23 19723ms
+FLAT START 47 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B03 — Lead an Ally\qa\lead-an-ally-harness.js
+FLAT END 47 PASS 15/15 4578ms
+FLAT START 48 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B05 — You Remain in Control\qa\remain-in-control-harness.js
+FLAT END 48 PASS 10/10 9702ms
+FLAT START 49 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B09 — Skill Picker Traits from the Final List\qa\picker-traits-harness.js
+FLAT END 49 PASS 9/9 8899ms
+FLAT START 50 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\A14 — One Net Wound Penalty\qa\net-wound-harness.js
+FLAT END 50 PASS 17/17 15828ms
+FLAT START 51 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B04 — One Armor TN Breakdown\qa\armor-tn-harness.js
+FLAT END 51 PASS 12/12 7607ms
+FLAT START 52 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B14 — Jigoku's Total, Then Its Arithmetic\qa\jigoku-total-harness.js
+FLAT END 52 PASS 10/10 8890ms
+FLAT START 53 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15b\B17 — One Row for Kharmic Tie\qa\kharmic-row-harness.js
+FLAT END 53 PASS 13/13 9082ms
+FLAT START 54 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A19 — Undo the Last Void Spend\qa\void-spend-undo-harness.js
+FLAT END 54 PASS 25/25 56790ms
+FLAT START 55 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A20 — A Trait for One Skill Roll\qa\skill-trait-choice-harness.js
+FLAT END 55 PASS 18/18 17199ms
+FLAT START 56 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A19.1 — The Damage Row Fits a Phone\qa\damage-row-harness.js
+FLAT END 56 PASS 9/9 4485ms
+FLAT START 57 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A08 — One Undo for Quick Taps\qa\quick-tap-undo-harness.js
+FLAT END 57 PASS 21/21 51599ms
+FLAT START 58 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE1 — Sense for the Yogo Wardmaster\qa\yogo-given-spells-harness.js
+FLAT END 58 PASS 13/13 6015ms
+FLAT START 59 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE2 — Given Spells Credited on Opening\qa\given-spells-harness.js
+FLAT END 59 PASS 21/21 7510ms
+FLAT START 60 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\AE3 — No XP Box or Remove on Automatic Entries\qa\automatic-entry-controls-harness.js
+FLAT END 60 PASS 20/20 10888ms
+FLAT START 61 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A09 — Phone Text Entry and Repeated Taps\qa\phone-text-entry-harness.js
+FLAT END 61 PASS 20/20 28292ms
+FLAT START 62 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A10 — Cross-Page Actions Move Focus\qa\cross-page-focus-harness.js
+FLAT END 62 PASS 23/23 17912ms
+FLAT START 63 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A10.1 — The Page Ring Only for the Keyboard\qa\keyboard-page-ring-harness.js
+FLAT END 63 PASS 16/16 6123ms
+FLAT START 64 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A17 — The Splash Fills the Screen\qa\splash-fill-harness.js
+FLAT END 64 PASS 25/25 16117ms
+FLAT START 65 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-01 — Starting-Spell Review and Its Actions\qa\spell-review-harness.js
+FLAT END 65 PASS 32/32 7595ms
+FLAT START 66 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-02 — Readable Spell Name and School Tag\qa\spell-name-harness.js
+FLAT END 66 PASS 28/28 8675ms
+FLAT START 67 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\8b.1-UI-03 — Remove Apart from Memorised\qa\spell-remove-harness.js
+FLAT END 67 PASS 34/34 11483ms
+FLAT START 68 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A05 — Missing Limb Picker\qa\limb-picker-harness.js
+FLAT END 68 PASS 22/22 10694ms
+FLAT START 69 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A06 — Grant Actions and Their State\qa\grant-actions-harness.js
+FLAT END 69 PASS 20/20 7578ms
+FLAT START 70 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A07 — The Moon Row\qa\moon-row-harness.js
+FLAT END 70 PASS 26/26 7962ms
+FLAT START 71 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A11 — Explanatory Text Gaps and One Left Edge\qa\text-edges-harness.js
+FLAT END 71 PASS 22/22 10584ms
+FLAT START 72 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A04.1 — One Way to Show Choices in Pickers\qa\inline-rules-harness.js
+FLAT END 72 PASS 56/56 11243ms
+FLAT START 73 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A04 — One Information Pattern\qa\info-pattern-harness.js
+FLAT END 73 PASS 35/35 15896ms
+FLAT START 74 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A15 — Court Badges\qa\court-badges-harness.js
+FLAT END 74 PASS 33/33 34648ms
+FLAT START 75 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A16 — No Bottom i in the Seven Pickers\qa\picker-info-harness.js
+FLAT END 75 PASS 50/50 13869ms
+FLAT START 76 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A03.1 — Masteries in the Skill Information\qa\skill-masteries-harness.js
+FLAT END 76 PASS 19/19 15318ms
+FLAT START 77 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A03 — Top-Aligned Columns and Compact Skill Cards\qa\compact-skills-harness.js
+FLAT END 77 PASS 37/37 56683ms
+FLAT START 78 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A02 — Floating Controls Above the Tabs\qa\floating-strip-harness.js
+FLAT END 78 PASS 23/23 76026ms
+FLAT START 79 Part H — Sheet UI-UX\PART H — Phase 15 Implementation\Release 15a\A01 — One Reminder per School Choice\qa\review-reminder-harness.js
+FLAT END 79 PASS 31/31 34643ms
+FLAT START 80 PART K — Phase 11.2.6 Rank Advancement Spell Choices\qa\rank-spell-harness.js
+FLAT END 80 PASS 36/36 5258ms
+FLAT START 81 BUGFIX — Older School Choices\qa\allocation-boundaries-harness.js
+FLAT END 81 PASS 5/5 4244ms
+FLAT START 82 BUGFIX — Older School Choices\qa\legacy-grants-harness.js
+FLAT END 82 PASS 4/4 2650ms
+FLAT START 83 BUGFIX — Older School Choices\qa\older-review-harness.js
+FLAT END 83 PASS 20/20 4603ms
+FLAT START 84 PART K — Phase 11.2.5 School Choices from the Character Check\qa\review-regression-harness.js
+FLAT END 84 PASS 6/6 9323ms
+FLAT START 85 PART K — Phase 11.2.5 School Choices from the Character Check\qa\school-choices-harness.js
+FLAT END 85 PASS 30/30 8585ms
+FLAT START 86 BUGFIX — Overspend One Line\qa\one-line-harness.js
+FLAT END 86 PASS 12/12 5059ms
+FLAT START 87 BUGFIX — Free Choice Note Clears\qa\free-choice-harness.js
+FLAT END 87 PASS 9/9 5412ms
+FLAT START 88 BUGFIX — Wizard Overspend Warns\qa\overspend-warns-harness.js
+FLAT END 88 PASS 17/17 8190ms
+FLAT START 89 BUGFIX — Undone Change Not Unsaved Work\qa\undone-change-harness.js
+FLAT END 89 PASS 6/6 6470ms
+FLAT START 90 BUGFIX — Empty Quiver Cancels\qa\quiver-cancel-harness.js
+FLAT END 90 PASS 6/6 5216ms
+FLAT START 91 BUGFIX — Moon Resist Label\qa\moon-label-harness.js
+FLAT END 91 PASS 5/5 4618ms
+FLAT START 92 BUGFIX — After-Preview Refund\qa\refund-harness.js
+FLAT END 92 PASS 9/9 15930ms
+FLAT START 93 BUGFIX — Moon Curse Full Moon\qa\moon-harness.js
+FLAT END 93 PASS 17/17 20121ms
+FLAT START 94 BUGFIX — Creation Cap of Four\qa\cap-harness.js
+FLAT END 94 PASS 11/11 7377ms
+FLAT START 95 BUGFIX — Empty Quiver Rolls On\qa\quiver-harness.js
+FLAT END 95 PASS 8/8 5686ms
+FLAT START 96 BUGFIX — Starting Spells Are Scrolls\qa\scrolls-harness.js
+FLAT END 96 PASS 5/5 3324ms
+FLAT START 97 Part J — Data Integrity & Validation\PART J — Phase 7.1 Audit Log\qa\audit-harness.js
+FLAT END 97 PASS 17/17 16437ms
+FLAT START 98 BUGFIX — Advantage Set Rules\qa\set-rules-harness.js
+FLAT END 98 PASS 50/50 13146ms
+FLAT START 99 BUGFIX — Station and Shapeshifter Reference Entries\qa\station-reference-harness.js
+FLAT END 99 PASS 10/10 1834ms
+FLAT START 100 BUGFIX — Instigator Blackmail Count\qa\instigator-harness.js
+FLAT END 100 PASS 14/14 4684ms
+FLAT START 101 BUGFIX — School List Gender Tick\qa\list-gender-harness.js
+FLAT END 101 PASS 8/8 3670ms
+FLAT START 102 BUGFIX — Gift Cancel Refunds the Spell Slot\qa\gift-refund-harness.js
+FLAT END 102 PASS 8/8 10917ms
+FLAT START 103 BUGFIX — Compact Advanced Schools Button\qa\school-button-harness.js
+FLAT END 103 PASS 9/9 4341ms
+FLAT START 104 BUGFIX — Void Raise Not on Initiative\qa\void-raise-harness.js
+FLAT END 104 PASS 12/12 3811ms
+FLAT START 105 BUGFIX — Hotei Where the Sheet Spends Void\qa\hotei-auto-harness.js
+FLAT END 105 PASS 16/16 5443ms
+FLAT START 106 BUGFIX — Skill List Hides Held Skills\qa\skill-list-harness.js
+FLAT END 106 PASS 12/12 3953ms
+FLAT START 107 BUGFIX — Gender From Identity and the Wizard\qa\gender-harness.js
+FLAT END 107 PASS 12/12 2856ms
+FLAT START 108 BUGFIX — Advanced Schools Pointer\qa\school-pointer-harness.js
+FLAT END 108 PASS 12/12 6087ms
+FLAT START 109 BUGFIX — Wizard Skill Remove\qa\wizard-remove-harness.js
+FLAT END 109 PASS 5/5 2804ms
+FLAT START 110 BUGFIX — Jurojin Reminder Steps\qa\jurojin-harness.js
+FLAT END 110 PASS 6/6 2046ms
+FLAT START 111 BUGFIX — Ancestor Gifts Used and Favour\qa\ancestor-gifts-harness.js
+FLAT END 111 PASS 12/12 3905ms
+FLAT START 112 BUGFIX — Characteristic Card Editing\qa\card-editing-harness.js
+FLAT END 112 PASS 46/46 27310ms
+FLAT START 113 BUGFIX — Wound Settings Preview\qa\wound-preview-harness.js
+FLAT END 113 PASS 18/18 3972ms
+FLAT START 114 PART I — Phase 4.5 Modal-Configured Advantages-Disadvantages\qa\adv-config-harness.js
+FLAT END 114 PASS 51/51 7206ms
+FLAT START 115 PART I — Phase 4.5 Modal-Configured Advantages-Disadvantages\qa\adv-config-expansion-harness.js
+FLAT END 115 PASS 48/48 6132ms
+FLAT START 116 PART I — Phase 4.5.2 Disadvantages\qa\disadv-config-harness.js
+FLAT END 116 PASS 163/163 11103ms
+FLAT START 117 Part G — Combat & Roll Engine\PART G — Phase 1.5 Roll Pipeline Consolidation\qa\roll-pipeline-baseline.js
+FLAT END 117 PASS 35/35 2801ms
+FLAT START 118 Part G — Combat & Roll Engine\PART G — Phase 3 Smart Roll Preview\qa\roll-preview-harness.js
+FLAT END 118 PASS 50/50 12930ms
+FLAT START 119 Part G — Combat & Roll Engine\PART G — Phase 4 Explain This Roll\qa\roll-breakdown-harness.js
+FLAT END 119 PASS 22/22 4154ms
+FLAT START 120 Part H — Sheet UI-UX\PART H — Phase 1 UI-UX Foundations\qa\ui-foundations-harness.js
+FLAT END 120 PASS 9/9 6869ms
+FLAT START 121 Part H — Sheet UI-UX\PART H — Phase 1.6 Combat Tab Streamlining\qa\wound-bar-harness.js
+FLAT END 121 PASS 23/23 6689ms
+FLAT START 122 Part H — Sheet UI-UX\PART H — Phase 2 Quick-Access Sidebar\qa\quick-access-sidebar-harness.js
+FLAT END 122 PASS 19/19 3361ms
+FLAT START 123 Part J — Data Integrity & Validation\PART J — Phase 5 Character Creation Linting\qa\character-validator-harness.js
+FLAT END 123 PASS 25/25 3954ms
+FLAT START 124 Part J — Data Integrity & Validation\PART J — Phase 8 Why Cant I Cast This\qa\casting-diagnostics-harness.js
+FLAT END 124 PASS 36/36 3981ms
+FLAT START 125 Part H — Sheet UI-UX\PART H — Phase 9 Clan-Themed Look\qa\clan-theming-harness.js
+FLAT END 125 PASS 17/17 5036ms
+FLAT START 126 BUGFIX — Spell Slots Tab Visibility Race\qa\spell-slots-visibility-harness.js
+FLAT END 126 PASS 6/6 4885ms
+FLAT START 127 PART I — Phase 4.5.3 Configuration Repairs\qa\adv-config-repairs-harness.js
+FLAT END 127 PASS 39/39 5902ms
+FLAT START 128 PART I — Phase 4.5.4 Configuration UX Pass\qa\adv-config-ux-harness.js
+FLAT END 128 PASS 28/28 6198ms
+FLAT START 129 PART I — Phase 4.5.5 Eligibility Gates\qa\adv-eligibility-harness.js
+FLAT END 129 PASS 41/41 6376ms
+FLAT START 130 PART I — Phase 4.5.6 Rank Entries\qa\adv-rank-entries-harness.js
+FLAT END 130 PASS 29/29 10750ms
+FLAT START 131 PART I — Phase 4.5.7 Unlucky\qa\disadv-unlucky-harness.js
+FLAT END 131 PASS 32/32 9266ms
+FLAT START 132 PART I — Phase 4.5.8 Dependant and Wrath of the Kami\qa\disadv-dependant-wrath-harness.js
+FLAT END 132 PASS 55/55 37308ms
+FLAT START 133 PART I — Phase 4.5.9 Doubt\qa\disadv-doubt-harness.js
+FLAT END 133 PASS 38/38 4774ms
+FLAT START 134 PART I — Phase 4.5.10 Cursed by the Realm\qa\disadv-realm-harness.js
+FLAT END 134 PASS 62/62 11531ms
+FLAT START 135 PART I — Phase 4.5.11 Seven Fortunes Curse\qa\disadv-fortune-harness.js
+FLAT END 135 PASS 74/74 8911ms
+FLAT START 136 PART I — Phase 4.5.12 Seven Fortunes Curse Bishamon\qa\disadv-bishamon-harness.js
+FLAT END 136 PASS 51/51 6014ms
+FLAT START 137 BUGFIX — Mastery Rank Labelling\qa\mastery-rank-label-harness.js
+FLAT END 137 PASS 27/27 2398ms
+FLAT START 138 BUGFIX — Negative Roll Modifier Display\qa\negative-roll-modifier-harness.js
+FLAT END 138 PASS 12/12 3072ms
+FLAT START 139 PART I — Phase 4.5.13 Named Advantages\qa\named-advantages-harness.js
+FLAT END 139 PASS 136/136 11342ms
+FLAT START 140 PART I — Phase 4.5.14 Darling of the Court and Servant\qa\court-servant-harness.js
+FLAT END 140 PASS 225/225 13200ms
+FLAT START 141 PART I — Phase 4.5.15 Roll Declaration Registry\qa\roll-declarations-harness.js
+FLAT END 141 PASS 53/53 9713ms
+FLAT START 142 PART I — Phase 4.5.16 Heart of Vengeance\qa\heart-vengeance-harness.js
+FLAT END 142 PASS 91/91 15602ms
+FLAT START 143 PART I — Phase 4.5.17 Wealthy Koku Grant\qa\wealthy-grant-harness.js
+FLAT END 143 PASS 87/87 15216ms
+FLAT START 144 PART I — Phase 4.5.18 Paragon\qa\paragon-harness.js
+FLAT END 144 PASS 80/80 11200ms
+FLAT START 145 PART I — Phase 4.5.19 Soul of Artistry\qa\soul-artistry-harness.js
+FLAT END 145 PASS 92/92 13790ms
+FLAT START 146 PART I — Phase 4.5.20 Void Versatility\qa\void-versatility-harness.js
+FLAT END 146 PASS 66/66 25805ms
+FLAT START 147 PART I — Phase 4.5.21 Seven Fortunes Blessing\qa\fortune-blessing-harness.js
+FLAT END 147 PASS 77/77 29801ms
+FLAT START 148 PART I — Phase 4.5.22 Naishou Citizen\qa\naishou-citizen-harness.js
+FLAT END 148 PASS 36/36 14642ms
+FLAT START 149 PART I — Phase 4.5.23 Dark Paragon\qa\dark-paragon-harness.js
+FLAT END 149 PASS 67/67 31669ms
+FLAT START 150 PART I — Phase 4.5.24 Touch of the Spirit Realms\qa\spirit-realms-harness.js
+FLAT END 150 PASS 50/50 28413ms
+FLAT START 151 BUGFIX — Spell Slot Accounting\qa\spell-slot-accounting-harness.js
+FLAT END 151 PASS 52/52 10773ms
+FLAT START 152 BUGFIX — Spell Slots Tab on Safari\qa\safari-tab-harness.js
+FLAT END 152 PASS 19/19 16541ms
+FLAT START 153 PART K — Phase 11 Characters List and Save Model\qa\characters-harness.js
+FLAT END 153 PASS 70/70 89485ms
+FLAT START 154 PART K — Phase 11.2 Creation Wizard\qa\wizard-harness.js
+FLAT END 154 PASS 43/43 17668ms
+FLAT START 155 PART K — Phase 11.2.1 Wizard Skills and Advantages\qa\wizard2-harness.js
+FLAT END 155 PASS 32/32 15238ms
+FLAT START 156 PART K — Phase 11.2.2 Wizard Free Choices Spells and Kiho\qa\wizard3-harness.js
+FLAT END 156 PASS 52/52 17456ms
+FLAT START 157 PART K — Phase 11.2.3 Wizard Starting Spells\qa\wizard4-harness.js
+FLAT END 157 PASS 25/25 15699ms
+FLAT START 158 BUGFIX — Kitsune Shugenja Listed Under Mantis\qa\kitsune-mantis-harness.js
+FLAT END 158 PASS 9/9 8468ms
+FLAT START 159 PART K — Phase 11.2.4 Wizard Starting Spells for Every School\qa\wizard5-harness.js
+FLAT END 159 PASS 71/71 78709ms
+FLAT START 160 BUGFIX — Import File Picker Filter\qa\import-filter-harness.js
+FLAT END 160 PASS 10/10 7519ms
+FLAT START 161 BUGFIX — Apply School Skill Rows\qa\school-skill-rows-harness.js
+FLAT END 161 PASS 37/37 21401ms
+FLAT START 162 PART K — Phase 12 Play and Management Modes\qa\modes-harness.js
+FLAT END 162 PASS 25/25 7937ms
+FLAT START 163 PART K — Phase 12.1 Play Mode Clan and School\qa\clan-school-harness.js
+FLAT END 163 PASS 14/14 6926ms
+FLAT START 164 PART K — Phase 12.2 Play Mode Identity\qa\identity-harness.js
+FLAT END 164 PASS 17/17 3911ms
+FLAT START 165 PART K — Phase 12.3 Play Mode Rings and Traits\qa\rings-traits-harness.js
+FLAT END 165 PASS 16/16 4075ms
+FLAT START 166 PART K — Phase 12.4 Play Mode Skills\qa\skills-harness.js
+FLAT END 166 PASS 17/17 5757ms
+FLAT START 167 PART K — Phase 12.6 Play Mode Techniques\qa\techniques-harness.js
+FLAT END 167 PASS 16/16 5359ms
+FLAT START 168 PART K — Phase 12.5 Play Mode Advantages and Disadvantages\qa\advantages-harness.js
+FLAT END 168 PASS 212/212 21481ms
+FLAT START 169 BUGFIX — Dependant Inline Typing\qa\dependant-typing-harness.js
+FLAT END 169 PASS 73/73 34675ms
+FLAT START 170 PART K — Phase 12.7 Play Mode Combat\qa\combat-harness.js
+FLAT END 170 PASS 55/55 45341ms
+FLAT START 171 PART K — Phase 12.8 Play Mode Toolbar\qa\toolbar-harness.js
+FLAT END 171 PASS 37/37 15100ms
+FLAT START 172 Part J — Data Integrity & Validation\PART J — Phase 7 Save Format and Migration\qa\save-format-harness.js
+FLAT END 172 PASS 45/45 24183ms
+FLAT START 173 PART I — Phase 4.8 Ancestors\qa\ancestors-harness.js
+FLAT END 173 PASS 349/349 51099ms
+FLAT START 174 BUGFIX — Manage Button Clipping\qa\manage-toggle-harness.js
+FLAT END 174 PASS 36/36 11685ms
+FLAT START 175 BUGFIX — Multiple Schools Keep Earlier Techniques\qa\ms-techniques-harness.js
+FLAT END 175 PASS 32/32 10724ms
+FLAT START 176 BUGFIX — Ancestor Corrections (Void Offer, Info Button, Clan Picker)\qa\ancfix-harness.js
+FLAT END 176 PASS 28/28 10373ms
+FLAT START 177 PART I — Phase 4.6 Alternate Paths\qa\alternate-paths-harness.js
+FLAT END 177 PASS 175/175 32471ms
+FLAT START 178 BUGFIX — Technique Name Clashes\qa\technique-names-harness.js
+FLAT END 178 PASS 26/26 7712ms
+FLAT START 179 Part G — Combat & Roll Engine\PART G — Phase 6 School Technique Text\qa\technique-text-harness.js
+FLAT END 179 PASS 21/21 9738ms
+FLAT START 180 PART I — Phase 4.5.25 Clan and School Prices\qa\clan-prices-harness.js
+FLAT END 180 PASS 45/45 20675ms
+FLAT START 181 BUGFIX — Rank 0 Skill Rolls Explode\qa\rank-zero-harness.js
+FLAT END 181 PASS 19/19 4590ms
+FLAT START 182 PART I — Phase 4.5.26 Dice Rolling Entries\qa\dice-entries-harness.js
+FLAT END 182 PASS 110/110 13056ms
+FLAT START 183 PART I — Phase 4.7 Advanced Schools\qa\advanced-schools-harness.js
+FLAT END 183 PASS 196/196 26034ms
+FLAT START 184 PART I — Phase 4.7.1 Supplemental Advanced Schools\qa\supplemental-harness.js
+FLAT END 184 PASS 156/156 33062ms
+FLAT START 185 PART I — Phase 4.7.2 Missing Basic Schools\qa\basic-schools-harness.js
+FLAT END 185 PASS 38/38 3206ms
+FLAT START 186 BUGFIX — Minor Clan Defender Paragon Gate\qa\paragon-gate-harness.js
+FLAT END 186 PASS 32/32 5181ms
+FLAT START 187 PART I — Phase 4.5.27 Situational Roll Entries\qa\situational-entries-harness.js
+FLAT END 187 PASS 117/117 14382ms
+FLAT START 188 PART I — Phase 4.5.28 Situational Entry Buttons and Gates\qa\situational-buttons-harness.js
+FLAT END 188 PASS 71/71 6403ms
+FLAT START 189 PART I — Phase 4.5.29 Wound Entries\qa\wound-entries-harness.js
+FLAT END 189 PASS 45/45 11153ms
+FLAT START 190 PART I — Phase 4.5.30 Automatic Roll Entries\qa\automatic-entries-harness.js
+FLAT END 190 PASS 41/41 3654ms
+FLAT START 191 PART I — Phase 4.5.31 Checks and Conditions\qa\checks-conditions-harness.js
+FLAT END 191 PASS 101/101 7381ms
+FLAT START 192 PART I — Phase 4.5.32 Damage, Sessions and XP\qa\damage-sessions-xp-harness.js
+FLAT END 192 PASS 69/69 6267ms
+FLAT START 193 PART K — Phase 14 Search\qa\search-harness.js
+FLAT END 193 PASS 62/62 4479ms
+FLAT START 194 PART I — Phase 4.5.33 Void and Initiative Entries\qa\void-initiative-harness.js
+FLAT END 194 PASS 44/44 10935ms
+FLAT START 195 PART I — Phase 4.5.34 Blind Armor TN Note\qa\blind-note-harness.js
+FLAT END 195 PASS 11/11 3012ms
+FLAT START 196 BUGFIX — Characters Screen Top Bar\qa\topbar-harness.js
+FLAT END 196 PASS 30/30 4451ms
+FLAT START 197 PART I — Phase 4.5.35 Initiative Score\qa\initiative-score-harness.js
+FLAT END 197 PASS 20/20 6814ms
+FLAT START 198 PART K — Phase 11.3 App Bar\qa\appbar-harness.js
+FLAT END 198 PASS 25/25 5088ms
+FLAT START 199 PART K — Phase 11.3 App Bar\qa\dependency-harness.js
+FLAT END 199 PASS 14/14 11285ms
+FLAT START 200 PART K — Phase 14.1 Search Facets\qa\facets-harness.js
+FLAT END 200 PASS 44/44 4651ms
+FLAT START 201 PART K — Phase 14.1 Search Facets\qa\dependency-harness.js
+FLAT END 201 PASS 14/14 11386ms
+FLAT START 202 BUGFIX — Printed Sheet Ring Layers\qa\print-harness.js
+FLAT END 202 PASS 8/8 2223ms
+FLAT START 203 PART K — Phase 11.1 Export to PDF\qa\pdf-harness.js
+FLAT END 203 PASS 33/33 3723ms
+FLAT START 204 BUGFIX — Skill Traits\qa\skill-traits-harness.js
+FLAT END 204 PASS 38/38 3170ms
+FLAT START 205 BUGFIX — Skill Traits\qa\dependency-harness.js
+FLAT END 205 PASS 8/8 6421ms
+FLAT START 206 PART K — Phase 14.2 Kata and Kiho References\qa\references-harness.js
+FLAT END 206 PASS 30/30 2693ms
+FLAT START 207 PART K — Phase 14.2 Kata and Kiho References\qa\dependency-harness.js
+FLAT END 207 PASS 20/20 11535ms
+FLAT START 208 BUGFIX — Search Focus on Close\qa\search-focus-harness.js
+FLAT END 208 PASS 12/12 3394ms
+FLAT START 209 BUGFIX — Search Focus on Close\qa\dependency-harness.js
+FLAT END 209 PASS 15/15 8714ms
+FLAT START 210 BUGFIX — Printed Weapon Text\qa\printed-weapons-harness.js
+FLAT END 210 PASS 15/15 3151ms
+FLAT START 211 BUGFIX — Printed Weapon Text\qa\dependency-harness.js
+FLAT END 211 PASS 12/12 6786ms
+FLAT START 212 PART K — Phase 14.3a Skill, Weapon and Spell References\qa\references-harness.js
+FLAT END 212 PASS 32/32 2934ms
+FLAT START 213 PART K — Phase 14.3a Skill, Weapon and Spell References\qa\dependency-harness.js
+FLAT END 213 PASS 23/23 13751ms
+FLAT START 214 BUGFIX — Search Keystroke Speed\qa\speed-harness.js
+FLAT END 214 PASS 7/7 5073ms
+FLAT START 215 BUGFIX — Print Copies Cleanup\qa\print-copies-harness.js
+FLAT END 215 PASS 6/6 3360ms
+FLAT START 216 BUGFIX — Screen Focus from the App Bar\qa\screen-focus-harness.js
+FLAT END 216 PASS 11/11 4035ms
+FLAT START 217 BUGFIX — Carousel Settles on Its Destination\qa\carousel-destination-harness.js
+FLAT END 217 PASS 9/9 21184ms
+FLAT START 218 BUGFIX — Printed Weapon Columns\qa\printed-weapon-columns-harness.js
+FLAT END 218 PASS 17/17 10320ms
+FLAT START 219 BUGFIX — Carousel Keeps Its Page on Rotation\qa\carousel-rotation-harness.js
+FLAT END 219 PASS 10/10 53635ms
+FLAT START 220 BUGFIX — Printed Skills and Equipment Tables\qa\printed-skills-equipment-harness.js
+FLAT END 220 PASS 18/18 9583ms
+FLAT START 221 PART K — Phase 14.3b School, Technique, Clan and Family References\qa\references-harness.js
+FLAT END 221 PASS 40/40 3347ms
+FLAT START 222 PART K — Phase 14.3b School, Technique, Clan and Family References\qa\dependency-harness.js
+FLAT END 222 PASS 26/26 15446ms
+FLAT START 223 Part H — Sheet UI-UX\PART H — Phase 9.1 School Flavour Text\qa\flavour-harness.js
+FLAT END 223 PASS 19/19 2710ms
+FLAT START 224 Part H — Sheet UI-UX\PART H — Phase 9.1 School Flavour Text\qa\dependency-harness.js
+FLAT END 224 PASS 23/23 13737ms
+FLAT START 225 BUGFIX — Spell Names Match the Books\qa\spell-names-harness.js
+FLAT END 225 PASS 16/16 3352ms
+FLAT START 226 BUGFIX — Spell Names Match the Books\qa\dependency-harness.js
+FLAT END 226 PASS 12/12 9753ms
+FLAT START 227 BUGFIX — Gift of the Lady per School and Imperial Histories Volumes\qa\gift-ih-harness.js
+FLAT END 227 PASS 20/20 3903ms
+FLAT START 228 BUGFIX — Gift of the Lady per School and Imperial Histories Volumes\qa\dependency-harness.js
+FLAT END 228 PASS 16/16 14210ms
+FLAT START 229 PART I — Phase 4.5.36 Weakness and the Curse of Hotei\qa\weakness-hotei-harness.js
+FLAT END 229 PASS 45/45 5505ms
+FLAT START 230 PART K — Phase 13 Library\qa\library-harness.js
+FLAT END 230 PASS 187/187 92988ms
+FLAT START 231 PART K — Phase 13 Library\qa\library-dependency.js
+FLAT END 231 PASS 7/7 10627ms
+FLAT START 232 BUGFIX — Clan and School Pickers Follow the Character\qa\cfs-sync-harness.js
+FLAT END 232 PASS 72/72 51838ms
+FLAT START 233 QA — Cycle 5 Release 5a 2026-10-21\qa\sw-checks.js
+FLAT END 233 PASS 61/61 104807ms
+FLAT START 234 BUGFIX — Printed Emphases Without the Web Fonts\qa\fonts-harness.js
+FLAT END 234 PASS 18/18 9538ms
+FLAT START 235 PART I — Phase 4.5.37 Supplement Advantages and Disadvantages\qa\supplement-harness.js
+FLAT END 235 PASS 26/26 3189ms
+FLAT START 236 PART I — Phase 4.5.38 Supplement Price Choices\qa\choices-harness.js
+FLAT END 236 PASS 18/18 2528ms
+FLAT START 237 QA — Cycle 5 Release 5b 2026-10-22\qa\notice-checks.js
+FLAT END 237 PASS 12/12 34295ms
+FLAT START 238 PART I — Phase 4.5.39 Supplement Skill Pickers\qa\skill-pickers-harness.js
+FLAT END 238 PASS 24/24 3294ms
+FLAT START 239 PART I — Phase 4.5.40 Supplement Identity and Outfit\qa\identity-outfit-harness.js
+FLAT END 239 PASS 21/21 3285ms
+FLAT START 240 PART I — Phase 4.5.41 A Changing Sworn Enemy\qa\shifting-enemy-harness.js
+FLAT END 240 PASS 13/13 2613ms
+FLAT START 241 PART I — Phase 4.5.42 Inheritance and the Printed Heirlooms\qa\printed-heirlooms-harness.js
+FLAT END 241 PASS 13/13 2909ms
+FLAT START 242 BUGFIX — Clan and School Pickers After Cancel\qa\cfs-cancel-harness.js
+FLAT END 242 PASS 16/16 10496ms
+FLAT START 243 BUGFIX — Yomi Sees the Ancestor\qa\yomi-ancestor-harness.js
+FLAT END 243 PASS 12/12 3643ms
+FLAT START 244 BUGFIX — Roll Preview Opens at the Top\qa\roll-preview-top-harness.js
+FLAT END 244 PASS 10/10 5096ms
+FLAT START 245 BUGFIX — Typed Initiative Is the Dice\qa\typed-initiative-harness.js
+FLAT END 245 PASS 11/11 5601ms
+FLAT START 246 BUGFIX — Void Card Reasons on a Phone\qa\void-reasons-harness.js
+FLAT END 246 PASS 14/14 3160ms
+FLAT START 247 BUGFIX — Social Rank and Points\qa\social-rank-points-harness.js
+FLAT END 247 PASS 30/30 3167ms
+FLAT START 248 BUGFIX — Taint Points and Growth\qa\taint-harness.js
+FLAT END 248 PASS 26/26 4233ms
+FLAT START 249 BUGFIX — Imperial Scion Shared Status\qa\scion-harness.js
+FLAT END 249 PASS 12/12 2348ms
+FLAT START 250 BUGFIX — Honour Resistance Bonus\qa\honour-harness.js
+FLAT END 250 PASS 20/20 2788ms
+FLAT START 251 BUGFIX — Template PDF Export\qa\template-pdf-harness.js
+FLAT END 251 PASS 22/22 6354ms
+FLAT START 252 BUGFIX — Template PDF Export\qa\coverage-harness.js
+FLAT END 252 PASS 15/15 4953ms
+FLAT START 253 BUGFIX — Template PDF Export\qa\school-choices-harness.js
+FLAT END 253 PASS 4/4 2250ms
+FLAT START 254 BUGFIX — Campaign Wound Multipliers\qa\wound-multiplier-harness.js
+FLAT END 254 PASS 31/31 5570ms
+FLAT START 255 BUGFIX — Compact Characteristic Controls\qa\compact-points-harness.js
+FLAT END 255 PASS 33/33 4853ms
+FLAT START 256 BUGFIX — PDF Field Fit and Rules\qa\pdf-fit-harness.js
+FLAT END 256 PASS 17/17 3877ms
+FLAT START 257 BUGFIX — Optional PDF Details Appendix\qa\appendix-harness.js
+FLAT END 257 PASS 15/15 4750ms
+FLAT START 258 BUGFIX — PDF Save and Print Workflow\qa\save-harness.js
+FLAT END 258 PASS 30/30 3574ms
+FLAT_SUITE_RESULT={"expected":8278,"passed":8278,"total":8278,"leafTotal":8278,"wrapperCount":128,"leafCount":258,"leafFailures":0,"reused":0,"executed":258,"fingerprint":"abf300b1579f25020a426eefc23fb076d6877423b70c49fd37ca17c1cb3092d6","navigationTimeoutMs":60000,"pass":true,"allowedFailure":null}
