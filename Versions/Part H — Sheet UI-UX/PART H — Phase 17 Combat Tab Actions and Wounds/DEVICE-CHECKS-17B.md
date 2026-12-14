@@ -97,3 +97,17 @@ Built differently: no save-format step, so older saves load as before; called Ra
 ## Comments
 
 Anything that looks wrong, or a change you want on a Revise: write it here, in the Comments column, or comment on the row.
+
+## Revision board answers (14 December 2026)
+
+Not part of the Doc: the owner's answers on the 17b revision board,
+https://claude.ai/artifact/2zPeaFqzqeyGX9sJUT1DeC (the README's "Revision board (release 17b), round 1" has the cards,
+the options weighed and the full record).
+
+| Card | Unit | Answer |
+|---|---|---|
+| 1 | 17.12 | A Log tab in the Wounds window (recommended) |
+| 2 | 17.12 | Move Adjust total into the Log tab (recommended) |
+| 3 | 17.13 | Approve: "Air 0 of 2 left → 2 of 2 · the others are already full" (recommended) |
+| 4 | 17.13 | Approve: "2 of 3 left → 3 of 3" on the Void Points line (recommended) |
+| 5 | 17.14 | No saved answer: asked again before building |
