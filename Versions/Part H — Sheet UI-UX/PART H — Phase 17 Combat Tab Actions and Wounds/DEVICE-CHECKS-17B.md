@@ -110,4 +110,4 @@ the options weighed and the full record).
 | 2 | 17.12 | Move Adjust total into the Log tab (recommended) |
 | 3 | 17.13 | Approve: "Air 0 of 2 left → 2 of 2 · the others are already full" (recommended) |
 | 4 | 17.13 | Approve: "2 of 3 left → 3 of 3" on the Void Points line (recommended) |
-| 5 | 17.14 | No saved answer: asked again before building |
+| 5 | 17.14 | Fix it in 17.14 (recommended; asked again, as no answer had saved): each character shows only its own kept fight, or none |

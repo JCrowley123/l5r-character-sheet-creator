@@ -19,7 +19,8 @@ from `main` after Phase 16 went live.
   **Device round done 14 December 2026** (17.9's Feint check fixed first): 31 of 32 checks Pass on both devices,
   check 32 Fail; Accept 17.11, Revise 17.12, 17.13 and 17.14 ("Device round results (release 17b)"). **Revision
   board published 14 December** (five cards, "Revision board (release 17b), round 1"): **cards 1 to 4 answered as
-  recommended; card 5 has no saved answer.** Nothing is built: building waits for card 5 and for the owner's word.
+  recommended; card 5 answered later the same day, also as recommended.** Nothing is built: building waits for the
+  owner's word after the weekly reset.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -618,10 +619,13 @@ cards 1 to 4 answered as recommended. Card 1 **A Log tab in the Wounds window**:
 for a third tab, Take damage · Heal · Log. Card 2 **Move it into the Log tab**: Adjust total sits at the foot of the
 Log tab, so the Combat page's Wounds section is the track, Take damage and Heal. Card 3 **Approve**: "Air 0 of 2 left
 → 2 of 2 · the others are already full". Card 4 **Approve**: "2 of 3 left → 3 of 3" on the Void Points line. **Card
-5 (each character keeps its own fight) has no saved answer**: it is asked again before building, as the board put
-it (fix it in 17.14, recommended; its own bugfix; ask first, then fix; something else). The options not chosen stay
-in the table above with their pros and cons. Building the revisions waits for card 5 and for the owner's word, after
-the weekly reset (16 December 2026, 01:00 UTC).
+5 (each character keeps its own fight) had no saved answer**, so it was asked again: the owner answered **"Fix it in
+17.14"** (14 December 2026, through the Step 3 session). Opening any character (from Characters, by Import, or New)
+shows only that character's own kept fight, or none, and the fix lives in 17.14's loading step. Not chosen, kept for
+the record: **its own small bugfix** (holds even without 17.14, but one more piece to keep in step), and **ask before
+switching** (an extra question every time, with the fix still needed behind it). The options not chosen on cards 1 to
+4 stay in the table above with their pros and cons. Building the revisions waits for the owner's word, after the
+weekly reset (16 December 2026, 01:00 UTC).
 
 **What the wound-log move touches** (cards 1 and 2), checked before the board was made:
 
