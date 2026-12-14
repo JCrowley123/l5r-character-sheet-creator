@@ -1190,12 +1190,6 @@
   // PART H PHASE 17.12 BEGIN wound-log-seam
   if(typeof WL1712 === 'object' && WL1712) Object.assign(window.__L5R_TEST__, {WL1712, WOUND_LOG_ENABLED});
   // END WL1712 wound-log-seam
-  // PART H PHASE 17.13 BEGIN rest-seam
-  if(typeof RS1713 === 'object' && RS1713) Object.assign(window.__L5R_TEST__, {RS1713, REST_ENABLED});
-  // END RS1713 rest-seam
-  // PART H PHASE 17.14 BEGIN fight-kept-seam
-  if(typeof FK1714 === 'object' && FK1714) Object.assign(window.__L5R_TEST__, {FK1714, FIGHT_KEPT_ENABLED});
-  // END FK1714 fight-kept-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
