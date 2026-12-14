@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+  "expect_sha256": "410dd0421f1f4d1a91ede1671df2693c924dec0a9048c0d9b883dd433dce33e8",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -236,7 +236,6 @@
     { "file": "src/css/1191-wounds-window.css", "note": "PART H PHASE 17.11 - Phase 17 (Combat tab) 17.11, a Wounds window: Take damage (Reduction off, Void offered) and Heal (a night's rest shown)" },
     { "file": "src/css/1192-wound-log.css", "note": "PART H PHASE 17.12 - Phase 17 (Combat tab) 17.12, a wound log with Undo for the latest entry, cleared at no Wounds, at most 10 entries" },
     { "file": "src/css/1193-rest.css", "note": "PART H PHASE 17.13 - Phase 17 (Combat tab) 17.13, Rest in the header with a campfire; its window shows what a rest brings back; greyed in a fight" },
-    { "file": "src/css/1194-fight-kept.css", "note": "PART H PHASE 17.14 - Phase 17 (Combat tab) 17.14, your fight kept if the app closes or the page reloads" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -642,7 +641,6 @@
     { "file": "src/sheet/209.9999999999999999999999211-feat-wounds-window.js", "note": "PART H PHASE 17.11 - Phase 17 (Combat tab) 17.11, a Wounds window: Take damage (Reduction off, Void offered) and Heal (a night's rest shown)" },
     { "file": "src/sheet/209.9999999999999999999999212-feat-wound-log.js", "note": "PART H PHASE 17.12 - Phase 17 (Combat tab) 17.12, a wound log with Undo for the latest entry, cleared at no Wounds, at most 10 entries" },
     { "file": "src/sheet/209.9999999999999999999999213-feat-rest.js", "note": "PART H PHASE 17.13 - Phase 17 (Combat tab) 17.13, Rest in the header with a campfire; its window shows what a rest brings back; greyed in a fight" },
-    { "file": "src/sheet/209.9999999999999999999999214-feat-fight-kept.js", "note": "PART H PHASE 17.14 - Phase 17 (Combat tab) 17.14, your fight kept if the app closes or the page reloads" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
