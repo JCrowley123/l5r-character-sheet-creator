@@ -564,6 +564,9 @@ taken from the screen (the 17b build, phone), not from the kickoff.
   which checks each build against its stage): `claude/p17-11` (`cfee7c26`, build `61bf1d6d`), `claude/p17-12`
   (`8115b1c9`, `15853ce5`), `claude/p17-13` (`e56b58e6`, `d4b74b75`), `claude/p17-14` (`1b582f15`, `7e069ceb`), served
   at `https://claude-p17-<n>.l5r-character-sheet-creator.pages.dev/`. 17.11 is compared with the live app (17a).
+  Checked 14 December 2026 once deployed (03:21Z): each address serves its stage build plus the deploy's own 6,777
+  bytes (17.11 18,173,570, 17.12 18,183,601, 17.13 18,202,317, 17.14 18,212,522) and holds the markers of units
+  17.11 to 17.n and none after.
   Each check on an earlier preview says where its flow stops: preview 11 has no wound log and no Rest; preview 12 no
   Rest (so no "Rest ›" on the night's rest line); preview 13 does not keep the fight.
 - **Test characters** (`qa/device/`): 17a's **P17 Mirumoto Kenji.json** and **P17 Kuni Shugenja (dense).json**, and a
