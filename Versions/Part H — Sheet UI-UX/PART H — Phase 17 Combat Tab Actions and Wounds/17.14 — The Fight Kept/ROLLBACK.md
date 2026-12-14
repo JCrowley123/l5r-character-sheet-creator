@@ -25,7 +25,7 @@ It adds one top-level save key (`fight1714`, below) and no storage key. Its name
    chain registry).
 3. Run the scratch copy's `build/recombine.py --verify`.
 
-**Switching it off instead:** set `FIGHT_KEPT_ENABLED = false` in its fragment. Nothing installs and the sheet is as before.
+**Switching it off instead:** set `FIGHT_KEPT_ENABLED = false` in its fragment. Nothing installs and the sheet is as before, except as noted under Dependencies.
 
 ## Dependencies (declared)
 
@@ -38,7 +38,16 @@ It adds one top-level save key (`fight1714`, below) and no storage key. Its name
 
 **Who depends on this unit:**
 
-- None.
+- Feature 4.5.35 (Part I): its save check sets this unit's key aside when this unit is in the build (declared change).
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Asks the seam whether this unit is installed (`window.__L5R_TEST__.FK1714.installed`); if not, it runs exactly as before.
+Passes on the 17b build and on 17a as live (`6f47ff28`), 14 December 2026.
+
+| Harness | Checks | With this unit installed, the check requires |
+|---|---|---|
+| Feature 4.5.35 (Part I), `initiative-score-harness.js` | `IS-NOTHING-SAVED` | the rest of the save unchanged by an initiative roll, with this unit's own key (`fight1714`, the fight in progress) set aside: the harness rolls in a fight, and the roll is part of the Round this unit keeps |
 
 ## The save key
 

@@ -12,13 +12,8 @@ const WIDTHS = [390, 821, 844, 926, 1024, 1100, 1180, 1280, 1440];
   const rows = [];
   for (const w of WIDTHS) {
     const phone = w === 390;
-    const c = await b.newContext(phone ? L.PHONE : {viewport: {width: w, height: 900}, deviceScaleFactor: 1});
-    const p = await c.newPage(); p.errors = []; p.on('pageerror', e => p.errors.push(String(e))); p.dialogs = []; p.on('dialog', d => { p.dialogs.push(d.message()); d.accept().catch(() => {}); });
-    await p.goto(L.pathToFileURL(sheet || L.BUILD).href, {waitUntil: 'domcontentloaded'});
-    await p.waitForFunction(() => window.__L5R_TEST__?.CL11?.ready, null, {timeout: 60000});
-    await p.waitForFunction(() => !document.getElementById('l5rSplash'), null, {timeout: 30000});
-    const fx = L.fixtureFile('mirumoto'); await p.locator('#fileImport').setInputFiles(fx.file);
-    await p.waitForFunction(n => document.getElementById('f_name').value === n, fx.name); L.fs.unlinkSync(fx.file);
+    const {c, p} = await L.open(b, phone, sheet, 'mirumoto');
+    if (!phone) { await p.setViewportSize({width: w, height: 900}); await L.settle(p); }
     await L.mode(p, 'play'); await L.tab(p, 'Combat');
     // A few log lines and a kept-fight note, so the measured things hold text.
     await p.evaluate(() => { const S = window.__L5R_TEST__; document.getElementById('combatActiveToggle').click();

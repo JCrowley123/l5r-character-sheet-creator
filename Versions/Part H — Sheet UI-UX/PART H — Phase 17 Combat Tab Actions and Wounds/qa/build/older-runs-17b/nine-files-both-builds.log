@@ -1,0 +1,22 @@
+== 17b 16.2 — Tap a Stat to Reach Its Card :: 16/16 checks passed
+== 17a 16.2 — Tap a Stat to Reach Its Card :: 16/16 checks passed
+== 17b A19 — Undo the Last Void Spend :: 25/25 checks passed
+== 17a A19 — Undo the Last Void Spend :: 25/25 checks passed
+== 17b A19.1 — The Damage Row Fits a Phone :: 9/9 checks passed
+== 17a A19.1 — The Damage Row Fits a Phone :: 9/9 checks passed
+== 17b PART H — Phase 1.6 Combat Tab Streamlining :: 23/23 checks passed
+== 17a PART H — Phase 1.6 Combat Tab Streamlining :: 23/23 checks passed
+== 17b A02 — Floating Controls Above the Tabs :: 23/23 checks passed
+== 17a A02 — Floating Controls Above the Tabs :: 23/23 checks passed
+== 17b PART I — Phase 4.5.35 Initiative Score :: 19/20 checks passed
+FAIL IS-NOTHING-SAVED actual=false expected=true
+== 17a PART I — Phase 4.5.35 Initiative Score :: 20/20 checks passed
+== 17b PART K — Phase 11.3 App Bar :: 25/25 checks passed
+== 17a PART K — Phase 11.3 App Bar :: 25/25 checks passed
+== 17b PART K — Phase 12.5 Play Mode Advantages and Disadvantages :: 212/212 checks passed
+== 17a PART K — Phase 12.5 Play Mode Advantages and Disadvantages :: 212/212 checks passed
+== 17b BUGFIX — Dependant Inline Typing :: 73/73 checks passed
+FAILED_IDS []
+== 17a BUGFIX — Dependant Inline Typing :: 73/73 checks passed
+FAILED_IDS []
+DONE

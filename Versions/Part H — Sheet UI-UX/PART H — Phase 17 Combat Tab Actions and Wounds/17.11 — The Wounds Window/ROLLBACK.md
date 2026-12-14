@@ -40,3 +40,14 @@ It adds no save field and no storage key. Its names: `WOUNDS_WINDOW_ENABLED`, `W
 
 - 17.12 (`WL1712`), 17.13 (`RS1713`): both install nothing without this unit.
 - Release 15a A19 and A19.1, Phase 16 16.2: their checks ask the seam whether this unit is in the build (declared changes).
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WD1711.installed`); if not, it runs exactly as
+before. None is relaxed. Each passes on the 17b build and on 17a as live (`6f47ff28`), 14 December 2026.
+
+| Harness | Checks | With this unit installed, the check requires |
+|---|---|---|
+| Release 15a A19, `void-spend-undo-harness.js` | `VU-TOUCH-SAVE-KEEPS-UNDO-PHONE`, `VU-DAMAGE-UNDO-DESKTOP` | the old damage row opened through the seam (`WD1711.showOldRow()`), since "Reduce damage by 10" now opens the Wounds window; the row and A19's Undo checked as before |
+| Release 15a A19.1, `damage-row-harness.js` | every check (its `openRow()`) | the same: the row opened through the seam, then measured as before |
+| Phase 16 (Part H) 16.2, Phase 16's `qa/build/harness-core.cjs` | `TS162-PHONE-WOUNDS`, `TS162-LAPTOP-WOUNDS` | tapping Wounds opens the Wounds window over the page you are on (Skills), titled Wounds, instead of turning to Combat |

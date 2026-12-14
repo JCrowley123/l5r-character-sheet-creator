@@ -461,3 +461,95 @@ Dependencies, declared in both units' `ROLLBACK.md`: 17.12 and 17.13 need 17.11 
 10. **Wounds in the header opens the window where you are** (no turn to Combat); the other stats still turn the page.
 11. **The Rest button is the same ghost button round 2's card copied from Manage** (its class, not its ID), so on a
     phone its lettering is the sheet's own button size rather than Manage's smaller phone size.
+12. **While In a fight is ticked, the save changes as the fight goes on** (17.14): an initiative roll, a stance or a Void
+    Point spent is part of the Round it keeps. Out of a fight nothing new is saved. (4.5.35's "nothing saved" check
+    now sets 17.14's key aside, declared above.)
+
+### Removal (release 17b)
+
+`qa/build/chain.py` (14 December 2026, build `7e069ceb`): the four units come off newest first, then 17a's ten, each
+with its own `qa/remove-phase.py`; the last rebuild is **byte-identical to Phase 16 as live** (`3d01ae23`). Taking the
+four 17b units off gives **`6f47ff28`, 18,143,514 bytes: exactly 17a as live**.
+
+| Stage | Units in, up to | SHA-256 | Bytes |
+|---|---|---|---|
+| 10 | 17.10 (17a as live) | `6f47ff282c62` | 18,143,514 |
+| 11 | 17.11 | `61bf1d6d` | 18,166,793 |
+| 12 | 17.12 | `15853ce5` | 18,176,824 |
+| 13 | 17.13 | `d4b74b75` | 18,195,540 |
+| 14 | 17.14 (the build) | `7e069ceb94732ba3` | 18,205,745 |
+
+Stages 0 to 10 are unchanged from 17a's table above. `qa/build/stages.json` holds every stage.
+
+`qa/build/dependencies.py` (with `errors='replace'` added: the checker's Windows output is not UTF-8):
+
+- 17.11 exits 1, with 19 lines, all inside 17.12's (12) and 17.13's (7) blocks: the declared hard dependents.
+- 17.12 exits 1, with 2 lines inside 17.14's block: the declared soft dependency (the log kept with the fight).
+- 17.8 exits 1, with 5 lines: 3 inside 17.9's block (as in 17a) and 2 inside 17.14's (the called Raises kept): declared.
+- 17.13 and 17.14 exit 0. 17.1's and 17.5's reports are as in 17a.
+
+### Checks in other phases' harnesses (release 17b, declared)
+
+Each asks the seam whether the 17b unit is installed; without it the check runs exactly as before. None is relaxed.
+Each is listed in the unit's `ROLLBACK.md` and in the older phase's own.
+
+| Harness | Checks | With the unit installed |
+|---|---|---|
+| Release 15a A19, `void-spend-undo-harness.js` (17.11) | `VU-TOUCH-SAVE-KEEPS-UNDO-PHONE`, `VU-DAMAGE-UNDO-DESKTOP` | the old damage row opened through the seam (`WD1711.showOldRow()`); "Reduce damage by 10" now opens the Wounds window |
+| Release 15a A19.1, `damage-row-harness.js` (17.11) | every check (`openRow()`) | the same |
+| Phase 16's `qa/build/harness-core.cjs`, 16.2 (17.11) | `TS162-PHONE-WOUNDS`, `TS162-LAPTOP-WOUNDS` | Wounds opens the Wounds window over the page you are on, not a turn to Combat |
+| Phase 1.6, `wound-bar-harness.js` (17.12) | its + step | Adjust total opened first (`WL1712.adjust(true)`) |
+| Release 15a A02, `floating-strip-harness.js` (17.12) | `COMBAT-WOUND-PLUS-REACHABLE` | the same |
+| Feature 4.5.35 (Part I), `initiative-score-harness.js` (17.14) | `IS-NOTHING-SAVED` | the save unchanged by an initiative roll apart from 17.14's own key (`fight1714`), set aside: the harness rolls in a fight, which 17.14 keeps |
+
+Each of the six files: all checks pass on the 17b build and on 17a as live (`6f47ff28`), with the suite's preloads
+(16.2 16/16, A19 25/25, A19.1 9/9, Phase 1.6 23/23, A02 23/23, 4.5.35 20/20).
+
+### QA (release 17b)
+
+- Each unit's own harness: all pass and are pinned: 17.11 18, 17.12 16, 17.13 22, 17.14 15 (71). While writing them
+  a flaw was found in the shared helper (its `check()` takes a yes/no, so a value passed as "got" always counted as a
+  pass): the 40 value checks now use `is()`, an exact comparison, and were pinned only after that.
+- Removal chain and dependency check: above.
+- **Every older check, run 1 (kept as it was), 14 December 00:25-01:45Z, Phase 17's nested `current-suite-runner.js`:
+  5,806 / 5,838, not 8,278.** Two things happened. (1) About a hundred older runners start one another in a chain;
+  near the bottom Windows refused to start more ("AssignProcessToJobObject: (50) The request is not supported"), so
+  the Kitsune bugfix chain and 11.2.4's wizard harness printed nothing and about 2,440 checks never ran. 17a ran the
+  flat runner, which avoids this; that is the run that counts (below). (2) Of the 32 failures: 22 were in five of the six
+  files above (16.2 2, A19 9, A19.1 9, A02 1, 4.5.35 1: 17b working as designed; Phase 1.6's never ran); 9 came from running without the flat runner's test switches (Phase 12.5 2, the
+  Dependant Inline Typing fix 6, the App Bar 1): each of those files passes in full on both builds when run with them
+  (212/212, 73/73, 25/25); and 1 was 17.9's `HM179-FEINT-ADDED` (next point).
+- **17.9's Feint check has a gap (17a; found here, not changed).** When the attack itself rolls very low (8, then
+  −10 for two Raises = −2), the check expects a Feint bonus of −1; the sheet correctly adds +0 (you cannot beat the TN
+  by less than nothing). 17b does not touch 17.9's code. The check, not the sheet, needs the floor at 0; it is a
+  qualified 17a check, so it is left for the owner's word.
+- **Every older check, run 2, flat runner (`qa/qualify/flat-suite-runner.js`, candidate mode), 01:45-02:36Z, on
+  `7e069ceb`: 8,278 / 8,278**, 258 files, no failures (fingerprint `d39f088dd0bd`). The 17b units' own 71 are not in
+  that total; as in 17a, they join the flat suite at qualification.
+- The runs' records are in `qa/build/older-runs-17b/`: run 1's log (`nested-run-1.log`), run 2's log and per-file
+  results (`flat-run-2.log`, `flat-run-2-cache/`, moved out of `qa/qualify/final/` so qualification cannot reuse them),
+  the nine files on both builds (`nine-files-both-builds.log`: before 4.5.35's change it shows that file's one
+  failure on 17b only) and the stage check (`stages-check.log`).
+- Each unit's harness on its own stage (`qa/build/stages-check.py`, 14 December 2026, all fourteen units): stage 14
+  15/15, 13 22/22, 12 16/16, 11 18/18, then 17a's ten as before (9, 11, 14, 16, 18, 21, 7, 9, 6, 29 checks, all
+  passed): STAGES PASSED.
+
+### Measurements (release 17b, 14 December 2026, build `7e069ceb`)
+
+From `qa/build/measure-17b.cjs`, on the Mirumoto Kenji in a fight with three log lines and the kept-fight note:
+
+| What | Phone 390 × 844 | Every laptop width: 821, 844, 926, 1,024, 1,100, 1,180, 1,280, 1,440 |
+|---|---|---|
+| Rest button | 79 × 36 px (round 2's card: 79 × 36), inside the header (299-378 of 12-378) | 79 × 36, inside the header band |
+| Take damage / Heal buttons | 44 px high, 344 px wide | 44 px high, 735 to 1,134 px wide |
+| Wound log, "Your fight was kept" | inside their card; no line wider than it | the same |
+| Wounds window (30 damage typed) | 350 px wide, 20-370; 617 px high from 114 | 420 px wide, 617 high, centred |
+| Rest window | inside the screen, no row wider than it | the same |
+| Sideways scroll, page errors | none | none |
+
+### Found, not fixed (for the owner)
+
+- **Importing a file into a character that is already saved, then opening it from the Characters list, crashed the
+  test browser's page.** The same happens on 17a as live (`6f47ff28`), so it predates 17b; 17.14's checks avoid it.
+  It may be the test browser only or a real fault; it wants its own look.
+- **17.9's Feint check gap** (QA, above): it wants the floor at 0 on the owner's word.

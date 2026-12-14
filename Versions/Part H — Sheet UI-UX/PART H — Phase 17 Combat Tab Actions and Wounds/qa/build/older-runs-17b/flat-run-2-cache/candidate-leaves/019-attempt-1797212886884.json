@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d39f088dd0bda5701dcaa639cb674eb9584c6ee7f2da6b044b79a49fc3a8f554",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.10 — Save in the Menu\\qa\\save-in-menu-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-14T01:48:06.884Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.10: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 7e069ceb94732ba3624f6d6026f7e204bfe157e3a787896a812f370df4de8bd5 18205745\nPASS SV1610-PHONE-INSTALLED\nPASS SV1610-PHONE-SAVE-FIRST-IN-MENU\nPASS SV1610-PHONE-NAME-ROOM\nPASS SV1610-PHONE-PLAY-MENU-SAVE-FIRST\nPASS SV1610-PHONE-MENU-SAVE-SAVES\nPASS SV1610-PHONE-HEADER-HEIGHT\nPASS SV1610-AUTOSAVE-STAMPS-SEAL\nPASS SV1610-PHONE-NO-ERRORS\nPASS SV1610-LAPTOP-INSTALLED\nPASS SV1610-LAPTOP-SAVE-FIRST-IN-MENU\nPASS SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST\nPASS SV1610-LAPTOP-MENU-SAVE-SAVES\nPASS SV1610-LAPTOP-HEADER-HEIGHT\nPASS SV1610-LAPTOP-NO-ERRORS\nPASS SV1610-BLANK-UNTOUCHED-NOT-SAVED\nPASS SV1610-SCRIPTED-CHANGE-NOT-SAVED\nPASS SV1610-FIRST-BLANK-SAVES\nPASS SV1610-FIRST-SAVE-KEEPS-STATUS\nPASS SV1610-FIRST-SAVE-HAS-NAME\nPASS SV1610-THEN-AUTOSAVE-FOLLOWS\nPASS SV1610-NOT-WHEN-CHARACTERS-SAVED\nPASS SV1610-BLANK-NO-ERRORS\nPASS SV1610-NOT-AFTER-IMPORT\n23/23 checks passed\n",
+    "stderr": ""
+  }
+}

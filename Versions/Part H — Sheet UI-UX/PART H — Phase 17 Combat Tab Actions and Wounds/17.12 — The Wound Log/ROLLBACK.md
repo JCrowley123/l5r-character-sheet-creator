@@ -39,3 +39,13 @@ It adds no save field and no storage key. Its names: `WOUND_LOG_ENABLED`, `WL171
 
 - 17.14 (`FK1714`), soft: without this unit the fight is kept without its log.
 - Phase 1.6 (Part H) and Release 15a A02: their checks open Adjust total first when this unit is in the build (declared changes).
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WL1712.installed`); if not, it runs exactly as
+before. None is relaxed. Each passes on the 17b build and on 17a as live (`6f47ff28`), 14 December 2026.
+
+| Harness | Checks | With this unit installed, the check requires |
+|---|---|---|
+| Phase 1.6 (Part H), `wound-bar-harness.js` | the + step | Adjust total opened first (`WL1712.adjust(true)`), since the −, slider and + now sit behind it |
+| Release 15a A02, `floating-strip-harness.js` | `COMBAT-WOUND-PLUS-REACHABLE` | the same, before measuring that the floating controls leave + reachable |

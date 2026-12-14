@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d39f088dd0bda5701dcaa639cb674eb9584c6ee7f2da6b044b79a49fc3a8f554",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.8 — Always-On Initiative Bonuses\\qa\\initiative-bonuses-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-14T01:47:38.797Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.8: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 7e069ceb94732ba3624f6d6026f7e204bfe157e3a787896a812f370df4de8bd5 18205745\nPASS IB168-NONE-FOR-THIS-CHARACTER\nPASS IB168-KAKITA\nPASS IB168-COMBAT-CARD-AND-LINE\nPASS IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH\nPASS IB168-HEADER-SHOWS-IT\nPASS IB168-BAYUSHI\nPASS IB168-TSURUCHI\nPASS IB168-HIRUMA-SCOUT\nPASS IB168-UTAKU\nPASS IB168-BATTLE-RANK-5\nPASS IB168-POLEARMS-ROUND-1\nPASS IB168-ONE-BONUS-PER-LINE\nPASS IB168-POLEARMS-NOT-AFTER-ROUND-1\nPASS IB168-ONLY-INITIATIVE-ROLLS\nPASS IB168-SEVEN-SEATS\nPASS IB168-NO-ERRORS\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

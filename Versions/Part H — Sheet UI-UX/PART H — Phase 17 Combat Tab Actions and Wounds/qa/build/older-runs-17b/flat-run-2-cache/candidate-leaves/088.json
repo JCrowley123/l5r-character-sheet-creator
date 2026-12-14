@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d39f088dd0bda5701dcaa639cb674eb9584c6ee7f2da6b044b79a49fc3a8f554",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\BUGFIX — Wizard Overspend Warns\\qa\\overspend-warns-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-14T02:05:02.738Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS XW-ENABLED\nPASS XW-TRAITS-NEXT-OPEN\nPASS XW-TRAITS-WARNING\nPASS XW-NAME-STILL-BLOCKS\nPASS XW-EVERY-STEP-OPEN\nPASS XW-ADV-BUSY-BLOCKS\nPASS XW-KIHO-STEP-OPEN\nPASS XW-REVIEW-WARNING\nPASS XW-REVIEW-FINDING-KEPT\nPASS XW-REVIEW-OTHER-ERROR-BLOCKS\nPASS XW-FINISH-OPEN\nPASS XW-FINISH-WARNS\nPASS XW-FINISH-STAY\nPASS XW-FINISH-GOES-ON\nPASS XW-FINISH-ONCE\nPASS XW-NO-ERRORS\nPASS XW-WITHIN-NO-WARNING\n17/17 checks passed\n",
+    "stderr": ""
+  }
+}

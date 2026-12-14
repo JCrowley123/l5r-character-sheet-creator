@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d39f088dd0bda5701dcaa639cb674eb9584c6ee7f2da6b044b79a49fc3a8f554",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.10 — Ranged in the List\\qa\\ranged-in-list-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-14T01:46:25.049Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.10: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 7e069ceb94732ba3624f6d6026f7e204bfe157e3a787896a812f370df4de8bd5 18205745\nPASS RG1710-INSTALLED\nPASS RG1710-BOW-LINE\nPASS RG1710-ARROWS-LEFT\nPASS RG1710-FULL-ATTACK-GREYED\nPASS RG1710-MELEE-UNTOUCHED\nPASS RG1710-BACK-IN-ATTACK\nPASS RG1710-CANCEL-GIVES-ARROW-BACK\nPASS RG1710-ROLLED-ARROW-SPENT\nPASS RG1710-NO-ERRORS\n9/9 checks passed\n",
+    "stderr": ""
+  }
+}

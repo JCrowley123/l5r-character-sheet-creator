@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d39f088dd0bda5701dcaa639cb674eb9584c6ee7f2da6b044b79a49fc3a8f554",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B04 — One Armor TN Breakdown\\qa\\armor-tn-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\p17-release-17b-cf0a4e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\qa\\qualify",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-14T01:55:26.279Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS AT-SEAM-PHONE\nPASS AT-NUMBERS-UNCHANGED-PHONE\nPASS AT-QA-I-PHONE\nPASS AT-QA-WINDOW-PHONE\nPASS AT-COMBAT-WINDOW-PHONE\nPASS AT-COMBAT-BLIND-LINE-STAYS-PHONE\nPASS AT-SIGHTED-ARMOR-AND-STANCE-PHONE\nPASS AT-PRINT-HIDES-I-PHONE\nPASS AT-NO-ERRORS-PHONE\nPASS AT-QA-WINDOW-DESKTOP\nPASS AT-COMBAT-WINDOW-DESKTOP\nPASS AT-NO-ERRORS-DESKTOP\n12/12 checks passed\n",
+    "stderr": ""
+  }
+}
