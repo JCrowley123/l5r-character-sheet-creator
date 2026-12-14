@@ -1,0 +1,83 @@
+[
+  {
+    "branch": "claude/p17br-12",
+    "url": "https://claude-p17br-12.l5r-character-sheet-creator.pages.dev/",
+    "commit": "9d4c05d1ba25cce9bbc8bff8a241a7c26709a5f6",
+    "stage": 12,
+    "sourceSha256": "8337b54cc9552a83456f116bd0ac4db96e5344c583158651b8d5f4e59850b244",
+    "sourceBytes": 18181012,
+    "deployedBytes": 18187789,
+    "deployedSha256": "df220d769a9cd737cd74b5ab4a658a166addd065747f514a7e047b4861a58e5e",
+    "markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "worker": "0c73037461d665c5",
+    "verifiedUtc": "2026-12-14T18:14:39.294990+00:00"
+  },
+  {
+    "branch": "claude/p17br-13",
+    "url": "https://claude-p17br-13.l5r-character-sheet-creator.pages.dev/",
+    "commit": "44b6cad64f0fd222d8954aaf27c54b5fdf815b2b",
+    "stage": 13,
+    "sourceSha256": "410dd0421f1f4d1a91ede1671df2693c924dec0a9048c0d9b883dd433dce33e8",
+    "sourceBytes": 18200011,
+    "deployedBytes": 18206788,
+    "deployedSha256": "03a435a33569a2e54c8d3fbce7294f34c0b94a36201702c9cecb0c8da660d5a3",
+    "markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "worker": "81836c45fbf9522a",
+    "verifiedUtc": "2026-12-14T18:16:50.674902+00:00"
+  },
+  {
+    "branch": "claude/p17br-14",
+    "url": "https://claude-p17br-14.l5r-character-sheet-creator.pages.dev/",
+    "commit": "54b2c613e51a10ee66d9fdc43021ce2a901a8de5",
+    "stage": 14,
+    "sourceSha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+    "sourceBytes": 18211009,
+    "deployedBytes": 18217786,
+    "deployedSha256": "aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d",
+    "markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "worker": "d5b733aebfeda45a",
+    "verifiedUtc": "2026-12-14T18:18:36.667362+00:00"
+  }
+]

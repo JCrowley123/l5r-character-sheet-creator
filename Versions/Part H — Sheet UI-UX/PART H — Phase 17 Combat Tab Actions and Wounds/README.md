@@ -741,6 +741,21 @@ The [24-row checklist](DEVICE-CHECKS-17B-REVISION-1.md) compares each revised st
 17.12 stops before Rest. 17.13 stops before keeping a fight on reload. 17.14 includes the whole group. The checklist
 is ready for publication as a Claude Doc. No device results or decisions have been entered.
 
+Only the three new preview branches were pushed, with the owner’s approval. The remote `main` stayed at
+`618a1899`. Each served page matched the verified stage plus the 6,777-byte deployment header, with exactly
+the markers through its own unit. Each service worker matched its expected build. See the
+[deployment checks](qa/build/17b-revision-1/published.json).
+
+| Preview | Git commit | Served bytes | Service worker | Verified UTC |
+|---|---|---|---|---|
+| [17.12](https://claude-p17br-12.l5r-character-sheet-creator.pages.dev/) | `9d4c05d1` | 18,187,789 | `0c73037461d665c5` | 18:14 |
+| [17.13](https://claude-p17br-13.l5r-character-sheet-creator.pages.dev/) | `44b6cad6` | 18,206,788 | `81836c45fbf9522a` | 18:16 |
+| [17.14](https://claude-p17br-14.l5r-character-sheet-creator.pages.dev/) | `54b2c613` | 18,217,786 | `d5b733aebfeda45a` | 18:18 |
+
+The accompanying offline form in the handover includes the three fixture downloads, both device columns,
+decisions, comments and a Markdown results download. A fresh test browser verified local drafts, reload,
+all three files and export at 390 and 1,440 px. The form does not sync between devices.
+
 **Codex usage.** Account-wide readings on 14 December 2026, separate from Claude usage. GPT-6 Codex, effort setting
 unavailable. At 15:51 UTC the five-hour meter showed 1% used and the weekly meter 79%. Before the older run at
-16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. Other sessions can contribute to these readings.
+16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. At 18:18 UTC after preview verification they showed 69% and 89%. Other sessions can contribute to these readings.
