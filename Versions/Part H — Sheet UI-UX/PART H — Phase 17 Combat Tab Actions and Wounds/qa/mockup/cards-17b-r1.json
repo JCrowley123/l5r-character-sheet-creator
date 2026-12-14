@@ -1,0 +1,213 @@
+{
+ "source_sha256": "7e069ceb94732ba3624f6d6026f7e204bfe157e3a787896a812f370df4de8bd5",
+ "bytes": 18205745,
+ "captured_utc": "2026-12-14T10:25:28.903Z",
+ "measured": {
+  "logNow": [
+   "Round 1 · took 2 (15 − Reduction 3 − Void 10) → Hurt UNDO",
+   "took 17 (20 − Reduction 3) → Grazed"
+  ],
+  "sectionNowH": 419,
+  "logTab": {
+   "tabs": [
+    {
+     "t": "Take damage",
+     "w": 124,
+     "h": 40,
+     "top": 354,
+     "fits": true
+    },
+    {
+     "t": "Heal",
+     "w": 83,
+     "h": 40,
+     "top": 354,
+     "fits": true
+    },
+    {
+     "t": "Log",
+     "w": 83,
+     "h": 40,
+     "top": 354,
+     "fits": true
+    }
+   ],
+   "oneRow": true,
+   "winW": 306,
+   "winH": 195,
+   "rows": [
+    "Round 1 · took 2 (15 − Reduction 3 − Void 10) → Hurt UNDO",
+    "took 17 (20 − Reduction 3) → Grazed"
+   ],
+   "undo": true,
+   "stepper": null,
+   "sideways": false
+  },
+  "sectionAfter1H": 299,
+  "adjTab": {
+   "tabs": [
+    {
+     "t": "Take damage",
+     "w": 124,
+     "h": 40,
+     "top": 340,
+     "fits": true
+    },
+    {
+     "t": "Heal",
+     "w": 83,
+     "h": 40,
+     "top": 340,
+     "fits": true
+    },
+    {
+     "t": "Log",
+     "w": 83,
+     "h": 40,
+     "top": 340,
+     "fits": true
+    }
+   ],
+   "oneRow": true,
+   "winW": 306,
+   "winH": 223,
+   "rows": [
+    "took 17 (20 − Reduction 3) → Grazed UNDO"
+   ],
+   "undo": true,
+   "stepper": true,
+   "sideways": false
+  },
+  "sectionAfter2H": 249,
+  "voidSpent": {
+   "was": 3,
+   "now": 2
+  },
+  "restNow": [
+   {
+    "k": "WOUNDS",
+    "v": "No Wounds to heal",
+    "rows": 1
+   },
+   {
+    "k": "VOID POINTS",
+    "v": "2 → 3 of 3",
+    "rows": 1
+   },
+   {
+    "k": "SPELL SLOTS",
+    "v": "Air 0 → 2 · the rest are full",
+    "rows": 1
+   },
+   {
+    "k": "NOT RESET",
+    "v": "Uses once a session (Luck, for example) keep their own Reset buttons",
+    "rows": 2
+   }
+  ],
+  "voidAfterText": "2 of 3 left → 3 of 3",
+  "restAfter3": [
+   {
+    "k": "WOUNDS",
+    "v": "No Wounds to heal",
+    "rows": 1
+   },
+   {
+    "k": "VOID POINTS",
+    "v": "2 → 3 of 3",
+    "rows": 1
+   },
+   {
+    "k": "SPELL SLOTS",
+    "v": "Air 0 of 2 left → 2 of 2 · the others are already full",
+    "rows": 1
+   },
+   {
+    "k": "NOT RESET",
+    "v": "Uses once a session (Luck, for example) keep their own Reset buttons",
+    "rows": 2
+   }
+  ],
+  "restAfter4": [
+   {
+    "k": "WOUNDS",
+    "v": "No Wounds to heal",
+    "rows": 1
+   },
+   {
+    "k": "VOID POINTS",
+    "v": "2 of 3 left → 3 of 3",
+    "rows": 1
+   },
+   {
+    "k": "SPELL SLOTS",
+    "v": "Air 0 of 2 left → 2 of 2 · the others are already full",
+    "rows": 1
+   },
+   {
+    "k": "NOT RESET",
+    "v": "Uses once a session (Luck, for example) keep their own Reset buttons",
+    "rows": 2
+   }
+  ],
+  "wizardClosed": true,
+  "twoCharacters": true,
+  "kenjiFight": {
+   "name": "P17 Mirumoto Kenji",
+   "active": "1",
+   "toggle": true,
+   "round": "3",
+   "stance": "Defense",
+   "ledger": "{\"3\":{\"stance\":\"Defense\",\"void\":\"damage\"}}",
+   "banner": null
+  },
+  "kuniNow": {
+   "name": "P17 Kuni Shugenja (dense)",
+   "active": "1",
+   "toggle": true,
+   "round": "3",
+   "stance": "Defense",
+   "ledger": "{\"3\":{\"stance\":\"Defense\",\"void\":\"damage\"}}",
+   "banner": null
+  },
+  "kuniAfter": {
+   "name": "P17 Kuni Shugenja (dense)",
+   "active": "0",
+   "toggle": false,
+   "round": "1",
+   "stance": "Attack",
+   "ledger": "{\"1\":{\"stance\":\"Attack\"}}",
+   "banner": null
+  },
+  "kuniAfterShown": {
+   "label": "Round 1",
+   "line": "This turn: 1 Complex action, or 2 Simple, and any Free actions",
+   "strip": ""
+  },
+  "kenjiBack": {
+   "name": "P17 Mirumoto Kenji",
+   "active": "1",
+   "toggle": true,
+   "round": "3",
+   "stance": "Defense",
+   "ledger": "{\"3\":{\"stance\":\"Defense\",\"void\":\"damage\"}}",
+   "banner": "Your fight was kept Round 3, Defense stance, the Void you spent this Round and the wound log. ✕"
+  }
+ },
+ "pictures": [
+  "c1-now",
+  "c1-after-window",
+  "c1-after-combat",
+  "c2-now",
+  "c2-after-window",
+  "c2-after-combat",
+  "c3-now",
+  "c4-now",
+  "c3-after",
+  "c4-after",
+  "c5-now",
+  "c5-after",
+  "c5-kenji"
+ ],
+ "errors": []
+}

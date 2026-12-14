@@ -16,8 +16,10 @@ from `main` after Phase 16 went live.
   22/22 ("Production" below).
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): built and checked,
   14 December 2026**, on branch `claude/p17-release-17b-cf0a4e` ("Release 17b", at the end). Nothing is on `main`.
-  **Device round started 14 December 2026** on the owner's word, with 17.9's Feint check fixed first (both in
-  "Release 17b"); the checklist waits for the owner.
+  **Device round done 14 December 2026** (17.9's Feint check fixed first): 31 of 32 checks Pass on both devices,
+  check 32 Fail; Accept 17.11, Revise 17.12, 17.13 and 17.14 ("Device round results (release 17b)"). **Revision
+  board published 14 December** (five cards, "Revision board (release 17b), round 1"); nothing is built until the
+  owner answers.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -580,6 +582,65 @@ taken from the screen (the 17b build, phone), not from the kickoff.
   Stamina 3 + Insight Rank 1): 19 → 12, Hurt → Nicked" and "Void Points 1 → 2 of 2", and after it "Rested: healed 7
   Wounds · Void Points 2 of 2." The Yume-do file's Rest window has the tabs "A night · 8 hours" and "Short · 4 hours";
   the Kuni's lists "Spell slots All full".
+
+### Device round results (release 17b, 14 December 2026)
+
+The owner filled in the Doc (revision 534; `DEVICE-CHECKS-17B.md` mirrors it). **31 of the 32 checks passed on both
+the iPhone and the laptop; check 32 failed on both.** Decisions: **Accept** 17.11; **Revise** 17.12, 17.13 and 17.14.
+The comments, and what was found looking into each:
+
+| Row | Unit | The owner's comment, in short | Found |
+|---|---|---|---|
+| 25 | 17.13 | The Rest window's spell slot line ("Air 0 → 2 · the rest are full", the owner's screenshot) is confusing: it reads as the spells going up by 2 | The numbers are slots left, before and after (`213-feat-rest.js`, the Spell slots line), but nothing says so; the Void Points line beside it says "1 → 2 of 2". "The rest are full" also reads oddly in a window called Rest |
+| 32 | 17.14 | Opening the Shugenja after Kenji's fight showed Round 3; characters opened must not pull across another's fight data, rounds included | **Not new in 17.14:** on 17a as live (`6f47ff28`), opening another character keeps In a fight, the Round, the stance and the Round's Void record on screen (measured: Kenji in a fight at Round 3, then the dense character opened from the Characters list, shows In a fight, Round 3, Defense). **17.14 makes it stick:** the other character's next save then holds Kenji's fight, and opening it again shows "Your fight was kept: Round 3, Defense stance and the Void you spent this Round", a fight it never had. The trunk's combat state is page state; 17.14's load step puts back a kept fight but clears nothing when the opened character has none. Wounds and the wound log do not carry over (the log clears on every load) |
+
+**Outside the checks**, the owner also asked (14 December 2026, through the Step 3 session): "move the wound log. I
+think having it on the main combat tab of the sheet is adding too much noise and information. The information is useful
+to have but maybe have it as an extra menu inside the wounds window" (17.12's Revise).
+
+### Revision board (release 17b), round 1 (14 December 2026)
+
+Made on the owner's word (relayed by the Step 3 session). **Phase 17 Release 17b Revisions Board**,
+https://claude.ai/artifact/2zPeaFqzqeyGX9sJUT1DeC (artifact `101c7da2-a567-47af-8839-838d17f8f8dd`, declared `db`
+as 17a's board; answers save to its `answers` collection). One change per card, Now beside After; "Now" is the 17b
+build (`7e069ceb`) and "After" is drawn in the test browser only. Nothing is built until the owner answers.
+
+| Card | Unit | The change (recommended first) | Options weighed, kept for the record |
+|---|---|---|---|
+| 1 | 17.12 | The wound log moves into the Wounds window as a third tab, **Log** (Take damage · Heal · Log): lines newest first, Undo on the latest, the 10 latest kept. The Combat page keeps the track and Take damage and Heal (measured on Kenji with two lines: the Wounds section 419 → 299 px high, 249 with card 2). The three tabs fit one row at 390 px (124 / 83 / 83 px, 40 px high) | A **Log button** on Combat beside Take damage and Heal (one tap to the log; a third button brings some of the noise back). The log **under Take damage and Heal** in the window, no tab (the latest line seen straight after a hit; the window grows by up to 10 lines and scrolls on a phone). **Keep it on Combat** |
+| 2 | 17.12 | **Adjust total** moves to the foot of the Log tab ("Correct the total": the sheet's own −, slider, number box and +; Done logs one line) | **Keep it on Combat** (one tap to correct, no other change; a lone link stays under the buttons). If card 1 puts the log elsewhere, Adjust total goes with it |
+| 3 | 17.13 | The Rest window's spell slot line says what it counts: "Air 0 of 2 left → 2 of 2 · the others are already full" ("the rest" read two ways in a window called Rest); still one line at 390 px | "**Air: 2 slots back**" (shorter; no longer shows how many were left). Keep as now |
+| 4 | 17.13 | The Void Points line matches card 3 (one way of saying it for one job): "2 of 3 left → 3 of 3" for "2 → 3 of 3" | Keep as now (follows card 3) |
+| 5 | 17.14 | **Each character keeps its own fight:** opening one (from Characters, by Import, or New) puts its own kept fight on screen, or none (out of a fight, Round 1, Attack, nothing spent this Round); built into 17.14's loading step | **Its own small bugfix** (holds even without 17.14; one more piece to keep in step). **Ask first** ("Kenji is in a fight: keep it and open …?"; an extra question every time, the fix still needed behind it) |
+
+**What the wound-log move touches** (cards 1 and 2), checked before the board was made:
+
+- **17.11** gains a small hook so a later unit can add a tab to the Wounds window (today `WD1711.open` draws its two
+  tabs from a fixed list); 17.11 alone keeps its two tabs. 17.12's dependency on 17.11, already declared, grows by it.
+- **17.12** moves its log box (`#wl1712Log`, today placed after `#wd1711Buttons` on the Combat page) into the Log tab;
+  its own checks that read the log on the Combat page are re-pinned. Its entries, Undo (`WD1711.revert`), the 10-line
+  cap and the clearing on every load (`wl1712Fresh`) are unchanged.
+- **17.13** writes its rest lines (with their Undo) to the same log, now seen in the Log tab; its "Rest ›" link on
+  the Heal tab is unchanged.
+- **17.14** brings the log back through `WL1712.load` as now; its check FK1714-LOG-BACK reads the log in the window
+  instead. The note "Your fight was kept … and the wound log" stays.
+- **The six older checks made conditional for 17b:** A19, A19.1 (`WD1711.showOldRow`), 16.2 (the header's Wounds
+  opens the window) and 4.5.35 (the kept-fight key) are not touched by the move. Phase 1.6's wound bar and A02's
+  floating controls press the sheet's own + on the Combat page after `WL1712.adjust(true)`: with card 2 as
+  recommended that + is in the Log tab, so those two change again (declared in both ROLLBACKs, passing with and
+  without 17.12); with card 2 kept, they are untouched.
+
+**Card 5's finding**, measured in the test browser (`qa/build/probe-fight-carryover.cjs`, run on 7e069ceb and on 17a as live):
+on 17a as live and on 17b, Kenji in a fight (Round 3, Defense, a Void Point spent), then the dense character opened
+from the Characters list, shows In a fight, Round 3, Defense and Kenji's Round record; on 17b a save of that character
+then holds Kenji's fight (`fight1714` active, Round 3), and opening it again shows "Your fight was kept: Round 3,
+Defense stance and the Void you spent this Round." Wounds and the wound log do not carry over.
+
+Files: `qa/mockup/cards-17b-r1.cjs` (pictures and measurements, kept in `cards-17b-r1.json`),
+`qa/mockup/build_board_17b_r1.py` (asserts every claim on the cards against those measurements before drawing; copied
+from 17a's), `mockups/17b-revisions-board.html` (and `-page.html`, the published form). Light checks
+(`check-board.cjs`, `board-checks-17b-r1.json`): phone and laptop, light and dark, no errors, no sideways scroll, 13
+pictures, 5 answer sets.
 
 ### Found, not fixed (for the owner)
 
