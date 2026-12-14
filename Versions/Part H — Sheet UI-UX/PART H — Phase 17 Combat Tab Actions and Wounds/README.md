@@ -15,8 +15,9 @@ from `main` after Phase 16 went live.
   2026** on the owner's word ("put 17a live now"): `main` fast-forwarded to `38abbab2`; production 7,804/7,804, smoke
   22/22 ("Production" below).
 - **Release 17b (units 17.11 to 17.14: the Wounds window, the wound log, Rest, the fight kept): built and checked,
-  14 December 2026**, on branch `claude/p17-release-17b-cf0a4e` ("Release 17b", at the end). Nothing is on `main`; the
-  device round waits for the owner's word.
+  14 December 2026**, on branch `claude/p17-release-17b-cf0a4e` ("Release 17b", at the end). Nothing is on `main`.
+  **Device round started 14 December 2026** on the owner's word, with 17.9's Feint check fixed first (both in
+  "Release 17b"); the checklist waits for the owner.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -549,6 +550,33 @@ From `qa/build/measure-17b.cjs`, on the Mirumoto Kenji in a fight with three log
 | Wounds window (30 damage typed) | 350 px wide, 20-370; 617 px high from 114 | 420 px wide, 617 high, centred |
 | Rest window | inside the screen, no row wider than it | the same |
 | Sideways scroll, page errors | none | none |
+
+### The device round (release 17b)
+
+Started 14 December 2026 on the owner's word ("start the 17b device round and have it fix 17a's Feint check so it
+stops at 0"; the Feint fix is in "QA (release 17b)" above). The checklist is a Claude Doc in the standard style:
+**Phase 17 Combat Tab Release 17b Device Round Checklist**, https://claude.ai/artifact/4Ct8AQ54X2AgPv8FEzUiRT, 32
+checks (2 optional). `DEVICE-CHECKS-17B.md` only mirrors it; `DEVICE-CHECKS.md` and `DEVICE-CHECKS-REVISION-1.md` stay
+17a's record. The "built differently" points above are notes under each unit's Decision. The checks' wording was
+taken from the screen (the 17b build, phone), not from the kickoff.
+
+- **Previews.** One branch per unit, each holding 17a and every 17b unit up to its own (`qa/build/previews.py --r17b`,
+  which checks each build against its stage): `claude/p17-11` (`cfee7c26`, build `61bf1d6d`), `claude/p17-12`
+  (`8115b1c9`, `15853ce5`), `claude/p17-13` (`e56b58e6`, `d4b74b75`), `claude/p17-14` (`1b582f15`, `7e069ceb`), served
+  at `https://claude-p17-<n>.l5r-character-sheet-creator.pages.dev/`. 17.11 is compared with the live app (17a).
+  Each check on an earlier preview says where its flow stops: preview 11 has no wound log and no Rest; preview 12 no
+  Rest (so no "Rest ›" on the night's rest line); preview 13 does not keep the fight.
+- **Test characters** (`qa/device/`): 17a's **P17 Mirumoto Kenji.json** and **P17 Kuni Shugenja (dense).json**, and a
+  new **P17 Mirumoto Kenji (Yume-do).json**, the Mirumoto with Touch of the Spirit Realms (Yume-do), the one thing
+  that offers 17.13's Short tab.
+- **Checked before sending** (the 17b build, phone): all three files import with no errors. On the Mirumoto, a 20
+  damage roll reads "− Reduction 3 = 17 Wounds", with the Void Point "− Void 10 = 7 Wounds"; 60 says "This hit takes
+  you past 38 Wounds: it would kill you"; the log reads "Round 1 · took 2 (15 − Reduction 3 − Void 10) → Hurt" in a
+  fight; a second Void Point that Round is refused in the window; Adjust total writes "total set to 19 (was 17)"; Rest
+  in a fight says "Rest waits until the fight ends: untick In a fight first."; out of one it lists "Heals 7 (2 ×
+  Stamina 3 + Insight Rank 1): 19 → 12, Hurt → Nicked" and "Void Points 1 → 2 of 2", and after it "Rested: healed 7
+  Wounds · Void Points 2 of 2." The Yume-do file's Rest window has the tabs "A night · 8 hours" and "Short · 4 hours";
+  the Kuni's lists "Spell slots All full".
 
 ### Found, not fixed (for the owner)
 
