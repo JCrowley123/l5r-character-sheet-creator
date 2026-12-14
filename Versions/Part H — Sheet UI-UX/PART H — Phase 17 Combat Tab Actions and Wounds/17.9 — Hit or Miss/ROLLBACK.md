@@ -38,3 +38,14 @@ It adds no save field and no storage key. Its names: `HIT_OR_MISS_ENABLED`, `HM1
 **Who depends on this unit:**
 
 - None.
+
+## The Feint check floored at 0 (owner's word, 14 December 2026)
+
+During release 17b's run of every older check, `HM179-FEINT-ADDED` failed once on a very low attack: 8 rolled, −10 for
+two Raises, a total of −2. The check expected a Feint bonus of `Math.min(Math.floor(-2 / 2), 5)` = −1; the sheet adds
++0, because it floors the bonus at 0 (you cannot beat the TN by less than nothing). The sheet was right; the check
+missed the floor. On the owner's word ("fix 17a's Feint check so it stops at 0") the expected value in
+`qa/build/harness-core.cjs` is now `Math.max(0, …)` of the same expression. Nothing else in the check changed: the
+bonus must still equal that value exactly and the total must still be the rolled damage plus it. The check id and
+count (11) are unchanged. Shown passing on the 17b build and on 17a as live, with ordinary dice and with every die
+forced to 1 (Phase 17's README, release 17b).

@@ -207,6 +207,18 @@ REV1 = {
    revchecks="Checks added: `RG1710-CANCEL-GIVES-ARROW-BACK`, `RG1710-ROLLED-ARROW-SPENT`.",
    add={'trunk': "; from revision 1 `spendArrow()` (wrapped, to note an attack's arrows), `addArrowToEquipment()`, `getLastArrowUsed()`, `setLastArrowUsed()`, `setStatus()` (all Feature 6 (Part C) or older)"}),
 }
+# Owner's word, 14 December 2026 (release 17b): 17.9's Feint check floored at 0 (a declared change to a qualified check).
+D['17.9']['extra'] = (D['17.9'].get('extra') or '') + """## The Feint check floored at 0 (owner's word, 14 December 2026)
+
+During release 17b's run of every older check, `HM179-FEINT-ADDED` failed once on a very low attack: 8 rolled, −10 for
+two Raises, a total of −2. The check expected a Feint bonus of `Math.min(Math.floor(-2 / 2), 5)` = −1; the sheet adds
++0, because it floors the bonus at 0 (you cannot beat the TN by less than nothing). The sheet was right; the check
+missed the floor. On the owner's word ("fix 17a's Feint check so it stops at 0") the expected value in
+`qa/build/harness-core.cjs` is now `Math.max(0, …)` of the same expression. Nothing else in the check changed: the
+bonus must still equal that value exactly and the total must still be the rolled damage plus it. The check id and
+count (11) are unchanged. Shown passing on the 17b build and on 17a as live, with ordinary dice and with every die
+forced to 1 (Phase 17's README, release 17b).
+"""
 for k, r in REV1.items():
     d = D[k]
     d['rev'], d['revchecks'] = r['rev'], r['revchecks']

@@ -519,10 +519,13 @@ Each of the six files: all checks pass on the 17b build and on 17a as live (`6f4
   files above (16.2 2, A19 9, A19.1 9, A02 1, 4.5.35 1: 17b working as designed; Phase 1.6's never ran); 9 came from running without the flat runner's test switches (Phase 12.5 2, the
   Dependant Inline Typing fix 6, the App Bar 1): each of those files passes in full on both builds when run with them
   (212/212, 73/73, 25/25); and 1 was 17.9's `HM179-FEINT-ADDED` (next point).
-- **17.9's Feint check has a gap (17a; found here, not changed).** When the attack itself rolls very low (8, then
-  −10 for two Raises = −2), the check expects a Feint bonus of −1; the sheet correctly adds +0 (you cannot beat the TN
-  by less than nothing). 17b does not touch 17.9's code. The check, not the sheet, needs the floor at 0; it is a
-  qualified 17a check, so it is left for the owner's word.
+- **17.9's Feint check floored at 0, on the owner's word (14 December 2026: "fix 17a's Feint check so it stops at
+  0").** When the attack itself rolls very low (8, then −10 for two Raises = −2) the check expected a Feint bonus of
+  −1; the sheet correctly adds +0 (you cannot beat the TN by less than nothing). 17b does not touch 17.9's code. The
+  expected value in `qa/build/harness-core.cjs` is now `Math.max(0, …)` of the same expression; nothing else in the
+  check changed (id and count unchanged; declared in 17.9's `ROLLBACK.md`). Shown: 11/11 on the 17b build and on 17a
+  as live, both with ordinary dice and with every die forced to 1 (a scratch preload fixing `Math.random`: the attack
+  totals −7); under the same forced dice the old check fails (`HM179-FEINT-ADDED`, expected −3, the sheet's +0).
 - **Every older check, run 2, flat runner (`qa/qualify/flat-suite-runner.js`, candidate mode), 01:45-02:36Z, on
   `7e069ceb`: 8,278 / 8,278**, 258 files, no failures (fingerprint `d39f088dd0bd`). The 17b units' own 71 are not in
   that total; as in 17a, they join the flat suite at qualification.
@@ -552,4 +555,3 @@ From `qa/build/measure-17b.cjs`, on the Mirumoto Kenji in a fight with three log
 - **Importing a file into a character that is already saved, then opening it from the Characters list, crashed the
   test browser's page.** The same happens on 17a as live (`6f47ff28`), so it predates 17b; 17.14's checks avoid it.
   It may be the test browser only or a real fault; it wants its own look.
-- **17.9's Feint check gap** (QA, above): it wants the floor at 0 on the owner's word.

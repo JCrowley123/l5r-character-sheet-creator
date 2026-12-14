@@ -475,7 +475,9 @@ SECTIONS['17.9'] = async (b, sheet, check) => {
   const ins = await T(p, () => +document.getElementById('f_insightRank').value);
   const m = /^(\d+) rolled, \+(\d+) for Feint/.exec(h.sub);
   check('HM179-HIT-ROLLS-DAMAGE', /Katana — Damage/.test(h.title) && h.n === '6k2', h);
-  if (ra) check('HM179-FEINT-ADDED', !!m && +m[2] === Math.min(Math.floor(a.total / 2), ins * 5) && h.total === +m[1] + +m[2], {h, ins, at: a.total});
+  // Owner's word, 14 December 2026 (release 17b): the expected Feint is floored at 0, as the sheet floors it. An attack
+  // that totals below the TN (here below 0: 8 rolled, −10 for the Raises) adds nothing rather than a negative amount.
+  if (ra) check('HM179-FEINT-ADDED', !!m && +m[2] === Math.max(0, Math.min(Math.floor(a.total / 2), ins * 5)) && h.total === +m[1] + +m[2], {h, ins, at: a.total});
   else check('HM179-FEINT-ADDED', h.sub === '', h);
   if (ra && m) {
     await T(p, () => { const d = [...document.querySelectorAll('#rollModalBody .die, #rollModalBody [class*="die"]')].filter(x => x.offsetParent && /^\d+$/.test(x.textContent.trim())); d[d.length - 1].click(); }); await wait(300);

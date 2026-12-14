@@ -1,0 +1,10 @@
+== 17b ordinary: 11/11 checks passed
+PASS HM179-FEINT-ADDED
+== 17b low: 11/11 checks passed
+PASS HM179-FEINT-ADDED
+== 17a ordinary: 11/11 checks passed
+PASS HM179-FEINT-ADDED
+== 17a low: 11/11 checks passed
+PASS HM179-FEINT-ADDED
+FAIL HM179-FEINT-ADDED {"h":{"title":"Katana — Damage (Kenjutsu 3)","n":"6k2","total":2,"sub":"2 rolled, +0 for Feint (beat TN 0 by 0; at most 5)"},"ins":1,"at":-7}
+10/11 checks passed
