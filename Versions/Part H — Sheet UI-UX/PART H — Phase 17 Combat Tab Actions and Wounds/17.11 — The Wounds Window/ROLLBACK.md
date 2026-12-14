@@ -16,7 +16,7 @@
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `wounds-window-seam` (a guarded `Object.assign`), before the Init line. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
 
-It adds no save field and no storage key. Its names: `WOUNDS_WINDOW_ENABLED`, `WD1711`, `wd1711-on`, `#wd1711Buttons`, `#wd1711OpenTake`, `#wd1711OpenHeal`, `#wd1711Damage`, `#wd1711Void`, `#wd1711Take`, `#wd1711Heal`, `#wd1711HealGo` and the `wd1711-*` classes; the API `WD1711.change`, `WD1711.revert`, `WD1711.listeners`, `WD1711.reverters`, `WD1711.nightLinks`, `WD1711.night`.
+It adds no save field and no storage key. Its names: `WOUNDS_WINDOW_ENABLED`, `WD1711`, `wd1711-on`, `#wd1711Buttons`, `#wd1711OpenTake`, `#wd1711OpenHeal`, `#wd1711Damage`, `#wd1711Void`, `#wd1711Take`, `#wd1711Heal`, `#wd1711HealGo` and the `wd1711-*` classes; the API `WD1711.change`, `WD1711.revert`, `WD1711.listeners`, `WD1711.reverters`, `WD1711.nightLinks`, `WD1711.night`, `WD1711.tabs`, `WD1711.refresh`, `WD1711.show`.
 
 ## How to remove it
 
@@ -38,7 +38,7 @@ It adds no save field and no storage key. Its names: `WOUNDS_WINDOW_ENABLED`, `W
 
 **Who depends on this unit:**
 
-- 17.12 (`WL1712`), 17.13 (`RS1713`): both install nothing without this unit.
+- 17.12 (`WL1712`) uses the tab hook, show, subtitle and refresh in revision 1. Both 17.12 and 17.13 (`RS1713`) install nothing without this unit.
 - Release 15a A19 and A19.1, Phase 16 16.2: their checks ask the seam whether this unit is in the build (declared changes).
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)

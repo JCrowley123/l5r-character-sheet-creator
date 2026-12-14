@@ -103,4 +103,4 @@ seven-file list.
 
 ## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
 
-- `qa/wound-bar-harness.js`: with unit 17.12 (the wound log) in the build, the − slider + controls sit behind its "Adjust total" link, so the harness opens it (`WL1712.adjust(true)`) before pressing +. Without 17.12 nothing changes. Counts unchanged.
+- `qa/wound-bar-harness.js`. With unit 17.12 revision 1 installed, the harness opens the Log tab (`WD1711.open('log')`), clicks Adjust total, presses + and closes the Wounds window. Without 17.12 the original steps and check count are unchanged.

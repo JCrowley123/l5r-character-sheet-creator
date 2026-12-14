@@ -29,11 +29,11 @@ It adds no save field and no storage key. Its names: `WOUND_LOG_ENABLED`, `WL171
 
 ## Dependencies (declared)
 
-- **Trunk:** `.wound-section`, `.wound-controls`, `#woundStepUp`, `#woundStepDown`, `#woundsTakenSlider`, `#f_woundsTaken`, `applyData()` and `resetToBaseline()` (wrapped).
+- **Trunk:** `.wound-section`, `.wound-controls`, `#woundStepUp`, `#woundStepDown`, `#woundsTakenSlider`, `#f_woundsTaken`, `#stanceInfoRing`, `populateInfoOverlay()`, `closeStanceInfo()`, `collectData()`, `applyData()` and `resetToBaseline()` (wrapped).
 
 **What it needs from other removable work:**
 
-- 17.11 (`WD1711`): without it this unit installs nothing.
+- 17.11 (`WD1711`), including its tabs, show, subtitle and refresh methods. Without it this unit installs nothing.
 
 **Who depends on this unit:**
 
@@ -47,5 +47,5 @@ before. None is relaxed. Each passes on the 17b build and on 17a as live (`6f47f
 
 | Harness | Checks | With this unit installed, the check requires |
 |---|---|---|
-| Phase 1.6 (Part H), `wound-bar-harness.js` | the + step | Adjust total opened first (`WL1712.adjust(true)`), since the −, slider and + now sit behind it |
+| Phase 1.6 (Part H), `wound-bar-harness.js` | the + step | the harness opens `WD1711.open('log')`, clicks Adjust total before + and closes the window before testing the rest of the page |
 | Release 15a A02, `floating-strip-harness.js` | `COMBAT-WOUND-PLUS-REACHABLE` | the same, before measuring that the floating controls leave + reachable |

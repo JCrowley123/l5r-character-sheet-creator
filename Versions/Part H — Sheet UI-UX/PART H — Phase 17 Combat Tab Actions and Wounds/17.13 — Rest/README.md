@@ -11,9 +11,15 @@ A Rest button in the header, drawn like Manage, with a small campfire (a flame o
 
 The button is placed in 16.1's `SH161.stats` (phone, grid column 3) or after it in `SH161.band` (laptop), again on each `SH161.onRender`. Wounds go through unit 17.11's `WD1711.change()` (kind `rest`, so unit 17.12 logs it and its Undo takes all of the rest back through `WD1711.reverters.rest`); Void Points and spell slots are written to the trunk's own fields (`void_current`, `spell_used_<element>`, `spell_bonus_used_shared`, `spell_bonus_used_visual_<element>`) and redrawn with `renderVoidPips()`, `renderAllSpellSlots()` and `renderVoidPanel()`.
 
+## Revision 1 (14 December 2026)
+
+[Release 17b revision board](https://claude.ai/artifact/2zPeaFqzqeyGX9sJUT1DeC). Cards 3 and 4 use the same counts in the preview and the Rested summary. For example, Air 0 of 2 left → 2 of 2 and Void Points 2 of 3 left → 3 of 3. Bonus uses its own shared capacity.
+
+Night, Short, restored totals, spell slots and the Log tab now have exact expectations for the new wording and location. Two extra checks cover the summary with Bonus and the Air and Void example on the Kuni.
+
 ## Checks
 
-`qa/rest-harness.cjs` (22 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and laptop 1440 × 1000 on the Mirumoto Kenji (with Touch of the Spirit Realms, Yume-do, added for the short rest), and the dense test character (a caster) on a phone. Run with the QA
+`qa/rest-harness.cjs` (24 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 and laptop 1440 × 1000 on the Mirumoto Kenji (with Touch of the Spirit Realms, Yume-do, added for the short rest), and the dense test character (a caster) on a phone. Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/rest-harness.cjs" [sheet.html]`. Checks marked `// guard` in
 `../qa/build/harness-core-17b.cjs` must also pass with the unit removed.
 

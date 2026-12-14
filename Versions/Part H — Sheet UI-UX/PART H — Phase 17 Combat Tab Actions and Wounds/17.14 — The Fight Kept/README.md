@@ -11,9 +11,15 @@ A fight survives the app closing or the page reloading. Opening the character ag
 
 It wraps `collectData()`, `applyData()` and `resetToBaseline()` (as 16.9 does for the picture): while In a fight is ticked, or while unit 17.12's log has lines, the save carries `fight1714` (version 1); the sheet's own autosave (Phase 11 (Part K)) writes it as you play. Loading a save with an active kept fight writes the trunk's own hidden fight fields back (`#combatRoundNumber`, `#combatRoundLedger`, `#combatStance`, `#fullDefenseBonus`, `#fullDefenseRound`, `#voidPendingEffects`, `#voidInitSkirmish`, `setCombatActive(true)`) and redraws. It also wraps `setCombatActive()` (the fight ending hides the note).
 
+## Revision 1 (14 December 2026)
+
+[Release 17b revision board](https://claude.ai/artifact/2zPeaFqzqeyGX9sJUT1DeC). Card 5 fixes device check 32. Characters, Import and New clear the previous fight when there is no valid active fight to restore. That includes the Round ledger, stance, Full Defense, pending Void effects and called Raises. A saved log alone returns without a fight or banner.
+
+The Log tab now supplies `FK1714-LOG-BACK` and the old-save check. Twelve new checks include saving and reopening the Kuni, returning to Kenji, Import, New, invalid data and a log without an active fight.
+
 ## Checks
 
-`qa/fight-kept-harness.cjs` (15 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 on the Mirumoto Kenji: saved into the Characters list, the page reloaded, opened from the list. Run with the QA
+`qa/fight-kept-harness.cjs` (27 checks, pinned in `qa/expected-checks.json`), phone 390 × 844 on the Mirumoto Kenji: saved into the Characters list, the page reloaded, opened from the list. Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/fight-kept-harness.cjs" [sheet.html]`. Checks marked `// guard` in
 `../qa/build/harness-core-17b.cjs` must also pass with the unit removed.
 

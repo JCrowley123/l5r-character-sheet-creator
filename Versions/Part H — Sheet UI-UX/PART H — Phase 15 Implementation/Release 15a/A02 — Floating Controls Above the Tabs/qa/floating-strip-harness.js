@@ -181,12 +181,19 @@ async function session(browser, opts, body) {
       // Combat's Wounds +: the dice used to lie over it at the end of the page.
       await tabs(page, 'play'); await go(page, 'Combat');
       // Phase 17 (Part H), unit 17.12 (release 17b), a declared conditional: with the wound log in the build the sheet's own
-      // -, slider and + sit behind its "Adjust total" link, so it is opened first. Without 17.12 nothing changes.
-      await page.evaluate(() => { const W = window.__L5R_TEST__.WL1712; if (W && W.installed) W.adjust(true); });
+      // −, slider and + sit in the Log tab. Close it before testing the rest of Combat. Without 17.12 nothing changes.
+      const logInstalled = await page.evaluate(() => {
+        const S = window.__L5R_TEST__;
+        if (!S.WL1712 || !S.WL1712.installed) return false;
+        return S.WD1711.open('log');
+      });
+      if (logInstalled) await page.click('#wl1712Adjust');
       await page.evaluate(() => { const b = document.getElementById('woundStepUp'); b.scrollIntoView({block: 'end'}); window.__fc.scroll('end'); });
       await settle(page);
       const before = await page.evaluate(() => window.__L5R_TEST__ && document.getElementById('woundStepUp') ? window.__fc.hits(document.getElementById('woundStepUp')) : null);
       set('COMBAT-WOUND-PLUS-REACHABLE', before === true, before);
+
+      if (logInstalled) await page.click('#stanceInfoClose');
 
       // Return to top: hidden at the top, shown once scrolled, on the strip, and it returns the page to the top.
       await tabs(page, 'management'); await go(page, 'Skills');

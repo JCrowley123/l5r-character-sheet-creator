@@ -7,7 +7,7 @@
   //   The sheet's own autosave (Phase 11, Part K) writes it as you play, so reopening the character brings the fight
   //   back, with "Your fight was kept" and a ✕ at the top of the Combat page. It goes away on ✕, when the fight ends,
   //   or when another character is opened.
-  //   A save without the key (every save from before this unit) loads exactly as today. Nothing else in the save
+  //   A save without the key starts out of combat, with a fresh Round and stance. Nothing else in the save
   //   changes, so no save-format step is needed: the key is simply absent from an older save.
   // Trunk only: the Round and stance state of Part C (prerequisite P1, Features 2 and 4). Soft: unit 17.12 (WL1712)
   // for the wound log, unit 17.8 (RA178) for the called Raises; without either, the rest is still kept.
@@ -42,15 +42,34 @@
     api.valid = function(s){
       return !!s && typeof s === 'object' && s.v === api.VERSION && typeof s.active === 'boolean';
     };
+    const redraw = function(){
+      if(typeof renderCombatRoundUI === 'function') renderCombatRoundUI();
+      if(typeof renderStanceTiles === 'function') renderStanceTiles();
+      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+      if(typeof recalcAll === 'function') recalcAll();
+    };
+    // These fields belong to the page. Never let the next character save the previous fight.
+    api.clearFight = function(){
+      if(typeof setCombatActive === 'function') setCombatActive(false);
+      if(typeof resetCombatRound === 'function') resetCombatRound();
+      $('combatStance').value = 'Attack';
+      if($('fullDefenseBonus')) $('fullDefenseBonus').value = '0';
+      if($('fullDefenseRound')) $('fullDefenseRound').value = '0';
+      if($('voidPendingEffects')) $('voidPendingEffects').value = '{}';
+      if($('voidInitSkirmish')) $('voidInitSkirmish').value = '0';
+      const ra = api.raises();
+      if(ra) ra.last = null;
+      redraw();
+    };
     // Puts a kept fight back. A kept wound log alone (no fight) brings back the log only.
     api.restore = function(s){
       const log = api.log(), ra = api.raises();
       if(log && Array.isArray(s.log)) log.load(s.log);
-      if(!s.active) return false;
+      if(!s.active || !Number.isInteger(s.round) || s.round < 1 || typeof STANCE_LIBRARY === 'undefined' ||
+         !STANCE_LIBRARY.some(function(x){ return x.name === s.stance; })) return false;
       $('combatRoundNumber').value = String(Math.max(1, int(s.round) || 1));
       $('combatRoundLedger').value = JSON.stringify(s.ledger && typeof s.ledger === 'object' ? s.ledger : {});
-      const stance = (typeof STANCE_LIBRARY !== 'undefined' && STANCE_LIBRARY.some(function(x){ return x.name === s.stance; })) ? s.stance : getCurrentStance();
-      $('combatStance').value = stance;
+      $('combatStance').value = s.stance;
       if($('fullDefenseBonus')) $('fullDefenseBonus').value = String(Math.max(0, int(s.fdBonus)));
       if($('fullDefenseRound')) $('fullDefenseRound').value = String(Math.max(0, int(s.fdRound)));
       if($('voidPendingEffects')){
@@ -61,10 +80,7 @@
       if($('voidInitSkirmish')) $('voidInitSkirmish').value = String(Math.max(0, int(s.init)));
       if(typeof setCombatActive === 'function') setCombatActive(true); else $('isCombatActive').value = '1';
       if(ra) ra.last = (s.raises && typeof s.raises === 'object') ? {context: null, raises: s.raises} : null;
-      if(typeof renderCombatRoundUI === 'function') renderCombatRoundUI();
-      if(typeof recalcAll === 'function') recalcAll();
-      if(typeof renderStanceTiles === 'function') renderStanceTiles();
-      if(typeof renderVoidPanel === 'function') renderVoidPanel();
+      redraw();
       return true;
     };
     // The banner's second line: what came back, in the order the card names them.
@@ -137,13 +153,14 @@
           api.hide();
           const s = data && data[api.KEY];
           if(api.valid(s) && api.restore(s)){ api.restored = s; api.show(s); }
+          else api.clearFight();
         }
         return result;
       };
       const previousReset = resetToBaseline;
       resetToBaseline = function(){
         const result = previousReset.apply(this, arguments);
-        api.hide();
+        if(result !== false){ api.hide(); api.clearFight(); }
         return result;
       };
       // The fight ending (In a fight unticked) takes the banner with it.

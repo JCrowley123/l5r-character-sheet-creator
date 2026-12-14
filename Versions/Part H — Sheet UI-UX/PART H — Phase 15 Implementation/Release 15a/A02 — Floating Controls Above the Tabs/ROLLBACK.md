@@ -33,4 +33,4 @@ Switching it off instead: set `FLOATING_STRIP_ENABLED = false`. No class is set,
 
 ## Checks made conditional by Phase 17 (Part H), release 17b (14 December 2026)
 
-- `qa/floating-strip-harness.js`, `COMBAT-WOUND-PLUS-REACHABLE`: with unit 17.12 (the wound log) in the build, Wounds + sits behind "Adjust total", so the harness opens it (`WL1712.adjust(true)`) before measuring that the floating controls leave + reachable. Without 17.12 nothing changes. Counts unchanged.
+- `qa/floating-strip-harness.js`, `COMBAT-WOUND-PLUS-REACHABLE`. With unit 17.12 revision 1 installed, the harness opens the Log tab (`WD1711.open('log')`), clicks Adjust total, checks that the floating controls leave + reachable and closes the Wounds window. Without 17.12 the original steps and check count are unchanged.

@@ -29,12 +29,12 @@ It adds one top-level save key (`fight1714`, below) and no storage key. Its name
 
 ## Dependencies (declared)
 
-- **Trunk:** `collectData()`, `applyData()`, `resetToBaseline()` and `setCombatActive()` (wrapped), `isCombatActive()`, `getCombatRound()`, `getRoundLedger()`, `getCurrentStance()`, `STANCE_LIBRARY`, the hidden fight fields above, `renderCombatRoundUI()`, `renderStanceTiles()`, `renderVoidPanel()`, `recalcAll()`.
+- **Trunk:** `collectData()`, `applyData()`, `resetToBaseline()` and `setCombatActive()` (wrapped), `isCombatActive()`, `getCombatRound()`, `getRoundLedger()`, `getCurrentStance()`, `STANCE_LIBRARY`, `resetCombatRound()`, the hidden fight fields above, `renderCombatRoundUI()`, `renderStanceTiles()`, `renderVoidPanel()`, `recalcAll()`.
 
 **What it needs from other removable work:**
 
 - 17.12 (`WL1712`), soft: the wound log.
-- 17.8 (`RA178`), soft: the called Raises (kept in `RA178.last`; nothing on screen reads them after reopening until the duel).
+- 17.8 (`RA178`), soft. Restore the called Raises in `RA178.last` or clear them on a fresh load.
 
 **Who depends on this unit:**
 
@@ -51,4 +51,4 @@ Passes on the 17b build and on 17a as live (`6f47ff28`), 14 December 2026.
 
 ## The save key
 
-A save made with this unit may carry `fight1714`. Without the unit the sheet ignores it and loads the character as it did before (the fight is not brought back). A save from before this unit has no key and loads as today; nothing else in the save changed, so no save-format step (Phase 7 (Part J)) is needed.
+A save made with this unit may carry `fight1714`. Without the unit the sheet ignores it and loads the character as it did before (the fight is not brought back). A save from before this unit has no key and opens out of combat at Round 1. In revision 1 removing this unit also removes the fix for fights carrying over between characters. As nothing else in the save changed, no save-format step (Phase 7 (Part J)) is needed.

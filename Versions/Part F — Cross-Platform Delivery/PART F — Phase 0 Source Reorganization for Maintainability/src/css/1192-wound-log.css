@@ -1,13 +1,13 @@
-/* PART H PHASE 17.12 — Phase 17, unit 17.12: the wound log in the Combat page's Wounds section (the step 3 board's round
+/* PART H PHASE 17.12 — Phase 17, unit 17.12: the wound log in the Wounds window's Log tab (the step 3 board's round
    1 card 14): the sheet's −, slider, number box and + are hidden on screen until "Adjust total" is pressed (print keeps them); the log is a red
    small-capital heading over a hairline, one line per change, Undo on the latest. Every rule waits for body.wl1712-on. */
 @media screen {
-  html body.wl1712-on .wound-section:not(.wl1712-adjusting) .wound-controls {
+  html body.wl1712-on .wound-section .wound-controls {
     display: none;
   }
 }
 html body.wl1712-on .wl1712-box {
-  margin-top: 6px;
+  margin-top: 0;
 }
 html body.wl1712-on .wl1712-grp {
   display: flex;

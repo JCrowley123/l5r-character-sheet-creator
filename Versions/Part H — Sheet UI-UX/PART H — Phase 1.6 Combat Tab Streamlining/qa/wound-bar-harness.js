@@ -157,8 +157,13 @@ async function main() {
   check('current segment aria-label is not colour-only', s7.aria, 'Grazed — TN of all rolls +5');
 
   // Phase 17 (Part H), unit 17.12 (release 17b), a declared conditional: with the wound log in the build the sheet's own
-  // -, slider and + sit behind its "Adjust total" link, so it is opened first. Without 17.12 nothing changes.
-  await page.evaluate(() => { const W = window.__L5R_TEST__.WL1712; if (W && W.installed) W.adjust(true); });
+  // −, slider and + sit in the Log tab. Close it before testing the rest of Combat. Without 17.12 nothing changes.
+  const logInstalled = await page.evaluate(() => {
+    const S = window.__L5R_TEST__;
+    if (!S.WL1712 || !S.WL1712.installed) return false;
+    return S.WD1711.open('log');
+  });
+  if (logInstalled) await page.click('#wl1712Adjust');
   await page.click('#woundStepUp');
   await page.waitForTimeout(30);
   const afterStep = await page.evaluate(() => ({
@@ -185,6 +190,8 @@ async function main() {
   await page.waitForTimeout(30);
   const atZero = await page.evaluate(() => document.getElementById('woundStepDown').disabled);
   record('stepper disables exactly at zero', atZero, `disabled=${atZero}`);
+
+  if (logInstalled) await page.click('#stanceInfoClose');
 
   // ---- 5. tapping ANY segment opens its own level's info, not only current --
   const segs = await page.locator('.wound-seg').all();

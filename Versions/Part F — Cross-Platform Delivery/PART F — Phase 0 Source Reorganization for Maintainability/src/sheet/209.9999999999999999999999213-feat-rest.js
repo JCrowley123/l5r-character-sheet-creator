@@ -105,6 +105,17 @@
       const holder = el('span', 'rs1713-ticon'); holder.innerHTML = api.ICON.replace('width="18" height="18"', 'width="24" height="24"');
       t.append(holder.firstChild, el('span', '', 'Rest'));
     };
+    const refill = function(left, max){ return left + ' of ' + max + ' left → ' + max + ' of ' + max; };
+    const voidText = function(p){
+      return p.before.void < p.ring ? refill(p.before.void, p.ring) + (p.kind === 'short' ? ' (Yume-do)' : '')
+        : 'Already full (' + p.ring + ' of ' + p.ring + ')';
+    };
+    const slotText = function(p){
+      const bits = p.slots.map(function(x){ return x.name + ' ' + refill(x.left, x.max); });
+      if(p.bonus) bits.push('Bonus ' + refill(p.bonus.left, p.bonus.max));
+      if(!bits.length) return 'All full';
+      return bits.join(' · ') + (bits.length < api.elements().length + 1 ? ' · the others are already full' : '');
+    };
     api.pane = function(kind){
       const p = api.plan(kind);
       const pane = el('div', 'rs1713-pane');
@@ -113,12 +124,9 @@
         pane.appendChild(line('Wounds', p.taken ? 'Heals ' + p.heal + ' (' + p.night.how + '): ' + p.taken + ' → ' + p.after + ', ' +
           WD1711.levelName(p.taken) + ' → ' + WD1711.levelName(p.after) : 'No Wounds to heal'));
       }
-      pane.appendChild(line('Void Points', p.before.void < p.ring ? p.before.void + ' → ' + p.ring + ' of ' + p.ring + (kind === 'short' ? ' (Yume-do)' : '')
-        : 'Already full (' + p.ring + ' of ' + p.ring + ')'));
+      pane.appendChild(line('Void Points', voidText(p)));
       if(kind === 'night' && (api.caster() || p.slots.length || p.bonus)){
-        const bits = p.slots.map(function(x){ return x.name + ' ' + x.left + ' → ' + x.max; });
-        if(p.bonus) bits.push('Bonus ' + p.bonus.left + ' → ' + p.bonus.max);
-        pane.appendChild(line('Spell slots', bits.length ? bits.join(' · ') + ' · the rest are full' : 'All full'));
+        pane.appendChild(line('Spell slots', slotText(p)));
       }
       if(kind === 'night') pane.appendChild(line('Not reset', 'Uses once a session (Luck, for example) keep their own Reset buttons'));
       else pane.appendChild(line('Not changed', 'Wounds and spell slots wait for a night’s rest'));
@@ -140,8 +148,8 @@
       const win = el('div', 'rs1713-win rs1713-done');
       const bits = [];
       if(p.heal) bits.push('healed ' + p.heal + (p.heal === 1 ? ' Wound' : ' Wounds'));
-      bits.push('Void Points ' + p.ring + ' of ' + p.ring);
-      if(p.kind === 'night' && (p.slots.length || p.bonus)) bits.push('spell slots full');
+      bits.push('Void Points ' + voidText(p));
+      if(p.kind === 'night' && (p.slots.length || p.bonus)) bits.push('Spell slots ' + slotText(p));
       win.appendChild(el('p', 'rs1713-said', 'Rested: ' + bits.join(' · ') + '.'));
       const two = el('div', 'rs1713-two');
       const undo = el('button', 'ghost rs1713-undo', 'Undo rest'); undo.type = 'button'; undo.id = 'rs1713Undo';

@@ -17,7 +17,7 @@
   const WOUNDS_WINDOW_ENABLED = true;
 
   const WD1711 = (function(){
-    const api = {installed: false, listeners: [], reverters: {}, nightLinks: [], last: null, opened: 0, previousToggle: null};
+    const api = {installed: false, listeners: [], reverters: {}, nightLinks: [], tabs: [], last: null, opened: 0, previousToggle: null};
     const $ = function(id){ return document.getElementById(id); };
     const int = function(v){ const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
     api.enabled = function(){
@@ -258,7 +258,18 @@
       const win = el('div', 'wd1711-win');
       const tabs = el('div', 'wd1711-tabs');
       const panes = [api.takePane(opts || {}), api.healPane()];
-      [['take', 'Take damage'], ['heal', 'Heal']].forEach(function(t){
+      const labels = [['take', 'Take damage'], ['heal', 'Heal']];
+      api.tabs.forEach(function(t){
+        if(!t || typeof t.pane !== 'function' || !t.key || !t.label || labels.some(function(l){ return l[0] === t.key; })) return;
+        const pane = t.pane();
+        if(!pane) return;
+        pane.classList.add('wd1711-pane');
+        pane.dataset.pane = t.key;
+        panes.push(pane);
+        labels.push([t.key, t.label]);
+      });
+      if(labels.length === 3) tabs.classList.add('wd1711-three');
+      labels.forEach(function(t){
         const b = el('button', 'ghost wd1711-tab', t[1]); b.type = 'button'; b.dataset.tab = t[0];
         b.addEventListener('click', function(){ api.show(win, t[0]); });
         tabs.appendChild(b);
@@ -267,9 +278,24 @@
       panes.forEach(function(p){ win.appendChild(p); });
       body.textContent = '';
       body.appendChild(win);
-      api.show(win, tab === 'heal' ? 'heal' : 'take');
+      api.show(win, labels.some(function(t){ return t[0] === tab; }) ? tab : 'take');
       api.opened++;
       return true;
+    };
+    // A later tab can change Wounds or give back a Void Point. Keep typed values, but recompute
+    // both previews and their click handlers from the new totals before the player uses them.
+    api.refresh = function(win){
+      const take = win.querySelector('[data-pane="take"]'), heal = win.querySelector('[data-pane="heal"]');
+      const next = api.takePane({damage: $('wd1711Damage').value, void: $('wd1711Void').checked});
+      const other = api.healPane();
+      const amount = other.querySelector('.wd1711-in');
+      amount.value = $('wd1711Heal').value;
+      amount.dispatchEvent(new Event('input'));
+      next.hidden = take.hidden;
+      other.hidden = heal.hidden;
+      take.replaceWith(next);
+      heal.replaceWith(other);
+      $('stanceInfoRing').textContent = api.subtitle();
     };
     api.show = function(win, tab){
       win.querySelectorAll('.wd1711-tab').forEach(function(b){ const on = b.dataset.tab === tab; b.classList.toggle('wd1711-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });

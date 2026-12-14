@@ -28,6 +28,9 @@ html body.wd1711-on .wd1711-tabs {
   gap: 8px;
   margin: 2px 0 10px;
 }
+html body.wd1711-on .wd1711-tabs.wd1711-three {
+  grid-template-columns: minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+}
 html body.wd1711-on .wd1711-tab {
   min-height: 40px;
 }
