@@ -21,7 +21,8 @@ from `main` after Phase 16 went live.
   board published 14 December** (five cards, "Revision board (release 17b), round 1"): **cards 1 to 4 answered as
   recommended; card 5 answered later the same day, also as recommended.** Revision 1 is built on
   `codex/p17-17b-rev1` and passed the device re-check on 14 December. **All four 17b units accepted.**
-  Qualification is pending. Release 17a remains live.
+  **Qualification stopped on 15 December.** The Unlucky isolation check failed under CPU slowdown.
+  See [chain 1 and diagnosis](qa/qualify-17b/README.md). Release 17a remains live.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -777,3 +778,20 @@ all three files and export at 390 and 1,440 px. The form does not sync between d
 **Codex usage.** Account-wide readings on 14 December 2026, separate from Claude usage. GPT-6 Codex, effort setting
 unavailable. At 15:51 UTC the five-hour meter showed 1% used and the weekly meter 79%. Before the older run at
 16:18 UTC they showed 56% and 87%. At 17:10 UTC, before testing with the corrected Python path, they showed 61% and 88%. At 18:18 UTC after preview verification they showed 69% and 89%. At 19:15 UTC when recording the owner’s results, the readings were 90% and 92%. Other sessions can contribute to these readings.
+
+### Qualification of release 17b, chain 1
+
+On 14 December the owner asked to start qualification. The accepted build `bc6fff00` was frozen.
+From 23:39 UTC on 14 December to 01:59 UTC on 15 December, the rollback, registry, eight negative cases
+and dependency comparison all passed. At fourfold CPU slowdown, 234 of 235 files passed. The four new
+units passed all 93 checks. The older Unlucky test found the new History entry at index 1 when it expected
+History to be empty beforehand. Neither full pass started.
+
+A separate diagnostic reproduced that exact result on both the live 17a build and the 17b candidate
+when autosave read the sheet during rank selection. The reroll spent one use and changed no unrelated
+field. See the [failed run and comparison](qa/qualify-17b/README.md). No live change was made.
+
+**Codex usage during qualification.** GPT-6 Codex, effort setting unavailable. The five-hour and weekly
+meters showed 93% and 93% at 19:16 UTC on 14 December, 99% and 94% during preparation at 19:20,
+1% and 94% when the formal run began at 23:39 after resuming, and 8% and 95% at 02:02 on 15 December
+during the investigation. At 02:04 UTC the meters showed 11% and 96%. These are account-wide readings.

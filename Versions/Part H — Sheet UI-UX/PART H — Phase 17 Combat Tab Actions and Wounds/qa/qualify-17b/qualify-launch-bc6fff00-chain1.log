@@ -1,0 +1,12 @@
+removal-final passed
+chain-final passed
+variants-final passed
+dependencies passed
+Traceback (most recent call last):
+  File "C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\qualify-17b\qualify-before-full.py", line 44, in <module>
+    run('under-load-final',[sys.executable,'-B',str(Q/'run-under-load.py'),'under-load-final-'+TAG,'4'])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\qualify-17b\qualify-before-full.py", line 34, in run
+    assert result.returncode==0,label+' failed; later stages were not started'
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: under-load-final failed; later stages were not started

@@ -1,0 +1,11 @@
+Phase 17 (Part H) 17.12: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-i89punez\index.html 4e84ce1ffbdfc492df9a3a1247cccfbbf3a14754dab601739b2f7d130b4a911e 18168233
+FAIL WL1712-INSTALLED
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.wd1711-tab[data-tab="log"]')[22m
+
+    at openLog (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:41:11)
+    at async SECTIONS.17.12 (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:125:3)
+    at async Object.run (C:\Users\jcrow\.codex\worktrees\p17-17b-r
+FAIL EXPECTED-IDS {"missing":["WL1712-IN-WINDOW","WL1712-REPLACES-SLIDER","WL1712-LINES-NEWEST-FIRST","WL1712-UNDO-LATEST-ONLY","WL1712-UNDO","WL1712-ROUND-AND-VOID","WL1712-VOID-NOTED","WL1712-UNDO-GIVES-VOID-BACK","WL1712-ADJUST-OPENS","WL1712-ADJUST-LOGGED","WL1712-ONE-CORRECTION","WL1712-HEAL-UPDATED","WL1712-CLEARS-AT-NO-WOUNDS","WL1712-NEW-LOG","WL1712-KEEPS-TEN","WL1712-CLOSE-RETURNS-CONTROLS","WL1712-CLOSE-LOGGED","WL1712-UNDO-THEN-TAKE","WL1712-OPEN-ANOTHER-CLEARS","WL1712-PRINT","WL1712-NO-ERRORS","WL1712-NO-EMPTY-SAVE"],"extra":[],"count":1,"want":23}
+0/2 checks passed

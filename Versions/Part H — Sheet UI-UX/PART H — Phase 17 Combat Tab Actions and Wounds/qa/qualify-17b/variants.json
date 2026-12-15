@@ -1,0 +1,56 @@
+{
+  "17.11:baseline": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "WD1711-INSTALLED",
+    "WD1711-TWO-BUTTONS"
+  ],
+  "17.12:baseline": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "WL1712-INSTALLED"
+  ],
+  "17.13:baseline": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "RS1713-DRAWN-LIKE-MANAGE",
+    "RS1713-INSTALLED",
+    "RS1713-PHONE-PLACE"
+  ],
+  "17.14:baseline": [
+    "EXPECTED-IDS",
+    "FK1714-BANNER",
+    "FK1714-FIGHT-BACK",
+    "FK1714-INSTALLED",
+    "FK1714-LOG-BACK",
+    "FK1714-SAVED-IN-A-FIGHT",
+    "HARNESS-ERROR"
+  ],
+  "17.11:disabled": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "WD1711-INSTALLED",
+    "WD1711-TWO-BUTTONS"
+  ],
+  "17.12:disabled": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "WL1712-INSTALLED"
+  ],
+  "17.13:disabled": [
+    "EXPECTED-IDS",
+    "HARNESS-ERROR",
+    "RS1713-DRAWN-LIKE-MANAGE",
+    "RS1713-INSTALLED",
+    "RS1713-PHONE-PLACE"
+  ],
+  "17.14:disabled": [
+    "EXPECTED-IDS",
+    "FK1714-BANNER",
+    "FK1714-FIGHT-BACK",
+    "FK1714-INSTALLED",
+    "FK1714-LOG-BACK",
+    "FK1714-SAVED-IN-A-FIGHT",
+    "HARNESS-ERROR"
+  ]
+}

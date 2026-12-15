@@ -1,0 +1,170 @@
+[
+  {
+    "sha256": "6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c",
+    "cases": [
+      {
+        "pendingAtReset": false,
+        "firstRead": {
+          "disadvantages": [
+            "Unlucky"
+          ],
+          "stack": [
+            "at api.check",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at snapshot"
+          ]
+        },
+        "before": null,
+        "after": [
+          {
+            "at": "2026-12-15T02:01:51.228Z",
+            "what": "Unlucky uses left",
+            "from": null,
+            "to": "3"
+          }
+        ],
+        "remaining": 3,
+        "changed": [
+          "/disadv/0/config/remaining",
+          "/auditLog"
+        ]
+      },
+      {
+        "pendingAtReset": true,
+        "firstRead": {
+          "disadvantages": [
+            "Unlucky"
+          ],
+          "stack": [
+            "at api.check",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at api.snapshot"
+          ]
+        },
+        "before": [
+          {
+            "at": "2026-12-15T02:01:53.378Z",
+            "what": "XP spent",
+            "from": "0",
+            "to": "-8"
+          }
+        ],
+        "after": [
+          {
+            "at": "2026-12-15T02:01:53.378Z",
+            "what": "XP spent",
+            "from": "0",
+            "to": "-8"
+          },
+          {
+            "at": "2026-12-15T02:01:53.379Z",
+            "what": "Unlucky uses left",
+            "from": null,
+            "to": "3"
+          }
+        ],
+        "remaining": 3,
+        "changed": [
+          "/disadv/0/config/remaining",
+          "/auditLog/1"
+        ]
+      }
+    ]
+  },
+  {
+    "sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+    "cases": [
+      {
+        "pendingAtReset": false,
+        "firstRead": {
+          "disadvantages": [
+            "Unlucky"
+          ],
+          "stack": [
+            "at api.check",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData",
+            "at Object.collectData"
+          ]
+        },
+        "before": null,
+        "after": [
+          {
+            "at": "2026-12-15T02:01:56.944Z",
+            "what": "Unlucky uses left",
+            "from": null,
+            "to": "3"
+          }
+        ],
+        "remaining": 3,
+        "changed": [
+          "/disadv/0/config/remaining",
+          "/auditLog"
+        ]
+      },
+      {
+        "pendingAtReset": true,
+        "firstRead": {
+          "disadvantages": [
+            "Unlucky"
+          ],
+          "stack": [
+            "at api.check",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData",
+            "at collectData"
+          ]
+        },
+        "before": [
+          {
+            "at": "2026-12-15T02:01:59.135Z",
+            "what": "XP spent",
+            "from": "0",
+            "to": "-8"
+          }
+        ],
+        "after": [
+          {
+            "at": "2026-12-15T02:01:59.135Z",
+            "what": "XP spent",
+            "from": "0",
+            "to": "-8"
+          },
+          {
+            "at": "2026-12-15T02:01:59.137Z",
+            "what": "Unlucky uses left",
+            "from": null,
+            "to": "3"
+          }
+        ],
+        "remaining": 3,
+        "changed": [
+          "/disadv/0/config/remaining",
+          "/auditLog/1"
+        ]
+      }
+    ]
+  }
+]

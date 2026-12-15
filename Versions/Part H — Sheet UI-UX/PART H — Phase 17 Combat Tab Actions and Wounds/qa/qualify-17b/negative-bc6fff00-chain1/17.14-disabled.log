@@ -1,0 +1,17 @@
+Phase 17 (Part H) 17.14: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-34llbtxo\index.html 1aec40f8a2ce714353f277d8f24175a0690018f1b5002a35142771a56ec5f8ba 18211010
+FAIL FK1714-INSTALLED
+PASS FK1714-NOTHING-OUT-OF-A-FIGHT
+FAIL FK1714-SAVED-IN-A-FIGHT
+PASS FK1714-RELOAD-STARTS-FRESH
+FAIL FK1714-FIGHT-BACK {"got":{"state":{"active":"0","toggle":false,"round":"1","stance":"Attack","tile":"attack"},"wounds":7,"void":1,"ledger":{}},"want":{"state":{"active":"1","toggle":true,"round":"3","stance":"Defense","tile":"defense"},"wounds":7,"void":1,"ledger":{"3":{"stance":"Defense","void":"damage"}}}}
+FAIL FK1714-BANNER {"got":null,"want":{"head":"Your fight was kept","line":"Round 3, Defense stance, the Void you spent this Round and the wound log.","afterHeading":true}}
+FAIL FK1714-LOG-BACK {"got":[],"want":["Round 3 · took 7 (20 − Reduction 3 − Void 10) → Healthy"]}
+PASS FK1714-ROUND-SPEND-HOLDS
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#fk1714Close')[22m
+
+    at SECTIONS.17.14 (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:347:11)
+    at async Object.run (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:440:9)
+FAIL EXPECTED-IDS {"missing":["FK1714-X-CLOSES","FK1714-SHOWN-AGAIN","FK1714-FIGHT-END-HIDES","FK1714-OUT-OF-A-FIGHT","FK1714-OLD-SAVE","FK1714-RESET-HIDES","FK1714-RESET-CLEARS","FK1714-LOG-ONLY","FK1714-INVALID-CLEARS","FK1714-NO-ERRORS","FK1714-TWO-SAVES","FK1714-OPEN-KUNI","FK1714-KUNI-SAVED-CLEAN","FK1714-KENJI-AGAIN","FK1714-KUNI-AGAIN","FK1714-NEW","FK1714-SWITCH-NO-ERRORS","FK1714-IMPORT","FK1714-IMPORT-NO-ERRORS"],"extra":[],"count":8,"want":27}
+3/9 checks passed

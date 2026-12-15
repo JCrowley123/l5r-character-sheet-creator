@@ -1,0 +1,14 @@
+4 mutations unique.
+17.11 baseline: 4 removed, 6f47ff28 exactly
+17.12 baseline: 3 removed, 4e84ce1f exactly
+17.13 baseline: 2 removed, 8337b54c exactly
+17.14 baseline: 1 removed, 410dd042 exactly
+17.11:baseline DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "WD1711-INSTALLED", "WD1711-TWO-BUTTONS"], "missing": []} [0, 3]
+17.12:baseline DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "WL1712-INSTALLED"], "missing": []} [0, 2]
+17.13:baseline DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "RS1713-DRAWN-LIKE-MANAGE", "RS1713-INSTALLED", "RS1713-PHONE-PLACE"], "missing": []} [0, 4]
+17.14:baseline DIFF {"extra": ["EXPECTED-IDS", "FK1714-BANNER", "FK1714-FIGHT-BACK", "FK1714-INSTALLED", "FK1714-LOG-BACK", "FK1714-SAVED-IN-A-FIGHT", "HARNESS-ERROR"], "missing": []} [3, 9]
+17.11:disabled DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "WD1711-INSTALLED", "WD1711-TWO-BUTTONS"], "missing": []} [0, 3]
+17.12:disabled DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "WL1712-INSTALLED"], "missing": []} [0, 2]
+17.13:disabled DIFF {"extra": ["EXPECTED-IDS", "HARNESS-ERROR", "RS1713-DRAWN-LIKE-MANAGE", "RS1713-INSTALLED", "RS1713-PHONE-PLACE"], "missing": []} [0, 4]
+17.14:disabled DIFF {"extra": ["EXPECTED-IDS", "FK1714-BANNER", "FK1714-FIGHT-BACK", "FK1714-INSTALLED", "FK1714-LOG-BACK", "FK1714-SAVED-IN-A-FIGHT", "HARNESS-ERROR"], "missing": []} [3, 9]
+Discovery done.

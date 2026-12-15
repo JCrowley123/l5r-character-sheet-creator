@@ -1,0 +1,12 @@
+Phase 17 (Part H) 17.13: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-rkz5vonq\index.html 2c59085b4152ab639ad9ec9946f1f1feee256ceea3ff12d3963810cff847cd81 18211010
+FAIL RS1713-INSTALLED
+FAIL RS1713-PHONE-PLACE null
+FAIL RS1713-DRAWN-LIKE-MANAGE null
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#rs1713Rest')[22m
+
+    at SECTIONS.17.13 (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:224:11)
+    at async Object.run (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:440:9)
+FAIL EXPECTED-IDS {"missing":["RS1713-WINDOW","RS1713-SAYS-WHAT-COMES-BACK","RS1713-CANCEL-SPENDS-NOTHING","RS1713-NIGHT","RS1713-UNDO","RS1713-IN-THE-LOG","RS1713-LOG-UNDO-PUTS-ALL-BACK","RS1713-FROM-HEAL","RS1713-GREYED-IN-A-FIGHT","RS1713-SAYS-WHY","RS1713-FIGHT-OVER","RS1713-SHORT-WITH-YUMEDO","RS1713-SHORT-SAYS","RS1713-SHORT-VOID-ONLY","RS1713-NO-ERRORS","RS1713-LAPTOP-PLACE","RS1713-SPELL-SLOTS-LISTED","RS1713-SLOTS-SUMMARY","RS1713-SPELL-SLOTS-BACK","RS1713-UNDO-SLOTS","RS1713-AIR-AND-VOID"],"extra":[],"count":3,"want":24}
+0/4 checks passed

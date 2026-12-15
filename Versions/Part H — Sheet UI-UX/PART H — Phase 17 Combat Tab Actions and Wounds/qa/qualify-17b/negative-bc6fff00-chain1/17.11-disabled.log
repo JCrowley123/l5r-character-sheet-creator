@@ -1,0 +1,12 @@
+Phase 17 (Part H) 17.11: C:\Users\jcrow\AppData\Local\Temp\l5r-p17-negative-yu09dutv\index.html ad504ff1a9f77fa977f52bdc6b65ee642eee8fceb4b4b524bc1fa74a91b0686c 18211010
+FAIL WD1711-INSTALLED
+FAIL WD1711-TWO-BUTTONS [null,null]
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#wd1711OpenTake')[22m
+
+    at takeOpen (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:31:39)
+    at SECTIONS.17.11 (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-sheet-creator\Versions\Part H — Sheet UI-UX\PART H — Phase 17 Combat Tab Actions and Wounds\qa\build\harness-core-17b.cjs:63:9)
+    at async Object.run (C:\Users\jcrow\.codex\worktrees\p17-17b-rev1\l5r-character-
+FAIL EXPECTED-IDS {"missing":["WD1711-TABS","WD1711-TAKE-WINDOW","WD1711-REDUCTION-OFF","WD1711-TAKE-APPLIES","WD1711-VOID-OFFERED","WD1711-VOID-SPENT","WD1711-KILL-LINE","WD1711-CLOSE-SPENDS-NOTHING","WD1711-REVERT-GIVES-VOID-BACK","WD1711-VOID-CARD-OPENS","WD1711-VOID-ONCE-A-ROUND","WD1711-NIGHT-LINE","WD1711-HEAL-BUTTON","WD1711-HEAL","WD1711-HEADER-OPENS-HERE","WD1711-NO-ERRORS","WD1711-LAPTOP"],"extra":[],"count":2,"want":19}
+0/3 checks passed
