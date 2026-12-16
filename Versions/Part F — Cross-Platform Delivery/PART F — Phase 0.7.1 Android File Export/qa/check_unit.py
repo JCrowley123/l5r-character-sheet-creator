@@ -7,7 +7,8 @@ Phase 0.7.1 (Part F) -- the unit's own checks that need no browser and no Androi
 
   - the website is untouched: its sources, its built page and the page the APK ships, by hash;
   - only this unit's four files changed in Phase 0.7, and nothing else in the repository's
-    delivery chain (the workflow, the manifest, the build scripts);
+    delivery chain (the workflow, the manifest, the build scripts); outside Part F, only the PDF
+    save fix's ROLLBACK.md, which declares the one thing of that fix's the unit reads;
   - the unit is wired as declared: marker, switch, registration name, the names the two halves use
     to find each other;
   - its files are LF only;
@@ -30,6 +31,7 @@ P0 = os.path.join(PART_F, "PART F — Phase 0 Source Reorganization for Maintain
 P05 = os.path.join(PART_F, "PART F — Phase 0.5 Hosting & Deployment Pipeline")
 P06 = os.path.join(PART_F, "PART F — Phase 0.6 Installable Web App")
 P07 = os.path.join(PART_F, "PART F — Phase 0.7 Native Android App")
+PDF_FIX = os.path.join(REPO, "Versions", "BUGFIX — PDF Save and Print Workflow")
 
 BASE = "cfec2496"
 # The live website (16 December 2026, main 98176f0c): the application and the page Cloudflare serves.
@@ -112,6 +114,11 @@ def main():
                  repo_rel(rel07("app/package.json"))):
         name = os.path.basename(path)
         check("UX-UNTOUCHED " + name, git("diff", "--name-only", BASE, "--", path).strip() == "")
+    pdf_changed = sorted(git("diff", "--name-status", BASE, "--", repo_rel(PDF_FIX)).strip().splitlines() +
+                         ["?? " + u for u in git("ls-files", "--others", "--exclude-standard", "--",
+                                                 repo_rel(PDF_FIX)).split("\n") if u])
+    check("UX-PDF-FIX-ONLY-ITS-ROLLBACK-NOTE", pdf_changed == ["M\t" + repo_rel(PDF_FIX) + "/ROLLBACK.md"],
+          "got %s" % pdf_changed)
     manifest = text(rel07("app/android/app/src/main/AndroidManifest.xml"))
     check("UX-NO-NEW-PERMISSION", re.findall(r'uses-permission android:name="([^"]+)"', manifest) ==
           ["android.permission.INTERNET"])
@@ -147,7 +154,7 @@ def main():
           all(("'%s'" % o) in script for o in ("saved", "printing", "cancelled")))
 
     # ---- LF only ----
-    files = [rel07(ACTIVITY), rel07(PLUGIN), rel07(SCRIPT), rel07("ROLLBACK.md")]
+    files = [rel07(ACTIVITY), rel07(PLUGIN), rel07(SCRIPT), rel07("ROLLBACK.md"), os.path.join(PDF_FIX, "ROLLBACK.md")]
     for base, _dirs, names in os.walk(UNIT):
         files += [os.path.join(base, n) for n in names if not n.endswith((".png", ".log"))]
     crlf = [repo_rel(f) for f in files if b"\r" in open(f, "rb").read()]
@@ -158,7 +165,7 @@ def main():
     clean = subprocess.run([py, remover, "--check"], cwd=REPO, capture_output=True, text=True, encoding="utf-8")
     check("UX-REMOVAL-GIVES-BACK-PHASE-0.7", clean.returncode == 0 and "REMOVAL-CHECK PASSED" in clean.stdout,
           clean.stdout[-400:])
-    for mutation in ("stray-line", "foreign-marker", "other-file", "unmarked-file"):
+    for mutation in ("stray-line", "foreign-marker", "other-file", "unmarked-file", "pdf-note-edited"):
         spoilt = subprocess.run([py, remover, "--check", "--mutate", mutation], cwd=REPO,
                                 capture_output=True, text=True, encoding="utf-8")
         check("UX-REMOVAL-CATCHES " + mutation, spoilt.returncode == 1 and "REMOVAL-CHECK FAILED" in spoilt.stdout,
@@ -166,7 +173,7 @@ def main():
 
     passed = sum(results)
     print("%d/%d checks passed" % (passed, len(results)))
-    return 0 if passed == len(results) == 28 else 1
+    return 0 if passed == len(results) == 30 else 1
 
 
 if __name__ == "__main__":

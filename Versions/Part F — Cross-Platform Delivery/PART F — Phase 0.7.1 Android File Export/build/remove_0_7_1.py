@@ -20,13 +20,19 @@ What it removes, all inside "PART F — Phase 0.7 Native Android App/":
   MainActivity.java: the one block from "PART F PHASE 0.7.1 BEGIN" to "END PART F PHASE 0.7.1"
   ROLLBACK.md: the one section between the same two markers (the dependency note)
 
+and one outside it, in "Versions/BUGFIX — PDF Save and Print Workflow/":
+
+  ROLLBACK.md: the one section between the same two markers (the read-only dependency on its
+  dialog's file-name box, declared there as the project's rules ask)
+
 It asserts as it goes, so the proof fails loudly rather than passing by luck:
   - each of the unit's own files opens with this unit's marker;
   - each marked block is found exactly once and carries no other phase's marker;
   - MainActivity.java without its block has the same Java tokens as originals/MainActivity.java,
     and is then written back byte for byte from that copy (the block's removal leaves "{\\n}" where
     the original had "{}"; Java reads the two the same);
-  - ROLLBACK.md without its section is byte-identical to originals/Phase-0.7-ROLLBACK.md.
+  - ROLLBACK.md without its section is byte-identical to originals/Phase-0.7-ROLLBACK.md;
+  - the PDF fix's ROLLBACK.md without its section is byte-identical to originals/PDF-Save-ROLLBACK.md.
 
 After --apply, delete this unit's own folder ("PART F — Phase 0.7.1 Android File Export/") as well.
 Stdlib only.
@@ -58,6 +64,12 @@ RAW_REL = MAIN_REL + "/res/raw"
 ACTIVITY_REL = PKG_REL + "/MainActivity.java"
 ROLLBACK_REL = "ROLLBACK.md"
 
+# The one file outside Phase 0.7 that carries a section of this unit's: the PDF save fix's ROLLBACK.
+PDF_FIX_NAME = "BUGFIX — PDF Save and Print Workflow"
+PDF_FIX = os.path.join(REPO, "Versions", PDF_FIX_NAME)
+PDF_NOTE_REL = "ROLLBACK.md"
+PDF_PREFIX = "pdf:"   # marks a MUTATIONS path as the PDF fix's rather than Phase 0.7's
+
 MARK = "PART F PHASE 0.7.1"
 ANY_MARK = re.compile(r"PART\s+[A-Z]\s+PHASE\s+[0-9][0-9.]*", re.I)
 
@@ -75,6 +87,9 @@ MUTATIONS = {
     # a file of this unit left behind (only its marker removed, so it is not recognised as the unit's)
     "unmarked-file": (PLUGIN_REL, "// ============ PART F PHASE 0.7.1: ANDROID FILE EXPORT ============",
                       "// ============ ANDROID FILE EXPORT ============"),
+    # a change to the PDF fix's ROLLBACK.md outside this unit's section
+    "pdf-note-edited": (PDF_PREFIX + PDF_NOTE_REL, "Remove this layer before Template PDF Export.",
+                        "Remove this layer after Template PDF Export."),
 }
 
 
@@ -124,8 +139,10 @@ def java_tokens(text):
     return re.findall(r"[A-Za-z_][A-Za-z0-9_]*|\S", text)
 
 
-def plan(root):
-    """Everything the removal will do, computed without changing anything."""
+def plan(root, pdf_root=PDF_FIX):
+    """Everything the removal will do, computed without changing anything.
+
+    root is Phase 0.7's folder and pdf_root the PDF save fix's (or scratch copies of them)."""
     steps = []
     plugin = own_file(root, PLUGIN_REL)
     script = own_file(root, SCRIPT_REL)
@@ -150,6 +167,15 @@ def plan(root):
     if rest.encode("utf-8") != original_rb:
         raise RemovalError("Phase 0.7's ROLLBACK.md without its section differs from the copy in originals/")
     steps.append(("restore", rollback, original_rb))
+
+    pdf_note = os.path.join(pdf_root, PDF_NOTE_REL)
+    text = read(pdf_note).decode("utf-8")
+    rest, block = cut_block(text, r"<!--\s*PART F PHASE 0\.7\.1 BEGIN\b", r"<!--\s*END PART F PHASE 0\.7\.1\b",
+                            "the PDF fix's ROLLBACK.md")
+    original_pdf = read(os.path.join(ORIGINALS, "PDF-Save-ROLLBACK.md"))
+    if rest.encode("utf-8") != original_pdf:
+        raise RemovalError("the PDF fix's ROLLBACK.md without its section differs from the copy in originals/")
+    steps.append(("restore", pdf_note, original_pdf))
     return steps
 
 
@@ -175,6 +201,9 @@ def check(mutation=None):
     scratch = tempfile.mkdtemp(prefix="p071-removal-")
     try:
         copy = os.path.join(scratch, "p07")
+        pdf_copy = os.path.join(scratch, "pdf")
+        os.makedirs(pdf_copy)
+        shutil.copyfile(os.path.join(PDF_FIX, PDF_NOTE_REL), os.path.join(pdf_copy, PDF_NOTE_REL))
         # Phase 0.7's files as the repository knows them now (tracked, or new and not ignored), so
         # that ignored build output (node_modules, www, Gradle's build folders) plays no part.
         listed_now = git("ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", prefix + "/")
@@ -188,14 +217,17 @@ def check(mutation=None):
             shutil.copyfile(src, dst)
         if mutation:
             rel, old, new = MUTATIONS[mutation]
-            target = os.path.join(copy, *rel.split("/"))
+            if rel.startswith(PDF_PREFIX):
+                target = os.path.join(pdf_copy, *rel[len(PDF_PREFIX):].split("/"))
+            else:
+                target = os.path.join(copy, *rel.split("/"))
             text = read(target).decode("utf-8")
             if text.count(old) != 1:
                 raise RemovalError("mutation %s does not apply" % mutation)
             write(target, text.replace(old, new).encode("utf-8"))
             print("mutation  : %s (%s)" % (mutation, rel))
         try:
-            steps = plan(copy)
+            steps = plan(copy, pdf_copy)
         except RemovalError as error:
             print("REMOVAL-CHECK FAILED: %s" % error)
             return 1
@@ -220,16 +252,24 @@ def check(mutation=None):
                 same += 1
             else:
                 problems.append("differs from %s: %s" % (BASE, rel))
+        pdf_base = git("show", "%s:Versions/%s/%s" % (BASE, PDF_FIX_NAME, PDF_NOTE_REL))
+        pdf_same = pdf_base == read(os.path.join(pdf_copy, PDF_NOTE_REL))
+        if not pdf_same:
+            problems.append("differs from %s: %s/%s" % (BASE, PDF_FIX_NAME, PDF_NOTE_REL))
         print("removal proof against Phase 0.7 at %s" % BASE)
-        print("  removed   : %s" % ", ".join(os.path.basename(p) for a, p, _ in steps if a == "delete"))
-        print("  restored  : %s" % ", ".join(os.path.basename(p) for a, p, _ in steps if a == "restore"))
+        def short(p):
+            return os.path.relpath(p, scratch).replace(os.sep, "/").replace("p07/", "", 1).split("/")[-1] \
+                if not p.startswith(pdf_copy) else "the PDF fix's ROLLBACK.md"
+        print("  removed   : %s" % ", ".join(short(p) for a, p, _ in steps if a == "delete"))
+        print("  restored  : %s" % ", ".join(short(p) for a, p, _ in steps if a == "restore"))
         print("  files     : %d at %s, %d after removal, %d byte-identical" % (len(want), BASE, len(have), same))
+        print("  PDF fix   : ROLLBACK.md %s" % ("byte-identical" if pdf_same else "DIFFERS"))
         for p in problems:
             print("  PROBLEM   : " + p)
         if problems:
             print("REMOVAL-CHECK FAILED")
             return 1
-        print("REMOVAL-CHECK PASSED: Phase 0.7.1 off gives back Phase 0.7 exactly")
+        print("REMOVAL-CHECK PASSED: Phase 0.7.1 off gives back Phase 0.7 and the PDF fix's ROLLBACK exactly")
         return 0
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
@@ -245,12 +285,12 @@ def main():
             return check(mutation)
         steps = plan(P07)
         for action, path, _ in steps:
-            print("%-8s %s" % (action, os.path.relpath(path, P07)))
+            print("%-8s %s" % (action, os.path.relpath(path, REPO)))
         if "--apply" not in sys.argv:
             print("\n(dry run: nothing changed; --apply to remove, --check to prove it in a scratch copy)")
             return 0
         apply(steps, P07)
-        print("\nPhase 0.7.1 removed from Phase 0.7's folder. Now delete:\n  %s" % UNIT)
+        print("\nPhase 0.7.1 removed from Phase 0.7's folder and the PDF fix's ROLLBACK. Now delete:\n  %s" % UNIT)
         return 0
     except RemovalError as error:
         print("REFUSED: %s" % error)

@@ -6,7 +6,7 @@ Phase 0.7.1 (Part F) -- every check this unit can run without an Android device,
     python3 qa/run-checks.py
 
   1. check_unit.py: the website untouched (by hash), only the unit's files changed, the wiring,
-     LF only, and the removal proof with its four spoilt copies (28 checks);
+     LF only, and the removal proof with its five spoilt copies (30 checks);
   2. export-harness.js in four modes against the page the APK ships (dist/index.html, built by
      step 1): start, after and inert must pass in full; none (no page half) must fail exactly the
      pinned hand-off checks;

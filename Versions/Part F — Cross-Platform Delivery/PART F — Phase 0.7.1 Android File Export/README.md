@@ -1,0 +1,182 @@
+# Part F, Phase 0.7.1 — Android File Export
+
+Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** and the PDF's
+**Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
+APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
+
+**Status (16 December 2026): built and checked without a device. Device check not yet done.**
+Every check that can run on the laptop passes as pinned (numbers below). APK 1.0.1007 (GitHub
+Actions run #1007) built and signed with this phase in it. Nobody has yet pressed the buttons on an
+Android device. That check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
+
+---
+
+## Why it did nothing
+
+The Android app is Phase 0.7 (Part F): the website's page inside Android's WebView, wrapped by
+Capacitor. The page is shipped **byte-identical** to the website's. That is Phase 0.7's rule, and
+this phase keeps it.
+
+The page saves a file in one of three ways, and Android's WebView supports none of them:
+
+| What the page tries | On a phone's browser | In the Android app before this phase |
+|---|---|---|
+| `navigator.share()` with the file (Export JSON on touch; Save PDF) | the share sheet | WebView has no `navigator.share`, so the page falls through |
+| `<a download>` on a blob address (Export JSON's fallback; Save PDF's last step) | a download | WebView asks the app what to do with a download; Phase 0.7's app had no answer, so nothing happened |
+| `window.open()` on the PDF (Open PDF to print) | a new tab with the browser's PDF viewer | WebView has no tabs; Capacitor hands it to nobody, so nothing happened |
+
+Every export route in the sheet goes through one of these. They are: the ⋯ menu's Export JSON, the
+Characters row's Export JSON, Print / Export PDF's Save PDF and Open PDF to print, and the
+Characters row's Export to PDF (the same dialog). The sheet's `window.print()` fallbacks are not
+reached while the PDF dialog is on.
+
+## What it does now
+
+| You press | The app shows | Then |
+|---|---|---|
+| Export JSON (⋯ menu or a Characters row) | Android's **Save** screen, with the file's name filled in | choose a folder (Downloads by default) and tap Save; the sheet says `Exported "<name>.l5r.json".` |
+| Save PDF (in Print / Export PDF) | Android's **Save** screen, for the PDF | the sheet says `PDF shared or saved.` |
+| Open PDF to print | Android's **print** screen, with the PDF in it | choose a printer, or **Save as PDF** |
+| Back, on the Save screen | — | the sheet says `Export cancelled.` (JSON) or `Cancelled. Your PDF is ready when you need it.` (PDF) |
+
+The messages are the page's own, word for word, because the page is unchanged. One reads oddly in
+the app: after **Open PDF to print** the dialog says `PDF opened. Use the PDF viewer’s Print
+command.` The print screen has already opened by then. Changing those words would mean changing the
+page, which Phase 0.7's rule does not allow. The device check asks the owner whether it matters.
+
+## How it works
+
+Two halves, both inside Phase 0.7's Android project:
+
+| File | Half | What it does |
+|---|---|---|
+| `app/android/app/src/main/java/com/jcrowley/l5rcharactercreator/FileExportPlugin.java` | the app's half | A Capacitor plugin. Opens Android's Save screen (`ACTION_CREATE_DOCUMENT`) and writes the file where the player chose; opens Android's print screen (`PrintManager`) with the PDF. Puts the page's half into the page each time a page loads. Holds the switch. |
+| `app/android/app/src/main/res/raw/l5r_file_export.js` | the page's half | Runs in the app's page, never on the website. Supplies `navigator.share` for one JSON or PDF file; catches a click on an `<a download>` whose address is a JSON or PDF blob; catches `window.open` on a PDF blob. Each one hands the file to the app's half and reports back to the page exactly as the browser would: saved, cancelled (an `AbortError`, which the page already treats as "you cancelled") or failed. |
+| `MainActivity.java` (one marked block) | wiring | Registers the plugin before Capacitor starts, by its name, so the activity still compiles if the plugin's file is removed. |
+
+The page's half is not in the page. The app puts it there after the page loads (on Android's
+"page visible" and "page loaded" events; the second time it sees itself already there and does
+nothing). So `dist/index.html`, the website's page and the app's page are all still the same file,
+with the same sha256. The checks prove that, below.
+
+### The switch
+
+`FileExportPlugin.FILE_EXPORT_ENABLED` (true). Set it to false and rebuild: the plugin loads nothing,
+puts nothing into the page, and the app behaves exactly as Phase 0.7 did, export buttons doing
+nothing included.
+
+### The seam
+
+`window.__L5R_ANDROID_EXPORT__` in the app's page: `{version: '0.7.1', log: [...], pending: {...}}`.
+`log` lists each hand-off (method, name, type, size, outcome). It is for the checks and for anyone
+debugging on a device. Nothing in the sheet reads it.
+
+### Names agreed between the halves
+
+The checks fail if these drift apart: the bridge name `L5RAndroidFileExport`, the seam name, the
+version `0.7.1`, the resource name `l5r_file_export`, and the outcome words `saved`, `printing`,
+`cancelled`, `error`.
+
+## The options weighed (owner's choices, 16 December 2026)
+
+The approach was explained to the owner first and agreed before anything was built. Choices made,
+and the ones set aside, kept here so they can be revisited:
+
+**Saving a JSON or PDF — chosen: Android's Save screen.**
+- *Save screen (chosen).* The player picks the folder and the file lands where they expect. It
+  works on every Android from 7, needs no permission, and matches what "Export" means on a laptop.
+  One more tap than sharing.
+- *Android's share sheet (not chosen).* Closer to what the iPhone does. But the file only ends up
+  somewhere if the player picks an app that keeps files, and "Save to Downloads" is not on every
+  phone's share sheet. Re-importing then means hunting for the file. It also needs a
+  `FileProvider`, a new manifest entry.
+
+**Open PDF to print — chosen: Android's print screen.**
+- *Print screen (chosen).* It is what the button's name promises. Every Android has it, and it
+  offers **Save as PDF** when there is no printer. No other app is needed.
+- *Hand the PDF to a PDF viewer app (not chosen).* The same as the browser's "opens in a new tab".
+  But it needs a viewer installed, it needs a `FileProvider`, and "Open with…" varies by phone.
+
+**Device check — chosen: BlueStacks on the owner's laptop first, then a player's phone.**
+- BlueStacks (Pie 64-bit, Nougat 32-bit, Android 13 beta) catches anything plainly broken, quickly,
+  and on more than one Android version. It is not a phone: its Save screen and print screen are
+  Android's own, but its files app and the look of its touch may differ.
+- The player's phone is the real test. It is also the only place to check that the update installs
+  over 1.0.1000 and keeps their characters (Phase 0.7's device test 6, never run until now).
+
+## Checks
+
+All run on the laptop, against the page the APK ships. One command runs them all:
+`qa/run-checks.py`. It ends with `ALL CHECKS AS PINNED` only when every run gives exactly what
+`qa/variants.json` pins.
+
+| Run | Result (16 December 2026) |
+|---|---|
+| `check_unit.py`: the website untouched, only this phase's files changed, the wiring, LF only, the removal proof and its five spoilt copies | 30/30 |
+| `export-harness.js start` (the page's half put in before the page's own scripts run) | 34/34 |
+| `export-harness.js after` (put in once the page has loaded; the app may do either, depending on timing) | 34/34 |
+| `export-harness.js inert` (switch off: nothing changes) | 9/9 |
+| `export-harness.js none` (no page half: the bug as reported) | 9/34; the 25 hand-off checks fail, as pinned |
+| Variant *forgets files* (blob addresses not remembered) | 24/34, as pinned |
+| Variant *no share* (the share route left out) | 26/34, as pinned |
+| Variant *cancel as saved* (a cancel reported as a save) | 32/34, as pinned |
+| Variant *no print* (window.open left alone) | 28/34, as pinned |
+
+**The harness** (`qa/export-harness.js`) opens the real page in Chromium with the share API and the
+save picker taken away, as in Android's WebView. It adds a stand-in for the
+app's half that records each hand-off and answers saved, cancelled or failed. Then it presses the
+sheet's real buttons with a test character called *Sairyū* (the accent is on purpose). It checks
+what was handed over (the method, the file name, that the JSON is that character, that the PDF
+starts `%PDF-`), and what the sheet then said. It runs once as a phone (touch) and once as a mouse,
+because Export JSON takes a different route on each. It checks that running the page's half twice
+still hands each file over once, and that the page raises no error.
+
+**What these checks cannot cover.** The Java half is not run by them. It compiled in CI (APK
+1.0.1007), and the harness's stand-in mimics its answers, but the real Save screen, the real print
+screen and the file written to the phone are only proved on a device.
+
+### How to run them
+
+```bash
+export PLAYWRIGHT_BROWSERS_PATH=C:/Users/jcrow/l5r-qa-tools/ms-playwright
+export NODE_PATH=C:/Users/jcrow/l5r-qa-tools/node_modules
+export PYTHONUTF8=1
+unset NODE_OPTIONS
+export PATH="/c/Users/jcrow/AppData/Local/Python/pythoncore-3.14-64:$PATH"   # real Python first
+cd "Versions/Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export"
+python qa/run-checks.py          # about 4 minutes
+```
+
+`check_unit.py` rebuilds `dist/` through Phase 0.7's own `build_android.py`, the same path the APK
+takes, and compares hashes with the live site: application
+`bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf`, page
+`aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d`.
+
+## Getting the APK
+
+Every push to `main` or a `claude/…` branch builds a signed APK (Phase 0.7's
+`.github/workflows/android.yml`). Open the repository on GitHub → **Actions** → the newest
+**Android APK** run for branch `claude/step3-4-android-export-f4a4fb` → **Artifacts** →
+`l5r-sheet-apk`. It is a zip with the APK inside. Run #1007 (commit `abf62bfd`) built in 2 min 6 s;
+its APK is 1.0.1007. A later push gives a later number. Install the newest.
+
+It is signed with the same key as every earlier build, so it installs **over** the app already on a
+phone and keeps its characters. If Android ever says "App not installed" or asks to uninstall
+first, **stop**: uninstalling deletes every character saved in the app.
+
+## Security
+
+The app's half is reachable from JavaScript as `window.L5RAndroidFileExport` in every frame of the
+app's WebView. That is how Android's `addJavascriptInterface` works. The page is the app's own
+local copy and loads nothing from the internet, so only the sheet's own code can reach it. Even
+then it can do three things: report its version, open the Save screen, or open the print screen.
+Nothing is written until the player chooses a place and taps Save. It cannot read files, list
+folders or choose a folder by itself. It asks for no Android permission; the checks fail if the
+manifest gains one.
+
+## Removing it
+
+See `ROLLBACK.md`. In short: `python build/remove_0_7_1.py --apply`, then delete this folder.
+That gives back Phase 0.7's folder byte for byte as it was at `cfec2496`, and the PDF save fix's
+`ROLLBACK.md` too (it carries this phase's one dependency note). Both are proved on a scratch copy
+by `--check`, which is part of `check_unit.py`.
