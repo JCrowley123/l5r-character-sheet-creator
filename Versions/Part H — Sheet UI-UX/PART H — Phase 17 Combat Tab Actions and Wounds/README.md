@@ -848,4 +848,5 @@ live check's four 17b units (`qa/verify-live.py`) to the qualified records; the 
 **How they ran:** `qa/verify-live.py` (17a's script with the four 17b units added) and the Older School Choices
 browser smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
 
-The ledger, the roadmap and `Versions/CLAUDE.md` have not yet taken these records.
+The ledger, the roadmap and `Versions/CLAUDE.md` took these records on 16 December 2026, on the owner's word
+("Please update the records"), with the ledger reorganised at the same time, and they reached `main` with them.

@@ -1,5 +1,37 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- step3-17b-after-p15-roadmap -->
+## Step 3 after Phase 15 done: release 17b of Phase 17 — 16 December 2026
+
+**16 December 2026 · release 17b live (Claude).** On the owner's word ("Put 17b live"), `main` was fast-forwarded
+from `618a1899` to `98176f0c` at 15:58:51 UTC without force. Production: all seven deployed files match the qualified
+build (application `bc6fff00…168ebdf`); 238 application harnesses passed 7,897/7,897 on the downloaded production
+files; the browser and offline test passed 22/22. Phase 17 is complete: fourteen units in releases 17a and 17b.
+
+**14–16 December 2026 · release 17b (Claude, the owner and Codex).** Four removable units, markers `PART H PHASE
+17.11` to `17.14`: the Wounds window (17.11), the wound log in its Log tab (17.12), Rest with a campfire button in the
+header (17.13) and the fight kept when the app closes (17.14). Device round 31 of 32; the revisions (the log moved into
+the Wounds window, each character keeps its own fight) built by Codex and accepted. Qualification chain 1 stopped on an
+older Unlucky check's timing; corrected on the owner's word ("Yes, as recommended"); chain 2 passed every stage the
+first time, with two full passes of 8,371/8,371 and 8,205/8,205.
+
+**16 December 2026 · after step 3 (Claude).** Step 3.4, the Android app's export (below), on the owner's word; then
+step 3.5, starting equipment; then step 4. Step 3 used at most about 77 weekly points against 75 (50–110).
+<!-- end-step3-17b-after-p15-roadmap -->
+
+<!-- step3-4-android-export-roadmap -->
+## Step 3.4: the Android app's export — placed 15 December 2026
+
+**15 December 2026 · the owner's answer (owner).** A player found that Export JSON and the PDF do nothing in the
+Android app; both work on the laptop's Edge and Chrome and on the iPhone's Safari. The cause: Phase 0.7's (Part F)
+wrapper has no way to hand a file to Android's share sheet or downloads, so the sheet's exports go nowhere; a storage
+permission would not help. The owner placed the fix as step 3.4, after release 17b and before starting equipment:
+"Have the Android export fix go in as step 3.4". Not chosen: step 10, the small-fixes pack (the owner's first thought),
+which would leave a player's characters with no backup or PDF for months. The fix lives mostly in Phase 0.7's folder
+and needs a check on an Android phone. About 15 weekly points (10–25), a rough figure. The Android app keeps building
+from preview branches as well as `main`, as the owner wants.
+<!-- end-step3-4-android-export-roadmap -->
+
 <!-- step3-after-p15-roadmap -->
 ## Step 3 after Phase 15, the Combat tab (Phase 17): release 17a — 13 December 2026
 
