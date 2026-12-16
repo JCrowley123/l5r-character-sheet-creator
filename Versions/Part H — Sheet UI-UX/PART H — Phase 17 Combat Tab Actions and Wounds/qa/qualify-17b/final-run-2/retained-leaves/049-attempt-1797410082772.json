@@ -1,0 +1,20 @@
+{
+  "fingerprint": "99f31afc1e1b096a8bf550657e9faa6f6a51debffdb57e8b6b56416cf0ee9732",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B09 — Skill Picker Traits from the Final List\\qa\\picker-traits-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T08:34:42.772Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS PT-SEAM-PHONE\nPASS PT-INTIMIDATION-PHONE\nPASS PT-OPTIONS-UNCHANGED-PHONE\nPASS PT-EVERY-OPTION-MATCHES-ITS-ROW-PHONE\nPASS PT-REAL-PICK-PHONE\nPASS PT-REDRAW-KEEPS-WORDS-PHONE\nPASS PT-NO-ERRORS-PHONE\nPASS PT-INTIMIDATION-DESKTOP\nPASS PT-NO-ERRORS-DESKTOP\n9/9 checks passed\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "started_utc": "2026-12-16T06:20:18.626064+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8371,
+      "total": 8371,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8371,
+        "passed": 8371,
+        "total": 8371,
+        "leafTotal": 8371,
+        "wrapperCount": 128,
+        "leafCount": 262,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 262,
+        "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 42.82
+    },
+    {
+      "label": "04-retained",
+      "passed": 8205,
+      "total": 8205,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8205,
+        "passed": 8205,
+        "total": 8205,
+        "leafTotal": 8205,
+        "wrapperCount": 113,
+        "leafCount": 256,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 256,
+        "fingerprint": "591be6fecc81e1605e73443ae7464bd146731ca81b560640c841d28d0cf42cff",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 39.1
+    }
+  ],
+  "source_sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+  "source_bytes": 18211009,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.14 \u2014 The Fight Kept",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.13 \u2014 Rest",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.12 \u2014 The Wound Log",
+    "PART H \u2014 Phase 17 Combat Tab Actions and Wounds/17.11 \u2014 The Wounds Window"
+  ],
+  "restoration": {
+    "sha256": "6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c",
+    "bytes": 18143514,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-16T07:42:43.506087+00:00"
+}

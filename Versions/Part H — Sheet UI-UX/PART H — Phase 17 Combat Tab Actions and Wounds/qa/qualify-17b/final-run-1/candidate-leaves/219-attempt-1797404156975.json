@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\BUGFIX — Print Copies Cleanup\\qa\\print-copies-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T06:55:56.974Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS PC-SWITCH\nPASS PC-CLONE-COPIES-REMOVED\nPASS PC-CAROUSEL-REFRESH-WHILE-PRINTING\nPASS PC-RECORDED-RESTORE-UNCHANGED\nPASS PC-SCREEN-FIELDS-VISIBLE\nPASS PC-NO-PAGE-ERRORS\n6/6 checks passed\n",
+    "stderr": ""
+  }
+}

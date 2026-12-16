@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1fed2f63842d39e9d775b244142a8f5181fdc23d78cca04136d0ecdece40e54b",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\BUGFIX — Older School Choices\\qa\\allocation-boundaries-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T08:00:22.382Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS CANNOT-BYPASS-TICKED-ROWS\nPASS FROZEN-SCHOOL-AFFINITY\nPASS ONE-FIXED-SUBJECT\nPASS OCCUPIED-CROSS-SCHOOL-CONFLICT\nPASS WIZARD-CAP\n5/5 checks passed\n",
+    "stderr": ""
+  }
+}

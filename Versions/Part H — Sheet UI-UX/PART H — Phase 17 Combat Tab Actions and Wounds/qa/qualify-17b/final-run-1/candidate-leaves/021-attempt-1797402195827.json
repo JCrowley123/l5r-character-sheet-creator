@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.7 — Wounds Leave Initiative Alone\\qa\\initiative-without-wounds-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T06:23:15.827Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.7: C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS WI167-INITIATIVE-WITHOUT-WOUNDS\nPASS WI167-SKILL-KEEPS-WOUNDS\nPASS WI167-TRAIT-KEEPS-WOUNDS\nPASS WI167-ATTACK-KEEPS-WOUNDS\nPASS WI167-DAMAGE-UNCHANGED\nPASS WI167-SEVEN-SEATS\nPASS WI167-NO-ERRORS\n7/7 checks passed\n",
+    "stderr": ""
+  }
+}

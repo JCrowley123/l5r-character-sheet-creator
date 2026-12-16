@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1fed2f63842d39e9d775b244142a8f5181fdc23d78cca04136d0ecdece40e54b",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.2 — Spells in the List\\qa\\spells-in-list-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T07:43:42.753Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.2: C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS SP172-INSTALLED\nPASS SP172-ROWS\nPASS SP172-SUB-AND-CAST\nPASS SP172-BEFORE-SKILL\nPASS SP172-CAST-PRESSES-OWN-BUTTON\nPASS SP172-NO-ERRORS\n6/6 checks passed\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "checked_utc": "2026-12-16T04:26:28.469559+00:00",
+  "cases": [
+    {
+      "id": "17.11:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WD1711-INSTALLED",
+        "WD1711-TWO-BUTTONS"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WD1711-INSTALLED",
+        "WD1711-TWO-BUTTONS"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.12:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WL1712-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WL1712-INSTALLED"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.13:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RS1713-DRAWN-LIKE-MANAGE",
+        "RS1713-INSTALLED",
+        "RS1713-PHONE-PLACE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RS1713-DRAWN-LIKE-MANAGE",
+        "RS1713-INSTALLED",
+        "RS1713-PHONE-PLACE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.14:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "FK1714-BANNER",
+        "FK1714-FIGHT-BACK",
+        "FK1714-INSTALLED",
+        "FK1714-LOG-BACK",
+        "FK1714-SAVED-IN-A-FIGHT",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "FK1714-BANNER",
+        "FK1714-FIGHT-BACK",
+        "FK1714-INSTALLED",
+        "FK1714-LOG-BACK",
+        "FK1714-SAVED-IN-A-FIGHT",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        3,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.11:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WD1711-INSTALLED",
+        "WD1711-TWO-BUTTONS"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WD1711-INSTALLED",
+        "WD1711-TWO-BUTTONS"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.12:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WL1712-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WL1712-INSTALLED"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.13:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RS1713-DRAWN-LIKE-MANAGE",
+        "RS1713-INSTALLED",
+        "RS1713-PHONE-PLACE"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "RS1713-DRAWN-LIKE-MANAGE",
+        "RS1713-INSTALLED",
+        "RS1713-PHONE-PLACE"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "17.14:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "FK1714-BANNER",
+        "FK1714-FIGHT-BACK",
+        "FK1714-INSTALLED",
+        "FK1714-LOG-BACK",
+        "FK1714-SAVED-IN-A-FIGHT",
+        "HARNESS-ERROR"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "FK1714-BANNER",
+        "FK1714-FIGHT-BACK",
+        "FK1714-INSTALLED",
+        "FK1714-LOG-BACK",
+        "FK1714-SAVED-IN-A-FIGHT",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        3,
+        9
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": true
+}

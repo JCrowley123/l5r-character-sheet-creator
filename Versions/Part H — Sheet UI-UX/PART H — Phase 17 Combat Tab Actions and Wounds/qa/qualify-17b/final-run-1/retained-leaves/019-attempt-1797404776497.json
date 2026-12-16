@@ -1,0 +1,20 @@
+{
+  "fingerprint": "591be6fecc81e1605e73443ae7464bd146731ca81b560640c841d28d0cf42cff",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.10 — Save in the Menu\\qa\\save-in-menu-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T07:06:16.497Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.10: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p17-final-a__d0vbe\\phase0\\l5r-character-sheet.html 6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c 18143514\nPASS SV1610-PHONE-INSTALLED\nPASS SV1610-PHONE-SAVE-FIRST-IN-MENU\nPASS SV1610-PHONE-NAME-ROOM\nPASS SV1610-PHONE-PLAY-MENU-SAVE-FIRST\nPASS SV1610-PHONE-MENU-SAVE-SAVES\nPASS SV1610-PHONE-HEADER-HEIGHT\nPASS SV1610-AUTOSAVE-STAMPS-SEAL\nPASS SV1610-PHONE-NO-ERRORS\nPASS SV1610-LAPTOP-INSTALLED\nPASS SV1610-LAPTOP-SAVE-FIRST-IN-MENU\nPASS SV1610-LAPTOP-PLAY-MENU-SAVE-FIRST\nPASS SV1610-LAPTOP-MENU-SAVE-SAVES\nPASS SV1610-LAPTOP-HEADER-HEIGHT\nPASS SV1610-LAPTOP-NO-ERRORS\nPASS SV1610-BLANK-UNTOUCHED-NOT-SAVED\nPASS SV1610-SCRIPTED-CHANGE-NOT-SAVED\nPASS SV1610-FIRST-BLANK-SAVES\nPASS SV1610-FIRST-SAVE-KEEPS-STATUS\nPASS SV1610-FIRST-SAVE-HAS-NAME\nPASS SV1610-THEN-AUTOSAVE-FOLLOWS\nPASS SV1610-NOT-WHEN-CHARACTERS-SAVED\nPASS SV1610-BLANK-NO-ERRORS\nPASS SV1610-NOT-AFTER-IMPORT\n23/23 checks passed\n",
+    "stderr": ""
+  }
+}

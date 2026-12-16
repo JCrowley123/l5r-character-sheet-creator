@@ -1,0 +1,20 @@
+{
+  "fingerprint": "99f31afc1e1b096a8bf550657e9faa6f6a51debffdb57e8b6b56416cf0ee9732",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.1 — The Actions Card\\qa\\actions-card-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T08:26:03.402Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.1: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p17-final-qiwscu6q\\phase0\\l5r-character-sheet.html 6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c 18143514\nPASS AC171-PHONE-INSTALLED\nPASS AC171-PHONE-SECOND-UNDER-ARMOR\nPASS AC171-PHONE-TURN-LINE\nPASS AC171-PHONE-THREE-GROUPS\nPASS AC171-PHONE-WEAPON-ROW\nPASS AC171-PHONE-USE-A-SKILL\nPASS AC171-PHONE-SIMPLE-ROWS\nPASS AC171-PHONE-VOID-IN-FREE\nPASS AC171-PHONE-FITS\nPASS AC171-PHONE-TOP-ONE-ROW\nPASS AC171-TOP-ONE-ROW-360\nPASS AC171-INFO-KINDS\nPASS AC171-GUARD-NOT-IN-FULL-ATTACK\nPASS AC171-ATTACK-BUTTON-ROLLS\nPASS AC171-SKILL-WINDOW\nPASS AC171-SKILL-WINDOW-ROLLS\nPASS AC171-SKILL-UNTRAINED-ROLLS\nPASS AC171-PHONE-NO-ERRORS\nPASS AC171-LAPTOP-INSTALLED\nPASS AC171-LAPTOP-SECOND-UNDER-ARMOR\nPASS AC171-LAPTOP-TURN-LINE\nPASS AC171-LAPTOP-THREE-GROUPS\nPASS AC171-LAPTOP-WEAPON-ROW\nPASS AC171-LAPTOP-USE-A-SKILL\nPASS AC171-LAPTOP-SIMPLE-ROWS\nPASS AC171-LAPTOP-VOID-IN-FREE\nPASS AC171-LAPTOP-FITS\nPASS AC171-LAPTOP-TOP-FULL-SIZE\nPASS AC171-LAPTOP-NO-ERRORS\n29/29 checks passed\n",
+    "stderr": ""
+  }
+}

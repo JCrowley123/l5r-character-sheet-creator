@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.4 — Move\\qa\\move-in-list-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T06:21:29.741Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.4: C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS MV174-INSTALLED\nPASS MV174-MIRUMOTO-SIMPLE\nPASS MV174-MIRUMOTO-FREE\nPASS MV174-MIRUMOTO-NO-ERRORS\nPASS MV174-DENSE-SIMPLE\nPASS MV174-DENSE-FREE\nPASS MV174-DENSE-NO-ERRORS\n7/7 checks passed\n",
+    "stderr": ""
+  }
+}

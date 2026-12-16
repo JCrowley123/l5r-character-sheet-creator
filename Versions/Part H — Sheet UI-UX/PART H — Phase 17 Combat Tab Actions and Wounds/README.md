@@ -22,7 +22,9 @@ from `main` after Phase 16 went live.
   recommended; card 5 answered later the same day, also as recommended.** Revision 1 is built on
   `codex/p17-17b-rev1` and passed the device re-check on 14 December. **All four 17b units accepted.**
   **Qualification stopped on 15 December.** The Unlucky isolation check failed under CPU slowdown.
-  See [chain 1 and diagnosis](qa/qualify-17b/README.md). Release 17a remains live.
+  See [chain 1 and diagnosis](qa/qualify-17b/README.md). **Qualified, 16 December 2026** (chain 2, after the owner
+  approved correcting the older Unlucky check: every stage passed the first time, no failure allowed; "Qualification
+  of release 17b, chain 2" below). Nothing is on `main`; release 17a remains live until the owner's word.
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -803,3 +805,18 @@ longer assumes when History takes its first look. It still compares the whole ch
 the earlier History lines unchanged and exactly one new line, "Unlucky uses left" going to 3. The candidate and
 17a are unchanged. See [the correction and its evidence](qa/qualify-17b/correction-chain2/README.md). A fresh
 chain 2 follows on the same frozen build.
+
+### Qualification of release 17b, chain 2
+
+From 04:15 to 09:05 UTC on 16 December, chain 2 ran on the same frozen build `bc6fff00`, with the corrected Unlucky
+check. Every stage passed the first time, and no failure was allowed anywhere:
+
+- **Removal:** all fourteen units removed newest first; 17b off restored 17a (`6f47ff28`) exactly, all fourteen off
+  restored Phase 16 as live (`3d01ae23`) exactly. **Registry test:** 11 tests OK. **Missing-feature checks:** all
+  eight matched their pins. **Dependencies:** all fourteen units match their pins.
+- **The 4x CPU screen:** 235/235 test files, 7,719/7,719 checks. Unlucky passed 32/32.
+- **Two full passes:** each 8,371/8,371 checks in 262 test files with the units, then 8,205/8,205 in 256 with them
+  removed (17a restored exactly).
+
+The results are in [the qualification notes](qa/qualify-17b/README.md). Going live is a fast-forward of `main`
+(`618a1899`, an ancestor of this branch) to this branch, on the owner's word only.

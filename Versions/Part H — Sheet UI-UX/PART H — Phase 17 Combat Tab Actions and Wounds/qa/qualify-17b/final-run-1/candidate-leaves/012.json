@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.8 — Raises Before the Roll\\qa\\raises-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T06:22:02.881Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.8: C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS RA178-INSTALLED\nPASS RA178-PREVIEW-OPENS\nPASS RA178-SECTION\nPASS RA178-TOO-DEAR-GREYED\nPASS RA178-KNOCKDOWN-TAKES-10\nPASS RA178-FOUR-LEGS-OVER-CAP\nPASS RA178-ONE-PER-MOVE\nPASS RA178-PICKED-LOOKS-LIKE-STANCE\nPASS RA178-ROLLS\nPASS RA178-KEPT-ON-CONTEXT\nPASS RA178-REOPEN\nPASS RA178-FRESH-EACH-ROLL\nPASS RA178-NOT-ON-SKILLS\nPASS RA178-NO-ERRORS\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

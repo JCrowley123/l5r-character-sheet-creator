@@ -1,0 +1,20 @@
+{
+  "fingerprint": "99f31afc1e1b096a8bf550657e9faa6f6a51debffdb57e8b6b56416cf0ee9732",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.3 — Quick Access Goes\\qa\\quick-access-goes-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T08:27:41.306Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.3: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p17-final-qiwscu6q\\phase0\\l5r-character-sheet.html 6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c 18143514\nPASS QG163-PHONE-BUTTON-GONE\nPASS QG163-PHONE-PANEL-GONE\nPASS QG163-PHONE-DICE-STAYS\nPASS QG163-PHONE-HEADER-SHOWS-THE-SAME\nPASS QG163-PHONE-NO-ERRORS\nPASS QG163-LAPTOP-BUTTON-GONE\nPASS QG163-LAPTOP-PANEL-GONE\nPASS QG163-LAPTOP-DICE-STAYS\nPASS QG163-LAPTOP-HEADER-SHOWS-THE-SAME\nPASS QG163-LAPTOP-NO-ERRORS\n10/10 checks passed\n",
+    "stderr": ""
+  }
+}

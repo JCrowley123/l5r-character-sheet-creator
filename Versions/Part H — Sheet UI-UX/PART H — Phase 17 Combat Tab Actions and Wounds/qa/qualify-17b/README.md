@@ -1,7 +1,7 @@
 # Combat tab release 17b qualification
 
-**Chain 1 stopped on 15 December 2026.** The candidate remains unqualified. Neither full pass started.
-Release 17a remains live.
+**Qualified, 16 December 2026** (chain 2, after the approved correction of the older Unlucky check). Chain 1
+stopped on 15 December; its records are kept below, unchanged. Release 17a remains live until the owner's word.
 
 ## Build and test lists
 
@@ -89,3 +89,27 @@ or forced in the rank window, and two injected faults were added. The corrected 
 builds and caught both faults. The previous check failed whenever the first look fell early, and missed the double
 spend. One unforced 4x run on the candidate met chain 1's order by itself, and the corrected check passed it. The
 correction is declared in Unlucky's `ROLLBACK.md` and in History's README. Chain 1's records above are unchanged.
+
+## Chain 2 on 16 December 2026: passed. Release 17b is qualified
+
+The [stage record](qualification-bc6fff00-chain2.json) is final (`"passed": true`). Every stage passed the first
+time, and no failure was allowed anywhere. The launch log is `qualify-launch-bc6fff00-chain2.log`; the full passes'
+output is `full-launch-bc6fff00-chain2.log`. The build is the same frozen `bc6fff00` as chain 1.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 04:15–04:16 | Remove the fourteen units in reverse order | Passed. Removing 17b restored 17a exactly (`6f47ff28`). Removing all fourteen restored Phase 16 exactly (`3d01ae23`) |
+| 04:16–04:26 | Removal registry | Passed 11 of 11 |
+| 04:26–04:32 | Missing-feature checks | Matched all eight pinned cases |
+| 04:32 | Dependencies | Matched all fourteen units |
+| 04:32–06:19 | [Fourfold CPU slowdown](under-load-final-bc6fff00-chain2/results.json) | Passed. 235 of 235 files, with 7,719 of 7,719 checks. The four new files 19, 23, 24 and 27. Unlucky 32 of 32 |
+| 06:20–07:42 | [Full pass 1](final-run-1/summary.json) | Passed. 17b 8,371 of 8,371 in 262 files (42.8 min); 17a restored exactly; retained 8,205 of 8,205 in 256 (39.1 min) |
+| 07:42–09:05 | [Full pass 2](final-run-2/summary.json) | Passed. 17b 8,371 of 8,371 in 262 files (42.7 min); 17a restored exactly; retained 8,205 of 8,205 in 256 (39.7 min) |
+
+In both full passes the scratch build matched the frozen candidate, every one of the 262 and 256 files ran afresh
+(none reused), and removing 17.14 to 17.11 restored 17a byte for byte (18,143,514 bytes). Every count matches its
+pin. `full-launched.txt` (06:20:18Z) is the single-use lock, now spent. The candidate's SHA-256 was unchanged
+afterwards.
+
+Going live is a fast-forward of `main` to this branch, on the owner's word only. `origin/main` (`618a1899`) is an
+ancestor of this branch, so nothing needs merging, and the qualified build stays `bc6fff00`.

@@ -1,0 +1,20 @@
+{
+  "fingerprint": "0d0e3190761b182e502cd7d12863fd47280581d054c03d938e79ded662a94f03",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.6 — Hand Slots\\qa\\hand-slots-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-16T06:21:49.191Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.6: C:\\Users\\jcrow\\.codex\\worktrees\\p17-17b-rev1\\l5r-character-sheet-creator\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS HS176-INSTALLED\nPASS HS176-LOAD-AS-SAVED\nPASS HS176-HAND-BOX-HIDDEN\nPASS HS176-BOW-TAKES-BOTH\nPASS HS176-OFF-CHOICES\nPASS HS176-OFF-PUTS-BOW-AWAY\nPASS HS176-EQUIP-FREE-HAND\nPASS HS176-NEW-WEAPON-OWNED-WHEN-FULL\nPASS HS176-FULL-ASKS\nPASS HS176-REPLACE-OFF\nPASS HS176-OLD-SAVE-NO-DUAL\nPASS HS176-HAND-BOX-STILL-WORKS\nPASS HS176-HANDS-WINDOW-SLOTS\nPASS HS176-DRAW-OFF-WHEN-FULL\nPASS HS176-DRAW-ON-WHEN-FREE\nPASS HS176-DRAW-INTO-FREE-HAND\nPASS HS176-WINDOW-BOW-BOTH-HANDS\nPASS HS176-NO-ERRORS\n18/18 checks passed\n",
+    "stderr": ""
+  }
+}
