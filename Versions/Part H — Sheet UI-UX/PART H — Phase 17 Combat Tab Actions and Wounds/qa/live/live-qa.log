@@ -1,6 +1,6 @@
 Live page matches the expected PWA build byte for byte.
-Service worker matches build 5b4f3445b699a724.
-G1 units in the deployed page: A04, A15, A16, A03.1, A05, A06, A07, A11, A04.1, 8b.1-UI-01, 8b.1-UI-02, 8b.1-UI-03, A09, A10, A10.1, A17, AE1, AE2, AE3, A08, A19, A20, A19.1, A14, B04, B14, B17, B01, B03, B05, B09, B18, B18.1, B18.2, B18.3, B18.4, B06, B10, B11, B11.1, B16, B06.1, B19, B07, B08, B08.1, B12, B12.1, B12.2, B12.3, B12.4, B12.5, B12.6, B13, B13.1, B19.1, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.10, 16.9, 17.1, 17.2, 17.3, 17.4, 17.5, 17.6, 17.7, 17.8, 17.9, 17.10
+Service worker matches build d5b733aebfeda45a.
+G1 units in the deployed page: A04, A15, A16, A03.1, A05, A06, A07, A11, A04.1, 8b.1-UI-01, 8b.1-UI-02, 8b.1-UI-03, A09, A10, A10.1, A17, AE1, AE2, AE3, A08, A19, A20, A19.1, A14, B04, B14, B17, B01, B03, B05, B09, B18, B18.1, B18.2, B18.3, B18.4, B06, B10, B11, B11.1, B16, B06.1, B19, B07, B08, B08.1, B12, B12.1, B12.2, B12.3, B12.4, B12.5, B12.6, B13, B13.1, B19.1, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.10, 16.9, 17.1, 17.2, 17.3, 17.4, 17.5, 17.6, 17.7, 17.8, 17.9, 17.10, 17.11, 17.12, 17.13, 17.14
 == A03 — Top-Aligned Columns and Compact Skill Cards/compact-skills-harness.js
 PASS SEAM-PRESENT
 PASS DESKTOP-COLUMNS-LEVEL
@@ -42,7 +42,7 @@ PASS NO-SCRIPT-ERRORS
 37/37 checks passed
 
 == PART K — Phase 12.4 Play Mode Skills/skills-harness.js
-Skills in Play (part 5) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Skills in Play (part 5) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS SK124-ENABLED
 PASS SK124-MANAGEMENT-RANK-TYPES
 PASS SK124-MANAGEMENT-ADD-SKILL-WORKS
@@ -349,7 +349,7 @@ PASS WR-NO-ERRORS
 5/5 checks passed
 
 == PART K — Phase 11.2 Creation Wizard/wizard-harness.js
-Creation wizard checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Creation wizard checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CW-ENABLED
 PASS CW-OPENS-ON-CREATE
 PASS CW-COVERS-VIEWPORT
@@ -397,7 +397,7 @@ PASS CW-NO-PAGE-ERRORS-EXIT
 43/43 checks passed
 
 == PART K — Phase 11.2.1 Wizard Skills and Advantages/wizard2-harness.js
-Wizard Skills and Advantages checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Wizard Skills and Advantages checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CW1-ENABLED
 PASS CW1-STEPS-INSERTED
 PASS CW1-SKILLS-STEP
@@ -435,7 +435,7 @@ PASS CW1-SAME-AS-BY-HAND
 32/32 checks passed
 
 == PART K — Phase 11.2.2 Wizard Free Choices Spells and Kiho/wizard3-harness.js
-Wizard free choices, Spells and Kiho checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Wizard free choices, Spells and Kiho checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CW2-ENABLED
 PASS CW2-BUSHI-NO-EXTRA-STEPS
 PASS CW2-KAKITA-SLOT
@@ -495,7 +495,7 @@ PASS CW2-SAME-AS-BY-HAND-MONK
 52/52 checks passed
 
 == PART K — Phase 11.2.3 Wizard Starting Spells/wizard4-harness.js
-Wizard starting spells checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Wizard starting spells checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CW3-ENABLED
 PASS CW3-TABLE-ONLY-QUOTED
 PASS CW3-GIVEN-ADDED
@@ -526,7 +526,7 @@ PASS CW3-SAME-AS-BY-HAND
 25/25 checks passed
 
 == PART K — Phase 11.2.4 Wizard Starting Spells for Every School/wizard5-harness.js
-Wizard starting spells for every School checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Wizard starting spells for every School checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CW5-ENABLED
 PASS CW5-LINE-AGASHA-SHUGENJA
 PASS CW5-LINE-ASAHINA-SHUGENJA
@@ -603,7 +603,7 @@ PASS CW5-SAME-AS-BY-HAND
 71/71 checks passed
 
 == BUGFIX — Apply School Skill Rows/school-skill-rows-harness.js
-Apply School Skill Rows checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Apply School Skill Rows checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS SSR-ENABLED
 PASS SSR-LIBRARY-MIRUMOTO
 PASS SSR-LIBRARY-SHIBA
@@ -1349,7 +1349,7 @@ PASS PM125-ENTRY-PATHS-NO-ERRORS
 212/212 checks passed
 
 == PART K — Phase 12 Play and Management Modes/modes-harness.js
-Play and Management modes (part 1) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Play and Management modes (part 1) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS PM12-ENABLED
 PASS PM12-BLANK-SHEET-IS-MANAGEMENT
 PASS PM12-MANAGEMENT-TYPING-WORKS
@@ -2328,7 +2328,7 @@ PASS TE-NO-ERRORS-DESKTOP
 22/22 checks passed
 
 == PART K — Phase 12.2 Play Mode Identity/identity-harness.js
-Identity in Play (part 3) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Identity in Play (part 3) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS ID122-ENABLED
 PASS ID122-MANAGEMENT-NAME-TYPES
 PASS ID122-PLAY-FIELDS-READ-ONLY
@@ -2685,7 +2685,7 @@ PASS REALM4510-TENGOKU-04 Outside the temple it applies nothing
 PASS REALM4510-DAMAGE-01 No branch contributes to a damage roll carrying the attack’s skillName
 PASS REALM4510-DAMAGE-02 D45 excludes damage BEFORE consulting this phase’s module
 PASS REALM4510-TOTAL-01 The displayed total is exactly 10 below the kept dice
-PASS REALM4510-TOTAL-02 The breakdown names the temple rule rather than a bare −10 —  24 Ten Dice Rule bonus: +-10 (already included in the total above) Keeping 3 of 5 (suggested 3) − 10 penalty Roll modif
+PASS REALM4510-TOTAL-02 The breakdown names the temple rule rather than a bare −10 —  9 Ten Dice Rule bonus: +-10 (already included in the total above) Keeping 3 of 5 (suggested 3) − 10 penalty Roll modifi
 PASS REALM4510-DECLARE-01 Undeclared, it contributes nothing
 PASS REALM4510-DECLARE-02 The preview offers the declaration
 PASS REALM4510-DECLARE-03 …unchecked when the preview opens
@@ -2697,7 +2697,7 @@ PASS REALM4510-DECLARE-08 Another realm’s character sees an unchanged preview
 PASS REALM4510-TOSHIGOKU-01 The row offers the Willpower check
 PASS REALM4510-TOSHIGOKU-02 It contributes no automatic modifier to anything
 PASS REALM4510-TOSHIGOKU-03 Invoking it opens a real roll preview
-PASS REALM4510-TOSHIGOKU-04 The result reports against TN 15 — Cursed by the Realm (Toshigoku) — Willpower vs TN 15 | 8 Target Number: 15 You are overcome by the urge to fight. Keepin
+PASS REALM4510-TOSHIGOKU-04 The result reports against TN 15 — Cursed by the Realm (Toshigoku) — Willpower vs TN 15 | 33 Target Number: 15 You master the urge and hold back. Keeping 2
 PASS REALM4510-YOMI-01 With no ancestral entry it says so plainly
 PASS REALM4510-YOMI-02 It names Inheritance, the entry the audit names — Ancestral: Inheritance, Haunted — resolve with your GM
 PASS REALM4510-YOMI-03 It names Haunted, the entry measuring the libraries found — Ancestral: Inheritance, Haunted — resolve with your GM
@@ -2828,7 +2828,7 @@ PASS SN-NO-ERRORS-DESKTOP
 28/28 checks passed
 
 == PART K — Phase 12.6 Play Mode Techniques/techniques-harness.js
-Techniques in Play checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Techniques in Play checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS TQ126-ENABLED
 PASS TQ126-MANAGEMENT-NAME-TYPES
 PASS TQ126-PLAY-ENTRY-LOCKED
@@ -3402,7 +3402,7 @@ PASS GS-NO-ERRORS-DESKTOP
 21/21 checks passed
 
 == PART K — Phase 11 Characters List and Save Model/characters-harness.js
-Characters list checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Characters list checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CL-ENABLED
 PASS CL-START-EMPTY-STAYS-ON-SHEET
 PASS CL-TOOLBAR-BUTTON-FIRST
@@ -4701,9 +4701,9 @@ PART I PHASE 4.5 — Variable-Advantage Completion Pass
   PASS  changing Clan replaces only the owned row with the new Clan’s exact base profile  — {"id":"kakita-blade","clan":"Crane","cost":"5","owned":1,"name":"Kakita Blade","totalWeapons":2}
   PASS  removing Sacred Weapon removes only its tagged row and preserves the manual Katana  — {"rows":1,"names":["Katana"],"tagged":0}
   PASS  every Clan has exactly the approved Sacred Weapon identity, cost, and row count  — [["Crab","kaiu-blade","Kaiu Blade",6,1],["Crane","kakita-blade","Kakita Blade",5,1],["Dragon","twin-sister-blades","Twin Sister Blades",3,2],["Lion","akodo-blade","Akodo Blade",6,1],["Mantis","storm-kama","Storm Kama",6,2],["Phoenix","inquisitors-strike","Inquisitor’s Strike",6,1],["Scorpion","shosuro-blade","Shosuro Blade",5,1],["Spider","black-steel-blade","Black Steel Blade",6,1],["Unicorn","moto-scimitar","Moto Scimitar",6,1]]
-  PASS  save/load and JSON import/export preserve every advanced config object exactly  — [{"name":"Allies","config":{"influence":2,"devotion":4,"value":"Influence 2 / Devotion 4","type":"dualTierPick"}},{"name":"Gentry","config":{"type":"severityTier","value":"Town"}},{"name":"Kharmic Tie","config":{"value":"Rank 4","rank":4,"target":"Aiko","remaining":2,"sourceId":"kharmic-persist","type":"rankPick"}},{"name":"Languages","config":{"value":"Human: Rokugani","languageType":"Human","language":"Rokugani","type":"languagePick"}},{"name":"Luck","config":{"value":"Rank 3","rank":3,"remaining":1,"type":"rankPick"}},{"name":"Magic Resistance","config":{"value":"Rank 1","rank":1,"type":"rankPick"}},{"name":"Sacred Weapon","config":{"value":"kaiu-blade","clan":"Crab","sourceId":"sacred-mxmexic5-mz98yw8v","type":"clanWeaponAutoPick"}},{"name":"Great Potential","config":{"value":"Kenjutsu","skill":"Kenjutsu","type":"skillPick"}}]
+  PASS  save/load and JSON import/export preserve every advanced config object exactly  — [{"name":"Allies","config":{"influence":2,"devotion":4,"value":"Influence 2 / Devotion 4","type":"dualTierPick"}},{"name":"Gentry","config":{"type":"severityTier","value":"Town"}},{"name":"Kharmic Tie","config":{"value":"Rank 4","rank":4,"target":"Aiko","remaining":2,"sourceId":"kharmic-persist","type":"rankPick"}},{"name":"Languages","config":{"value":"Human: Rokugani","languageType":"Human","language":"Rokugani","type":"languagePick"}},{"name":"Luck","config":{"value":"Rank 3","rank":3,"remaining":1,"type":"rankPick"}},{"name":"Magic Resistance","config":{"value":"Rank 1","rank":1,"type":"rankPick"}},{"name":"Sacred Weapon","config":{"value":"kaiu-blade","clan":"Crab","sourceId":"sacred-mxqc8hap-sq5p3r6h","type":"clanWeaponAutoPick"}},{"name":"Great Potential","config":{"value":"Kenjutsu","skill":"Kenjutsu","type":"skillPick"}}]
   PASS  persisted Kharmic and Luck pips reappear in the session-resource sidebar  — Session ResourcesLuck●○○ 1/3Kharmic Tie — Aiko●●○○ 2/4
-  PASS  Sacred Weapon ownership tags survive save/load with their source identity  — [{"source":"sacred-mxmexic5-mz98yw8v","weapon":"kaiu-blade","index":"0"}]
+  PASS  Sacred Weapon ownership tags survive save/load with their source identity  — [{"source":"sacred-mxqc8hap-sq5p3r6h","weapon":"kaiu-blade","index":"0"}]
   PASS  the expansion leaves the one Phase 4.5 registry contributor shape intact  — [["adv-config",60]]
   PASS  no uncaught page errors
 
@@ -4718,9 +4718,9 @@ PASS UNLUCKY457-PRICE-05 Rank 10 awards 20 XP, so no rank cap was invented
 PASS UNLUCKY457-PRICE-06 The row says the second result is the one that stands — Rank 10 — the GM may force 10 rerolls per session, keeping the second result; 10/10 left Value: 20 XP.
 PASS UNLUCKY457-REROLL-01 Twenty real invocations were driven — ran 20
 PASS UNLUCKY457-REROLL-02 The displayed total is the REROLL every single time
-PASS UNLUCKY457-REROLL-03 At least one reroll came out HIGHER, so that branch was reached — 10 higher, 9 lower of 20
-PASS UNLUCKY457-REROLL-04 …and the higher reroll was still the one kept — [{"original":22,"statedOriginal":22,"reroll":23,"shown":23},{"original":16,"statedOriginal":16,"reroll":20,"shown":20},{"original":16,"statedOriginal":16,"reroll":26,"shown":26}]
-PASS UNLUCKY457-REROLL-05 At least one reroll came out lower, and was kept too — [{"original":21,"statedOriginal":21,"reroll":20,"shown":20},{"original":19,"statedOriginal":19,"reroll":14,"shown":14},{"original":23,"statedOriginal":23,"reroll":18,"shown":18}]
+PASS UNLUCKY457-REROLL-03 At least one reroll came out HIGHER, so that branch was reached — 6 higher, 13 lower of 20
+PASS UNLUCKY457-REROLL-04 …and the higher reroll was still the one kept — [{"original":23,"statedOriginal":23,"reroll":28,"shown":28},{"original":21,"statedOriginal":21,"reroll":25,"shown":25},{"original":24,"statedOriginal":24,"reroll":40,"shown":40}]
+PASS UNLUCKY457-REROLL-05 At least one reroll came out lower, and was kept too — [{"original":20,"statedOriginal":20,"reroll":16,"shown":16},{"original":52,"statedOriginal":52,"reroll":23,"shown":23},{"original":19,"statedOriginal":19,"reroll":15,"shown":15}]
 PASS UNLUCKY457-USES-01 The count walks 3/3 → 2/3 → 1/3 → 0/3 and then disables
 PASS UNLUCKY457-USES-02 The row shows the pool spent, not the entry vanished
 PASS UNLUCKY457-ISOLATION-01 The only thing an invoke changes on the character is Unlucky’s own counter
@@ -4839,7 +4839,7 @@ PASS DOUBT459-SCOPE-INITIATIVE A initiative roll is untouched
 PASS DOUBT459-SCOPE-NODICE It moves no dice in either direction, only the total
 PASS DOUBT459-TOTAL-01 The displayed total is exactly 5 below the kept dice
 PASS DOUBT459-TOTAL-02 The breakdown names the required Raise, not just a number — 
-      23
+      17
       
       
       Ten Dice Rule bonus: +-5 (already included in the total above)
@@ -4938,7 +4938,7 @@ PASS NEGMOD-PURE-03 both helpers use U+2212 MINUS SIGN, not U+002D HYPHEN-MINUS 
 PASS NEGMOD-SEAM-01 kill-switch and both helpers are exported — flag=true fns=2
 
 12/12 checks passed
-NEGATIVE_ROLL_MOD_RESULT={"sheet":"C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p16-live-zm7gtyge\\site\\index.html","passed":12,"total":12}
+NEGATIVE_ROLL_MOD_RESULT={"sheet":"C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p16-live-rjqdpknq\\site\\index.html","passed":12,"total":12}
 
 == PART I — Phase 4.5.15 Roll Declaration Registry/roll-declarations-harness.js
 PASS RD-ENABLED
@@ -6006,7 +6006,7 @@ PASS AP46-R3TAKE-RECORDED-ONLY-ABSENT
 PASS AP46-R3TAKE-NO-ERRORS
 
 175/175 checks passed
-ALTERNATE_PATHS_RESULT={"sheet":"C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p16-live-zm7gtyge\\site\\index.html","passed":175,"total":175}
+ALTERNATE_PATHS_RESULT={"sheet":"C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p16-live-rjqdpknq\\site\\index.html","passed":175,"total":175}
 
 == B17 — One Row for Kharmic Tie/kharmic-row-harness.js
 PASS KT-SEAM-PHONE
@@ -7013,7 +7013,7 @@ PASS SL-NO-ERRORS-DESKTOP
 14/14 checks passed
 
 == PART K — Phase 12.1 Play Mode Clan and School/clan-school-harness.js
-Clan & School in Play (part 2) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html
+Clan & School in Play (part 2) checks against: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html
 PASS CS121-ENABLED
 PASS CS121-MANAGEMENT-EVENTS-REACH
 PASS CS121-MANAGEMENT-EDITABLE
@@ -7725,10 +7725,10 @@ PASS CF-NO-ERRORS-LAPTOP
 21/21 checks passed
 
 == group 4 light set
-OK   10/10  BUGFIX — Station and Shapeshifter Reference Entries/qa/station-reference-harness.js  (2 s)
-OK   30/30  BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js  (4 s)
-OK   14/14  PART K — Phase 11.3 App Bar/qa/dependency-harness.js  (10 s)
-OK   20/20  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js  (4 s)
+OK   10/10  BUGFIX — Station and Shapeshifter Reference Entries/qa/station-reference-harness.js  (1 s)
+OK   30/30  BUGFIX — Characters Screen Top Bar/qa/topbar-harness.js  (3 s)
+OK   14/14  PART K — Phase 11.3 App Bar/qa/dependency-harness.js  (6 s)
+OK   20/20  BUGFIX — Gift of the Lady per School and Imperial Histories Volumes/qa/gift-ih-harness.js  (3 s)
 LIGHT 4/4 harnesses, 74/74 checks
 
 == B12 — The Rings Row Fits the Page/rings-fit-harness.js
@@ -7875,14 +7875,14 @@ PASS TM-NO-ERRORS-PHONE
 12/12 checks passed
 
 == group 5 light set
-OK   37/37  PART K — Phase 12.8 Play Mode Toolbar/qa/toolbar-harness.js  (14 s)
-OK   8/8  BUGFIX — Printed Sheet Ring Layers/qa/print-harness.js  (2 s)
-OK   15/15  BUGFIX — Printed Weapon Text/qa/printed-weapons-harness.js  (3 s)
-OK   12/12  BUGFIX — Printed Weapon Text/qa/dependency-harness.js  (6 s)
-OK   6/6  BUGFIX — Print Copies Cleanup/qa/print-copies-harness.js  (3 s)
-OK   17/17  BUGFIX — Printed Weapon Columns/qa/printed-weapon-columns-harness.js  (10 s)
-OK   22/22  BUGFIX — Template PDF Export/qa/template-pdf-harness.js  (5 s)
-OK   17/17  BUGFIX — PDF Field Fit and Rules/qa/pdf-fit-harness.js  (4 s)
+OK   37/37  PART K — Phase 12.8 Play Mode Toolbar/qa/toolbar-harness.js  (12 s)
+OK   8/8  BUGFIX — Printed Sheet Ring Layers/qa/print-harness.js  (1 s)
+OK   15/15  BUGFIX — Printed Weapon Text/qa/printed-weapons-harness.js  (2 s)
+OK   12/12  BUGFIX — Printed Weapon Text/qa/dependency-harness.js  (4 s)
+OK   6/6  BUGFIX — Print Copies Cleanup/qa/print-copies-harness.js  (2 s)
+OK   17/17  BUGFIX — Printed Weapon Columns/qa/printed-weapon-columns-harness.js  (8 s)
+OK   22/22  BUGFIX — Template PDF Export/qa/template-pdf-harness.js  (4 s)
+OK   17/17  BUGFIX — PDF Field Fit and Rules/qa/pdf-fit-harness.js  (2 s)
 LIGHT 8/8 harnesses, 134/134 checks
 
 == B19.1 — Search Keeps Up with Typing/keeps-pace-harness.js
@@ -7906,7 +7906,7 @@ PASS KP-NO-ERRORS
 16/16 checks passed
 
 == 16.1 — Your Stats Under Your Name/stats-header-harness.cjs
-Phase 16 (Part H) 16.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS SH161-PHONE-INSTALLED
 PASS SH161-PHONE-FIVE-STATS
 PASS SH161-PHONE-VALUES
@@ -7944,7 +7944,7 @@ PASS SH161-SLOTS-CASTERS-ONLY
 34/34 checks passed
 
 == 16.2 — Tap a Stat to Reach Its Card/stat-tap-harness.cjs
-Phase 16 (Part H) 16.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS TS162-PHONE-BUTTONS
 PASS TS162-PHONE-VOID
 PASS TS162-PHONE-WOUNDS
@@ -7964,7 +7964,7 @@ PASS TS162-LAPTOP-NO-ERRORS
 16/16 checks passed
 
 == 16.3 — Quick Access Goes/quick-access-goes-harness.cjs
-Phase 16 (Part H) 16.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS QG163-PHONE-BUTTON-GONE
 PASS QG163-PHONE-PANEL-GONE
 PASS QG163-PHONE-DICE-STAYS
@@ -7978,7 +7978,7 @@ PASS QG163-LAPTOP-NO-ERRORS
 10/10 checks passed
 
 == 16.4 — In a Fight/fight-line-harness.cjs
-Phase 16 (Part H) 16.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS IF164-PHONE-NOT-IN-A-FIGHT
 PASS IF164-PHONE-IN-A-FIGHT
 PASS IF164-PHONE-FOLLOWS-ROUND-AND-STANCE
@@ -7995,7 +7995,7 @@ PASS IF164-LAPTOP-NO-ERRORS
 13/13 checks passed
 
 == 16.5 — The Combat i's at the End of Their Headings/combat-i-end-harness.cjs
-Phase 16 (Part H) 16.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS CE165-PHONE-TN-I-AT-END
 PASS CE165-PHONE-ATTACK-I-AT-END
 PASS CE165-PHONE-I-STILL-OPENS-ITS-WINDOW
@@ -8007,7 +8007,7 @@ PASS CE165-LAPTOP-NO-ERRORS
 8/8 checks passed
 
 == 16.6 — One Stance i/one-stance-i-harness.cjs
-Phase 16 (Part H) 16.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS SI166-PHONE-ONE-I-ON-THE-HEADING
 PASS SI166-PHONE-NO-I-UNDER-THE-TILES
 PASS SI166-PHONE-WINDOW-LISTS-ALL-FIVE
@@ -8023,7 +8023,7 @@ PASS SI166-LAPTOP-NO-ERRORS
 12/12 checks passed
 
 == 16.7 — Wounds Leave Initiative Alone/initiative-without-wounds-harness.cjs
-Phase 16 (Part H) 16.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS WI167-INITIATIVE-WITHOUT-WOUNDS
 PASS WI167-SKILL-KEEPS-WOUNDS
 PASS WI167-TRAIT-KEEPS-WOUNDS
@@ -8034,7 +8034,7 @@ PASS WI167-NO-ERRORS
 7/7 checks passed
 
 == 16.8 — Always-On Initiative Bonuses/initiative-bonuses-harness.cjs
-Phase 16 (Part H) 16.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS IB168-NONE-FOR-THIS-CHARACTER
 PASS IB168-KAKITA
 PASS IB168-COMBAT-CARD-AND-LINE
@@ -8054,7 +8054,7 @@ PASS IB168-NO-ERRORS
 16/16 checks passed
 
 == 16.10 — Save in the Menu/save-in-menu-harness.cjs
-Phase 16 (Part H) 16.10: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.10: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS SV1610-PHONE-INSTALLED
 PASS SV1610-PHONE-SAVE-FIRST-IN-MENU
 PASS SV1610-PHONE-NAME-ROOM
@@ -8081,7 +8081,7 @@ PASS SV1610-NOT-AFTER-IMPORT
 23/23 checks passed
 
 == 16.9 — The Character Picture/character-picture-harness.cjs
-Phase 16 (Part H) 16.9: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 16 (Part H) 16.9: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS CP169-PHONE-INSTALLED
 PASS CP169-PHONE-PLAY-NONE-SHOWS-NOTHING
 PASS CP169-PHONE-MANAGE-ADD-FRAME
@@ -8098,7 +8098,7 @@ PASS CP169-PHONE-FRAME-ARROWS-MOVE
 PASS CP169-PHONE-FRAME-DRAG-MOVES
 PASS CP169-PHONE-FRAME-SLIDER-ZOOMS
 PASS CP169-PHONE-FRAME-PINCH-ZOOMS
-SIZES tall 4947 busy 265515
+SIZES tall 4947 busy 265103
 PASS CP169-BUSY-PHOTO-STILL-SAVED
 PASS CP169-PHONE-PLAY-SHOWS-PICTURE
 PASS CP169-PHONE-PLAY-TAP-SHOWS-LARGER
@@ -8268,17 +8268,17 @@ PASS MT-W390-HIDDEN-LABEL-UNSEEN
 PASS MT-W390-BACK-AGAIN
 PASS MT-W390-NO-ERRORS
 PASS MT-W1024-PREMISE
- natural widths 90.1 / 70.1, 37 header elements moved
+ natural widths 90.1 / 70.1, 0 header elements moved
 PASS MT-W1024-LABELS
 PASS MT-W1024-SAME-BOX
- [{"left":917.9,"top":60.8,"width":90.1,"height":34},{"left":917.9,"top":60.8,"width":90.1,"height":34}]
+ [{"left":16,"top":117.5,"width":90.1,"height":34},{"left":16,"top":117.5,"width":90.1,"height":34}]
 PASS MT-W1024-AS-WIDE-AS-MANAGE
  [90.1,90.1,90.1]
 PASS MT-W1024-HEIGHT-UNCHANGED
  [34,34,34,34]
 PASS MT-W1024-NOTHING-MOVES
 PASS MT-W1024-LABEL-CENTRED
- [{"left":932.9,"top":70.3,"width":60.1,"height":15},{"left":917.9,"top":60.8,"width":90.1,"height":34},{"left":942.9,"top":70.3,"width":40.1,"height":15},{"left":917.9,"top":60.8,"width":90.1,"height":34}]
+ [{"left":31,"top":127,"width":60.1,"height":15},{"left":16,"top":117.5,"width":90.1,"height":34},{"left":41,"top":127,"width":40.1,"height":15},{"left":16,"top":117.5,"width":90.1,"height":34}]
 PASS MT-W1024-LABEL-HEIGHT-UNCHANGED
 PASS MT-W1024-HIDDEN-LABEL-UNSEEN
 PASS MT-W1024-BACK-AGAIN
@@ -8289,7 +8289,7 @@ PASS MT-PAGE-NO-ERRORS
 36/36 checks passed
 
 == 17.1 — The Actions Card/actions-card-harness.cjs
-Phase 17 (Part H) 17.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS AC171-PHONE-INSTALLED
 PASS AC171-PHONE-SECOND-UNDER-ARMOR
 PASS AC171-PHONE-TURN-LINE
@@ -8322,7 +8322,7 @@ PASS AC171-LAPTOP-NO-ERRORS
 29/29 checks passed
 
 == 17.2 — Spells in the List/spells-in-list-harness.cjs
-Phase 17 (Part H) 17.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS SP172-INSTALLED
 PASS SP172-ROWS
 PASS SP172-SUB-AND-CAST
@@ -8332,7 +8332,7 @@ PASS SP172-NO-ERRORS
 6/6 checks passed
 
 == 17.3 — Kata and Kiho in the List/kata-kiho-in-list-harness.cjs
-Phase 17 (Part H) 17.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS KK173-INSTALLED
 PASS KK173-KATA-SIMPLE
 PASS KK173-KIHO-FREE
@@ -8345,7 +8345,7 @@ PASS KK173-NO-ERRORS
 9/9 checks passed
 
 == 17.4 — Move/move-in-list-harness.cjs
-Phase 17 (Part H) 17.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS MV174-INSTALLED
 PASS MV174-MIRUMOTO-SIMPLE
 PASS MV174-MIRUMOTO-FREE
@@ -8356,7 +8356,7 @@ PASS MV174-DENSE-NO-ERRORS
 7/7 checks passed
 
 == 17.5 — Owned and Equipped/owned-equipped-harness.cjs
-Phase 17 (Part H) 17.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS OE175-PHONE-INSTALLED
 PASS OE175-PHONE-CARDS-ON-EQUIPMENT
 PASS OE175-PHONE-FITS
@@ -8381,7 +8381,7 @@ PASS OE175-LAPTOP-NO-ERRORS
 21/21 checks passed
 
 == 17.6 — Hand Slots/hand-slots-harness.cjs
-Phase 17 (Part H) 17.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS HS176-INSTALLED
 PASS HS176-LOAD-AS-SAVED
 PASS HS176-HAND-BOX-HIDDEN
@@ -8403,7 +8403,7 @@ PASS HS176-NO-ERRORS
 18/18 checks passed
 
 == 17.7 — Armour With a Type/armour-type-harness.cjs
-Phase 17 (Part H) 17.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS AR177-INSTALLED
 PASS AR177-OLD-ARMOUR-WORN
 PASS AR177-OWN-LINE
@@ -8423,7 +8423,7 @@ PASS AR177-NO-ERRORS
 16/16 checks passed
 
 == 17.8 — Raises Before the Roll/raises-harness.cjs
-Phase 17 (Part H) 17.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.8: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS RA178-INSTALLED
 PASS RA178-PREVIEW-OPENS
 PASS RA178-SECTION
@@ -8441,7 +8441,7 @@ PASS RA178-NO-ERRORS
 14/14 checks passed
 
 == 17.9 — Hit or Miss/hit-or-miss-harness.cjs
-Phase 17 (Part H) 17.9: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.9: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS HM179-INSTALLED
 PASS HM179-ASKS
 PASS HM179-RAISES-LINE
@@ -8456,7 +8456,7 @@ PASS HM179-NO-ERRORS
 11/11 checks passed
 
 == 17.10 — Ranged in the List/ranged-in-list-harness.cjs
-Phase 17 (Part H) 17.10: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-zm7gtyge\site\index.html bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d 18150291
+Phase 17 (Part H) 17.10: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
 PASS RG1710-INSTALLED
 PASS RG1710-BOW-LINE
 PASS RG1710-ARROWS-LEFT
@@ -8467,3 +8467,112 @@ PASS RG1710-CANCEL-GIVES-ARROW-BACK
 PASS RG1710-ROLLED-ARROW-SPENT
 PASS RG1710-NO-ERRORS
 9/9 checks passed
+
+== 17.11 — The Wounds Window/wounds-window-harness.cjs
+Phase 17 (Part H) 17.11: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
+PASS WD1711-INSTALLED
+PASS WD1711-TWO-BUTTONS
+PASS WD1711-TABS
+PASS WD1711-TAKE-WINDOW
+PASS WD1711-REDUCTION-OFF
+PASS WD1711-TAKE-APPLIES
+PASS WD1711-VOID-OFFERED
+PASS WD1711-VOID-SPENT
+PASS WD1711-KILL-LINE
+PASS WD1711-CLOSE-SPENDS-NOTHING
+PASS WD1711-REVERT-GIVES-VOID-BACK
+PASS WD1711-VOID-CARD-OPENS
+PASS WD1711-VOID-ONCE-A-ROUND
+PASS WD1711-NIGHT-LINE
+PASS WD1711-HEAL-BUTTON
+PASS WD1711-HEAL
+PASS WD1711-HEADER-OPENS-HERE
+PASS WD1711-NO-ERRORS
+PASS WD1711-LAPTOP
+19/19 checks passed
+
+== 17.12 — The Wound Log/wound-log-harness.cjs
+Phase 17 (Part H) 17.12: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
+PASS WL1712-INSTALLED
+PASS WL1712-IN-WINDOW
+PASS WL1712-REPLACES-SLIDER
+PASS WL1712-LINES-NEWEST-FIRST
+PASS WL1712-UNDO-LATEST-ONLY
+PASS WL1712-UNDO
+PASS WL1712-ROUND-AND-VOID
+PASS WL1712-VOID-NOTED
+PASS WL1712-UNDO-GIVES-VOID-BACK
+PASS WL1712-ADJUST-OPENS
+PASS WL1712-ADJUST-LOGGED
+PASS WL1712-ONE-CORRECTION
+PASS WL1712-HEAL-UPDATED
+PASS WL1712-CLEARS-AT-NO-WOUNDS
+PASS WL1712-NEW-LOG
+PASS WL1712-KEEPS-TEN
+PASS WL1712-CLOSE-RETURNS-CONTROLS
+PASS WL1712-CLOSE-LOGGED
+PASS WL1712-UNDO-THEN-TAKE
+PASS WL1712-OPEN-ANOTHER-CLEARS
+PASS WL1712-PRINT
+PASS WL1712-NO-ERRORS
+PASS WL1712-NO-EMPTY-SAVE
+23/23 checks passed
+
+== 17.13 — Rest/rest-harness.cjs
+Phase 17 (Part H) 17.13: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
+PASS RS1713-INSTALLED
+PASS RS1713-PHONE-PLACE
+PASS RS1713-DRAWN-LIKE-MANAGE
+PASS RS1713-WINDOW
+PASS RS1713-SAYS-WHAT-COMES-BACK
+PASS RS1713-CANCEL-SPENDS-NOTHING
+PASS RS1713-NIGHT
+PASS RS1713-UNDO
+PASS RS1713-IN-THE-LOG
+PASS RS1713-LOG-UNDO-PUTS-ALL-BACK
+PASS RS1713-FROM-HEAL
+PASS RS1713-GREYED-IN-A-FIGHT
+PASS RS1713-SAYS-WHY
+PASS RS1713-FIGHT-OVER
+PASS RS1713-SHORT-WITH-YUMEDO
+PASS RS1713-SHORT-SAYS
+PASS RS1713-SHORT-VOID-ONLY
+PASS RS1713-NO-ERRORS
+PASS RS1713-LAPTOP-PLACE
+PASS RS1713-SPELL-SLOTS-LISTED
+PASS RS1713-SLOTS-SUMMARY
+PASS RS1713-SPELL-SLOTS-BACK
+PASS RS1713-UNDO-SLOTS
+PASS RS1713-AIR-AND-VOID
+24/24 checks passed
+
+== 17.14 — The Fight Kept/fight-kept-harness.cjs
+Phase 17 (Part H) 17.14: C:\Users\jcrow\AppData\Local\Temp\l5r-p16-live-rjqdpknq\site\index.html aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d 18217786
+PASS FK1714-INSTALLED
+PASS FK1714-NOTHING-OUT-OF-A-FIGHT
+PASS FK1714-SAVED-IN-A-FIGHT
+PASS FK1714-RELOAD-STARTS-FRESH
+PASS FK1714-FIGHT-BACK
+PASS FK1714-BANNER
+PASS FK1714-LOG-BACK
+PASS FK1714-ROUND-SPEND-HOLDS
+PASS FK1714-X-CLOSES
+PASS FK1714-SHOWN-AGAIN
+PASS FK1714-FIGHT-END-HIDES
+PASS FK1714-OUT-OF-A-FIGHT
+PASS FK1714-OLD-SAVE
+PASS FK1714-RESET-HIDES
+PASS FK1714-RESET-CLEARS
+PASS FK1714-LOG-ONLY
+PASS FK1714-INVALID-CLEARS
+PASS FK1714-NO-ERRORS
+PASS FK1714-TWO-SAVES
+PASS FK1714-OPEN-KUNI
+PASS FK1714-KUNI-SAVED-CLEAN
+PASS FK1714-KENJI-AGAIN
+PASS FK1714-KUNI-AGAIN
+PASS FK1714-NEW
+PASS FK1714-SWITCH-NO-ERRORS
+PASS FK1714-IMPORT
+PASS FK1714-IMPORT-NO-ERRORS
+27/27 checks passed

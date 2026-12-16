@@ -1,7 +1,8 @@
 # Combat tab release 17b qualification
 
 **Qualified, 16 December 2026** (chain 2, after the approved correction of the older Unlucky check). Chain 1
-stopped on 15 December; its records are kept below, unchanged. Release 17a remains live until the owner's word.
+stopped on 15 December; its records are kept below, unchanged. **Live, 16 December 2026** on the owner's word
+(`main` fast-forwarded to `98176f0c`; production 7,897/7,897, smoke 22/22; Phase 17's README, "Production (release 17b)").
 
 ## Build and test lists
 

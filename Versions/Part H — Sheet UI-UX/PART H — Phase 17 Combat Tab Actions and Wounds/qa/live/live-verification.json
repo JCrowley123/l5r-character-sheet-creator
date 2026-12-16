@@ -1,5 +1,5 @@
 {
-  "commit": "38abbab2039ee2ee6904cd5c095deb72c1cb8919",
+  "commit": "98176f0c9d57f9bd4665a05e367191fe9b907283",
   "downloaded_asset_sha256": {
     "manifest.webmanifest": "56b6099e94b91c3be4376f3d0a4bfb2409e420d2fb95ff9a00c43bc58e44a4d3",
     "icons/apple-touch-icon.png": "eec3013643fc215fd2a802864af44f945b2d638e2837c23cabdfb200545c0de5",
@@ -7,13 +7,13 @@
     "icons/icon-512.png": "40f465458d243c6e84cf1f76ac92503043aaac7add61c281d67d1b2ebb26d23b",
     "icons/icon-maskable-512.png": "40ed677ac84c95e05306c20d6c2f565eb0ac137666a4e9d1fa23dfa7b1009264"
   },
-  "checked_utc": "2026-12-13T22:47:00.724319+00:00",
+  "checked_utc": "2026-12-16T16:40:50.235858+00:00",
   "url": "https://l5r-character-sheet-creator.pages.dev/",
-  "source_sha256": "6f47ff282c62382950c89243fff644cfb442d25361542b28d997e1746ce9ce3c",
-  "page_sha256": "bdf06f9d586af977946ba1db394a8023bfe6ba87632f43337fde24dab110de9d",
-  "page_bytes": 18150291,
-  "service_worker_build": "5b4f3445b699a724",
-  "service_worker_sha256": "2da037691f3f1632dd2c885bc1354548c24c302c9ba7302a2640f1fd59a72df9",
+  "source_sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+  "page_sha256": "aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d",
+  "page_bytes": 18217786,
+  "service_worker_build": "d5b733aebfeda45a",
+  "service_worker_sha256": "5a09c5ca035b9daafaea94ca46fb5b207f3d9491321182d5e942120d212b37d8",
   "g1_units": [
     "A04",
     "A15",
@@ -90,11 +90,15 @@
     "17.7",
     "17.8",
     "17.9",
-    "17.10"
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13",
+    "17.14"
   ],
   "expected": {
-    "harnesses": 234,
-    "checks": 7804
+    "harnesses": 238,
+    "checks": 7897
   },
   "harnesses": {
     "A03 \u2014 Top-Aligned Columns and Compact Skill Cards/compact-skills-harness.js": {
@@ -1967,6 +1971,38 @@
         "9"
       ],
       "expected": 9,
+      "passed": true
+    },
+    "17.11 \u2014 The Wounds Window/wounds-window-harness.cjs": {
+      "counts": [
+        "19",
+        "19"
+      ],
+      "expected": 19,
+      "passed": true
+    },
+    "17.12 \u2014 The Wound Log/wound-log-harness.cjs": {
+      "counts": [
+        "23",
+        "23"
+      ],
+      "expected": 23,
+      "passed": true
+    },
+    "17.13 \u2014 Rest/rest-harness.cjs": {
+      "counts": [
+        "24",
+        "24"
+      ],
+      "expected": 24,
+      "passed": true
+    },
+    "17.14 \u2014 The Fight Kept/fight-kept-harness.cjs": {
+      "counts": [
+        "27",
+        "27"
+      ],
+      "expected": 27,
       "passed": true
     }
   },

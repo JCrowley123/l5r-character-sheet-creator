@@ -24,7 +24,8 @@ from `main` after Phase 16 went live.
   **Qualification stopped on 15 December.** The Unlucky isolation check failed under CPU slowdown.
   See [chain 1 and diagnosis](qa/qualify-17b/README.md). **Qualified, 16 December 2026** (chain 2, after the owner
   approved correcting the older Unlucky check: every stage passed the first time, no failure allowed; "Qualification
-  of release 17b, chain 2" below). Nothing is on `main`; release 17a remains live until the owner's word.
+  of release 17b, chain 2" below). **Live, 16 December 2026** on the owner's word ("Put 17b live"): `main`
+  fast-forwarded to `98176f0c`; production 7,897/7,897, smoke 22/22 ("Production (release 17b)" below).
 - Design: `../PART H — Combat Tab Actions and Wounds (Step 3)/` (its `README.md` has every card, answer and option
   weighed; `KICKOFF-STEP3-BUILD.md` the agreed list). Board: https://claude.ai/artifact/6AY3QMRoKWmj6g4Udztbkr
 
@@ -403,7 +404,7 @@ Going live was a fast-forward of `main` (`d8a579c1`, this branch's merge base) t
 from `d8a579c1` to `38abbab2` at 22:00:48 UTC (34 commits, no new merge commit, no force). `38abbab2` adds only this
 phase's live check (`qa/verify-live.py`) to the qualified records; the application is unchanged.
 
-- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`).
+- **Files:** all seven deployed files match the qualified build (`qa/live-17a/files-only.json`; `qa/live-17a/verify-live-files.log`).
   The deploy was current at 22:03:14 UTC, about two and a half minutes after the push; the check's first four fetches
   still found the old page (four "waiting" lines).
   - Application `6f47ff28…ce9ce3c`; deployed page `bdf06f9d…10de9d`, 18,150,291 bytes (the application plus the
@@ -415,8 +416,9 @@ phase's live check (`qa/verify-live.py`) to the qualified records; the applicati
   Weapon Text 15/15, Printed Weapon Columns 17/17). The keystroke checks passed (14.1 44/44, B19.1 16/16).
 - **Browser/offline smoke:** **22/22**, no page errors.
 
-**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
-[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+**Evidence:** [qa/live-17a/live-verification.json](qa/live-17a/live-verification.json), [qa/live-17a/live-qa.log](qa/live-17a/live-qa.log),
+[qa/live-17a/live-browser-smoke.json](qa/live-17a/live-browser-smoke.json); `qa/live-17a/verify-live.log`, `qa/live-17a/browser-smoke.log`
+(moved from `qa/live/` and `qa/` on 16 December 2026, when release 17b's live check took those places).
 
 **How they ran:** `qa/verify-live.py` (Phase 16's script with Phase 17 added) and the Older School Choices browser
 smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
@@ -820,3 +822,30 @@ check. Every stage passed the first time, and no failure was allowed anywhere:
 
 The results are in [the qualification notes](qa/qualify-17b/README.md). Going live is a fast-forward of `main`
 (`618a1899`, an ancestor of this branch) to this branch, on the owner's word only.
+
+### Production (release 17b)
+
+**16 December 2026 · Release 17b live (Claude).** On the owner's word ("Put 17b live"), `main` was fast-forwarded
+from `618a1899` to `98176f0c` at 15:58:51 UTC (22 commits, no new merge commit, no force). `98176f0c` adds only the
+live check's four 17b units (`qa/verify-live.py`) to the qualified records; the application is unchanged.
+
+- **Files:** all seven deployed files match the qualified build (`qa/live/files-only.json`; `qa/verify-live-files.log`).
+  The deploy was current by 16:01:31 UTC, about two and a half minutes after the push; the check's first four fetches
+  still found 17a's page (four "waiting" lines).
+  - Application `bc6fff00…168ebdf`; deployed page `aad8e06e…e31f0d`, 18,217,786 bytes (the application plus the
+    installable web app's 6,777); service worker build `d5b733aebfeda45a`.
+- **Harnesses:** 238 application harnesses passed **7,897/7,897** on the downloaded production files: 17a's go-live set
+  (234 harnesses, 7,804 checks) and the four 17b units' own harnesses (17.11 19/19, 17.12 23/23, 17.13 24/24,
+  17.14 27/27). The six older harnesses 17b changed were all already in the set, and all passed (A19 25/25, A19.1 9/9,
+  16.2 16/16, Phase 1.6 23/23, A02 23/23, 4.5.35 20/20), as did the corrected Unlucky check (32/32) and 17.9 with its
+  Feint check floored at 0 (11/11). The keystroke checks passed (14 Search 62/62, B19.1 16/16).
+- **Browser/offline smoke:** **22/22**, no page errors.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
+[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+17a's are in `qa/live-17a/`.
+
+**How they ran:** `qa/verify-live.py` (17a's script with the four 17b units added) and the Older School Choices
+browser smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
+
+The ledger, the roadmap and `Versions/CLAUDE.md` have not yet taken these records.
