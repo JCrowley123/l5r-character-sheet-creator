@@ -10,7 +10,8 @@ Phase 0.7.1 (Part F) -- the unit's own checks that need no browser and no Androi
     delivery chain (the workflow, the manifest, the build scripts); outside Part F, only the PDF
     save fix's ROLLBACK.md, which declares the one thing of that fix's the unit reads;
   - the unit is wired as declared: marker, switch, registration name, the names the two halves use
-    to find each other;
+    to find each other, and the page listener handed to the bridge after Capacitor has built it
+    (checked to fail on the code of 1.0.1008, which did nothing on a device for that reason);
   - its files are LF only;
   - the removal proof passes, and fails on each spoilt copy.
 
@@ -73,6 +74,26 @@ def git(*args):
 
 def repo_rel(path):
     return os.path.relpath(path, REPO).replace(os.sep, "/")
+
+
+def method_body(source, signature):
+    """The text of one method, from its signature to the closing brace at the same indent."""
+    start = source.find(signature)
+    if start < 0:
+        return None
+    end = source.find("\n    }\n", start)
+    return source[start:end] if end >= 0 else None
+
+
+def listener_wiring_ok(plugin):
+    """The page listener must reach the bridge AFTER Capacitor has built it. Capacitor 8.5.1 loads
+    plugins inside the Bridge constructor and Bridge.Builder.create() then replaces the listener list
+    (setWebViewListeners), so a listener added in load() is dropped: 1.0.1008 did nothing on a device
+    because of it (16 December 2026). It must be added in handleOnStart, once."""
+    load = method_body(plugin, "public void load() {")
+    start = method_body(plugin, "protected void handleOnStart() {")
+    return bool(load and start) and "addWebViewListener(" not in load and \
+        "addWebViewListener(pageListener)" in start and "listening" in start
 
 
 def main():
@@ -152,6 +173,11 @@ def main():
     check("UX-SCRIPT-RESOURCE-NAME", "R.raw." + os.path.splitext(os.path.basename(SCRIPT))[0] in plugin)
     check("UX-OUTCOMES-AGREE", all(('"%s"' % o) in plugin for o in ("saved", "printing", "cancelled", "error")) and
           all(("'%s'" % o) in script for o in ("saved", "printing", "cancelled")))
+    check("UX-PAGE-LISTENER-AFTER-THE-BRIDGE", listener_wiring_ok(plugin))
+    # The same check on the code 1.0.1008 was built from (cc448957), which failed on a device: it must fail.
+    built_1008 = git("show", "cc448957:" + repo_rel(rel07(PLUGIN)))
+    check("UX-PAGE-LISTENER-CHECK-CATCHES-1.0.1008", "addWebViewListener(" in built_1008 and
+          not listener_wiring_ok(built_1008))
 
     # ---- LF only ----
     files = [rel07(ACTIVITY), rel07(PLUGIN), rel07(SCRIPT), rel07("ROLLBACK.md"), os.path.join(PDF_FIX, "ROLLBACK.md")]
@@ -173,7 +199,7 @@ def main():
 
     passed = sum(results)
     print("%d/%d checks passed" % (passed, len(results)))
-    return 0 if passed == len(results) == 30 else 1
+    return 0 if passed == len(results) == 32 else 1
 
 
 if __name__ == "__main__":

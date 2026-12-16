@@ -82,6 +82,9 @@ public class FileExportPlugin extends Plugin {
     private ActivityResultLauncher<Intent> saveLauncher;
     // One file at a time is waiting for the Save screen. Read and written on the main thread only.
     private Waiting waiting;
+    // Runs the page's half; handed to the bridge once, in handleOnStart (see there for why not load).
+    private WebViewListener pageListener;
+    private boolean listening;
 
     private static final class Waiting {
         final String id;
@@ -110,7 +113,7 @@ public class FileExportPlugin extends Plugin {
         // Run the page's half as soon as the page appears, and again once it has loaded. The script
         // installs itself once; the second run is for a web view that misses the first. Either is in
         // place long before a player can reach an export.
-        getBridge().addWebViewListener(new WebViewListener() {
+        pageListener = new WebViewListener() {
             @Override
             public void onPageCommitVisible(WebView view, String url) {
                 view.evaluateJavascript(script, null);
@@ -120,7 +123,21 @@ public class FileExportPlugin extends Plugin {
             public void onPageLoaded(WebView view) {
                 view.evaluateJavascript(script, null);
             }
-        });
+        };
+    }
+
+    // The page listener is handed over here, not in load(). Capacitor 8.5.1 loads plugins inside the
+    // bridge's constructor, and its Bridge.Builder.create() then REPLACES the bridge's listener list
+    // with its own (setWebViewListeners), so a listener added in load() is dropped without a word:
+    // that is why 1.0.1008 did nothing on a device (found 16 December 2026, in BlueStacks).
+    // onStart comes in the same step as onCreate, before the web view can report the page, so the
+    // first page is still caught; `listening` stops a second copy each time the app comes back from
+    // the Save or print screen.
+    @Override
+    protected void handleOnStart() {
+        if (pageListener == null || listening) return;
+        getBridge().addWebViewListener(pageListener);
+        listening = true;
     }
 
     private String readScript() {

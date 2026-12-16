@@ -4,10 +4,11 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (16 December 2026): built and checked without a device. Device check not yet done.**
-Every check that can run on the laptop passes as pinned (numbers below). APK 1.0.1007 (GitHub
-Actions run #1007) built and signed with this phase in it. Nobody has yet pressed the buttons on an
-Android device. That check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
+**Status (16 December 2026): first device check failed; corrected, device check to repeat.**
+APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half into the page
+(see *The first device check* below). Corrected the same day. Every check that can run on the
+laptop passes as pinned (numbers below), including a new one that fails on 1.0.1008's code. The
+device check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
 
 ---
 
@@ -56,7 +57,8 @@ Two halves, both inside Phase 0.7's Android project:
 
 The page's half is not in the page. The app puts it there after the page loads (on Android's
 "page visible" and "page loaded" events; the second time it sees itself already there and does
-nothing). So `dist/index.html`, the website's page and the app's page are all still the same file,
+nothing). The plugin hands that listener to Capacitor when the app starts (`handleOnStart`), not
+when the plugin loads; *The first device check* below says why. So `dist/index.html`, the website's page and the app's page are all still the same file,
 with the same sha256. The checks prove that, below.
 
 ### The switch
@@ -112,7 +114,7 @@ All run on the laptop, against the page the APK ships. One command runs them all
 
 | Run | Result (16 December 2026) |
 |---|---|
-| `check_unit.py`: the website untouched, only this phase's files changed, the wiring, LF only, the removal proof and its five spoilt copies | 30/30 |
+| `check_unit.py`: the website untouched, only this phase's files changed, the wiring (with the page listener's timing, and that check failing on 1.0.1008's code), LF only, the removal proof and its five spoilt copies | 32/32 |
 | `export-harness.js start` (the page's half put in before the page's own scripts run) | 34/34 |
 | `export-harness.js after` (put in once the page has loaded; the app may do either, depending on timing) | 34/34 |
 | `export-harness.js inert` (switch off: nothing changes) | 9/9 |
@@ -131,9 +133,36 @@ starts `%PDF-`), and what the sheet then said. It runs once as a phone (touch) a
 because Export JSON takes a different route on each. It checks that running the page's half twice
 still hands each file over once, and that the page raises no error.
 
-**What these checks cannot cover.** The Java half is not run by them. It compiled in CI (APK
-1.0.1007), and the harness's stand-in mimics its answers, but the real Save screen, the real print
-screen and the file written to the phone are only proved on a device.
+**What these checks cannot cover.** The Java half is not run by them. It compiles, and the
+harness's stand-in mimics its answers, but the real Save screen, the real print screen and the file
+written to the phone are only proved on a device. The first device check showed what that gap
+costs: every laptop check passed on 1.0.1008, and on a device nothing happened.
+
+### The first device check (16 December 2026)
+
+The owner installed 1.0.1008 in BlueStacks and pressed Export: nothing happened. Over BlueStacks'
+own ADB (`HD-Adb.exe`), on Android 9:
+
+- the Characters row's Export JSON: no Save screen, no message, and no `CREATE_DOCUMENT` in the log;
+- Print / Export PDF → Prepare PDF → Open PDF to print: the page's own `PDF opened. Use the PDF
+  viewer’s Print command.`, and no print screen. That message only comes when nothing caught
+  `window.open`, so the page's half was not in the page.
+
+The cause is in Capacitor 8.5.1, read from its source (`Bridge.java`, `BridgeWebViewClient.java`).
+Plugins load inside the bridge's constructor. `Bridge.Builder.create()` then calls
+`setWebViewListeners(...)`, which **replaces** the bridge's list of page listeners with the
+builder's own. The listener the plugin added in `load()` was dropped without a word, so the
+page's half was never run. Capacitor's own log, which would show it, is off in a release build.
+
+The correction: the plugin builds the listener in `load()` and hands it over in `handleOnStart()`,
+once (a flag stops a second copy each time the app returns from the Save or print screen). Android
+runs `onCreate` and `onStart` in the same step, before the web view can report the page, so the
+first page is still caught. `check_unit.py` now checks this (`UX-PAGE-LISTENER-AFTER-THE-BRIDGE`),
+and checks that the same test fails on the code 1.0.1008 was built from
+(`UX-PAGE-LISTENER-CHECK-CATCHES-1.0.1008`).
+
+Found on the way: BlueStacks' Android 13 has no print service (`com.android.printspooler` is not
+installed), so the print rows may fail there for BlueStacks' reasons, not the app's.
 
 ### How to run them
 
@@ -158,7 +187,8 @@ Every push to `main` or a `claude/…` branch builds a signed APK (Phase 0.7's
 `.github/workflows/android.yml`). Open the repository on GitHub → **Actions** → the newest
 **Android APK** run for branch `claude/step3-4-android-export-f4a4fb` → **Artifacts** →
 `l5r-sheet-apk`. It is a zip with the APK inside. Run #1007 (commit `abf62bfd`) built in 2 min 6 s;
-its APK is 1.0.1007. A later push gives a later number. Install the newest.
+its APK is 1.0.1007. 1.0.1008 (commit `cc448957`) is the one that did nothing on a device; do not
+use it or anything older. A later push gives a later number. Install the newest.
 
 It is signed with the same key as every earlier build, so it installs **over** the app already on a
 phone and keeps its characters. If Android ever says "App not installed" or asks to uninstall

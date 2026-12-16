@@ -47,7 +47,7 @@ Measured 16 December 2026: **64 of 64 files byte-identical, and the PDF fix's RO
 byte-identical.** Five spoilt copies each make it fail for the right reason: a stray line in
 MainActivity, another phase's marker inside the block, a change to another Phase 0.7 file, an own
 file with its marker taken off, and an edit to the PDF fix's ROLLBACK outside the note. Those are
-in `check_unit.py` (30 checks).
+in `check_unit.py` (32 checks).
 
 If a later phase has added its own marked block to `MainActivity.java`, the token comparison will
 refuse. That is on purpose. Remove this phase's block by hand, leaving the other phase's, and compare.
