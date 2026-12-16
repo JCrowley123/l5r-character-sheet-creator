@@ -75,3 +75,17 @@ and uses the project Playwright installation and splash preload.
 The proposed correction is to establish a deterministic History baseline in this isolation test. Keep the
 whole-character comparison strict and check the single new History entry. A correction and a new chain
 require the owner's approval. The failure remains on record.
+
+## The correction, approved 16 December 2026
+
+Claude reviewed the diagnosis independently and agreed with it. The owner approved a narrower correction than the
+one proposed above. The test's setup is left alone. While History is on, the check now requires the lines already
+held to stay unchanged, and exactly one new line, "Unlucky uses left" going to 3, at whichever index it lands.
+The whole-character comparison, the id and the 32 checks are kept. With History removed, the check is as before.
+
+[The evidence](correction-chain2/README.md) covers 19 runs of the corrected and the previous check, on the frozen
+candidate and on 17a as live, at 1x and 4x CPU. History's first look was left to chance, forced after the reset,
+or forced in the rank window, and two injected faults were added. The corrected check passed every timing on both
+builds and caught both faults. The previous check failed whenever the first look fell early, and missed the double
+spend. One unforced 4x run on the candidate met chain 1's order by itself, and the corrected check passed it. The
+correction is declared in Unlucky's `ROLLBACK.md` and in History's README. Chain 1's records above are unchanged.

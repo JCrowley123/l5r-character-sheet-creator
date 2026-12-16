@@ -795,3 +795,11 @@ field. See the [failed run and comparison](qa/qualify-17b/README.md). No live ch
 meters showed 93% and 93% at 19:16 UTC on 14 December, 99% and 94% during preparation at 19:20,
 1% and 94% when the formal run began at 23:39 after resuming, and 8% and 95% at 02:02 on 15 December
 during the investigation. At 02:04 UTC the meters showed 11% and 96%. These are account-wide readings.
+
+### The Unlucky check's correction (16 December 2026)
+
+Claude reviewed Codex's diagnosis and agreed. The owner approved correcting the older Unlucky check so that it no
+longer assumes when History takes its first look. It still compares the whole character, and it now also requires
+the earlier History lines unchanged and exactly one new line, "Unlucky uses left" going to 3. The candidate and
+17a are unchanged. See [the correction and its evidence](qa/qualify-17b/correction-chain2/README.md). A fresh
+chain 2 follows on the same frozen build.

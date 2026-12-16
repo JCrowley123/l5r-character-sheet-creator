@@ -196,7 +196,7 @@ async function main() {
       // those and checking each, this snapshots the WHOLE character before and after and asserts
       // the only thing that moved is Unlucky's own counter — which covers costs nobody thought to
       // name, including any added later.
-      const changed = await page.evaluate(() => {
+      const seen = await page.evaluate(() => {
         const T = window.__L5R_TEST__;
         const before = JSON.parse(JSON.stringify(T.collectData()));
         T.showRollResult('Harness roll', T.rollDicePool(4, 2, true));
@@ -216,14 +216,30 @@ async function main() {
           } else paths.push(at);
         };
         walk(before, after, '');
-        return paths;
+        return { paths, history: !!T.AL71 && T.AL71.enabled(),
+          before: before.auditLog || [], after: after.auditLog || [] };
       });
       // Reporting the changed PATHS rather than a boolean is the point: a bare "nothing moved"
       // check that silently scrubbed the wrong key would pass while proving nothing, which is
       // exactly what the first cut of this check did.
+      // History, Phase 7.1 (Part J), takes its first look at the sheet after 1.5 quiet seconds or at
+      // the first read, whichever comes first, so the lines it already holds when `before` is read
+      // depend on timing: none, or the setup's own XP and Disadvantage lines. (Release 17b's
+      // qualification, chain 1, 15 December 2026, met the second under the 4x CPU screen.) What the
+      // invoke adds does not: the lines already there stay exactly as they were, and exactly one new
+      // line says Unlucky's uses went to 3. So the changed paths name History's one new line at the
+      // index it lands on, and the lines themselves are compared too.
+      const kept = seen.before.length;
+      const line = e => ({ what: e.what, from: e.from, to: e.to });
       equal('UNLUCKY457-ISOLATION-01',
         'The only thing an invoke changes on the character is Unlucky’s own counter',
-        changed, ['/disadv/0/config/remaining'].concat(await page.evaluate(() => (!!window.__L5R_TEST__.AL71 && window.__L5R_TEST__.AL71.enabled())) ? ['/auditLog'] : []));
+        { changed: seen.paths,
+          earlierLines: JSON.stringify(seen.after.slice(0, kept)) === JSON.stringify(seen.before),
+          newLines: seen.after.slice(kept).map(line) },
+        { changed: ['/disadv/0/config/remaining']
+            .concat(seen.history ? [kept ? '/auditLog/' + kept : '/auditLog'] : []),
+          earlierLines: true,
+          newLines: seen.history ? [{ what: 'Unlucky uses left', from: null, to: '3' }] : [] });
     });
 
     await section('UNLUCKY457-LUCK', 'Unlucky is independent of Luck', async () => {
