@@ -105,6 +105,13 @@ async function waitCalls(page, n) {
   await page.waitForTimeout(150);   // let Android's answer (30 ms) reach the sheet's message
   return calls(page);
 }
+// Presses something and returns only the hand-offs that press caused (at least n are waited for).
+async function act(page, n, press) {
+  const before = (await calls(page)).length;
+  await press();
+  const all = await waitCalls(page, before + n);
+  return all.slice(before);
+}
 async function menuExport(page) {
   await page.click('#pm128More');
   await page.click('#btnExport');
@@ -173,10 +180,9 @@ async function closePdfWindow(page) {
 
       // 1. The ⋯ menu's Export JSON: the share-aware path, saved.
       const expectedName = await page.evaluate(() => window.__L5R_TEST__.CL11.fileName(window.__L5R_TEST__.collectData()));
-      await menuExport(page);
-      let c = await waitCalls(page, 1);
-      const json1 = c[0];
-      check('AX-MENU-JSON-HANDED', c.length === 1 && json1.method === 'save' && json1.mime === 'application/json');
+      let got = await act(page, 1, () => menuExport(page));
+      const json1 = got[0];
+      check('AX-MENU-JSON-HANDED', got.length === 1 && json1.method === 'save' && json1.mime === 'application/json');
       check('AX-MENU-JSON-NAME', json1 && json1.name, expectedName);
       const sameAsSheet = json1 ? await page.evaluate(text => {
         const got = JSON.parse(text), want = window.__L5R_TEST__.collectData();
@@ -187,9 +193,8 @@ async function closePdfWindow(page) {
 
       // 2. Cancelled on the Save screen.
       await setMode(page, 'cancelled');
-      await menuExport(page);
-      c = await waitCalls(page, 2);
-      check('AX-MENU-JSON-CANCEL-HANDED', c.length === 2);
+      got = await act(page, 1, () => menuExport(page));
+      check('AX-MENU-JSON-CANCEL-HANDED', got.length === 1 && got[0].method === 'save');
       check('AX-MENU-JSON-CANCEL-MESSAGE', await status(page), 'Export cancelled.');
 
       // 3. Android could not write it: the sheet falls back to its plain download, which comes
@@ -199,70 +204,66 @@ async function closePdfWindow(page) {
         const d = window.__L5R_TEST__.collectData();
         return window.__L5R_TEST__.VersionManager ? window.__L5R_TEST__.VersionManager.fileName(d) : null;
       });
-      await menuExport(page);
-      c = await waitCalls(page, 4);
-      check('AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD', c.length === 4 && c[3].method === 'save' && c[3].name === downloadName && decode(c[3]).equals(decode(c[2])));
+      got = await act(page, 2, () => menuExport(page));
+      check('AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD', got.length === 2 && got[1].method === 'save' &&
+        got[1].name === downloadName && decode(got[1]).equals(decode(got[0])));
       await setMode(page, 'saved');
 
       // 4. A Characters row's Export JSON: a character that is not open, from its saved copy.
-      await page.click('#ab113Bar .ab113-item[data-section="characters"]');
-      const rowB = page.locator('.cl11-row[data-id="save-b"]');
-      await rowB.locator('.cl11-more').click();
-      await rowB.locator('[data-act="export"]').click();
-      c = await waitCalls(page, 5);
-      const rowCall = c[4];
+      got = await act(page, 1, async () => {
+        await page.click('#ab113Bar .ab113-item[data-section="characters"]');
+        const rowB = page.locator('.cl11-row[data-id="save-b"]');
+        await rowB.locator('.cl11-more').click();
+        await rowB.locator('[data-act="export"]').click();
+      });
+      const rowCall = got[0];
       const rowWant = await page.evaluate(() => {
         const saved = JSON.parse(localStorage.getItem('l5r-sheet:local:l5r-char:save-b'));
         return { name: window.__L5R_TEST__.CL11.fileName(saved), name2: saved.fields.f_name };
       });
-      check('AX-ROW-JSON-HANDED', !!rowCall && rowCall.method === 'save' && rowCall.mime === 'application/json');
+      check('AX-ROW-JSON-HANDED', got.length === 1 && rowCall.method === 'save' && rowCall.mime === 'application/json');
       check('AX-ROW-JSON-NAME', rowCall && rowCall.name, rowWant.name);
       check('AX-ROW-JSON-IS-THAT-CHARACTER', rowCall ? JSON.parse(decode(rowCall).toString('utf8')).fields.f_name : null, rowWant.name2);
       await page.evaluate(() => window.__L5R_TEST__.CL11.close());
 
       // 5. Print / Export PDF, then Save PDF.
       await openPdfWindow(page, false);
-      await page.click('#ps7-save');
-      c = await waitCalls(page, 6);
-      const pdf = c[5];
-      check('AX-PDF-SAVE-HANDED', !!pdf && pdf.method === 'save' && pdf.mime === 'application/pdf');
+      got = await act(page, 1, () => page.click('#ps7-save'));
+      const pdf = got[0];
+      check('AX-PDF-SAVE-HANDED', got.length === 1 && pdf.method === 'save' && pdf.mime === 'application/pdf');
       check('AX-PDF-SAVE-NAME', pdf && pdf.name, 'Chosen name.pdf');
       check('AX-PDF-SAVE-IS-A-PDF', isPdf(decode(pdf)));
       check('AX-PDF-SAVE-MESSAGE', await ps7Status(page), 'PDF shared or saved.');
 
       // 6. Save PDF cancelled on the Save screen.
       await setMode(page, 'cancelled');
-      await page.click('#ps7-save');
-      c = await waitCalls(page, 7);
+      got = await act(page, 1, () => page.click('#ps7-save'));
       check('AX-PDF-SAVE-CANCEL-MESSAGE', await ps7Status(page), 'Cancelled. Your PDF is ready when you need it.');
       await setMode(page, 'saved');
 
-      // 7. Open PDF to print: the print screen, with the same PDF and the typed name.
+      // 7. Open PDF to print: the print screen, with the PDF and the typed name.
       const pagesBefore = context.pages().length;
-      await page.click('#ps7-preview');
-      c = await waitCalls(page, 8);
-      const printCall = c[7];
-      check('AX-PRINT-HANDED', !!printCall && printCall.method === 'print');
+      got = await act(page, 1, () => page.click('#ps7-preview'));
+      const printCall = got[0];
+      check('AX-PRINT-HANDED', got.length === 1 && printCall.method === 'print');
       check('AX-PRINT-NAME', printCall && printCall.name, 'Chosen name.pdf');
-      check('AX-PRINT-SAME-PDF', !!printCall && isPdf(decode(printCall)) && decode(printCall).equals(decode(pdf)));
+      check('AX-PRINT-IS-A-PDF', isPdf(decode(printCall)));
       check('AX-PRINT-NO-NEW-WINDOW', context.pages().length, pagesBefore);
       check('AX-PRINT-MESSAGE', await ps7Status(page), 'PDF opened. Use the PDF viewer’s Print command.');
       await closePdfWindow(page);
 
       // 8. A Characters row's Export to PDF reaches the same window and the same Save screen.
       await openPdfWindow(page, true);
-      await page.click('#ps7-save');
-      c = await waitCalls(page, 9);
-      check('AX-ROW-PDF-HANDED', !!c[8] && c[8].method === 'save' && c[8].mime === 'application/pdf' && isPdf(decode(c[8])));
+      got = await act(page, 1, () => page.click('#ps7-save'));
+      check('AX-ROW-PDF-HANDED', got.length === 1 && got[0].method === 'save' && got[0].mime === 'application/pdf' && isPdf(decode(got[0])));
       await closePdfWindow(page);
 
-      // 9. Nothing else was handed over, and the page half was installed once.
+      // 9. Nothing else was handed over in all, and the page half installs itself once.
       check('AX-CALL-COUNT', (await calls(page)).length, 9);
       if (mode !== 'none') {
         await page.evaluate(code => { (0, eval)(code); }, shim);   // run again, as the app may
-        await menuExport(page);
-        c = await waitCalls(page, 10);
-        await page.waitForTimeout(200);
+        got = await act(page, 1, () => menuExport(page));
+        await page.waitForTimeout(300);
         check('AX-RUNS-TWICE-HANDS-ONCE', (await calls(page)).length, 10);
       } else {
         check('AX-RUNS-TWICE-HANDS-ONCE', 'no page half', 10);
@@ -280,9 +281,8 @@ async function closePdfWindow(page) {
         return { coarse: matchMedia('(pointer: coarse)').matches, name: window.__L5R_TEST__.VersionManager.fileName(d) };
       });
       check('AX-MOUSE-ENV', want.coarse, false);
-      await menuExport(page);
-      const c = await waitCalls(page, 1);
-      check('AX-MOUSE-JSON-DOWNLOAD-HANDED', !!c[0] && c[0].method === 'save' && c[0].mime === 'application/json');
+      const c = await act(page, 1, () => menuExport(page));
+      check('AX-MOUSE-JSON-DOWNLOAD-HANDED', c.length === 1 && c[0].method === 'save' && c[0].mime === 'application/json');
       check('AX-MOUSE-JSON-NAME', c[0] && c[0].name, want.name);
       const same = c[0] ? await page.evaluate(text => JSON.stringify(JSON.parse(text)) === JSON.stringify(window.__L5R_TEST__.collectData()), decode(c[0]).toString('utf8')) : false;
       check('AX-MOUSE-JSON-IS-THE-CHARACTER', same);

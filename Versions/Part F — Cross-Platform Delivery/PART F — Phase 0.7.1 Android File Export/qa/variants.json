@@ -1,0 +1,105 @@
+{
+  "_about": "Phase 0.7.1 (Part F): what each run of export-harness.js must give. 'checks' is the number run; 'fails' the exact checks that must fail (empty: all pass). Each variant is the page half with one deliberate fault, made by replacing 'find' with 'replace' (it must occur once). Pinned 16 December 2026 after reading each failure.",
+  "page": "dist/index.html",
+  "modes": {
+    "start": {
+      "checks": 34,
+      "fails": []
+    },
+    "after": {
+      "checks": 34,
+      "fails": []
+    },
+    "inert": {
+      "checks": 9,
+      "fails": []
+    },
+    "none": {
+      "checks": 34,
+      "fails": [
+        "AX-MENU-JSON-HANDED",
+        "AX-MENU-JSON-NAME",
+        "AX-MENU-JSON-IS-THE-CHARACTER",
+        "AX-MENU-JSON-MESSAGE",
+        "AX-MENU-JSON-CANCEL-HANDED",
+        "AX-MENU-JSON-CANCEL-MESSAGE",
+        "AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD",
+        "AX-ROW-JSON-HANDED",
+        "AX-ROW-JSON-NAME",
+        "AX-ROW-JSON-IS-THAT-CHARACTER",
+        "AX-PDF-SAVE-HANDED",
+        "AX-PDF-SAVE-NAME",
+        "AX-PDF-SAVE-IS-A-PDF",
+        "AX-PDF-SAVE-MESSAGE",
+        "AX-PDF-SAVE-CANCEL-MESSAGE",
+        "AX-PRINT-HANDED",
+        "AX-PRINT-NAME",
+        "AX-PRINT-IS-A-PDF",
+        "AX-PRINT-NO-NEW-WINDOW",
+        "AX-ROW-PDF-HANDED",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE",
+        "AX-MOUSE-JSON-DOWNLOAD-HANDED",
+        "AX-MOUSE-JSON-NAME",
+        "AX-MOUSE-JSON-IS-THE-CHARACTER"
+      ],
+      "why": "no page half: the fault as the player saw it; every hand-off check fails"
+    }
+  },
+  "variants": {
+    "forgets-files": {
+      "find": "if (isBlob(object) && typeOf(object)) made.set(url, object);",
+      "replace": "/* variant: forgets */",
+      "fails": [
+        "AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD",
+        "AX-PRINT-HANDED",
+        "AX-PRINT-NAME",
+        "AX-PRINT-IS-A-PDF",
+        "AX-PRINT-NO-NEW-WINDOW",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE",
+        "AX-MOUSE-JSON-DOWNLOAD-HANDED",
+        "AX-MOUSE-JSON-NAME",
+        "AX-MOUSE-JSON-IS-THE-CHARACTER"
+      ],
+      "why": "the page lets a JSON link go straight after its click, so a page half that does not keep the file loses every download and the PDF opened to print; the share path still works"
+    },
+    "no-share": {
+      "find": "if (typeof navigator.share !== 'function') {",
+      "replace": "if (false) {",
+      "fails": [
+        "AX-SHARE-SUPPLIED",
+        "AX-MENU-JSON-MESSAGE",
+        "AX-MENU-JSON-CANCEL-MESSAGE",
+        "AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD",
+        "AX-PDF-SAVE-MESSAGE",
+        "AX-PDF-SAVE-CANCEL-MESSAGE",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE"
+      ],
+      "why": "without Web Share every file still reaches the Save screen through the download path, but the sheet's messages are wrong ('Exported JSON.' after a cancel, 'PDF sent to your browser downloads.')"
+    },
+    "cancel-as-saved": {
+      "find": "if (outcome === 'saved' || outcome === 'printing') waiting.resolve(outcome);",
+      "replace": "if (outcome === 'saved' || outcome === 'printing' || outcome === 'cancelled') waiting.resolve(outcome);",
+      "fails": [
+        "AX-MENU-JSON-CANCEL-MESSAGE",
+        "AX-PDF-SAVE-CANCEL-MESSAGE"
+      ],
+      "why": "a cancel reported as a save: only the two cancel messages are wrong"
+    },
+    "no-print": {
+      "find": "if (!blob || typeOf(blob) !== 'application/pdf') return open.apply(window, arguments);",
+      "replace": "return open.apply(window, arguments);",
+      "fails": [
+        "AX-PRINT-HANDED",
+        "AX-PRINT-NAME",
+        "AX-PRINT-IS-A-PDF",
+        "AX-PRINT-NO-NEW-WINDOW",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE"
+      ],
+      "why": "Open PDF to print not caught: the print checks fail, and the test browser opens a window the phone could not"
+    }
+  }
+}

@@ -81,3 +81,16 @@ python3 build.py --check-drift        # committed build still matches its source
 Both belong to earlier phases and must pass unchanged. If either fails after
 deleting this folder, something in this phase reached upstream when it should
 not have, and that is a bug in Phase 0.7 rather than in the rollback.
+<!-- PART F PHASE 0.7.1 BEGIN dependency-note -->
+
+## Phase 0.7.1 lives inside this folder (added 16 December 2026)
+
+Phase 0.7.1 (Part F), the Android file export, put its code in this folder's Android project:
+`FileExportPlugin.java` and `res/raw/l5r_file_export.js` (its own files), and one marked block in
+`MainActivity.java`. Its documents, checks and remover are in its own folder,
+`PART F — Phase 0.7.1 Android File Export/`.
+
+- **Deleting this folder deletes Phase 0.7.1's code with it.** Delete its own folder too.
+- **To remove only Phase 0.7.1,** run its `build/remove_0_7_1.py --apply`, then delete its folder.
+  That gives back this folder exactly as it was before Phase 0.7.1, without this note.
+<!-- END PART F PHASE 0.7.1 -->
