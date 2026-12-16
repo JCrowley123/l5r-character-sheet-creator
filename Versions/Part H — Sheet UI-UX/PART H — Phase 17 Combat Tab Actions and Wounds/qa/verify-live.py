@@ -1,4 +1,9 @@
-"""Phase 17 (Part H) deployment checks (the Combat tab, release 17a, on top of Phase 16), Phase 16's verify-live.py with
+"""Phase 17 (Part H) deployment checks (the Combat tab, release 17b, on top of 17a), 17a's verify-live.py with release 17b
+added (16 December 2026, Claude): each of the four 17b units present in the deployed page (found by its marker) adds its own
+harness (its count from its own pinned list), run as 17a's are. The six older harnesses 17b changed (declared in Phase 17's
+README, "Checks in other phases' harnesses (release 17b, declared)") and the Unlucky harness corrected before chain 2 are
+all already run here, so nothing else changed. Before that, Phase 17 (Part H) deployment checks (the Combat tab, release
+17a, on top of Phase 16), Phase 16's verify-live.py with
 Phase 17 added (13 December 2026, Claude): each of the ten units present in the deployed page (found by its marker) adds
 its own harness (its count from its own pinned list), run with its own folder as the working folder; and the nine older
 harnesses Phase 17 changed (declared in its README, "Checks in other phases' harnesses"), those not already run here,
@@ -97,7 +102,9 @@ UNITS = [('A04', 'PART H PHASE 15.1.4'), ('A15', 'PART H PHASE 15.1.15'), ('A16'
          ('16.10', 'PART H PHASE 16.10'), ('16.9', 'PART H PHASE 16.9'),
          ('17.1', 'PART H PHASE 17.1'), ('17.2', 'PART H PHASE 17.2'), ('17.3', 'PART H PHASE 17.3'), ('17.4', 'PART H PHASE 17.4'),
          ('17.5', 'PART H PHASE 17.5'), ('17.6', 'PART H PHASE 17.6'), ('17.7', 'PART H PHASE 17.7'), ('17.8', 'PART H PHASE 17.8'),
-         ('17.9', 'PART H PHASE 17.9'), ('17.10', 'PART H PHASE 17.10')]
+         ('17.9', 'PART H PHASE 17.9'), ('17.10', 'PART H PHASE 17.10'),
+         ('17.11', 'PART H PHASE 17.11'), ('17.12', 'PART H PHASE 17.12'), ('17.13', 'PART H PHASE 17.13'),
+         ('17.14', 'PART H PHASE 17.14')]
 TOUCHED = {
     'A04': [(R15A / 'A04 — One Information Pattern/qa/info-pattern-harness.js', 35),
             (V / 'PART I — Phase 4.5.4 Configuration UX Pass/qa/adv-config-ux-harness.js', 28),
@@ -385,7 +392,11 @@ P17_HARNESS = {'17.1': P17 / '17.1 — The Actions Card/qa/actions-card-harness.
                '17.7': P17 / '17.7 — Armour With a Type/qa/armour-type-harness.cjs',
                '17.8': P17 / '17.8 — Raises Before the Roll/qa/raises-harness.cjs',
                '17.9': P17 / '17.9 — Hit or Miss/qa/hit-or-miss-harness.cjs',
-               '17.10': P17 / '17.10 — Ranged in the List/qa/ranged-in-list-harness.cjs'}
+               '17.10': P17 / '17.10 — Ranged in the List/qa/ranged-in-list-harness.cjs',
+               '17.11': P17 / '17.11 — The Wounds Window/qa/wounds-window-harness.cjs',     # release 17b
+               '17.12': P17 / '17.12 — The Wound Log/qa/wound-log-harness.cjs',
+               '17.13': P17 / '17.13 — Rest/qa/rest-harness.cjs',
+               '17.14': P17 / '17.14 — The Fight Kept/qa/fight-kept-harness.cjs'}
 P17_COUNT = {u: _pinned(h) for u, h in P17_HARNESS.items()}
 for _unit in P17_HARNESS:
     TOUCHED[_unit] = []                       # run in main(), after Phase 16's
