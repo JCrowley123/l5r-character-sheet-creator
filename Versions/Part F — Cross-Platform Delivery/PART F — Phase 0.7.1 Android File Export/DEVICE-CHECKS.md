@@ -18,7 +18,7 @@ names one device: mark the other Not run.
 
 | Unit | APK | Compared with | Checks |
 | --- | --- | --- | --- |
-| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (1.0.1009 or later; not 1.0.1008, which did nothing) | the app as it is now (1.0.1000) | 1–13 |
+| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (1.0.1010 or later; not 1.0.1008, which did nothing) | the app as it is now (1.0.1000) | 1–13 |
 
 Getting it onto each device:
 
@@ -43,12 +43,12 @@ Getting it onto each device:
 | 4 | ⋯ menu → Export JSON, then Back on the Save screen: the sheet says "Export cancelled." and no file is made | | | |
 | 5 | Characters → a character's ⋯ → Export JSON: the Save screen opens with that character's name, and Save works | | | |
 | 6 | Characters → Import JSON → the file from row 3: it comes in as a new character, the same as the one exported | | | |
-| 7 | ⋯ menu → Print / Export PDF → Prepare PDF → Save PDF: the Save screen opens with the Filename box's name and .pdf | | | |
+| 7 | ⋯ menu → Print → Prepare PDF → Save PDF: the Save screen opens with the Filename box's name and .pdf | | | |
 | 8 | Tap Save: the dialog says "PDF shared or saved." | | | |
 | 9 | Open that PDF from Downloads: it shows the character sheet (no app on the device opens PDFs: mark Not run) | | | |
 | 10 | Save PDF again, then Back on the Save screen: the dialog says "Cancelled. Your PDF is ready when you need it." | | | |
 | 11 | Open PDF to print: Android's print screen opens with the sheet in it, and Save as PDF (or a printer) works | | | |
-| 12 | Characters → a character's ⋯ → Export to PDF → Prepare PDF → Save PDF: the Save screen opens, and Save works | | | |
+| 12 | Characters → a character's ⋯ → Export PDF → Prepare PDF → Save PDF: the Save screen opens, and Save works | | | |
 | 13 | BlueStacks: rows 2, 7 and 11 again on Nougat 32-bit and Android 13 (on the phone: mark Not run) (optional). BlueStacks’ Android 13 has no print service installed, so row 11 may fail there for that reason alone | | | |
 
 **Decision:** (Accept / Revise / Remove)

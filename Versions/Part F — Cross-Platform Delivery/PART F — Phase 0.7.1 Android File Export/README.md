@@ -4,11 +4,12 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (16 December 2026): first device check failed; corrected, device check to repeat.**
+**Status (16 December 2026): the BlueStacks re-check passed on 1.0.1010; the player's phone is next.**
 APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half into the page
-(see *The first device check* below). Corrected the same day. Every check that can run on the
-laptop passes as pinned (numbers below), including a new one that fails on 1.0.1008's code. The
-device check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
+(see *The first device check* below). Corrected the same day, and 1.0.1010 passed every row
+BlueStacks can run (see *The BlueStacks re-check* below). Every check that can run on the laptop
+passes as pinned (numbers below), including a new one that fails on 1.0.1008's code. The device
+check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
 
 ---
 
@@ -164,6 +165,27 @@ and checks that the same test fails on the code 1.0.1008 was built from
 Found on the way: BlueStacks' Android 13 has no print service (`com.android.printspooler` is not
 installed), so the print rows may fail there for BlueStacks' reasons, not the app's.
 
+### The BlueStacks re-check (16 December 2026)
+
+1.0.1010, installed by the owner over the app already there, driven over ADB:
+
+- **Pie (Android 9, 64-bit):** rows 1–8 and 10–12 pass. Row 9 was not run there, because no app on
+  Pie opens PDFs. The PDF it saved was opened on the laptop instead: 5 pages, the character's sheet.
+- **Nougat (Android 7.1.1, 32-bit):** rows 2, 7 and 11 pass.
+- **Android 13:** not run; the instance was not running.
+
+Seen on the way:
+
+- These names come from Android, not the app. Android 9 calls a second file of the same name
+  `Sairyū.l5r.json (1)`, with the number after the extension, and calls a second PDF `Sairyū (1).pdf`.
+- After Open PDF to print, the dialog still shows the page's own words: `PDF opened. Use the PDF
+  viewer’s Print command.` This is the open wording question.
+- On screen the ⋯ menu item reads **Print**, and a Characters row's item reads **Export PDF**. The code
+  names them `Print / Export PDF` and `Export to PDF`, and later phases rename them on screen.
+  The checklist now uses the on-screen names.
+- BlueStacks hands out ADB ports in the order its instances start. Port 5556 was Android 13 at
+  19:14 and Nougat at 20:55. Check `getprop ro.build.version.release` rather than trusting a port.
+
 ### How to run them
 
 ```bash
@@ -188,7 +210,10 @@ Every push to `main` or a `claude/…` branch builds a signed APK (Phase 0.7's
 **Android APK** run for branch `claude/step3-4-android-export-f4a4fb` → **Artifacts** →
 `l5r-sheet-apk`. It is a zip with the APK inside. Run #1007 (commit `abf62bfd`) built in 2 min 6 s;
 its APK is 1.0.1007. 1.0.1008 (commit `cc448957`) is the one that did nothing on a device; do not
-use it or anything older. A later push gives a later number. Install the newest.
+use it or anything older. Run #1009 (commit `261e3458`, the correction) failed in CI; its log needs a
+GitHub sign-in, and #1010 (commit `0ebf8499`: the same code plus a checklist edit) built and signed
+normally, so it was not the code. 1.0.1010 is the first APK with the correction. A later push gives a
+later number. Install the newest.
 
 It is signed with the same key as every earlier build, so it installs **over** the app already on a
 phone and keeps its characters. If Android ever says "App not installed" or asks to uninstall
