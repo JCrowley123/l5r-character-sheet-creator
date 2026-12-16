@@ -18,7 +18,7 @@ names one device: mark the other Not run.
 
 | Unit | APK | Compared with | Checks |
 | --- | --- | --- | --- |
-| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (1.0.1008 or later) | the app as it is now (1.0.1000) | 1–13 |
+| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (1.0.1009 or later; not 1.0.1008, which did nothing) | the app as it is now (1.0.1000) | 1–13 |
 
 Getting it onto each device:
 
@@ -49,7 +49,7 @@ Getting it onto each device:
 | 10 | Save PDF again, then Back on the Save screen: the dialog says "Cancelled. Your PDF is ready when you need it." | | | |
 | 11 | Open PDF to print: Android's print screen opens with the sheet in it, and Save as PDF (or a printer) works | | | |
 | 12 | Characters → a character's ⋯ → Export to PDF → Prepare PDF → Save PDF: the Save screen opens, and Save works | | | |
-| 13 | BlueStacks: rows 2, 7 and 11 again on Nougat 32-bit and Android 13 (on the phone: mark Not run) (optional) | | | |
+| 13 | BlueStacks: rows 2, 7 and 11 again on Nougat 32-bit and Android 13 (on the phone: mark Not run) (optional). BlueStacks’ Android 13 has no print service installed, so row 11 may fail there for that reason alone | | | |
 
 **Decision:** (Accept / Revise / Remove)
 
