@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e1831b9e7e7535b46775237e4801d6aeb68bf4a68dbae6f2291cdf01970b9381",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.5 — Owned and Equipped\\qa\\owned-equipped-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T17:55:37.264Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.5: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p18-final-w9aoef3e\\phase0\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS OE175-PHONE-INSTALLED\nPASS OE175-PHONE-CARDS-ON-EQUIPMENT\nPASS OE175-PHONE-FITS\nPASS OE175-OWNED-LIST\nPASS OE175-REMOVE-ON-EACH-ROW\nPASS OE175-UNEQUIP\nPASS OE175-COMBAT-EQUIPPED-ONLY\nPASS OE175-RELOAD-KEEPS\nPASS OE175-OLD-SAVE-EQUIPPED\nPASS OE175-NEW-WEAPON\nPASS OE175-NEW-WEAPON-OWNED-ONLY\nPASS OE175-REMOVE-ASKS\nPASS OE175-REMOVE-REMOVES\nPASS OE175-HANDS-WINDOW\nPASS OE175-HANDS-PUT-AWAY\nPASS OE175-HANDS-DRAW\nPASS OE175-PHONE-NO-ERRORS\nPASS OE175-LAPTOP-INSTALLED\nPASS OE175-LAPTOP-CARDS-ON-EQUIPMENT\nPASS OE175-LAPTOP-FITS\nPASS OE175-LAPTOP-NO-ERRORS\n21/21 checks passed\n",
+    "stderr": ""
+  }
+}

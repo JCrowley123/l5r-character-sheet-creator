@@ -1,0 +1,20 @@
+{
+  "fingerprint": "18a22a9df0301103c961063aec549a5102c93d199de873c283b13c0b19d3d74b",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.2 — Ashigaru and Riding Armour\\qa\\more-armour-types-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T17:13:21.276Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.2: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670\nPASS AT182-INSTALLED\nPASS AT182-BOOK-NUMBERS\nPASS AT182-TYPED-NUMBERS-READ\nPASS AT182-EDIT-OFFERS-BOTH\nPASS AT182-RIDING-WORN-WRITES\nPASS AT182-RIDING-COUNTS-AS-HEAVY\nPASS AT182-ASHIGARU-NO-RULE\nPASS AT182-RELOAD-KEEPS\nPASS AT182-NO-ERRORS\n9/9 checks passed\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,84 @@
+== 18.1 exit 1, 20 line(s) outside its blocks
+   >>NOT 18 [PART H PHASE 18.3 +17] // DEPENDS ON units 18.1 (OR181), 17.5 (OE175) and 17.7 (AR177). Without any of them it installs
+   >>NOT 26 [PART H PHASE 18.3 +25] return OUTFIT_PLACED_ENABLED === true && typeof OR181 === 'object' && !!OR181 && OR181.installed
+   >>NOT 59 [PART H PHASE 18.3 +58] const lib = w.key ? OR181.weaponLib(w.key) : null;
+   >>NOT 94 [PART H PHASE 18.3 +93] ARROW_LIBRARY.find(function(x){ return x.name === OR181.ARROW; }) : null;
+   >>NOT 95 [PART H PHASE 18.3 +94] return lib && typeof arrowEquipLabel === 'function' ? arrowEquipLabel(lib) : 'Arrow — ' + OR181.
+   >>NOT 98 [PART H PHASE 18.3 +97] const tr = makeEquipRow({name: name, qty: qty, notes: OR181.NOTE, schoolGranted: school || undef
+   >>NOT 133 [PART H PHASE 18.3 +132] return (!school || tr.dataset.schoolGranted === school) && notes && notes.value === OR181.NOTE;
+   >>NOT 142 [PART H PHASE 18.3 +141] const second = makeEquipRow({name: base + ' (2 of 2)', qty: 1, notes: OR181.NOTE, schoolGranted:
+   >>NOT 166 [PART H PHASE 18.3 +165] const read = OR181.read(api.rowName(tr));
+   >>NOT 178 [PART H PHASE 18.3 +177] const read = OR181.read(api.rowName(tr));
+   >>NOT 180 [PART H PHASE 18.3 +179] const pick = OR181.pick(read.choice, value);
+   >>NOT 192 [PART H PHASE 18.3 +191] return api.rows(school).filter(function(tr){ return OR181.read(api.rowName(tr)).kind === 'choice
+   >>NOT 45 [PART H PHASE 18.4 +44] const read = OR181.read(line);
+   >>NOT 58 [PART H PHASE 18.4 +57] OR181.pool(read.choice).forEach(function(g){
+   >>NOT 109 [PART H PHASE 18.4 +108] return OR181.read(n).kind === 'choice' ? '' : n + (q && Number(q.value) > 1 ? ' × ' + q.value :
+   >>NOT 12 [PART H PHASE 18.6 +11] // DEPENDS ON units 18.3 (OP183) and 18.1 (OR181), on Phase 5's (Part J) check and Phase 12's (P
+   >>NOT 38 [PART H PHASE 18.6 +37] }).map(function(tr){ return {tr: tr, read: OR181.read(OP183.rowName(tr))}; });
+   >>NOT 136 [PART H PHASE 18.6 +135] OR181.pool(read.choice).forEach(function(g){
+   >>NOT 39 [PART H PHASE 18.7 +38] return {name: rec.line, notes: OR181.NOTE, qty: '1', rs187: gone};
+   >>NOT 71 [PART H PHASE 18.7 +70] marked.push({name: k.line, notes: OR181.NOTE, qty: '1', rs187: {koku: taken}});
+   MATCHES ITS PIN
+== 18.2 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+== 18.3 exit 1, 42 line(s) outside its blocks
+   >>NOT 12 [PART H PHASE 18.4 +11] // DEPENDS ON units 18.3 (OP183) and 18.1, and on Phase 11.2's (Part K) wizard (CW112); Phase 11
+   >>NOT 20 [PART H PHASE 18.4 +19] return WIZARD_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.installed
+   >>NOT 30 [PART H PHASE 18.4 +29] const s = (typeof CW112.appliedSchool === 'function' ? CW112.appliedSchool() : '') || OP183.scho
+   >>NOT 37 [PART H PHASE 18.4 +36] api.open = function(school){ return OP183.openChoices(school); };
+   >>NOT 39 [PART H PHASE 18.4 +38] return api.open(school).map(OP183.rowName).filter(function(line){ return skipped === api.skipped
+   >>NOT 44 [PART H PHASE 18.4 +43] const line = OP183.rowName(tr);
+   >>NOT 77 [PART H PHASE 18.4 +76] const rec = OP183.choose(tr, value, school);
+   >>NOT 97 [PART H PHASE 18.4 +96] const r = OP183.receipt();
+   >>NOT 106 [PART H PHASE 18.4 +105] const items = OP183.rows(school).map(function(tr){
+   >>NOT 108 [PART H PHASE 18.4 +107] const n = OP183.rowName(tr);
+   >>NOT 145 [PART H PHASE 18.4 +144] const line = OP183.rowName(tr);
+   >>NOT 8 [PART H PHASE 18.5 +7] // DEPENDS ON units 18.4 (WO184.slot) and 18.3 (OP183), on Phase 5's (Part J) check (CHARACTER_V
+   >>NOT 18 [PART H PHASE 18.5 +17] typeof OP183 === 'object' && !!OP183 && OP183.installed === true &&
+   >>NOT 32 [PART H PHASE 18.5 +31] const school = OP183.school();
+   >>NOT 34 [PART H PHASE 18.5 +33] const lines = OP183.openChoices(school).map(OP183.rowName);
+   >>NOT 63 [PART H PHASE 18.5 +62] const open = OP183.openChoices(api.school);
+   >>NOT 12 [PART H PHASE 18.6 +11] // DEPENDS ON units 18.3 (OP183) and 18.1 (OR181), on Phase 5's (Part J) check and Phase 12's (P
+   >>NOT 20 [PART H PHASE 18.6 +19] return SORT_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.installed =
+   >>NOT 35 [PART H PHASE 18.6 +34] const school = OP183.school();
+   >>NOT 36 [PART H PHASE 18.6 +35] return OP183.rows(null).filter(function(tr){
+   >>NOT 38 [PART H PHASE 18.6 +37] }).map(function(tr){ return {tr: tr, read: OR181.read(OP183.rowName(tr))}; });
+   >>NOT 164 [PART H PHASE 18.6 +163] const school = OP183.school();
+   >>NOT 173 [PART H PHASE 18.6 +172] if(value && OP183.choose(x.tr, value, school)) moved++;
+   >>NOT 180 [PART H PHASE 18.6 +179] if(pick.value === 'add') rec[read.kind] = OP183.money(read.kind === 'koku' ? 'f_koku' : 'f_zeni'
+   >>NOT 181 [PART H PHASE 18.6 +180] OP183.record(school, rec);
+   >>NOT 188 [PART H PHASE 18.6 +187] const rec = OP183.give({line: read.line, kind: 'weapons', weapons: plan.add, arrows: plan.add.le
+   >>NOT 190 [PART H PHASE 18.6 +189] OP183.record(school, rec);
+   >>NOT 11 [PART H PHASE 18.7 +10] // Hooks, by property: SUPP4540.markMissing, restoreMissing and survivor.steps; OP183.takeBack.
+   >>NOT 12 [PART H PHASE 18.7 +11] // DEPENDS ON units 18.3 (OP183) and 18.1, and Feature 4.5.40 (Part I, SUPP4540). Without them i
+   >>NOT 19 [PART H PHASE 18.7 +18] return SURVIVOR_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.install
+   >>NOT 33 [PART H PHASE 18.7 +32] (rec.weapons || []).forEach(function(w){ if(OP183.removeWeapon(w)) gone.weapons.push(w); });
+   >>NOT 50 [PART H PHASE 18.7 +49] const r = OP183.receipt();
+   >>NOT 69 [PART H PHASE 18.7 +68] const taken = -OP183.money('f_koku', -k.koku);
+   >>NOT 73 [PART H PHASE 18.7 +72] if(receiptChanged) OP183.saveReceipt(r);
+   >>NOT 77 [PART H PHASE 18.7 +76] // OP183.receipt() reads the field afresh each time, so a flag is written back through saveRecei
+   >>NOT 79 [PART H PHASE 18.7 +78] const r = OP183.receipt();
+   >>NOT 82 [PART H PHASE 18.7 +81] if(x){ if(on) x.rs187 = true; else delete x.rs187; OP183.saveReceipt(r); }
+   >>NOT 91 [PART H PHASE 18.7 +90] if(g.koku) OP183.money('f_koku', g.koku);
+   >>NOT 92 [PART H PHASE 18.7 +91] (g.weapons || []).forEach(function(w){ OP183.addWeapon(w); });
+   >>NOT 105 [PART H PHASE 18.7 +104] const previousTakeBack = OP183.takeBack;
+   >>NOT 106 [PART H PHASE 18.7 +105] OP183.takeBack = function(rec){
+   >>NOT 113 [PART H PHASE 18.7 +112] const r = OP183.receipt();
+   MATCHES ITS PIN
+== 18.4 exit 1, 3 line(s) outside its blocks
+   >>NOT 8 [PART H PHASE 18.5 +7] // DEPENDS ON units 18.4 (WO184.slot) and 18.3 (OP183), on Phase 5's (Part J) check (CHARACTER_V
+   >>NOT 17 [PART H PHASE 18.5 +16] return OUTFIT_CHOICES_ENABLED === true && typeof WO184 === 'object' && !!WO184 && WO184.installe
+   >>NOT 65 [PART H PHASE 18.5 +64] open.forEach(function(tr){ body.appendChild(WO184.slot(tr, api.school, function(){ api.render();
+   MATCHES ITS PIN
+== 18.5 exit 1, 4 line(s) outside its blocks
+   >>NOT 11 [PART H PHASE 18.6 +10] // too, so unit 18.5's "outfit choice still open" line waits until the outfit is sorted (OC185.f
+   >>NOT 246 [PART H PHASE 18.6 +245] if(typeof OC185 === 'object' && OC185 && typeof OC185.findings === 'function'){
+   >>NOT 247 [PART H PHASE 18.6 +246] const previousChoices = OC185.findings;
+   >>NOT 248 [PART H PHASE 18.6 +247] OC185.findings = function(){ return api.movable().length ? [] : previousChoices.apply(this, argu
+   MATCHES ITS PIN
+== 18.6 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+== 18.7 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+DEPENDENCIES PASSED: every unit matches its pin

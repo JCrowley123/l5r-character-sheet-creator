@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e1831b9e7e7535b46775237e4801d6aeb68bf4a68dbae6f2291cdf01970b9381",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 16 Stats Header\\16.8 — Always-On Initiative Bonuses\\qa\\initiative-bonuses-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T17:57:11.787Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 16 (Part H) 16.8: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p18-final-w9aoef3e\\phase0\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS IB168-NONE-FOR-THIS-CHARACTER\nPASS IB168-KAKITA\nPASS IB168-COMBAT-CARD-AND-LINE\nPASS IB168-LINE-UNDER-ROW-BOX-KEEPS-WIDTH\nPASS IB168-HEADER-SHOWS-IT\nPASS IB168-BAYUSHI\nPASS IB168-TSURUCHI\nPASS IB168-HIRUMA-SCOUT\nPASS IB168-UTAKU\nPASS IB168-BATTLE-RANK-5\nPASS IB168-POLEARMS-ROUND-1\nPASS IB168-ONE-BONUS-PER-LINE\nPASS IB168-POLEARMS-NOT-AFTER-ROUND-1\nPASS IB168-ONLY-INITIATIVE-ROLLS\nPASS IB168-SEVEN-SEATS\nPASS IB168-NO-ERRORS\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

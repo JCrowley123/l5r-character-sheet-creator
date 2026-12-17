@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e1831b9e7e7535b46775237e4801d6aeb68bf4a68dbae6f2291cdf01970b9381",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\PART K — Phase 14.3b School, Technique, Clan and Family References\\qa\\dependency-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T18:28:53.993Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS REF1432-DEP-CONTROL-API\nPASS REF1432-DEP-CONTROL-CITATIONS\nPASS REF1432-DEP-CONTROL-ERRORS\nPASS REF1432-DEP-OFF-API\nPASS REF1432-DEP-OFF-CITATIONS\nPASS REF1432-DEP-OFF-ERRORS\nPASS REF1432-ONLY-CITATIONS-CHANGED\nPASS REF1432-NO-CATALOGUE-MUTATION\nPASS REF1432-DEP-FRAGMENT-ABSENT-API\nPASS REF1432-DEP-FRAGMENT-ABSENT-CITATIONS\nPASS REF1432-DEP-FRAGMENT-ABSENT-ERRORS\nPASS REF1432-DEP-SEARCH-OFF-API\nPASS REF1432-DEP-SEARCH-OFF-CITATIONS\nPASS REF1432-DEP-SEARCH-OFF-ERRORS\nPASS REF1432-DEP-PAGE-OFF-API\nPASS REF1432-DEP-PAGE-OFF-CITATIONS\nPASS REF1432-DEP-PAGE-OFF-ERRORS\nPASS REF1432-DEP-FACETS-OFF-API\nPASS REF1432-DEP-FACETS-OFF-CITATIONS\nPASS REF1432-DEP-FACETS-OFF-ERRORS\nPASS REF1432-DEP-REF142-OFF-API\nPASS REF1432-DEP-REF142-OFF-CITATIONS\nPASS REF1432-DEP-REF142-OFF-ERRORS\nPASS REF1432-DEP-REF143-OFF-API\nPASS REF1432-DEP-REF143-OFF-CITATIONS\nPASS REF1432-DEP-REF143-OFF-ERRORS\n26/26 checks passed\n",
+    "stderr": ""
+  }
+}

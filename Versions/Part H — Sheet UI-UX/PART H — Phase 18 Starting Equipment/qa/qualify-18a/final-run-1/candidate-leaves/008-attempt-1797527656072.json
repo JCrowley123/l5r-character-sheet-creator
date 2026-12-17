@@ -1,0 +1,20 @@
+{
+  "fingerprint": "18a22a9df0301103c961063aec549a5102c93d199de873c283b13c0b19d3d74b",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.11 — The Wounds Window\\qa\\wounds-window-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T17:14:16.072Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.11: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670\nPASS WD1711-INSTALLED\nPASS WD1711-TWO-BUTTONS\nPASS WD1711-TABS\nPASS WD1711-TAKE-WINDOW\nPASS WD1711-REDUCTION-OFF\nPASS WD1711-TAKE-APPLIES\nPASS WD1711-VOID-OFFERED\nPASS WD1711-VOID-SPENT\nPASS WD1711-KILL-LINE\nPASS WD1711-CLOSE-SPENDS-NOTHING\nPASS WD1711-REVERT-GIVES-VOID-BACK\nPASS WD1711-VOID-CARD-OPENS\nPASS WD1711-VOID-ONCE-A-ROUND\nPASS WD1711-NIGHT-LINE\nPASS WD1711-HEAL-BUTTON\nPASS WD1711-HEAL\nPASS WD1711-HEADER-OPENS-HERE\nPASS WD1711-NO-ERRORS\nPASS WD1711-LAPTOP\n19/19 checks passed\n",
+    "stderr": ""
+  }
+}

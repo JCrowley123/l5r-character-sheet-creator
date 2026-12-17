@@ -1,0 +1,20 @@
+{
+  "fingerprint": "18a22a9df0301103c961063aec549a5102c93d199de873c283b13c0b19d3d74b",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.8 — Raises Before the Roll\\qa\\raises-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T17:15:36.306Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.8: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670\nPASS RA178-INSTALLED\nPASS RA178-PREVIEW-OPENS\nPASS RA178-SECTION\nPASS RA178-TOO-DEAR-GREYED\nPASS RA178-KNOCKDOWN-TAKES-10\nPASS RA178-FOUR-LEGS-OVER-CAP\nPASS RA178-ONE-PER-MOVE\nPASS RA178-PICKED-LOOKS-LIKE-STANCE\nPASS RA178-ROLLS\nPASS RA178-KEPT-ON-CONTEXT\nPASS RA178-REOPEN\nPASS RA178-FRESH-EACH-ROLL\nPASS RA178-NOT-ON-SKILLS\nPASS RA178-NO-ERRORS\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,19 @@
+Phase 18 (Part H) 18.4: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-z98i58re\index.html 6bbb3fcc042ab44d7aca7af1876232378d83604b999685bbc8ecc0abcccc8891 18239969
+FAIL WO184-PHONE-INSTALLED
+FAIL WO184-PHONE-JUST-BEFORE-REVIEW ["Name","Clan","Family","School","Rings & Traits","Skills","Advantages & Disadvantages","Review"]
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#cw112Next')[22m
+[2m    - locator resolved to <button type="button" id="cw112Next" class="cw112-next">Finish</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m  
+FAIL EXPECTED-IDS {"missing":["WO184-PHONE-TO-CHOOSE","WO184-PHONE-ALREADY-ON-SHEET","WO184-PHONE-FITS","WO184-PHONE-NEXT-ASKS-ONCE","WO184-PHONE-PICK-PLACES","WO184-PHONE-REVIEW-NOTHING-OPEN","WO184-PHONE-NO-ERRORS","WO184-LAPTOP-INSTALLED","WO184-LAPTOP-JUST-BEFORE-REVIEW","WO184-LAPTOP-TO-CHOOSE","WO184-LAPTOP-ALREADY-ON-SHEET","WO184-LAPTOP-FITS","WO184-LAPTOP-NEXT-ASKS-ONCE","WO184-LAPTOP-SOMETHING-ELSE","WO184-LAPTOP-NO-ERRORS","WO184-LEAVE-FOR-LATER","WO184-LATER-NO-ERRORS"],"extra":[],"count":2,"want":19}
+0/3 checks passed

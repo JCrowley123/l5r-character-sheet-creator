@@ -1,0 +1,39 @@
+{
+  "started_utc": "2026-12-17T15:10:46.340748+00:00",
+  "sha256": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+  "chain": 1,
+  "stages": [
+    {
+      "label": "removal-final",
+      "started_utc": "2026-12-17T15:10:46.362789+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-17T15:11:36.163382+00:00"
+    },
+    {
+      "label": "chain-final",
+      "started_utc": "2026-12-17T15:11:36.186261+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-17T15:27:48.146259+00:00"
+    },
+    {
+      "label": "variants-final",
+      "started_utc": "2026-12-17T15:27:48.169621+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-17T15:35:08.090402+00:00"
+    },
+    {
+      "label": "dependencies",
+      "started_utc": "2026-12-17T15:35:08.116986+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-17T15:35:17.775163+00:00"
+    },
+    {
+      "label": "under-load-final",
+      "started_utc": "2026-12-17T15:35:17.796928+00:00",
+      "exit": 0,
+      "finished_utc": "2026-12-17T17:13:07.120353+00:00"
+    }
+  ],
+  "passed": true,
+  "finished_utc": "2026-12-17T17:13:07.121818+00:00"
+}

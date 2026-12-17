@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-12-17T17:13:07.444022+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8457,
+      "total": 8457,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8457,
+        "passed": 8457,
+        "total": 8457,
+        "leafTotal": 8457,
+        "wrapperCount": 129,
+        "leafCount": 269,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 269,
+        "fingerprint": "18a22a9df0301103c961063aec549a5102c93d199de873c283b13c0b19d3d74b",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 40.9
+    }
+  ],
+  "source_sha256": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+  "source_bytes": 18282670,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 18 Starting Equipment/18.7 \u2014 Ruined City Survivor Follows the Outfit",
+    "PART H \u2014 Phase 18 Starting Equipment/18.6 \u2014 Sort My Outfit",
+    "PART H \u2014 Phase 18 Starting Equipment/18.5 \u2014 Outfit Choices in the Check",
+    "PART H \u2014 Phase 18 Starting Equipment/18.4 \u2014 The Outfit Step in the Wizard",
+    "PART H \u2014 Phase 18 Starting Equipment/18.3 \u2014 The Outfit Where It Belongs",
+    "PART H \u2014 Phase 18 Starting Equipment/18.2 \u2014 Ashigaru and Riding Armour",
+    "PART H \u2014 Phase 18 Starting Equipment/18.1 \u2014 The Outfit Reader"
+  ],
+  "restoration": {
+    "sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+    "bytes": 18211009,
+    "exact": true
+  },
+  "passed": false,
+  "error": "('04-retained', 1, 'w\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 15 Implementation\\\\Release 15b\\\\G3 \u2014 Reference Text\\\\qa\\\\qualify\\\\current-suite-runner.js: expected 7720\\nCOMBINED 7840/7840 checks passed\\nUnexpected check count for C:\\\\Users\\\\jcrow\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 15 Implementation\\\\Release 15b\\\\G4 \u2014 Search Controls\\\\qa\\\\qualify\\\\current-suite-runner.js: expected 7797\\nCOMBINED 7856/7856 checks passed\\nUnexpected check count for C:\\\\Users\\\\jcrow\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 15 Implementation\\\\Release 15b\\\\G5 \u2014 Print and About\\\\qa\\\\qualify\\\\current-suite-runner.js: expected 7913\\nCOMBINED 8065/8065 checks passed\\nUnexpected check count for C:\\\\Users\\\\jcrow\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 15 Implementation\\\\Release 15b\\\\B19.1 \u2014 Search Keeps Up with Typing\\\\qa\\\\qualify\\\\current-suite-runner.js: expected 7929\\nCOMBINED 8298/8298 checks passed\\nUnexpected check count for C:\\\\Users\\\\jcrow\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 16 Stats Header\\\\qa\\\\qualify\\\\current-suite-runner.js: expected 8138\\nCOMBINED 8298/8298 checks passed\\nUnexpected check count for C:\\\\Users\\\\jcrow\\\\l5r-character-sheet-creator\\\\.claude\\\\worktrees\\\\step3-5-starting-equipment-cdf32e\\\\Versions\\\\Part H \u2014 Sheet UI-UX\\\\PART H \u2014 Phase 17 Combat Tab Actions and Wounds\\\\qa\\\\qualify-17b\\\\current-suite-runner.js: expected 8371\\nFLAT_SUITE_RESULT={\"expected\":8371,\"passed\":8298,\"total\":8298,\"leafTotal\":8298,\"wrapperCount\":129,\"leafCount\":262,\"leafFailures\":2,\"reused\":0,\"executed\":262,\"fingerprint\":\"e1831b9e7e7535b46775237e4801d6aeb68bf4a68dbae6f2291cdf01970b9381\",\"navigationTimeoutMs\":60000,\"pass\":false,\"allowedFailure\":null}\\n')"
+}

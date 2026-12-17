@@ -36,6 +36,56 @@ read by 18.3, 18.4, 18.6 and 18.7; 18.3 by 18.4, 18.5, 18.6 and 18.7; 18.4 by 18
 reported none. The trial run of the removal stage passed (`pre-run-removal-trial.log`), and the trial registry test
 passed all 11 tests (`pre-run-registry-trial.log`).
 
-## Chain 1
+## Chain 1 on 17 December 2026: failed in full pass 1
 
-Not yet launched.
+The [stage record](qualification-451c53e4-chain1.json) is final (`"passed": true` for the five stages). The full
+passes then stopped in run 1's retained pass with exit code 1, and run 2 never started. The launch log is
+`qualify-launch-451c53e4-chain1.log`, the full passes' output `full-launch-451c53e4-chain1.log`, and run 1's record
+[final-run-1/summary.json](final-run-1/summary.json). The build is the frozen `451c53e4`.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 15:10–15:11 | Remove the seven units in reverse order | Passed. Every stage's build matched its pin, and removing 18.1 restored 17b exactly (`bc6fff00`, 18,211,009 bytes). `stages.json` unchanged |
+| 15:11–15:27 | Removal registry | Passed 11 of 11 |
+| 15:27–15:35 | Missing-feature checks | Matched all fourteen pinned cases |
+| 15:35 | Dependencies | Matched all seven units |
+| 15:35–17:13 | [Fourfold CPU slowdown](under-load-final-451c53e4-chain1/results.json) | Passed. 242 of 242 files, with 7,805 of 7,805 checks. The seven new files 16, 9, 16, 19, 8, 11 and 7 |
+| 17:13–17:54 | Full pass 1, 18a | Passed. 8,457 of 8,457 in 269 files (40.9 min). The scratch build matched the frozen candidate |
+| 17:54 | Full pass 1, removal | Passed. Removing the seven units restored 17b exactly (`bc6fff00`) |
+| 17:54–18:32 | [Full pass 1, retained](final-run-1/04-retained.log) | Failed. 260 of 262 files passed, with all 8,298 of their checks. Two files stopped before any check, so the total was 8,298, not 8,371 |
+| — | Full pass 2 | Not run. `full-launched.txt` (17:13:07Z) is spent |
+
+## Why the retained pass failed
+
+The two files that stopped are the live-site checks: Cycle 5 release 5a's `sw-checks.js` (file 237) and release 5b's
+`notice-checks.js` (file 241). Each builds the deployed site from the live tree, so each first requires the sheet it
+is given to be byte-identical to the live tree's own built sheet. If not, it exits 2 with "the sheet is not the live
+Phase 0 build" ([237](final-run-1/retained-leaves/237.json), [241](final-run-1/retained-leaves/241.json)). In the
+retained pass the sheet is 17b rebuilt in a scratch copy, while the live tree builds 18a, so the two can never run
+there. In the candidate pass they ran on 18a and passed, 61 of 61 and 12 of 12.
+
+The fault is in this folder's set-up, not in 18a or 17b. Since release 7a, every retained run has been the earlier
+release as live less these two live-site files. 17b's own retained runner is its ten 17a units plus Phase 16's
+retained runner, which already leaves them out. This folder instead gave the retained pass 17b's whole candidate list
+(the "Restored 17b" row above, checked before launch as "exactly 17b's candidate list"). That list still holds the
+two live-site files. The comparison before launch should have been against 17b's four units plus 17b's retained list.
+
+Checked from the saved lists without running anything: [the retained list](retained-list.json) less those two files
+is exactly 17b's four unit files (17.11–17.14: 19, 23, 24 and 27 checks) plus
+[17b's retained list](<../../../PART H — Phase 17 Combat Tab Actions and Wounds/qa/qualify-17b/retained-list.json>):
+260 files, and 93 + 8,205 = 8,298 checks. That is the total run 1 passed. Neither live-site file is named among the
+93 `changedHarnesses` entries.
+
+## Proposed correction (needs the owner's word)
+
+Nothing here has been changed. Chain 1's records above stay as they are.
+
+1. `retained-suite-runner.js`: 17b's four unit files (19, 23, 24, 27) followed by 17b's own retained runner (8,205),
+   requiring 8,298, the way 17b's runner is built. `changedHarnesses` unchanged (93).
+2. `flat-suite-runner.js` and `final-qa.py`: the retained total becomes 8,298. The candidate stays 8,457, both
+   live-site files included.
+3. `run-final-twice.py`: chain 2 runs `final-run-2` and `final-run-3`, with its own lock
+   `full-launched-451c53e4-chain2.txt`. Chain 1's lock and `final-run-1` are kept.
+4. `qualified-chain.txt` becomes 2. `retained-list.json` is listed again and must be 260 files and 8,298 checks,
+   equal to 17b's four plus 17b's retained list.
+5. Chain 2 runs every stage again from the start, as 17b's chain 2 did. The frozen build stays `451c53e4`.

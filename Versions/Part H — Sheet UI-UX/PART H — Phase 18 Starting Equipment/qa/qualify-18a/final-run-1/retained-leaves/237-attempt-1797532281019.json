@@ -1,0 +1,20 @@
+{
+  "fingerprint": "e1831b9e7e7535b46775237e4801d6aeb68bf4a68dbae6f2291cdf01970b9381",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\QA — Cycle 5 Release 5a 2026-10-21\\qa\\sw-checks.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T18:31:21.019Z",
+  "result": {
+    "status": 2,
+    "signal": null,
+    "stdout": "",
+    "stderr": "sw-checks.js: the sheet is not the live Phase 0 build; the site would not match it\n"
+  }
+}
