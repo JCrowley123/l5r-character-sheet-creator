@@ -111,7 +111,9 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
 
 ## Still to do
 
-1. The device round, on the owner's word: push the six preview branches (`qa/build/previews.py --push`; made
+1. The device round. STARTED 17 December 2026: the six preview branches were pushed when the owner went to open the
+   previews; each preview serves its stage build plus the 6,777 bytes the deploy adds (the live site: `bc6fff00`'s
+   18,211,009 + 6,777 = 18,217,786), so each holds exactly its own units. Earlier plan: push the six preview branches (`qa/build/previews.py --push`; made
    locally from `40d9eaed`, each build checked against `stages.json`) and send the test character. The checklist
    is ready: Claude Doc https://claude.ai/artifact/5iqaH4Qzg3u6ySiM1P98sX, 35 checks, mirrored in
    `DEVICE-CHECKS.md`; test character `qa/device/P18 Kakita Aiko (made before Phase 18).json`.
