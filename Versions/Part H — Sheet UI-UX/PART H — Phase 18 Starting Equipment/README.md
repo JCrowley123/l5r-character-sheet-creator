@@ -109,6 +109,9 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
 ## Still to do
 
 1. Every older check again, on the final build `451c53e4`.
-2. The device round: a preview branch and the checklist Doc in the standard style, on the owner's word to push.
+2. The device round, on the owner's word: push the six preview branches (`qa/build/previews.py --push`; made
+   locally from `40d9eaed`, each build checked against `stages.json`) and send the test character. The checklist
+   is ready: Claude Doc https://claude.ai/artifact/5iqaH4Qzg3u6ySiM1P98sX, 35 checks, mirrored in
+   `DEVICE-CHECKS.md`; test character `qa/device/P18 Kakita Aiko (made before Phase 18).json`.
 3. Qualification (every stage first time) and going live, on the owner's word.
 4. Release 18b.
