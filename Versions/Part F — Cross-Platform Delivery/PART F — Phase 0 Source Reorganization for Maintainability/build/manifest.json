@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+  "expect_sha256": "6bbb3fcc042ab44d7aca7af1876232378d83604b999685bbc8ecc0abcccc8891",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -237,9 +237,6 @@
     { "file": "src/css/1192-wound-log.css", "note": "PART H PHASE 17.12 - Phase 17 (Combat tab) 17.12, a wound log with Undo for the latest entry, cleared at no Wounds, at most 10 entries" },
     { "file": "src/css/1193-rest.css", "note": "PART H PHASE 17.13 - Phase 17 (Combat tab) 17.13, Rest in the header with a campfire; its window shows what a rest brings back; greyed in a fight" },
     { "file": "src/css/1194-fight-kept.css", "note": "PART H PHASE 17.14 - Phase 17 (Combat tab) 17.14, your fight kept if the app closes or the page reloads" },
-    { "file": "src/css/1214-wizard-outfit.css", "note": "PART H PHASE 18.4 - Phase 18 (starting equipment) 18.4, the wizard's Outfit step: the outfit's choices, and where everything went" },
-    { "file": "src/css/1215-outfit-choices.css", "note": "PART H PHASE 18.5 - Phase 18 (starting equipment) 18.5, open outfit choices in the character check, with Choose outfit in Manage" },
-    { "file": "src/css/1216-sort-outfit.css", "note": "PART H PHASE 18.6 - Phase 18 (starting equipment) 18.6, an older character: Sort my outfit from the check, nothing moves until Done" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -649,10 +646,6 @@
     { "file": "src/sheet/209.9999999999999999999999301-feat-outfit-reader.js", "note": "PART H PHASE 18.1 - Phase 18 (starting equipment) 18.1, reads a School outfit into weapons, armour, money, choices and belongings" },
     { "file": "src/sheet/209.9999999999999999999999302-feat-more-armour-types.js", "note": "PART H PHASE 18.2 - Phase 18 (starting equipment) 18.2, Ashigaru and Riding armour as armour types with the book numbers" },
     { "file": "src/sheet/209.9999999999999999999999303-feat-outfit-placed.js", "note": "PART H PHASE 18.3 - Phase 18 (starting equipment) 18.3, Apply School puts the outfit where it belongs: weapons and armour owned, nothing equipped, koku and zeni added" },
-    { "file": "src/sheet/209.9999999999999999999999304-feat-wizard-outfit.js", "note": "PART H PHASE 18.4 - Phase 18 (starting equipment) 18.4, the wizard's Outfit step: the outfit's choices, and where everything went" },
-    { "file": "src/sheet/209.9999999999999999999999305-feat-outfit-choices.js", "note": "PART H PHASE 18.5 - Phase 18 (starting equipment) 18.5, open outfit choices in the character check, with Choose outfit in Manage" },
-    { "file": "src/sheet/209.9999999999999999999999306-feat-sort-outfit.js", "note": "PART H PHASE 18.6 - Phase 18 (starting equipment) 18.6, an older character: Sort my outfit from the check, nothing moves until Done" },
-    { "file": "src/sheet/209.9999999999999999999999307-feat-survivor-outfit.js", "note": "PART H PHASE 18.7 - Phase 18 (starting equipment) 18.7, Ruined City Survivor marks outfit lines missing wherever they went" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
