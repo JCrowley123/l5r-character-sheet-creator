@@ -4,8 +4,8 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (16 December 2026): revision 1 built; its APK goes back into BlueStacks next, then the
-player's phone.** APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
+**Status (17 December 2026): revision 1 (APK 1.0.1012) passed its BlueStacks re-check on
+Android 13 and Nougat; the player's phone is next.** APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
 into the page (see *The first device check* below). Corrected the same day, and 1.0.1010 passed
 every row on Pie and Nougat (see *The BlueStacks re-check* below). On Android 13 it failed: Save PDF
 said "Cancelled." at once, because that newer web view has a save picker of its own that the app
@@ -254,6 +254,27 @@ classes before pushing; the APK build compiles it for real.
 Left in BlueStacks' Android 13 by this round: the imported Sairyū, and in Downloads
 `Sairyū.l5r.json`, `Sairyū.l5r (1).json` and `Sairyū.l5r (2).json`.
 
+### The revision 1 re-check (17 December 2026)
+
+1.0.1012 (run #1012, commit `0fa7a43f`) was installed with the owner's OK over 1.0.1010 on
+Android 13 and Nougat (`adb install -r`; no uninstall asked; Sairyū kept on both). Its page half
+is byte-identical to the commit's (`res/C8.js` in the APK; resources are renamed when built).
+
+- **Android 13:** Save PDF from the ⋯ menu's Print opens the Save screen named `Sairyū.pdf`; Save
+  writes a 4-page PDF and the sheet says `PDF shared or saved.` (rows 7, 8). Back on the Save screen
+  gives `Cancelled. Your PDF is ready when you need it.` and no file (row 10). Open PDF to print
+  shows Android's message `This phone cannot print. Use Save PDF instead.` (row 11; the log still
+  says `Feature android.software.print not available`). A row's Export PDF saves `Sairyū (1).pdf`
+  (row 12). Export JSON opens the Save screen named `Sairyū.l5r.json`, and Back gives
+  `Export cancelled.` (rows 2, 4).
+- **Nougat:** Save PDF opens the Save screen, and Back gives the cancel message (rows 7, 10). Open
+  PDF to print opens Android's print screen with all 4 pages and no message (row 11), so the print
+  path still works where there is a print service.
+- **Pie:** closed by then, so not re-run. Revision 1 changes nothing there: its web view has no save
+  picker (the page half reports `none`), and its print screen opens as Nougat's did.
+
+Also in Nougat's Downloads: a `Sairyū.l5r.json (1)` from 00:11 that this session did not make.
+
 ### How to run them
 
 ```bash
@@ -278,10 +299,12 @@ Every push to `main` or a `claude/…` branch builds a signed APK (Phase 0.7's
 **Android APK** run for branch `claude/step3-4-android-export-f4a4fb` → **Artifacts** →
 `l5r-sheet-apk`. It is a zip with the APK inside. Run #1007 (commit `abf62bfd`) built in 2 min 6 s;
 its APK is 1.0.1007. 1.0.1008 (commit `cc448957`) is the one that did nothing on a device; do not
-use it or anything older. Run #1009 (commit `261e3458`, the correction) failed in CI; its log needs a
-GitHub sign-in, and #1010 (commit `0ebf8499`: the same code plus a checklist edit) built and signed
-normally, so it was not the code. 1.0.1010 is the first APK with the correction. A later push gives a
-later number. Install the newest.
+use it or anything older. Run #1009 (commit `261e3458`, the correction) failed on its first attempt
+(its log needs a GitHub sign-in) and passed when re-run at 20:46; #1010 (commit `0ebf8499`: the same
+code plus a checklist edit) built and signed normally, so it was not the code. 1.0.1010 has the
+correction but fails Save PDF on newer web views. **1.0.1012** (run #1012, commit `0fa7a43f`, built
+in 2 min 7 s) is the first APK with revision 1; use it or anything later. A later push gives a later
+number with the same code unless this file says otherwise.
 
 It is signed with the same key as every earlier build, so it installs **over** the app already on a
 phone and keeps its characters. If Android ever says "App not installed" or asks to uninstall

@@ -18,7 +18,7 @@ names one device: mark the other Not run.
 
 | Unit | APK | Compared with | Checks |
 | --- | --- | --- | --- |
-| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (revision 1's APK or later, named in the README's *Getting the APK*; not 1.0.1010, whose Save PDF fails on newer web views, nor 1.0.1008, which did nothing) | the app as it is now (1.0.1000) | 1–13 |
+| 0.7.1 Android file export | the newest l5r-sheet-apk on [branch claude/step3-4-android-export-f4a4fb](https://github.com/JCrowley123/l5r-character-sheet-creator/actions/workflows/android.yml?query=branch%3Aclaude%2Fstep3-4-android-export-f4a4fb) (1.0.1012 or later, revision 1; not 1.0.1010, whose Save PDF fails on newer web views, nor 1.0.1008, which did nothing) | the app as it is now (1.0.1000) | 1–13 |
 
 Getting it onto each device:
 
