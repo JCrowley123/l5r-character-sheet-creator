@@ -4,8 +4,9 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (17 December 2026): qualified, every stage first time (`qa/qualify/README.md`); going live on
-the owner's word.** Revision 1 (APK 1.0.1012) passed its BlueStacks re-check on Android 13 and Nougat. The
+**Status (17 December 2026): live.** Qualified with every stage passing first time (`qa/qualify/README.md`), and
+live on the owner's word: `main` fast-forwarded to `f87362e9`; production 7,897/7,897, smoke 22/22; the APK from
+`main` is 1.0.1016 (*Production* below). Revision 1 (APK 1.0.1012) passed its BlueStacks re-check on Android 13 and Nougat. The
 owner skipped the player's phone round ("let's skip the players tests for now and assume that they pass") and
 accepted the unit on BlueStacks' results. APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
 into the page (see *The first device check* below). Corrected the same day, and 1.0.1010 passed
@@ -293,6 +294,39 @@ python qa/run-checks.py          # about 8 minutes
 takes, and compares hashes with the live site: application
 `bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf`, page
 `aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d`.
+
+## Qualification and production (17 December 2026)
+
+**The owner's word:** "let's skip the players tests for now and assume that they pass. Let's move onto the qualifying
+and the go live". The device round's decision is Accept on BlueStacks' results; the player's phone column is Not run.
+
+**Qualified.** Five stages, written down and pushed (`5292876c`) before any ran, each passed on its first attempt:
+the candidate; every laptop check (`ALL CHECKS AS PINNED`); the removal, with the website rebuilt at the live hashes
+once the unit is gone; the accepted APK 1.0.1012 is the candidate's (page half, web files, permissions, signing
+certificate); and GitHub's build of the candidate (#1014). Why these and not a web release's stages, the pins and the
+results are in `qa/qualify/README.md`, with each stage's log.
+
+### Production
+
+`main` was fast-forwarded from `cfec2496` to `f87362e9` at 00:33:16 UTC (10 commits, no merge commit, no force).
+The website it deploys is unchanged; the Android app built from `main` gains the export.
+
+- **Files:** the deployed page matches the expected build byte for byte: application `bc6fff00…168ebdf`, page
+  `aad8e06e…e31f0d` (18,217,786 bytes), service worker build `d5b733aebfeda45a`, as before go-live.
+- **Harnesses:** 238 application harnesses passed **7,897/7,897** on the downloaded production files (00:33–01:12
+  UTC), the same set as release 17b's live check.
+- **Browser/offline smoke:** **22/22**, no page errors (01:13 UTC).
+- **APK from `main`:** run #1016, commit `f87362e9`, success on its first attempt (00:33–00:35 UTC): APK 1.0.1016,
+  the same code the device round accepted as 1.0.1012.
+
+**Evidence:** `qa/live/live-verification.json`, `qa/live/live-qa.log`, `qa/live/verify-live.log`,
+`qa/live/live-browser-smoke.json`, `qa/live/browser-smoke.log`.
+
+**How they ran:** Phase 17's `qa/verify-live.py` (unchanged; it writes into Phase 17's own `qa/live/`, so its two
+outputs were copied here and Phase 17's committed files put back as they were) and the Older School Choices browser
+smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`), given this folder's `qa/live/`.
+
+**Not checked:** the player's phone (skipped on the owner's word), and Pie on 1.0.1012 (BlueStacks' Pie was closed).
 
 ## Getting the APK
 
