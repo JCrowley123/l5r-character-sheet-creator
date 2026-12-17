@@ -79,6 +79,39 @@ TN leaves the armour out until the player wears it on Equipped (as for any weapo
 Phase 17.7's `put()` wears armour added while none is worn; the outfit's armour goes in without being worn, so 18.3
 needs 17.7 to offer that (declared as a dependency below).
 
+## Round 2: one weapons list (board made 17 December 2026; waiting for the owner's answers)
+
+The owner's note after release 18a's device round (17 December 2026, outside the checklist, which was 70 of 70 Pass
+and Accept for all seven units): the Equipment page has two weapons sections; + Add Weapon takes you to the Weapons
+card's list; could it open a window like Add armour, searching by name and type; and the Weapons card adds little now
+that Combat rolls the weapons and the i gives the rest. So: get rid of the Weapons card, keep Weapons you own, add
+through a window, and give each weapon the i.
+
+Read from the sheet before drawing anything: the Weapons card (`#weaponsDetails`) is the sheet's own weapon table, and
+Weapons you own (Phase 17 (Part H), unit 17.5) is a list drawn from its rows; Phase 17 moved the card from Combat to
+Equipment, closed, as the place to change a weapon's name, Skill and notes (step 3 board, card 6). Every reader (saves,
+Combat's Actions card, dual-wielding, the PDF from saved data, the printed sheet) reads the rows, not the card, so the
+card can leave the screen while the table stays. What only the card gives today: adding (the quick-add list and a blank
+row for a weapon of your own), changing a weapon (Name, Skill, Attack, Damage, Size, Notes), its i, its two d10s, and the
+Attack and Damage formula i in its heading. 13 of the 262 older test files read the card; most only read its rows.
+
+Board: https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC (artifact `3ffe325b-9c8d-43aa-b57f-5832649334bf`,
+answers in its `answers` collection), `mockups/step35-r2-board.html`, 6 cards, pictures from the 18a build (`451c53e4`)
+at 390 x 844; light checks pass on phone and laptop, light and dark (`qa/mockup-r2/board-checks.json`).
+
+| # | Card | Asks |
+|---|---|---|
+| 1 | Weapons you own becomes the one weapons list; the Weapons card leaves the screen (its formula i moves to the list's heading) | Approve |
+| 2 | + Add Weapon opens a window: Search and a Skill list (recommended), or one grouped list with no search | Question |
+| 3 | Something else… in the window adds a weapon of your own (Name, Skill, Attack, Damage, Size, Notes) | Approve |
+| 4 | An i beside each weapon, opening today's weapon window | Approve |
+| 5 | Edit on each weapon, as Armour you own has (recommended), or Edit inside the i window | Question |
+| 6 | Weapons first, as 18b, with the outfit's Advantages moved to 18c (recommended), or after them as 18c | Question |
+
+Units proposed (each removable on its own; 18.15 last, as it needs 18.11 and 18.14): 18.11 The Add weapon window
+(about 8 points), 18.12 A weapon of your own (4), 18.13 The i on each weapon (2), 18.14 Edit on each weapon (6), 18.15 One
+weapons list (5): **about 25 points (18–34)**. Nothing is built until the owner answers.
+
 ## The options weighed (the owner's choices, with the others kept)
 
 The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options
@@ -205,4 +238,6 @@ about a point in 18.3. 18a alone, with its share of the rounds: about 45.
 - `qa/mockup/` — `cards.cjs` (pictures and facts), `probe.cjs` (Equipment page layout), `build_board.py`,
   `board-template.html` (15b group 3's, as steps 2 and 3 used it), `check-board.cjs`, `common.cjs`, `run.sh`,
   `cards.json`, `board-checks.json`, `answers.json` (the owner's answers as read).
-- `mockups/` — the board.
+- `qa/mockup-r2/` — round 2 (one weapons list): `cards.cjs`, `build_board.py`, `check-board.cjs`, `common.cjs`, `run.sh`,
+  `board-template.html` (round 1's), `cards.json`, `board-checks.json`.
+- `mockups/` — the boards (`step35-board.html`, round 1; `step35-r2-board.html`, round 2).

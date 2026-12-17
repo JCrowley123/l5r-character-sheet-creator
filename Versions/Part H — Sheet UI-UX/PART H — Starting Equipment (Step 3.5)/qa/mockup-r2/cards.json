@@ -1,0 +1,258 @@
+{
+ "sha": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+ "bytes": 18282670,
+ "captured": "2026-12-17T14:20:33.120Z",
+ "shots": {
+  "n1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour",
+    "#weaponsDetails"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 582.703125
+   }
+  },
+  "a1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 535.3125
+   }
+  },
+  "n2-add-now": {
+   "viewport": true
+  },
+  "a2-add-window": {
+   "viewport": true
+  },
+  "a2-add-search": {
+   "viewport": true
+  },
+  "n3-custom-row": {
+   "sels": [
+    "#mockCustomRow"
+   ],
+   "box": {
+    "x": 32,
+    "y": 775.6875,
+    "width": 326,
+    "height": 404.421875
+   }
+  },
+  "a3-own-form": {
+   "viewport": true
+  },
+  "n4-owned": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 291.421875
+   }
+  },
+  "a4-owned-i": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 324.140625
+   }
+  },
+  "a4-i-window": {
+   "viewport": true
+  },
+  "n5-row": {
+   "sels": [
+    "#mockKatanaRow"
+   ],
+   "box": {
+    "x": 32,
+    "y": 183,
+    "width": 326,
+    "height": 404.421875
+   }
+  },
+  "a5-owned-edit": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 471.75
+   }
+  },
+  "a5-edit-window": {
+   "viewport": true
+  }
+ },
+ "start": [
+  [
+   "Katana",
+   "1"
+  ],
+  [
+   "Wakizashi",
+   "0"
+  ],
+  [
+   "Naginata",
+   "0"
+  ]
+ ],
+ "groups": [
+  {
+   "skill": "Kenjutsu",
+   "weapons": [
+    "Katana (3k2, Medium)",
+    "Ninja-to (2k2, Medium)",
+    "No-dachi (3k3, Large)",
+    "Parangu (2k2, Medium)",
+    "Scimitar (2k3, Medium)",
+    "Wakizashi (2k2, Medium)"
+   ]
+  },
+  {
+   "skill": "Knives",
+   "weapons": [
+    "Aiguchi (1k1, Small)",
+    "Tanto (1k1, Small)",
+    "Jitte (1k1, Small)",
+    "Sai (1k1, Small)",
+    "Kama (0k2, Small)"
+   ]
+  },
+  {
+   "skill": "Heavy Weapons",
+   "weapons": [
+    "Dai Tsuchi (5k2, Large)",
+    "Masakari (2k3, Medium)",
+    "Ono (0k4, Large)",
+    "Tetsubo (3k3, Large)"
+   ]
+  },
+  {
+   "skill": "Polearms",
+   "weapons": [
+    "Bisento (3k3, Large)",
+    "Nagamaki (2k3, Large)",
+    "Naginata (3k2, Large)",
+    "Sasumata (0k2, Large)",
+    "Sodegarami (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "Spears",
+   "weapons": [
+    "Kumade (1k1, Large)",
+    "Mai Chong (0k3, Large)",
+    "Lance (3k4, Large)",
+    "Nage-yari (1k2, Medium)",
+    "Yari (2k2, Large)"
+   ]
+  },
+  {
+   "skill": "Staves",
+   "weapons": [
+    "Bo (1k2, Large)",
+    "Jo (0k2, Medium)",
+    "Machi-kanshisha (0k2, Medium)",
+    "Nunchaku (1k2, Small)",
+    "Sang Kauw (Crescent Blade) (1k2, Medium)",
+    "Sang Kauw (Shield) (2k1, Medium)",
+    "Tonfa (0k3, Medium)"
+   ]
+  },
+  {
+   "skill": "Chain Weapons",
+   "weapons": [
+    "Kusarigama (0k2, Large)",
+    "Kyoketsu-shoge (0k1, Large)",
+    "Manrikigusari (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "War Fan",
+   "weapons": [
+    "War Fan (Tessen) (0k1, Small)"
+   ]
+  },
+  {
+   "skill": "Kyujutsu",
+   "weapons": [
+    "Dai-kyu (Str 4, Arrow, Large)",
+    "Han-kyu (Str 1, Arrow, Small)",
+    "Yumi (Str 3, Arrow, Large)"
+   ]
+  },
+  {
+   "skill": "Ninjutsu",
+   "weapons": [
+    "Blowgun (0k0, Medium)",
+    "Shuriken (1k1, Small)",
+    "Tsubute (1k1, Small)",
+    "Nageteppo (Smoke) (1k1, Small)",
+    "Nageteppo (Incendiary) (3k2, Small)"
+   ]
+  },
+  {
+   "skill": "Firearms",
+   "weapons": [
+    "Pistol (3k2, Small)",
+    "Musket (4k3, Large)"
+   ]
+  },
+  {
+   "skill": "Cannon",
+   "weapons": [
+    "Cannon (10k10, Large)"
+   ]
+  },
+  {
+   "skill": "Jiujutsu",
+   "weapons": [
+    "Unarmed (0k1, Small)"
+   ]
+  }
+ ],
+ "cards": [
+  "oe175Equipped",
+  "oe175Owned",
+  "ar177Armour",
+  "weaponsDetails"
+ ],
+ "kenjutsuCount": 7,
+ "searchCount": 3,
+ "custom": "👁 Hand Main-hand Off-hand Custom weapon — rolls whatever you type in the Attack and Damage boxes. 10 10 ✕",
+ "info": "Notice Katana — Kenjutsu Printed DR 3k2 · Keywords: Medium, Samurai ATTACK ROLL — 4k3 Kenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3. DAMAGE ROLL — 5k2 • Katana base DR 3k2. • Strength +2 → 5k2. Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities). ✕ Cancel OK",
+ "katana": {
+  "skill": "Kenjutsu",
+  "roll": "4k3",
+  "dmg": "5k2",
+  "size": "Medium",
+  "notes": "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."
+ },
+ "rowAfter": [
+  "KatanaⓘMain handKenjutsu · MediumEditUnequipRemove",
+  "WakizashiⓘKenjutsu · MediumEditEquipRemove",
+  "NaginataⓘPolearms · LargeEditEquipRemove"
+ ],
+ "sheetErrors": [],
+ "dialogs": []
+}

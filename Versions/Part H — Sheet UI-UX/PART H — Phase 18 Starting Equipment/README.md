@@ -111,11 +111,16 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
 
 ## Still to do
 
-1. The device round. STARTED 17 December 2026: the six preview branches were pushed when the owner went to open the
+1. The device round. DONE 17 December 2026: 70 of 70 Pass, Accept for all seven units (`DEVICE-CHECKS.md` mirrors the
+   Doc). STARTED the same day: the six preview branches were pushed when the owner went to open the
    previews; each preview serves its stage build plus the 6,777 bytes the deploy adds (the live site: `bc6fff00`'s
    18,211,009 + 6,777 = 18,217,786), so each holds exactly its own units. Earlier plan: push the six preview branches (`qa/build/previews.py --push`; made
    locally from `40d9eaed`, each build checked against `stages.json`) and send the test character. The checklist
    is ready: Claude Doc https://claude.ai/artifact/5iqaH4Qzg3u6ySiM1P98sX, 35 checks, mirrored in
    `DEVICE-CHECKS.md`; test character `qa/device/P18 Kakita Aiko (made before Phase 18).json`.
 2. Qualification (every stage first time) and going live, on the owner's word.
-3. Release 18b.
+3. The owner's note after the device round (17 December 2026, outside the checklist): one weapons list, with + Add
+   Weapon opening a window like Add armour. Mock-up board made the same day (round 2 in the design folder,
+   https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC): units 18.11 to 18.15, about 25 points, proposed as the next
+   release; waiting for the owner's answers.
+4. Release 18b (18.8 to 18.10), or 18c if the weapons list goes first (round 2, card 6).
