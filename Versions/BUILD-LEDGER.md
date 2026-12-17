@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **16 December 2026** (Claude). Reorganised on 23 November 2026, and again on 16 December 2026, at the owner's request. Nothing was removed: the dated paragraphs and older summaries taken out of parts 1 to 4 are in part 6's entries and in part 8.
+Updated **17 December 2026** (Claude). Reorganised on 23 November 2026, and again on 16 December 2026, at the owner's request. Nothing was removed: the dated paragraphs and older summaries taken out of parts 1 to 4 are in part 6's entries and in part 8.
 
 **Contents**
 
@@ -22,10 +22,10 @@ Updated **16 December 2026** (Claude). Reorganised on 23 November 2026, and agai
 
 ## 1. Now
 
-- **Live:** Phase 17, the Combat tab, in full: step 3 of the order after Phase 15. Release 17b went live on 16 December 2026 (`main` `98176f0c`, application `bc6fff00…168ebdf`), on top of release 17a (13 December). It adds the Wounds window (Take damage, Heal, and a Log tab with the wound log), Rest (the campfire button in the header) and your fight kept if the app closes. On the live files, 238 harnesses passed 7,897/7,897 checks, and the browser and offline test passed 22/22.
-- **Waiting on you:** nothing. Step 3.4 starts on your word.
-- **Next:** step 3.4, the Android app's export fix; then step 3.5, starting equipment; then step 4 (part 2).
-- **Cost:** at most about 164 weekly points since Phase 15 (part 3). Phase 15 used at most about 473, and the work before it about 830.
+- **Live:** the Android app's export, step 3.4 of the order after Phase 15, since 17 December 2026 (Phase 0.7.1, Part F; `main` `0a9ce0da`). In the Android app, Export JSON and Save PDF open Android's Save screen, and Open PDF to print opens Android's print screen; a phone that cannot print says so. The website is unchanged: Phase 17, the Combat tab, in full (release 17b of 16 December on top of 17a; application `bc6fff00…168ebdf`). On the live files, 238 harnesses passed 7,897/7,897 checks, and the browser and offline test passed 22/22. The APK from `main` is 1.0.1016 or later.
+- **Waiting on you:** nothing. Step 3.5 starts on your word.
+- **Next:** step 3.5, starting equipment, its design round first; then step 4 (part 2).
+- **Cost:** at most about 185 weekly points since Phase 15 (part 3). Phase 15 used at most about 473, and the work before it about 830.
 
 ### Done since Phase 15
 
@@ -35,8 +35,9 @@ Updated **16 December 2026** (Claude). Reorganised on 23 November 2026, and agai
 | [2 · The stats header](<Part H — Sheet UI-UX/PART H — Phase 16 Stats Header/README.md>) | Phase 16, ten units: your stats under your name on every page, the Combat page's i's, the audit's questions 2 and 7, Save in the ⋯ menu, and the character picture | 11 Dec | 8,138 / 7,856 ×2 | 7,664 + 22 | at most about 66 |
 | [3 · The Combat tab, 17a](<Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/README.md>) | Phase 17's first ten units: the Actions card with spells, Kata, Kiho and Move; weapons owned and equipped, hand slots and armour with a type; Raises before the roll; hit or miss; a bow's arrows | 13 Dec | 8,278 / 8,065 ×2 | 7,804 + 22 | at most about 47 |
 | [3 · The Combat tab, 17b](<Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/README.md>) | Its last four: the Wounds window, the wound log in its Log tab, Rest, and your fight kept | 16 Dec | 8,371 / 8,205 ×2 | 7,897 + 22 | at most about 30 |
+| [3.4 · The Android app's export](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>) | Phase 0.7.1: Export JSON, Save PDF and Open PDF to print work in the Android app, through Android's Save screen and print screen | 17 Dec | five Android stages | 7,897 + 22 | at most about 21 |
 
-*Full pass:* the checks with the release in place, then with it removed; ×2 means two full passes. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. Each qualification passed every stage the first time, except Phase 16's (its chain stopped three times at the 4× CPU screen, each kept and followed on your word) and release 17b's (it stopped once, on an older Unlucky check's timing, corrected on your word; part 6).
+*Full pass:* the checks with the release in place, then with it removed; ×2 means two full passes. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. Each qualification passed every stage the first time, except Phase 16's (its chain stopped three times at the 4× CPU screen, each kept and followed on your word) and release 17b's (it stopped once, on an older Unlucky check's timing, corrected on your word; part 6). Step 3.4 changed only the Android app, so its qualification was five Android stages, written down before they ran, in place of the website's full passes: the website's bytes did not change.
 
 ### Earlier
 
@@ -49,9 +50,8 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 
 | Step | What | Points |
 |---|---|---:|
-| 1 to 3 | **Done** (part 1): combat groundwork, the stats header, the Combat tab | used at most about 159 |
-| 3.4 | **Next.** The Android app's export. Export JSON and the PDF do nothing in the Android app, though they work on the website. The app's wrapper cannot hand a file to Android's share sheet or downloads; the fix gives it that, and needs a check on an Android phone. Added 15 December, your answer (part 6) | about 15 (10–25) |
-| 3.5 | Starting equipment, its own phase: the wizard offers the outfit's choices; outfit lines go where they belong (armour, koku, weapons); a Daisho gives a Katana and a Wakizashi; older characters put right. Its own design round first | about 40 (25–60) |
+| 1 to 3.4 | **Done** (part 1): combat groundwork, the stats header, the Combat tab, the Android app's export | used at most about 180 |
+| 3.5 | **Next.** Starting equipment, its own phase: the wizard offers the outfit's choices; outfit lines go where they belong (armour, koku, weapons); a Daisho gives a Katana and a Wakizashi; older characters put right. Its own design round first | about 40 (25–60) |
 | 4 | The Combat tab's rounds and conditions, with Dazed and the rest applied to rolls; the audit's four open questions; action tracking (what you have done this Turn), with a rules read first | 90 (60–135) |
 | 5 | The resistance phase (its rules read is complete) | 55 (40–85) |
 | 6 | School Techniques, Kata and Kiho as modifiers, with Phase 6's SynergyEngine, Hotei's full scope and three Initiative bonuses | 100 (60–160) |
@@ -66,7 +66,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 15 | Everything else in the work order, when you choose | about 610 |
 | 16 | A whole-project tidy-up: an audit for small faults missed along the way, then the fixes you choose | the audit about 40 (25–60) |
 
-Steps 3.4 and 3.5 are numbered so that the later steps keep the numbers used everywhere else. Steps 3.4 to 4 come to about 145 points, about two weeks of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Each step's description as agreed, with your words, is in its decision's entry in part 6, and the longer descriptions this table used until 16 December are in part 8.
+Steps 3.4 and 3.5 are numbered so that the later steps keep the numbers used everywhere else. Steps 3.5 and 4 come to about 130 points, a little over a week of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Each step's description as agreed, with your words, is in its decision's entry in part 6, and the longer descriptions this table used until 16 December are in part 8.
 
 **Resistance question 9, if you change your mind.** You chose to leave out all 40 effects others put on a character (allies' spells, curses, a commander's help); the player types the bonus into "Something else…". The four options not chosen, with their pros and cons, are in the 9 December entry on step 1 in part 6 and in [the answers file](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md#question-9-the-options-weighed-and-the-owners-choice-9-december-2026>). The one worth its cost if players find themselves typing the same effect again and again: switch that effect on once, like a condition, on the Combat tab (step 4).
 
@@ -78,17 +78,20 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 
 | Work | When | Points |
 |---|---|---:|
+| Step 3.4, the Android app's export: the cause, Phase 0.7.1, three BlueStacks rounds and revision 1, qualification, go-live and these records | 16–17 Dec 2026 | at most about 21 |
 | Step 3, the Combat tab: its design; release 17a; release 17b's build, device round and board (its revisions were Codex's); the Unlucky check's correction, qualification and go-live; these records | 11–16 Dec 2026 | at most about 77 |
 | Step 2, the stats header: its design, Phase 16 from build through three device rounds and four qualification runs to go-live, and its records | 10–11 Dec 2026 | at most about 66 |
 | Step 1, combat groundwork: the read and audit (about 3), B19.1 from build to go-live, the resistance answers and its records | 9 Dec 2026 | at most about 16 |
 | The work order after Phase 15 and the order agreed, with the ledger page and the branch deletion | 9 Dec 2026 | at most about 5 |
-| **Since Phase 15, in all** | 9–16 Dec 2026 | **at most about 164** |
+| **Since Phase 15, in all** | 9–17 Dec 2026 | **at most about 185** |
 
 **Step 1** was estimated at 25 (14–43), and about 55 (35–80) once Claude took the read too. The meter read 8% when it began and 24% when it was recorded, on 9 December.
 
 **Step 2** was estimated at 35 (25–50). The meter read 24% when step 1 was recorded and 61% at 18:00 UTC on 10 December; it then reset early (21% at 02:55 UTC on 11 December) and read 29% when step 2 was recorded. Most of the overrun was the fixes round, the picture's revision and the three qualification runs that stopped.
 
 **Step 3** was estimated at 75 (50–110) for both releases. Release 17a with the design used at most about 47 (29% to 76%). Release 17b used at most about 30: from 76% to at least 87% during its device round on 14 December, with no reading kept just before the 16 December reset (so at most 24), then 6% since the reset, these records included. Codex built 17b's revisions and ran its first qualification on its own allowance; its readings are in Phase 17's README and are not added in.
+
+**Step 3.4** was estimated at 15 (10–25). The meter read 6% when step 3 was recorded on 16 December and 27% as these records began on 17 December: at most about 21, these records included.
 
 Each figure is the account-wide weekly meter, so other sessions' work in the same window is inside it.
 
@@ -380,6 +383,9 @@ Open items, by the step they wait for. Each is written in full in its dated entr
 
 #### Not placed yet: your call
 
+- **The app's words after Open PDF to print.** In the Android app, after Open PDF to print, the sheet says "PDF opened. Use the PDF viewer’s Print command.", the website's words, though Android's print screen opened. The app could say "Print screen opened." instead, a small change in its page half. *Raised 16 Dec (step 3.4).*
+- **The Android export's checks in the web suite.** Phase 0.7.1's harness runs on its own ([its README](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>)); whether the website's suite should run it too. *Raised 16 Dec (step 3.4).*
+- **GitHub's APK build fails now and then.** Runs #1009 and #1013 failed at "Build the signed APK" on code that had built before, and #1009 passed when run again. The log needs your GitHub sign-in; reading it would show why. *Raised 16–17 Dec (step 3.4).*
 - **Importing into a saved character.** Importing a file into a character that is already saved, then opening it from the Characters list, crashed the test browser's page. 17a as live does the same, so it is older than 17b. It may be the test browser only or a real fault; it wants its own look ([Phase 17's README](<Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/README.md>)). *Raised 14 Dec (17b build).*
 - **Quick's and Leadership's descriptions.** In the Library and Search they are short, though their buttons work. A text fix. *Raised 9 Dec (the combat audit).*
 
@@ -387,6 +393,7 @@ Open items, by the step they wait for. Each is written in full in its dated entr
 
 How checks and rounds are run, learnt the hard way. Each came from a stop or a miss, recorded in its entry in part 6.
 
+- **From step 3.4.** A laptop stand-in for a device proves only what it copies: every laptop check passed on two APKs that failed on a device (the page half never put in; a newer web view's own save picker), so a device round tries the newest Android first. And a qualification stage's pin names only what its command tests.
 - **From release 17b.** A check must not depend on when a background timer runs (History's first look, autosave): it checks what changed. And a runner copied from an earlier phase is compared with its original before use (three guards lost in copying were put back before 17b's full passes).
 - **From release 17a.** A device check names the preview it runs on and where that preview's flow stops. A board card that changes a button's size checks the sheet's size rules first.
 - **From step 2.** A test page loaded through the test seam keeps the functions the seam took before `init()`, so a unit that wraps one wraps the seam's copy too. A check waits for the thing itself, not a fixed time. A timing check at 4× CPU wants a quiet computer.
@@ -532,7 +539,7 @@ The status of every phase, then the evidence for each, by status. The roadmap de
 | 0 | Source Reorganization | F | ✅ Done |
 | 0.5 | Hosting & Deployment | F | ✅ Done |
 | 0.6 | Installable Web App | F | ✅ Done — 0.6.1 to 0.6.3 added in Cycle 5 |
-| 0.7 | Native Android App | F | 🔵 Waiting for a device — seven tests on an Android phone |
+| 0.7 | Native Android App | F | 🔵 Waiting for a device — seven tests on an Android phone; 0.7.1 Android File Export added and live 17 Dec 2026 (step 3.4) |
 | 1.5 | Roll Pipeline Consolidation | G | ✅ Done |
 | 3 | Smart Roll Preview | G | ✅ Done |
 | 4 | "Explain This Roll" | G | ✅ Done |
@@ -1622,6 +1629,8 @@ real-device test found two in an afternoon.
 Capacitor wrap; the APK compiles in GitHub Actions and the staged page hashes identically to the
 website's. None of that proves how a phone behaves.
 
+**Phase 0.7.1, Android File Export, live 17 December 2026 (step 3.4):** Export JSON, Save PDF and Open PDF to print in the app ([its README](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>)). Its BlueStacks rounds are not these tests: BlueStacks is not a phone.
+
 Full instructions for each test are in
 `Part F — Cross-Platform Delivery/PART F — Phase 0.7 Native Android App/qa/MANUAL-TESTS.md`.
 Report failures by **test number** and **what you saw**.
@@ -1707,6 +1716,38 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 17 December 2026 — Claude: Step 3.4 after Phase 15 done (Phase 0.7.1, the Android app's export, qualified and live)
+
+**16 December 2026 · the cause and the approach (owner and Claude).** Claude confirmed the cause in the source: the Android app's wrapper (Phase 0.7, Part F) had no way to hand a file to Android, so Export JSON (from the ⋯ menu and the Characters list), Save PDF and Open PDF to print went nowhere. The owner chose Android's Save screen for files ("Android's Save screen (Recommended)") over the share sheet, which on most Androids offers no "save to this phone"; and Android's print screen ("Android's print screen (Recommended)") over handing the PDF to a viewer app, which depends on what the phone has. The website was not to change at all. The device check: BlueStacks on the owner's laptop (Android 9, 7.1 and 13) first, then the player's phone.
+
+**16 December 2026 · Phase 0.7.1 built (Claude).** One removable unit in the Android wrapper, [Phase 0.7.1, Android File Export](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>): an Android half (`FileExportPlugin.java`: the Save screen and the print screen) and a page half (`l5r_file_export.js`, put into the app's own copy of the page, which stays byte-identical to the website). Its own checks: 30 unit checks, and a harness that presses the sheet's real buttons in a browser standing in for Android's.
+
+**16 December 2026 · the BlueStacks rounds (owner and Claude).** APK 1.0.1008 did nothing in BlueStacks: Capacitor drops a page listener added while its plugins load, so the page half never reached the page, though every laptop check had passed. Fixed the same day (1.0.1010): Pie passed every row it could run, and Nougat its rows. Android 13 then failed Save PDF: its newer web view has a save picker of its own, which the sheet tries first and the app cannot serve, so Save PDF said "Cancelled." at once; and with no print service there, Open PDF to print said "PDF opened." with nothing opened.
+
+**16–17 December 2026 · revision 1 (owner and Claude).** The owner chose "Hide that picker in the app (Recommended)" (not chosen: serving it natively, more code for the same Save screen) and "Show an Android message (Recommended)" (not chosen: leaving it, since real phones print). APK 1.0.1012 then passed on Android 13 and Nougat: Save PDF saves a 4-page PDF, and a phone that cannot print says "This phone cannot print. Use Save PDF instead." The unit's checks rose to 34, and the harness now runs on old and new web views; the new checks fail on the code that failed on a device.
+
+**17 December 2026 · the player's round skipped (owner).** "let's skip the players tests for now and assume that they pass. Let's move onto the qualifying and the go live". The checklist's decision is Accept on BlueStacks' results; the player's column is Not run.
+
+**17 December 2026 · qualified (Claude).** The website does not change, so a web release's stages would only re-test bytes already qualified. Five Android stages were written down and pushed before any ran (`5292876c`), and each passed the first time: the candidate; every laptop check, as pinned; the removal, with the website rebuilt at the live hashes once the unit is gone; the accepted APK is the candidate's (page half, web files, permissions and signing certificate); and GitHub's build of it (run #1014). Stage 3's pin also named the rebuilt page, which its script does not test; that was tested once, separately, and passed ([the qualification notes](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/qa/qualify/README.md>)).
+
+**17 December 2026 · live (Claude).** On the owner's word, `main` was fast-forwarded from `cfec2496` to `f87362e9` at 00:33:16 UTC without force (10 commits). Production: the deployed page is unchanged (application `bc6fff00…168ebdf`, page `aad8e06e…e31f0d`, service worker build `d5b733aebfeda45a`); 238 application harnesses passed 7,897/7,897 on the downloaded production files; the browser and offline test passed 22/22. The APK from `main` built the first time (run #1016, 1.0.1016). The production record reached `main` at `0a9ce0da` (APK 1.0.1018, the same code).
+
+*What was next:*
+
+**17 December 2026 · after step 3.4 (Claude).** Step 3.5, starting equipment, its design round first, on the owner's word; then step 4.
+
+*Cost:*
+
+**16–17 December 2026 · step 3.4 (Claude).** On a Pro plan: at most about 21 weekly points, against 15 (10–25). The meter read 6% when step 3 was recorded on 16 December and 27% as these records began on 17 December; the meter is account-wide.
+
+*Parked or left open:*
+
+**17 December 2026 · left from step 3.4 (Claude).** Three items for the owner's call (part 4): the app's words after Open PDF to print, the export checks in the web suite, and GitHub's APK build failing now and then. One lesson for later steps (part 4). Left in BlueStacks, nothing deleted: test characters named Sairyū and their exported files on all three instances. Not checked: the player's phone, and Pie on 1.0.1012. Phase 0.7's seven tests on an Android phone stay open.
+
+*The summary at the top of the ledger then:*
+
+**17 December 2026 · Now (Claude).** Live: Phase 17 in full and, since 17 December, the Android app's export (Phase 0.7.1; `main` `0a9ce0da`, application `bc6fff00…168ebdf`; 7,897/7,897 in 238 harnesses and 22/22 on the live files). Steps 1 to 3.4 of the order after Phase 15 are done. Waiting on you: nothing. Next: step 3.5, starting equipment, on your word. Cost since Phase 15: at most about 185 weekly points.
 
 ### 16 December 2026 — Claude: Step 3 after Phase 15 done (release 17b qualified and live); the Android app's export placed as step 3.4; the ledger reorganised
 

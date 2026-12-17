@@ -1,5 +1,24 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- step3-4-done-after-p15-roadmap -->
+## Step 3.4 after Phase 15 done: the Android app's export (Phase 0.7.1) — 17 December 2026
+
+**17 December 2026 · step 3.4 live (Claude).** On the owner's word, `main` was fast-forwarded from `cfec2496` to
+`f87362e9` at 00:33:16 UTC without force. Phase 0.7.1 (Part F), Android File Export: in the Android app, Export JSON
+and Save PDF open Android's Save screen, and Open PDF to print opens Android's print screen; a phone that cannot print
+says so. The website is unchanged (application `bc6fff00…168ebdf`); on the live files 238 application harnesses passed
+7,897/7,897 and the browser and offline test 22/22. The APK from `main` is 1.0.1016.
+
+**16–17 December 2026 · Phase 0.7.1 (Claude and the owner).** Built in the Android wrapper only, with its own switch,
+checks and `ROLLBACK.md`. BlueStacks on the owner's laptop found two faults the laptop checks missed (the page half
+never put in; Android 13's own save picker), both fixed; and a phone with no print service now says so. Revision 1
+passed on Android 13 and Nougat. The owner skipped the player's phone round ("let's skip the players tests for now and
+assume that they pass"). Qualified in five Android stages written down before they ran, each passed the first time.
+
+**17 December 2026 · after step 3.4 (Claude).** Step 3.5, starting equipment, its design round first, on the owner's
+word; then step 4. Step 3.4 used at most about 21 weekly points against 15 (10–25).
+<!-- end-step3-4-done-after-p15-roadmap -->
+
 <!-- step3-17b-after-p15-roadmap -->
 ## Step 3 after Phase 15 done: release 17b of Phase 17 — 16 December 2026
 
