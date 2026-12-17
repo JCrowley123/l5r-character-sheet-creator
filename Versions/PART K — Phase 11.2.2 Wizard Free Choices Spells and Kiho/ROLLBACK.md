@@ -119,3 +119,5 @@ The independently removable layer in `Versions/PART K — Phase 11.2.5 School Ch
 ## Phase 18 (Part H) dependency (17 December 2026)
 
 Unit 18.4 (The Outfit Step in the Wizard) of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` wraps `CW1122.openFor` and `CW1122.allOpen` by property (so Next asks once and Review lists an open Outfit choice) and calls `CW1122.openBox`. Soft: without this phase the Outfit step still works, without the reminder. Remove 18.4 first all the same (the removal chain registry does, newest first).
+
+Six of its harness's checks are conditional on unit 18.4 (`CW2-BUSHI-NO-EXTRA-STEPS`, `CW2-SHUGENJA-STEPS`, `CW2-MONK-STEPS`, `CW2-REVIEW-LISTS-OPEN`, `CW2-REVIEW-LISTS-KIHO`, and the Kakita scenario's `CW2-REVIEW-ALL-MADE`): each expects the Outfit step while 18.4 is installed and is exactly as before without it, declared in 18.4's ROLLBACK.md.

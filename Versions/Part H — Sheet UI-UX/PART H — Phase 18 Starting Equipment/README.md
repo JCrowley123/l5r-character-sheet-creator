@@ -8,8 +8,9 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
 ## Status
 
 - **Release 18a (units 18.1 to 18.7): built 17 December 2026**, branch `claude/step3-5-starting-equipment-cdf32e`.
-  Own checks 82/82 on the full build and on each unit's own stage; removal chain byte-identical to the live build.
-  Not yet: the device round, qualification, going live (each on the owner's word).
+  Own checks 86/86 on the full build (`451c53e4`) and on each unit's own stage; removal chain byte-identical to the
+  live build. Three defects found by rehearsing the device round were fixed the same day (below). Not yet: the
+  device round, qualification, going live (each on the owner's word).
 - **Release 18b (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built.
 
 ## Units (release 18a)
@@ -18,10 +19,10 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
 |---|---|---|---|---|
 | 18.1 | `18.1 — The Outfit Reader` | `OR181` · `OUTFIT_READER_ENABLED` | Nothing by itself: the reading every other unit uses (Daisho = Katana + Wakizashi, Knife = Tanto, Bow = Yumi with arrows counted, magari-yari = Yari, counts in Notes, pairs as two, armour with the book's numbers) | 16 |
 | 18.2 | `18.2 — Ashigaru and Riding Armour` | `AT182` · `MORE_ARMOUR_TYPES_ENABLED` | Armour you own's Type list: Light, Heavy, Ashigaru (+3/1), Riding (+4/4, counts as heavy), Other | 9 |
-| 18.3 | `18.3 — The Outfit Where It Belongs` | `OP183` · `OUTFIT_PLACED_ENABLED` | Apply School puts weapons in Weapons you own, armour in Armour you own, koku in Koku, zeni in Zeni; nothing equipped or worn; arrows as Belongings rows; another School takes it back | 15 |
+| 18.3 | `18.3 — The Outfit Where It Belongs` | `OP183` · `OUTFIT_PLACED_ENABLED` | Apply School puts weapons in Weapons you own, armour in Armour you own, koku in Koku, zeni in Zeni; nothing equipped or worn; arrows as Belongings rows; another School takes it back | 16 |
 | 18.4 | `18.4 — The Outfit Step in the Wizard` | `WO184` · `WIZARD_OUTFIT_ENABLED` | The wizard's Outfit step, just before Review: what to choose, and what is already on the sheet | 19 |
-| 18.5 | `18.5 — Outfit Choices in the Check` | `OC185` · `OUTFIT_CHOICES_ENABLED` | A choice left for later in the character check, with Choose outfit in Manage | 7 |
-| 18.6 | `18.6 — Sort My Outfit` | `SO186` · `SORT_OUTFIT_ENABLED` | An older character: "Your starting outfit is in Belongings as plain lines", with Sort my outfit | 9 |
+| 18.5 | `18.5 — Outfit Choices in the Check` | `OC185` · `OUTFIT_CHOICES_ENABLED` | A choice left for later in the character check, with Choose outfit in Manage | 8 |
+| 18.6 | `18.6 — Sort My Outfit` | `SO186` · `SORT_OUTFIT_ENABLED` | An older character: "Your starting outfit is in Belongings as plain lines", with Sort my outfit | 11 |
 | 18.7 | `18.7 — Ruined City Survivor Follows the Outfit` | `RS187` · `SURVIVOR_OUTFIT_ENABLED` | Ruined City Survivor's two lost lines taken wherever they went, and put back | 7 |
 
 Each unit's folder has its README (what the player sees, how it is built) and ROLLBACK.md (what it owns, how to
@@ -59,8 +60,8 @@ outfit line.
 
 ## Measured at build (17 December 2026)
 
-- **Own checks:** 82/82 on the full build `057a6c30` (18,281,373 bytes): 18.1 16, 18.2 9, 18.3 15, 18.4 19, 18.5 7,
-  18.6 9, 18.7 7. **Stages:** each unit's checks pass on its own stage, without the units after it (`stages-check.py`:
+- **Own checks:** 86/86 on the full build `451c53e4` (18,282,670 bytes): 18.1 16, 18.2 9, 18.3 16, 18.4 19, 18.5 8,
+  18.6 11, 18.7 7. **Stages:** each unit's checks pass on its own stage, without the units after it (`stages-check.py`:
   STAGES PASSED).
 - **Removal chain** (`chain.py`), newest first, every rebuild verified byte-identical to its sources:
 
@@ -69,23 +70,45 @@ outfit line.
   | 0 | Phase 17 (release 17b) as live | `bc6fff00…68ebdf` | 18,211,009 |
   | 1 | 18.1 | `b6454220…` | 18,222,322 |
   | 2 | 18.2 | `1b4b129d…` | 18,226,686 |
-  | 3 | 18.3 | `74510052…` | 18,239,691 |
-  | 4 | 18.4 | `fd5d6d9e…` | 18,251,180 |
-  | 5 | 18.5 | `e3551987…` | 18,258,561 |
-  | 6 | 18.6 | `498ff9d5…` | 18,274,015 |
-  | 7 | 18.7 | `057a6c30…` | 18,281,373 |
+  | 3 | 18.3 | `6bbb3fcc…` | 18,239,969 |
+  | 4 | 18.4 | `e825d682…` | 18,251,458 |
+  | 5 | 18.5 | `6613ae8b…` | 18,259,360 |
+  | 6 | 18.6 | `edd39a61…` | 18,275,312 |
+  | 7 | 18.7 | `451c53e4…` | 18,282,670 |
 
   Removing all seven gives `bc6fff00`, byte-identical to the live build.
-- **Dependencies** (`dependencies.py`): 18.2, 18.5, 18.6 and 18.7 exit 0. 18.1, 18.3 and 18.4 exit 1, and every line
+- **Dependencies** (`dependencies.py`): 18.2, 18.6 and 18.7 exit 0. 18.1, 18.3, 18.4 and 18.5 exit 1, and every line
   reported is a later Phase 18 unit using them, as declared (18.3 to 18.7 read through 18.1; 18.4 to 18.7 through
-  18.3; 18.5 draws with 18.4's `WO184.slot`).
+  18.3; 18.5 draws with 18.4's `WO184.slot`; 18.6 wraps 18.5's `OC185.findings`).
 - **The older phases' ROLLBACK.md files** now name Phase 18 where it builds on them: 17.5, 17.7, Phase 5 (Part J),
   Phase 11.2, 11.2.1 (look only), 11.2.2 and 12 (Part K), Feature 4.5.40 (Part I).
 - **Removal Chain Registry:** the seven units added after 17.14 (212 releases).
 
+## Found by rehearsing the device round (17 December 2026)
+
+`qa/build/rehearse.cjs` walks the checklist's steps on each preview's build and prints what the screen shows, so each
+check is worded from the screen. It found three defects, each fixed with a check that fails on the build before the
+fix and passes after:
+
+| Unit | What was wrong | Fix | Check |
+|---|---|---|---|
+| 18.3 | Applying a Hida Bushi said "6 outfit items added." though the outfit was placed: its +1 Stamina makes Apply School's recalculation write a status first, which used up the summary | only Apply School's own message takes the summary; the next Apply School clears it | `OP183-STATUS-AFTER-RECALC` |
+| 18.5 | A choice left for later in the wizard was not in the character check after Finish: the check had last been drawn while the wizard was open (when it leaves the line out) | the check is drawn again when the wizard closes (`CW112.close`, by property) | `OC185-AFTER-WIZARD` |
+| 18.6 | A character made before Phase 18 had two check lines for one outfit: "1 outfit choice still open" (Choose outfit) and "Your starting outfit is in Belongings as plain lines" (Sort my outfit), both able to choose the weapon | one reminder per thing (Release 15a's A01): while Sort my outfit is offered, its window holds the choice and 18.5's line waits | `SO186-ONE-REMINDER`, `SO186-THEN-THE-CHOICE` |
+
+## Older checks
+
+The first run of every older check (Phase 17's 17b flat suite runner, on the first build `057a6c30`): 8,282 of
+8,297. Fifteen failures, all wizard checks written before the Outfit step existed: Phase 11.2.1's (Part K) step list,
+six of Phase 11.2.2's (Part K) and eight of Release 15a A01's (Part H). Each is now conditional on unit 18.4, declared
+in 18.4's ROLLBACK.md and in the three phases' own: with 18.4 installed it expects the Outfit step; without it, exactly
+as before. Measured: each of the three harnesses passes in full on `451c53e4` and on stage 3 (no Outfit step):
+32/32, 52/52, 31/31. Two harnesses (Cycle 5's `sw-checks.js` and `notice-checks.js`) refused to run because the Phase 0
+tree was rebuilt during the run; they compare the sheet with the tree's build.
+
 ## Still to do
 
-1. Every older check on this build (Phase 17's flat suite runner, 8,371 checks): running.
+1. Every older check again, on the final build `451c53e4`.
 2. The device round: a preview branch and the checklist Doc in the standard style, on the owner's word to push.
 3. Qualification (every stage first time) and going live, on the owner's word.
 4. Release 18b.

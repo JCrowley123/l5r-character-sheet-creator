@@ -42,3 +42,7 @@ Four older checks read the "Still to choose" box at Review. Each now reads the b
 | Phase 11.2.4 `wizard5-harness.js` | `CW5-REVIEW-LISTS-OPEN` |
 
 Removing A01 does not require reverting them.
+
+## Phase 18 (Part H) dependency (17 December 2026)
+
+With unit 18.4 (The Outfit Step in the Wizard) installed, an outfit choice left open is one more open item on Review, named once as its own reminder ("Outfit: any 1 weapon") after the School's. Eight checks are conditional on it (six expectations in `qa/review-reminder-harness.js`, and `qa/wizard-drive.cjs` fills the Outfit step for the two complete-Review checks); without 18.4 each is exactly as before. Declared in 18.4's ROLLBACK.md, with the list.

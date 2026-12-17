@@ -80,6 +80,9 @@ async function fillStep(page) {
       for (const sel of document.querySelectorAll('#cw112Body select[id^="cw1123Pick"], #cw112Body select#cw1124Pick')) {
         const v = pick(sel); if (v) return ['#' + sel.id, v, '#' + sel.id.replace('Pick', 'Add')];
       }
+      // Phase 18 (Part H), unit 18.4, declared in its ROLLBACK.md: the Outfit step's choices, the first weapon each.
+      const outfit = document.querySelector('#cw112Body select.wo184-select');
+      if (outfit) { const o = [...outfit.options].find(o => o.value && o.value !== 'o:' && !o.disabled); if (o) return ['outfit', o.value]; }
       const kiho = document.getElementById('cw1122KihoPick');
       if (kiho && window.__L5R_TEST__.kihoEntitlement().freePicksLeft > 0) {
         const o = [...kiho.options].find(o => o.value && !o.disabled && /free pick/.test(o.textContent));
@@ -89,6 +92,7 @@ async function fillStep(page) {
     });
     if (!did) return;
     if (did[0] === 'lore') { await page.fill('#cw1122LoreSubject', 'History'); await page.click('#cw1122LoreSet'); }
+    else if (did[0] === 'outfit') await page.selectOption('#cw112Body select.wo184-select', did[1]);
     else {
       // Some Skills need a subject before Add enables; take the first option whose Add is enabled.
       const values = await page.evaluate(id => [...document.querySelector(id).options].filter(o => o.value && !o.disabled).map(o => o.value), did[0]);
@@ -110,7 +114,7 @@ async function toReview(page, complete) {
   for (let i = 0; i < 14; i++) {
     const t = await title(page);
     if (t === 'Review') return;
-    if (complete && ['Skills', 'Spells', 'Kiho'].includes(t)) await fillStep(page);
+    if (complete && ['Skills', 'Spells', 'Kiho', 'Outfit'].includes(t)) await fillStep(page);
     await next(page);
     // A step with a choice open asks once ("Leave for later"); the second Next leaves it.
     if ((await title(page)) === t) await next(page);

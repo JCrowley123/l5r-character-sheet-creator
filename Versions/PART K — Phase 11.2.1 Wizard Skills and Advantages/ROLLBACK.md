@@ -111,3 +111,5 @@ The independently removable layer in `Versions/PART K — Phase 11.2.5 School Ch
 ## Phase 18 (Part H), look only (17 December 2026)
 
 Units 18.4 and 18.5 of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` draw their outfit choice boxes with this phase's classes (`cw1121-slot`, `cw1121-select`, `cw1121-slot-label`) so they look like a Skill choice. Without this phase's stylesheet they still work, unstyled. Not a code dependency.
+
+Its harness's `CW1-STEPS-INSERTED` is conditional on unit 18.4 (the step list gains `outfit` just before `review` while 18.4 is installed; exactly as before without it), declared in 18.4's ROLLBACK.md.

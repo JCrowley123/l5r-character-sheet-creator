@@ -36,8 +36,8 @@ It adds no save field and no storage key. Its names: `OUTFIT_CHOICES_ENABLED`, `
 - 18.4 (`WO184.slot`) and 18.3 (`OP183`): without them this unit installs nothing.
 - Phase 5 (Part J), the character check (`CHARACTER_VALIDATOR_RULES`, `validationFinding`, `validateCharacter`, `renderValidationReport`): without it this unit installs nothing.
 - Phase 12 (Part K), Play and Manage modes (`MODES12.set`, `isPlay`): without it this unit installs nothing.
-- Phase 11.2 (Part K) (`CW112.isOpen`), soft.
+- Phase 11.2 (Part K) (`CW112.isOpen`, `CW112.close`), soft: without it there is no wizard to leave the line out for.
 
 **Who depends on this unit:**
 
-- None.
+- 18.6 (`SO186`) wraps `OC185.findings` by property, so the line waits while Sort my outfit is offered; without this unit 18.6 is unchanged.

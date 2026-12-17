@@ -279,6 +279,17 @@ SECTIONS['18.5'] = async (b, sheet, check) => {
   check('OC185-NOT-WHILE-WIZARD', wiz.out === 1 && wiz.during === 0, wiz);
   noErrors(check, 'OC185-NO-ERRORS', p);
   await c.close();
+  // The wizard finished with the choice left for later: the check names it at once, with no other change to the sheet
+  // (found in the device-round rehearsal, 17 December 2026: the check had been drawn while the wizard was open).
+  {
+    const {c, p} = await open(b, true, sheet);
+    const w = await F.wizardTo(p, 'P18 Kakita Aiko', 'Crane', 'Kakita', 'Kakita Bushi');
+    await F.wizardStep(p, w, 'Review'); await p.click('#cw112Next'); await wait(500);
+    await mode(p, 'management'); await tab(p, 'Identity');
+    const after = (await checkLines(p)).filter(t => /outfit choice/.test(t));
+    check('OC185-AFTER-WIZARD', after.length === 1 && /Kakita Bushi: 1 outfit choice still open/.test(after[0]) && /choose outfit$/i.test(after[0]), after);
+    await c.close();
+  }
 };
 
 // ---------------- 18.6 — Sort my outfit ----------------
@@ -290,6 +301,9 @@ SECTIONS['18.6'] = async (b, sheet, check) => {
     const line = (await checkLines(p)).filter(t => /plain lines/.test(t));
     check('SO186-CHECK-OFFERS', line.length === 1 && /Your starting outfit is in Belongings as plain lines/.test(line[0]) &&
       /Sort it: weapons into Weapons you own, armour into Armour you own, koku into Koku\./.test(line[0]) && /sort my outfit$/i.test(line[0]), line);
+    // One reminder: while Sort my outfit is offered, unit 18.5's "outfit choice still open" line waits.
+    const choiceLines = (await checkLines(p)).filter(t => /outfit choice/.test(t));
+    check('SO186-ONE-REMINDER', choiceLines.length === 0, choiceLines);
     await mode(p, 'play');
     const play = await T(p, () => document.querySelectorAll('.so186-open').length);
     await mode(p, 'management');
@@ -330,6 +344,17 @@ SECTIONS['18.6'] = async (b, sheet, check) => {
     check('SO186-ALREADY-OWNED-NOT-TWICE', /Move to Weapons you own as a Wakizashi/i.test(win[1]) && /Already owned: Katana\./.test(win[1]) &&
       same(names(s.weapons), ['Katana', 'Wakizashi']) && s.koku === '10' && s.items.some(i => i.name === 'Light Armor') && s.armour.owned.length === 0, {win, s});
     noErrors(check, 'SO186-LAPTOP-NO-ERRORS', p);
+    await c.close();
+  }
+  {
+    // Sorted with the choice left for later: the Sort line goes, and unit 18.5's line (when it is in) names the choice.
+    const {c, p} = await open(b, true, sheet, 'kakitaOld');
+    await mode(p, 'management'); await tab(p, 'Identity');
+    await p.click('.so186-open'); await p.waitForSelector('#so186Dialog[open]');
+    await p.click('#so186Done'); await wait(300);
+    const has185 = await T(p, () => !!(window.__L5R_TEST__.OC185 && window.__L5R_TEST__.OC185.installed));
+    const lines = (await checkLines(p)).filter(t => /plain lines|outfit choice/.test(t));
+    check('SO186-THEN-THE-CHOICE', has185 ? (lines.length === 1 && /Kakita Bushi: 1 outfit choice still open/.test(lines[0]) && /choose outfit$/i.test(lines[0])) : lines.length === 0, {has185, lines});
     await c.close();
   }
 };

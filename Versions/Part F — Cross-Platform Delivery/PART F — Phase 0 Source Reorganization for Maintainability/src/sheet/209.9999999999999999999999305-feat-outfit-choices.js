@@ -3,7 +3,8 @@
   // (17 December 2026, card 4): a choice left for later is named by the character check on Identity, and in Manage
   // mode its line has Choose outfit, which opens the wizard's own choice boxes (unit 18.4) in a window, as Phase
   // 11.2.5's (Part K) Choose School Skills does. In Play the line is there without the button. While the wizard is
-  // open the check leaves it out: the wizard's Review lists it already.
+  // open the check leaves it out: the wizard's Review lists it already. When the wizard closes (Finish or Leave), the
+  // check is drawn again, so the line is there at once (CW112.close, by property).
   // DEPENDS ON units 18.4 (WO184.slot) and 18.3 (OP183), on Phase 5's (Part J) check (CHARACTER_VALIDATOR_RULES,
   // validationFinding, renderValidationReport) and Phase 12's (Part K) modes (MODES12). Without them it installs
   // nothing.
@@ -100,11 +101,16 @@
     };
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
-      CHARACTER_VALIDATOR_RULES.push({id: 'outfit-choices', fn: api.findings});
+      // Looked up at each run, so a later unit can wrap OC185.findings by property (unit 18.6 does).
+      CHARACTER_VALIDATOR_RULES.push({id: 'outfit-choices', fn: function(){ return api.findings(); }});
       const previousReport = renderValidationReport;
       renderValidationReport = function(){ const result = previousReport.apply(this, arguments); api.decorate(); return result; };
       const previousSet = MODES12.set;
       MODES12.set = function(){ const result = previousSet.apply(this, arguments); if(MODES12.isPlay()) api.close(); api.decorate(); return result; };
+      if(typeof CW112 === 'object' && CW112 && typeof CW112.close === 'function'){
+        const previousClose = CW112.close;
+        CW112.close = function(){ const result = previousClose.apply(this, arguments); renderValidationReport(); return result; };
+      }
       document.body.classList.add('oc185-on');
       api.installed = true;
       return true;

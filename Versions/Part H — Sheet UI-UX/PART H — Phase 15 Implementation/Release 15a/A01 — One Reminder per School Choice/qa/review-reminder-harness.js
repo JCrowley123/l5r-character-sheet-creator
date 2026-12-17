@@ -12,6 +12,9 @@ const seen = {};
 const errors = [];
 const set = (id, ok, detail) => { seen[id] = ok === true; if (ok !== true) console.log('  detail ' + id + ': ' + JSON.stringify(detail === undefined ? ok : detail).slice(0, 600)); };
 const LORE = 'Skills: The subject of your School’s Lore';
+// Phase 18 (Part H), unit 18.4, declared in its ROLLBACK.md: with 18.4 installed an outfit choice left open is one
+// more open item, named once as its own reminder ("Outfit: <line>") after the School's; without 18.4 it is [].
+const outfitOpen = (page, line) => page.evaluate(l => (window.__L5R_TEST__.WO184 && window.__L5R_TEST__.WO184.installed) ? ['Outfit: ' + l] : [], line);
 const DONE = 'Every choice your School leaves to you is made.';
 
 // The Review as presented: cards (title, own list), A01 reminders, and the old box.
@@ -154,7 +157,8 @@ async function session(browser, opts, body) {
       await D.toReview(page, false);
       const r = await presented(page);
       const once = eachOnce(r);
-      set('MATSU-EACH-OPEN-ONCE', once.ok && r.box === null && r.reminders.length === 0 &&
+      const matsuOutfit = await outfitOpen(page, 'any 1 weapon');
+      set('MATSU-EACH-OPEN-ONCE', once.ok && r.box === null && JSON.stringify(r.reminders.map(x => x[0])) === JSON.stringify(matsuOutfit) &&
         r.titles.includes('Matsu Beastmaster [Bushi]: 1 free Skill choice still open'), {once, r});
     });
     await session(browser, {}, async page => {
@@ -178,26 +182,29 @@ async function session(browser, opts, body) {
       await D.toReview(page, false);
       const r = await presented(page);
       const kiho = await page.evaluate(() => window.__L5R_TEST__.kihoEntitlement().freePicksLeft);
-      const want = [LORE, 'Kiho: ' + kiho + ' free Kiho picks'];
+      const monkOutfit = await outfitOpen(page, 'Bo (or pair of jo)');
+      const want = [LORE, 'Kiho: ' + kiho + ' free Kiho picks'].concat(monkOutfit);
       set('MONK-UNIQUE-AS-CARDS', kiho > 1 && JSON.stringify(r.reminders) === JSON.stringify(want.map(w => [w, w + ' Still to choose. You can finish this on the sheet.'])), r.reminders);
       const once = eachOnce(r);
-      set('MONK-EACH-OPEN-ONCE', once.ok && r.box === null && r.open.length === 4, once);
+      set('MONK-EACH-OPEN-ONCE', once.ok && r.box === null && r.open.length === 4 + monkOutfit.length, once);
       const monkSkills = 'The Order of the Nameless Gift [Monk]: 2 free Skill choices still open';
-      set('MONK-REMINDERS-BESIDE-SCHOOL', JSON.stringify(r.order) === JSON.stringify([monkSkills, want[0], want[1], '40 XP unspent']), r.order);
+      set('MONK-REMINDERS-BESIDE-SCHOOL', JSON.stringify(r.order) === JSON.stringify([monkSkills].concat(want, ['40 XP unspent'])), r.order);
       set('MONK-NO-SIDEWAYS', await page.evaluate(() => { const v = document.getElementById('cw112View'); return v.scrollWidth <= v.clientWidth; }));
       await D.backTo(page, 'Kiho');
       await D.fillStep(page);
       await D.toReview(page, false);
       const r2 = await presented(page);
-      set('MONK-KIHO-CLEARS', JSON.stringify(r2.reminders.map(x => x[0])) === JSON.stringify([LORE]) && eachOnce(r2).ok && r2.box === null, r2.reminders);
+      set('MONK-KIHO-CLEARS', JSON.stringify(r2.reminders.map(x => x[0])) === JSON.stringify([LORE].concat(monkOutfit)) && eachOnce(r2).ok && r2.box === null, r2.reminders);
     });
     await session(browser, {}, async page => {
       await D.begin(page, 'monk');
       await D.overspend(page);
       await D.toReview(page, false);
       const r = await presented(page);
+      const monkOutfit = await outfitOpen(page, 'Bo (or pair of jo)');
       set('MONK-OVERSPENT', r.order[0] === 'Overspent by 32 XP' && r.order[1] === 'The Order of the Nameless Gift [Monk]: 2 free Skill choices still open' &&
-        r.order[2] === LORE && /^Kiho: \d+ free Kiho picks$/.test(r.order[3]) && r.order.length === 4 && eachOnce(r).ok, r.order);
+        r.order[2] === LORE && /^Kiho: \d+ free Kiho picks$/.test(r.order[3]) && JSON.stringify(r.order.slice(4)) === JSON.stringify(monkOutfit) &&
+        r.order.length === 4 + monkOutfit.length && eachOnce(r).ok, r.order);
     });
     await session(browser, {}, async page => {
       await D.begin(page, 'monk');

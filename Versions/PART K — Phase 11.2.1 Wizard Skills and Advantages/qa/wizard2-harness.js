@@ -111,6 +111,11 @@ async function fillSlots(page) {
   await page.click('#cw1121Slot1Add');
 }
 
+// Phase 18 (Part H), unit 18.4, declared in its ROLLBACK.md: with 18.4 installed the wizard has an Outfit step just
+// before Review, and an outfit choice left open is listed there as "Outfit: <line>". Without 18.4 the original
+// expectations apply unchanged.
+const wo184On = (page) => page.evaluate(() => !!(window.__L5R_TEST__.WO184 && window.__L5R_TEST__.WO184.installed));
+const withOutfit = (on, ids) => on ? ids.slice(0, -1).concat(['outfit', 'review']) : ids;
 async function main() {
   console.log('Wizard Skills and Advantages checks against: ' + SHEET);
   const browser = await chromium.launch();
@@ -119,7 +124,7 @@ async function main() {
       const {page} = await fresh(browser);
       check('CW1-ENABLED', await page.evaluate(() => window.__L5R_TEST__.WIZARD_SKILLS_ADV_ENABLED));
       check('CW1-STEPS-INSERTED', await page.evaluate(() => window.__L5R_TEST__.CW112.steps.map(s => s.id)),
-        ['name', 'clan', 'family', 'school', 'traits', 'skills', 'advantages', 'review']);
+        withOutfit(await wo184On(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'advantages', 'review']));
       await toSkills(page);
       check('CW1-SKILLS-STEP', await title(page), 'Skills');
       // Phase 5's validator recovers the same free choices by its own code.

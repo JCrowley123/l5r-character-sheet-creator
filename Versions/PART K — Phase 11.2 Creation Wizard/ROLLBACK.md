@@ -107,4 +107,4 @@ The independently removable layer in `Versions/PART K — Phase 11.2.5 School Ch
 
 ## Phase 18 (Part H) dependency (17 December 2026)
 
-Unit 18.4 (The Outfit Step in the Wizard) of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` pushes an Outfit step into `CW112.steps` just before Review, from outside, and reads `CW112.appliedSchool()` and `CW112.start`; units 18.5 and 18.6 read `CW112.isOpen()` softly. 18.4 installs nothing without this phase; remove it first (the removal chain registry does, newest first).
+Unit 18.4 (The Outfit Step in the Wizard) of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` pushes an Outfit step into `CW112.steps` just before Review, from outside, and reads `CW112.appliedSchool()` and `CW112.start`; units 18.5 and 18.6 read `CW112.isOpen()` softly, and 18.5 wraps `CW112.close` by property to draw the character check again when the wizard closes. 18.4 installs nothing without this phase; remove it first (the removal chain registry does, newest first).

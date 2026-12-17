@@ -7,6 +7,8 @@
   // the koku asks Add, or Already in my Koku (Add is picked when Koku is 0, Already when it is not); a choice can be
   // made there, from the wizard's own list, or left for later. Nothing moves until Done; Cancel
   // leaves everything as it was. What moves is recorded in unit 18.3's receipt, as Apply School's own moves are.
+  // One reminder per thing (Release 15a's A01): while Sort my outfit is offered, the window holds the outfit's choices
+  // too, so unit 18.5's "outfit choice still open" line waits until the outfit is sorted (OC185.findings, by property).
   // DEPENDS ON units 18.3 (OP183) and 18.1 (OR181), on Phase 5's (Part J) check and Phase 12's (Part K) modes. Without
   // them it installs nothing.
   const SORT_OUTFIT_ENABLED = true;
@@ -241,6 +243,10 @@
     api.install = function(){
       if(api.installed || !api.enabled()) return false;
       CHARACTER_VALIDATOR_RULES.push({id: 'outfit-sort', fn: api.findings});
+      if(typeof OC185 === 'object' && OC185 && typeof OC185.findings === 'function'){
+        const previousChoices = OC185.findings;
+        OC185.findings = function(){ return api.movable().length ? [] : previousChoices.apply(this, arguments); };
+      }
       const previousReport = renderValidationReport;
       renderValidationReport = function(){ const result = previousReport.apply(this, arguments); api.decorate(); return result; };
       const previousSet = MODES12.set;

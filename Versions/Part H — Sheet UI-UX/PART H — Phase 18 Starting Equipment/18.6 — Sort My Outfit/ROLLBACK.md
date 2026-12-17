@@ -37,6 +37,7 @@ It adds no save field and no storage key. Its names: `SORT_OUTFIT_ENABLED`, `SO1
 - 17.5 (`OE175.render`) and 17.7 (`AR177.state`), through 18.3.
 - Phase 5 (Part J), the character check, and Phase 12 (Part K), the modes, as 18.5.
 - Phase 11.2 (Part K) (`CW112.isOpen`), soft.
+- 18.5 (`OC185.findings`), soft: without it there is no choice line to hold back.
 
 **Who depends on this unit:**
 

@@ -86,6 +86,11 @@ const slotLabels = (page) => page.evaluate(() => [...document.querySelectorAll('
 const reviewReminders = (page) => page.evaluate(() => [...document.querySelectorAll('#cw1122Still li')].map(l => l.textContent)
   .concat([...document.querySelectorAll('#cw112Body .rr15-reminder strong')].map(s => s.textContent)));
 const a01On = (page) => page.evaluate(() => window.__L5R_TEST__.REVIEW_ONE_REMINDER_ENABLED === true);
+// Phase 18 (Part H), unit 18.4, declared in its ROLLBACK.md: with 18.4 installed the wizard has an Outfit step just
+// before Review, and an outfit choice left open is listed there as "Outfit: <line>". Without 18.4 the original
+// expectations apply unchanged.
+const wo184On = (page) => page.evaluate(() => !!(window.__L5R_TEST__.WO184 && window.__L5R_TEST__.WO184.installed));
+const withOutfit = (on, ids) => on ? ids.slice(0, -1).concat(['outfit', 'review']) : ids;
 async function next(page) {
   await page.waitForFunction(() => !document.getElementById('cw112Next').disabled);
   await page.click('#cw112Next');
@@ -154,7 +159,7 @@ async function main() {
       const {page} = await fresh(browser);
       check('CW2-ENABLED', await page.evaluate(() => window.__L5R_TEST__.WIZARD_FREE_CHOICES_ENABLED));
       await toKakitaSkills(page);
-      check('CW2-BUSHI-NO-EXTRA-STEPS', await stepIds(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'advantages', 'review']);
+      check('CW2-BUSHI-NO-EXTRA-STEPS', await stepIds(page), withOutfit(await wo184On(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'advantages', 'review']));
       check('CW2-KAKITA-SLOT', await slotLabels(page), ['Any one Bugei or High Skill']);
       // Oracle: the sheet's own Skill picker, its High, Bugei and Weapon groups, in its order. Not
       // Weapon (Low): Cannon, Firearms and Ninjutsu only when a choice also says Low (owner's ruling).
@@ -170,7 +175,7 @@ async function main() {
       check('CW2-NUDGE-SECOND-NEXT-LEAVES', await title(page), 'Advantages & Disadvantages');
       await toStep(page, 'Review');
       check('CW2-REVIEW-LISTS-OPEN', await reviewReminders(page),
-        (await a01On(page)) ? [] : ['Skills: Any one Bugei or High Skill']);
+        ((await a01On(page)) ? [] : ['Skills: Any one Bugei or High Skill']).concat((await wo184On(page)) ? ['Outfit: any 1 weapon'] : []));
       await backTo(page, 'Skills');
       check('CW2-NUDGE-RESETS', [await page.evaluate(() => !!document.getElementById('cw1122Open')), await nextText(page)], [false, 'Next ›']);
       await page.selectOption('#cw1121Slot0Pick', 'Spears');
@@ -178,6 +183,8 @@ async function main() {
       check('CW2-KAKITA-FILLED', (await skills(page)).find(r => r[0] === 'Spears'), ['Spears', '1', true]);
       await next(page);
       check('CW2-NO-NUDGE-WHEN-CHOSEN', await title(page), 'Advantages & Disadvantages');
+      // With 18.4, the outfit's own choice is made too, so that every choice the School leaves is made.
+      if (await wo184On(page)) { await toStep(page, 'Outfit'); await page.selectOption('#cw112Body .wo184-select', 'w:Katana'); }
       await toStep(page, 'Review');
       check('CW2-REVIEW-ALL-MADE', await page.evaluate(() => document.getElementById('cw1122Still').textContent),
         'Every choice your School leaves to you is made.');
@@ -245,7 +252,7 @@ async function main() {
     await scenario('spells', async () => {
       const {page} = await fresh(browser);
       await toIsawaSkills(page);
-      check('CW2-SHUGENJA-STEPS', await stepIds(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'spells', 'advantages', 'review']);
+      check('CW2-SHUGENJA-STEPS', await stepIds(page), withOutfit(await wo184On(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'spells', 'advantages', 'review']));
       await toStep(page, 'Spells');
       check('CW2-SPELLS-STEP', await title(page), 'Spells');
       check('CW2-SPELL-COUNT-NOT-GUESSED', await page.evaluate(() => /does not record how many spells your School starts with/.test(document.getElementById('cw112Body').textContent)));
@@ -286,7 +293,7 @@ async function main() {
     await scenario('monk', async () => {
       const {page} = await fresh(browser);
       await toMonkSkills(page);
-      check('CW2-MONK-STEPS', await stepIds(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'kiho', 'advantages', 'review']);
+      check('CW2-MONK-STEPS', await stepIds(page), withOutfit(await wo184On(page), ['name', 'clan', 'family', 'school', 'traits', 'skills', 'kiho', 'advantages', 'review']));
       check('CW2-MONK-TWO-SLOTS', await slotLabels(page),
         ['Any two Skills (1 of 2)', 'Any two Skills (2 of 2)', 'Your School teaches a Lore of your choice']);
       const loreRow = () => page.evaluate(() => { const tr = [...document.getElementById('skillsBody').rows].find(r => /^Lore(:|$)/.test(r.querySelector('.sk-name').value) && r.querySelector('.sk-school').checked);
@@ -325,7 +332,8 @@ async function main() {
       check('CW2-KIHO-REMOVED', await page.evaluate(() => window.__L5R_TEST__.kihoRows().length), 0);
       await toStep(page, 'Review');
       check('CW2-REVIEW-LISTS-KIHO', await reviewReminders(page),
-        ((await a01On(page)) ? [] : ['Skills: Any two Skills (1 of 2)', 'Skills: Any two Skills (2 of 2)']).concat(['Kiho: ' + before + ' free Kiho picks']));
+        ((await a01On(page)) ? [] : ['Skills: Any two Skills (1 of 2)', 'Skills: Any two Skills (2 of 2)']).concat(['Kiho: ' + before + ' free Kiho picks'])
+          .concat((await wo184On(page)) ? ['Outfit: Bo (or pair of jo)'] : []));
       // A different School: the named Lore row goes with the old School, as Apply School's own undo would.
       await backTo(page, 'School');
       await exactPick(page, 'The Temple of Kaimetsu-uo [Monk]');

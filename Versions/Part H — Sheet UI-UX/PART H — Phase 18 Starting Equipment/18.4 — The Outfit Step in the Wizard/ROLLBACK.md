@@ -41,3 +41,18 @@ It adds no save field and no storage key. Its names: `WIZARD_OUTFIT_ENABLED`, `W
 **Who depends on this unit:**
 
 - 18.5 (`OC185`) draws its boxes with `WO184.slot()`; it installs nothing without this unit.
+
+## Checks in other phases' harnesses made conditional on this unit (declared)
+
+Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WO184.installed`, or the Outfit step being
+there); if not, it runs exactly as before. None is relaxed. Measured on 17 December 2026: each harness passes in
+full both on the build with this unit and on stage 3 (units 18.1 to 18.3, no Outfit step).
+
+| Harness | Check | With this unit installed, the check requires |
+|---|---|---|
+| Phase 11.2.1 (Part K), `qa/wizard2-harness.js` | `CW1-STEPS-INSERTED` | the step list with `outfit` just before `review` |
+| Phase 11.2.2 (Part K), `qa/wizard3-harness.js` | `CW2-BUSHI-NO-EXTRA-STEPS`, `CW2-SHUGENJA-STEPS`, `CW2-MONK-STEPS` | each step list with `outfit` just before `review` |
+| Phase 11.2.2 (Part K), `qa/wizard3-harness.js` | `CW2-REVIEW-LISTS-OPEN`, `CW2-REVIEW-LISTS-KIHO` | Review's open choices end with the outfit's own ("Outfit: any 1 weapon"; the monk's "Outfit: Bo (or pair of jo)") |
+| Phase 11.2.2 (Part K), `qa/wizard3-harness.js` | `CW2-REVIEW-ALL-MADE` (the Kakita scenario) | the outfit's Katana is picked on the Outfit step too, so that every choice is made before Review says so |
+| Release 15a A01 (Part H), `qa/review-reminder-harness.js` | `MATSU-EACH-OPEN-ONCE`, `MONK-UNIQUE-AS-CARDS`, `MONK-EACH-OPEN-ONCE`, `MONK-REMINDERS-BESIDE-SCHOOL`, `MONK-KIHO-CLEARS`, `MONK-OVERSPENT` | the open outfit choice is one more open item, named once, as its own reminder after the School's |
+| Release 15a A01 (Part H), `qa/wizard-drive.cjs` | `MATSU-COMPLETE-DONE-LINE`, `MONK-COMPLETE-DONE-LINE` (filling every choice) | the driver fills the Outfit step as it fills Skills, Spells and Kiho, with the first weapon offered |
