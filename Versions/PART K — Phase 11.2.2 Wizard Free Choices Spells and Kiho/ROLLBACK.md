@@ -115,3 +115,7 @@ Missing Basic Schools (4.7.2) optionally wraps wizard Skill addition and free-ch
 ## Release 8b / SC8 dependency (1 November 2026)
 
 The independently removable layer in `Versions/PART K — Phase 11.2.5 School Choices from the Character Check/` uses this phase to complete starting School choices from Manage. Remove SC8 before removing this prerequisite, or explicitly sever its adapter first. SC8 has its own fragment, switch, seam, remover and tests; removing SC8 alone preserves this phase unchanged.
+
+## Phase 18 (Part H) dependency (17 December 2026)
+
+Unit 18.4 (The Outfit Step in the Wizard) of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` wraps `CW1122.openFor` and `CW1122.allOpen` by property (so Next asks once and Review lists an open Outfit choice) and calls `CW1122.openBox`. Soft: without this phase the Outfit step still works, without the reminder. Remove 18.4 first all the same (the removal chain registry does, newest first).

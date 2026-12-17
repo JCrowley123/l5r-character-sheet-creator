@@ -1,0 +1,13 @@
+/* ============ PART H PHASE 18.4 — THE OUTFIT STEP IN THE WIZARD ============ */
+/* Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.4: the wizard's Outfit step. Each choice uses the
+   Skills step's own box (.cw1121-slot); these rules add the Something else row, Leave for later and the list of where
+   the rest went. Every rule is under html body.wo184-on, so switching the unit off leaves nothing. */
+html body.wo184-on .wo184-list{list-style:none;margin:0 0 8px;padding:0}
+html body.wo184-on .wo184-list li{margin:4px 0;line-height:1.4}
+html body.wo184-on .wo184-other{display:flex;gap:8px;align-items:center;margin-top:6px}
+html body.wo184-on .wo184-other[hidden]{display:none}
+html body.wo184-on .wo184-other .wo184-other-name{flex:1 1 auto;min-width:0}
+html body.wo184-on .wo184-later,
+html body.wo184-on .wo184-again{margin-top:6px}
+html body.wo184-on .wo184-left .cw112-note{margin:4px 0}
+/* ============ END PART H PHASE 18.4 WO184 ============ */

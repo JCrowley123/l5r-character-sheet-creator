@@ -1,0 +1,91 @@
+# Phase 18 (Part H) — Starting Equipment
+
+Step 3.5 of the work order after Phase 15: the School's starting outfit goes where it belongs. From the owner's idea
+of 13 December 2026 (notes 1 to 6) and the step 3.5 design board, answered by the owner on 17 December 2026
+(`../PART H — Starting Equipment (Step 3.5)/README.md` has the board, every answer, the options weighed and the
+outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December 2026).
+
+## Status
+
+- **Release 18a (units 18.1 to 18.7): built 17 December 2026**, branch `claude/step3-5-starting-equipment-cdf32e`.
+  Own checks 82/82 on the full build and on each unit's own stage; removal chain byte-identical to the live build.
+  Not yet: the device round, qualification, going live (each on the owner's word).
+- **Release 18b (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built.
+
+## Units (release 18a)
+
+| Unit | Folder | Tag · switch | What the player sees | Checks |
+|---|---|---|---|---|
+| 18.1 | `18.1 — The Outfit Reader` | `OR181` · `OUTFIT_READER_ENABLED` | Nothing by itself: the reading every other unit uses (Daisho = Katana + Wakizashi, Knife = Tanto, Bow = Yumi with arrows counted, magari-yari = Yari, counts in Notes, pairs as two, armour with the book's numbers) | 16 |
+| 18.2 | `18.2 — Ashigaru and Riding Armour` | `AT182` · `MORE_ARMOUR_TYPES_ENABLED` | Armour you own's Type list: Light, Heavy, Ashigaru (+3/1), Riding (+4/4, counts as heavy), Other | 9 |
+| 18.3 | `18.3 — The Outfit Where It Belongs` | `OP183` · `OUTFIT_PLACED_ENABLED` | Apply School puts weapons in Weapons you own, armour in Armour you own, koku in Koku, zeni in Zeni; nothing equipped or worn; arrows as Belongings rows; another School takes it back | 15 |
+| 18.4 | `18.4 — The Outfit Step in the Wizard` | `WO184` · `WIZARD_OUTFIT_ENABLED` | The wizard's Outfit step, just before Review: what to choose, and what is already on the sheet | 19 |
+| 18.5 | `18.5 — Outfit Choices in the Check` | `OC185` · `OUTFIT_CHOICES_ENABLED` | A choice left for later in the character check, with Choose outfit in Manage | 7 |
+| 18.6 | `18.6 — Sort My Outfit` | `SO186` · `SORT_OUTFIT_ENABLED` | An older character: "Your starting outfit is in Belongings as plain lines", with Sort my outfit | 9 |
+| 18.7 | `18.7 — Ruined City Survivor Follows the Outfit` | `RS187` · `SURVIVOR_OUTFIT_ENABLED` | Ruined City Survivor's two lost lines taken wherever they went, and put back | 7 |
+
+Each unit's folder has its README (what the player sees, how it is built) and ROLLBACK.md (what it owns, how to
+remove it, its declared dependencies both ways).
+
+## How it is built
+
+One fragment per unit after Phase 17's last (`src/sheet/209.99999999999999999999993NN-feat-*.js`), three stylesheets
+(`src/css/1214-wizard-outfit.css`, `1215-outfit-choices.css`, `1216-sort-outfit.css`, every rule under its unit's body
+class), and one guarded seam block per unit in `src/sheet/210-test-seam-and-init.js`. No trunk line is edited:
+everything hooks by property (`saveSchoolApplied`, `revertSchoolApplied`, `setStatus`, `applyData`,
+`resetToBaseline`; 17.7's `AR177`; the wizard's `CW112.steps`, `CW1122.openFor`/`allOpen`; Phase 5's check;
+`MODES12.set`; 4.5.40's `SUPP4540`). One save field, `f_outfit183` (18.3's receipt of what moved, so another School
+takes back exactly that); everything else is the sheet's own rows and numbers.
+
+The owner's answers as built: nothing equipped or worn (card 6: the wizard says "Light Armor", not "worn"; Sort's
+tick says "Move to Armour you own"; 18.3 takes off armour 17.7's `put` would have worn); Daisho as two swords;
+koku and zeni into the money boxes, remembered; Knife a Tanto; Bow a Yumi with arrows counted (as Belongings arrow
+rows); counts in Notes, pairs as two; a magari-yari as a Yari; "any 1 weapon" every weapon but Unarmed, and
+Something else…; two new armour types; older characters offered Sort from the check; Ruined City Survivor every
+outfit line.
+
+## Tooling (`qa/build/`)
+
+| File | What it does |
+|---|---|
+| `units.py` | The units (ids, tags, switches, files); `apply` adds a unit to the manifest and seam, rebuilds, pins the build and records the stage; `rebuild` after an edit. |
+| `chain.py` | Copies the Phase 0 tree to a scratch folder and removes the units newest first, each with its own `qa/remove-phase.py`; the last rebuild must be byte-identical to the live build. Writes `stages.json`. |
+| `stages-check.py` | Runs each unit's own harness on its own stage (units 18.1 to 18.n), in a scratch copy. |
+| `dependencies.py` | Phase 0's `qa/feature-dependencies.py` for each unit, with the names its ROLLBACK.md lists. |
+| `make_removers.py`, `make_unitdocs.py` | Write each unit's `qa/remove-phase.py` (from Release 15b B13's) and its README/ROLLBACK. |
+| `harness-core.cjs`, `lib.cjs`, `flow.cjs` | The checks (one section per unit), opening the sheet, and the player's own flows (Clan & School pickers, the wizard). |
+| `kakita-old.json`, `make-fixture.cjs` | The older-save fixture: a Kakita Bushi made by hand on the live sheet (bc6fff00) before Phase 18. |
+| `probe-reader.cjs` → `reader.json` | Every School's outfit as the reader reads it. `probe-wizard.cjs`, `probe-check.cjs`, `probe-sort.cjs` take look screenshots. |
+
+## Measured at build (17 December 2026)
+
+- **Own checks:** 82/82 on the full build `057a6c30` (18,281,373 bytes): 18.1 16, 18.2 9, 18.3 15, 18.4 19, 18.5 7,
+  18.6 9, 18.7 7. **Stages:** each unit's checks pass on its own stage, without the units after it (`stages-check.py`:
+  STAGES PASSED).
+- **Removal chain** (`chain.py`), newest first, every rebuild verified byte-identical to its sources:
+
+  | Stage | After | SHA-256 | Bytes |
+  |---|---|---|---|
+  | 0 | Phase 17 (release 17b) as live | `bc6fff00…68ebdf` | 18,211,009 |
+  | 1 | 18.1 | `b6454220…` | 18,222,322 |
+  | 2 | 18.2 | `1b4b129d…` | 18,226,686 |
+  | 3 | 18.3 | `74510052…` | 18,239,691 |
+  | 4 | 18.4 | `fd5d6d9e…` | 18,251,180 |
+  | 5 | 18.5 | `e3551987…` | 18,258,561 |
+  | 6 | 18.6 | `498ff9d5…` | 18,274,015 |
+  | 7 | 18.7 | `057a6c30…` | 18,281,373 |
+
+  Removing all seven gives `bc6fff00`, byte-identical to the live build.
+- **Dependencies** (`dependencies.py`): 18.2, 18.5, 18.6 and 18.7 exit 0. 18.1, 18.3 and 18.4 exit 1, and every line
+  reported is a later Phase 18 unit using them, as declared (18.3 to 18.7 read through 18.1; 18.4 to 18.7 through
+  18.3; 18.5 draws with 18.4's `WO184.slot`).
+- **The older phases' ROLLBACK.md files** now name Phase 18 where it builds on them: 17.5, 17.7, Phase 5 (Part J),
+  Phase 11.2, 11.2.1 (look only), 11.2.2 and 12 (Part K), Feature 4.5.40 (Part I).
+- **Removal Chain Registry:** the seven units added after 17.14 (212 releases).
+
+## Still to do
+
+1. Every older check on this build (Phase 17's flat suite runner, 8,371 checks): running.
+2. The device round: a preview branch and the checklist Doc in the standard style, on the owner's word to push.
+3. Qualification (every stage first time) and going live, on the owner's word.
+4. Release 18b.

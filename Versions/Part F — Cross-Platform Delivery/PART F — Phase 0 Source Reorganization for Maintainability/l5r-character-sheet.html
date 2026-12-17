@@ -10313,6 +10313,56 @@ html body.fk1714-on .fk1714-x {
   }
 }
 
+/* ============ PART H PHASE 18.4 — THE OUTFIT STEP IN THE WIZARD ============ */
+/* Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.4: the wizard's Outfit step. Each choice uses the
+   Skills step's own box (.cw1121-slot); these rules add the Something else row, Leave for later and the list of where
+   the rest went. Every rule is under html body.wo184-on, so switching the unit off leaves nothing. */
+html body.wo184-on .wo184-list{list-style:none;margin:0 0 8px;padding:0}
+html body.wo184-on .wo184-list li{margin:4px 0;line-height:1.4}
+html body.wo184-on .wo184-other{display:flex;gap:8px;align-items:center;margin-top:6px}
+html body.wo184-on .wo184-other[hidden]{display:none}
+html body.wo184-on .wo184-other .wo184-other-name{flex:1 1 auto;min-width:0}
+html body.wo184-on .wo184-later,
+html body.wo184-on .wo184-again{margin-top:6px}
+html body.wo184-on .wo184-left .cw112-note{margin:4px 0}
+/* ============ END PART H PHASE 18.4 WO184 ============ */
+
+/* ============ PART H PHASE 18.5 — OUTFIT CHOICES IN THE CHECK ============ */
+/* Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.5: the Choose outfit button on the character check's
+   line and its window, drawn as Phase 11.2.5's (Part K) School choice window is (the same numbers, its own rules).
+   Every rule is under html body.oc185-on. */
+html body.oc185-on .oc185-dialog{box-sizing:border-box;width:min(42rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 2rem);padding:1rem;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--card);overflow:auto}
+html body.oc185-on .oc185-dialog::backdrop{background:rgb(0 0 0 / 65%)}
+html body.oc185-on .oc185-dialog h2{margin-top:0;font-size:1.2rem}
+html body.oc185-on .oc185-dialog select,
+html body.oc185-on .oc185-dialog input{max-width:100%;min-width:0}
+html body.oc185-on .oc185-dialog button,
+html body.oc185-on .oc185-open{min-height:44px}
+html body.oc185-on .oc185-open{display:block;margin-top:.5rem}
+html body.oc185-on #oc185Done{margin-top:1rem}
+html body.oc185-on .oc185-dialog [hidden]{display:none !important}
+/* ============ END PART H PHASE 18.5 OC185 ============ */
+
+/* ============ PART H PHASE 18.6 — SORT MY OUTFIT ============ */
+/* Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.6: the Sort my outfit button on the character
+   check's line and its window, drawn as unit 18.5's Choose outfit window is (the same numbers, its own rules). Every
+   rule is under html body.so186-on. */
+html body.so186-on .so186-dialog{box-sizing:border-box;width:min(42rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 2rem);padding:1rem;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--card);overflow:auto}
+html body.so186-on .so186-dialog::backdrop{background:rgb(0 0 0 / 65%)}
+html body.so186-on .so186-dialog h2{margin-top:0;font-size:1.2rem}
+html body.so186-on .so186-dialog select,
+html body.so186-on .so186-dialog input[type=text]{max-width:100%;min-width:0}
+html body.so186-on .so186-dialog .so186-other{display:block;width:100%;box-sizing:border-box;margin-top:6px}
+html body.so186-on .so186-dialog .so186-other[hidden]{display:none}
+html body.so186-on .so186-dialog button,
+html body.so186-on .so186-open{min-height:44px}
+html body.so186-on .so186-open{display:block;margin-top:.5rem}
+html body.so186-on .so186-dialog .so186-tick{display:flex;align-items:center;gap:6px;min-height:44px;line-height:1.3}
+html body.so186-on .so186-dialog .so186-tick input{width:20px;height:20px;flex:0 0 auto;margin:0}
+html body.so186-on .so186-dialog .so186-have{margin:4px 0}
+html body.so186-on .so186-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:1rem}
+/* ============ END PART H PHASE 18.6 SO186 ============ */
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -67806,6 +67856,1250 @@ return fontkitCache=module.exports;}
   if(FIGHT_KEPT_ENABLED) FK1714.install();
   // ============ END PART H PHASE 17.14 FK1714 ============
 
+  // ============ PART H PHASE 18.1 — THE OUTFIT READER ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.1, from the owner's answers to the step 3.5 board
+  // (17 December 2026, cards 7 and 9 to 12, 14): one reader turns a School's outfit into what it holds.
+  //   A line is a weapon (or two), armour, koku, zeni, a choice, or a belonging. The readings the owner chose:
+  //   a Daisho is a Katana and a Wakizashi; "Knife" is a Tanto; "Bow" is a Yumi, and its "20 arrows" are counted as
+  //   Willow Leaf arrows; a count ("ten nage-yari", "6 Shuriken") is one weapon with the count in its Notes; a pair
+  //   ("pair of jo", "2 Knives") is two weapons; "spear (magari-yari)" is a Yari named Magari-yari; Ashigaru Armor is
+  //   +3 Armor TN, Reduction 1 and Riding Armor +4, Reduction 4 (Core p.198).
+  //   A choice is "X or Y", a kind ("any Spear", "Heavy Weapon or Polearm"), "any 1 weapon" (every weapon of the
+  //   + Add Weapon list but Unarmed, by Skill, and "Something else…"), or "any 2 weapons" (two such picks).
+  // Nothing here changes the sheet: it reads. Unit 18.3 puts what it reads where it belongs.
+  const OUTFIT_READER_ENABLED = true;
+
+  const OR181 = (function(){
+    const api = {installed: false};
+    api.NOTE = 'Starting outfit';
+    // The book's numbers for the four armours an outfit names (Core p.198). Light and Heavy match unit 17.7's types.
+    api.ARMOUR = {
+      Light: {tn: 5, red: 3}, Heavy: {tn: 10, red: 5}, Ashigaru: {tn: 3, red: 1}, Riding: {tn: 4, red: 4}
+    };
+    api.ARROW = 'Willow Leaf';
+    const WORDS = {one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twenty: 20};
+    // Kinds of weapon an outfit names, to the + Add Weapon list's Skills.
+    const KINDS = [
+      [/^heavy( weapons?)?$/i, 'Heavy Weapons'], [/^polearms?$/i, 'Polearms'], [/^spears?$/i, 'Spears']
+    ];
+    api.enabled = function(){
+      return OUTFIT_READER_ENABLED === true && typeof WEAPON_LIBRARY !== 'undefined' && Array.isArray(WEAPON_LIBRARY);
+    };
+    const clean = function(s){ return String(s || '').replace(/\s+/g, ' ').trim(); };
+    const low = function(s){ return clean(s).toLowerCase(); };
+    const lib = function(name){
+      const n = low(name);
+      return WEAPON_LIBRARY.find(function(w){ return low(w.name) === n; }) || null;
+    };
+    api.weaponLib = lib;
+    // Commas outside brackets split a School's outfit into lines.
+    api.split = function(outfit){
+      const out = [];
+      let depth = 0, cur = '';
+      String(outfit || '').split('').forEach(function(ch){
+        if(ch === '(') depth++;
+        if(ch === ')') depth = Math.max(0, depth - 1);
+        if(ch === ',' && depth === 0){ if(clean(cur)) out.push(clean(cur)); cur = ''; }
+        else cur += ch;
+      });
+      if(clean(cur)) out.push(clean(cur));
+      return out;
+    };
+    const count = function(s){
+      const m = /^(\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty)\s+(.+)$/i.exec(clean(s));
+      if(!m) return null;
+      const n = /^\d+$/.test(m[1]) ? parseInt(m[1], 10) : WORDS[m[1].toLowerCase()];
+      return {n: n, rest: m[2]};
+    };
+    const weapon = function(name, notes, label){
+      const w = lib(name);
+      return w ? {key: w.name, name: label || w.name, notes: notes || ''} : null;
+    };
+    // One weapon name as an outfit writes it, to the library's.
+    const named = function(s){
+      s = clean(s);
+      if(/^knife$|^knives$/i.test(s)) return 'Tanto';
+      if(/^bows?$/i.test(s)) return 'Yumi';
+      if(/^war fans?$/i.test(s)) return 'War Fan (Tessen)';
+      const w = lib(s) || (/s$/i.test(s) ? lib(s.slice(0, -1)) : null);
+      return w ? w.name : '';
+    };
+    // A line that is one weapon, a pair, a count, a Daisho or a bow with arrows: {weapons:[...], arrows:n} or null.
+    api.weapons = function(line){
+      let s = clean(line);
+      if(/^daisho$/i.test(s)) return {weapons: [weapon('Katana'), weapon('Wakizashi')], arrows: 0};
+      if(/^spear \(magari-yari\)$/i.test(s)) return {weapons: [weapon('Yari', '', 'Magari-yari')], arrows: 0};
+      let arrows = 0;
+      const bow = /^bow\s*(?:\(?\s*(?:with|and)\s+(\d+|twenty)\s+arrows\s*\)?)?$/i.exec(s);
+      if(bow){
+        if(bow[1]) arrows = /^\d+$/.test(bow[1]) ? parseInt(bow[1], 10) : WORDS[bow[1].toLowerCase()];
+        return {weapons: [weapon('Yumi')], arrows: arrows};
+      }
+      const pair = /^(?:a\s+)?pair of\s+(.+)$/i.exec(s);
+      if(pair){
+        const n = named(pair[1]);
+        return n ? {weapons: [weapon(n), weapon(n)], arrows: 0} : null;
+      }
+      const c = count(s);
+      if(c){
+        const n = named(c.rest);
+        if(!n) return null;
+        if(c.n === 2 && /knives|knife/i.test(c.rest)) return {weapons: [weapon(n), weapon(n)], arrows: 0};
+        if(c.n === 1) return {weapons: [weapon(n)], arrows: 0};
+        return {weapons: [weapon(n, c.n + ' carried')], arrows: 0};
+      }
+      const n = named(s);
+      return n ? {weapons: [weapon(n)], arrows: 0} : null;
+    };
+    const armourName = function(type){ return type + ' Armor'; };
+    api.armour = function(type){
+      const t = api.ARMOUR[type];
+      return t ? {name: armourName(type), type: type, tn: t.tn, red: t.red} : null;
+    };
+    const titled = function(w){ return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase(); };
+    const kindOf = function(s){
+      s = clean(s).replace(/^(?:any\s+)?(?:one\s+|1\s+)?(?:other\s+)?/i, '');
+      for(let i = 0; i < KINDS.length; i++) if(KINDS[i][0].test(s)) return KINDS[i][1];
+      return '';
+    };
+    // A choice: {count, skills (null: every weapon; [] none), other (Something else…), fixed: [{label, weapons, arrows}]}.
+    const choice = function(n, skills, other, fixed){ return {count: n, skills: skills, other: !!other, fixed: fixed || []}; };
+    const option = function(label, read){ return {label: label, weapons: read.weapons, arrows: read.arrows || 0}; };
+    api.choice = function(line){
+      const s = clean(line).replace(/\s*\(\d of \d\)$/, '');
+      if(/^any (1|one) weapon$/i.test(s)) return choice(1, null, true);
+      let m = /^any (?:1|one) weapon \((?:or )?(?:2|two|pair of) knives\)$/i.exec(s);
+      if(m) return choice(1, null, true, [option('Two Knives (Tanto)', api.weapons('pair of Knives'))]);
+      if(/^any (2|two) weapons$|^two other weapons$/i.test(s)) return choice(2, null, true);
+      // "any Spear", "any one spear or polearm", "any Heavy Weapon or Polearm", "any Heavy or Polearm"
+      m = /^any\s+(.+)$/i.exec(s);
+      if(m){
+        const kinds = m[1].split(/\s+or\s+/i).map(kindOf);
+        if(kinds.length && kinds.every(Boolean)) return choice(1, kinds, false);
+      }
+      // "X or Y" and "X (or Y)": each side is a kind, a weapon (or two), or a bow with arrows.
+      const alt = /^(.+?)\s*\(or\s+(.+)\)$/i.exec(s) || /^(.+?)\s+or\s+(.+)$/i.exec(s);
+      if(!alt || /armou?r/i.test(s)) return null;
+      const sides = [alt[1], alt[2]];
+      const c = count(sides[0]);
+      if(c && !count(sides[1])) sides[1] = c.n + ' ' + sides[1];
+      const skills = [], fixed = [];
+      for(let i = 0; i < sides.length; i++){
+        const k = kindOf(sides[i]);
+        if(k){ skills.push(k); continue; }
+        const r = api.weapons(sides[i]);
+        if(!r) return null;
+        fixed.push(option(r.weapons.length === 2 && r.weapons[0].key === r.weapons[1].key ? 'Two ' + r.weapons[0].name + (r.weapons[0].name === 'Tanto' ? ' (Knives)' : '') :
+          r.weapons.map(function(w){ return w.name; }).join(' and ') + (r.arrows ? ' with ' + r.arrows + ' arrows' : '') +
+          (r.weapons[0].notes ? ' (' + r.weapons[0].notes + ')' : ''), r));
+      }
+      return choice(1, skills.length ? skills : [], false, fixed);
+    };
+    // One line: {line, kind: 'koku'|'zeni'|'weapons'|'armour'|'choice'|'item', ...}.
+    api.read = function(line){
+      const s = clean(line);
+      const out = {line: s, kind: 'item'};
+      if(!s) return out;
+      let m = /^(\d+(?:\.\d+)?)\s*koku$/i.exec(s);
+      if(m) return Object.assign(out, {kind: 'koku', n: Number(m[1])});
+      m = /^(\d+)\s*zeni$/i.exec(s);
+      if(m) return Object.assign(out, {kind: 'zeni', n: Number(m[1])});
+      if(/\barmou?r\b/i.test(s)){
+        const types = (s.match(/\b(light|heavy|ashigaru|riding)\b/gi) || []).map(titled);
+        if(types.length === 1) return Object.assign(out, {kind: 'armour', armour: api.armour(types[0])});
+        if(types.length > 1){
+          return Object.assign(out, {kind: 'choice', choice: choice(1, [], false, types.map(function(t){
+            return {label: armourName(t), weapons: [], arrows: 0, armour: api.armour(t)};
+          }))});
+        }
+        return out;
+      }
+      const c = api.choice(s);
+      if(c) return Object.assign(out, {kind: 'choice', choice: c});
+      const w = api.weapons(s);
+      if(w) return Object.assign(out, {kind: 'weapons', weapons: w.weapons, arrows: w.arrows});
+      return out;
+    };
+    api.readOutfit = function(outfit){ return api.split(outfit).map(api.read); };
+    // The weapons a choice offers, by Skill in the + Add Weapon list's order: [{skill, weapons:[name]}].
+    api.pool = function(ch){
+      if(!ch || (Array.isArray(ch.skills) && !ch.skills.length)) return [];
+      const order = (typeof WEAPON_SKILL_ORDER !== 'undefined' && Array.isArray(WEAPON_SKILL_ORDER)) ? WEAPON_SKILL_ORDER.slice() : [];
+      WEAPON_LIBRARY.forEach(function(w){ if(order.indexOf(w.skill) < 0) order.push(w.skill); });
+      return order.filter(function(skill){ return !ch.skills || ch.skills.indexOf(skill) >= 0; }).map(function(skill){
+        return {skill: skill, weapons: WEAPON_LIBRARY.filter(function(w){ return w.skill === skill && !/^unarmed$/i.test(w.name); })
+          .map(function(w){ return w.name; })};
+      }).filter(function(g){ return g.weapons.length; });
+    };
+    // What one pick gives: 'f:<i>' a fixed option, 'w:<name>' a weapon from the pool, 'o:<text>' something else.
+    api.pick = function(ch, value){
+      value = String(value || '');
+      if(value.indexOf('f:') === 0){
+        const f = ch.fixed[parseInt(value.slice(2), 10)];
+        return f ? {weapons: f.weapons.slice(), arrows: f.arrows || 0, armour: f.armour || null, label: f.label} : null;
+      }
+      if(value.indexOf('w:') === 0){
+        const w = weapon(value.slice(2));
+        const ok = w && api.pool(ch).some(function(g){ return g.weapons.indexOf(w.key) >= 0; });
+        return ok ? {weapons: [w], arrows: 0, armour: null, label: w.name} : null;
+      }
+      if(value.indexOf('o:') === 0 && ch.other){
+        const name = clean(value.slice(2));
+        if(!name) return null;
+        const w = lib(name);
+        return {weapons: [w ? {key: w.name, name: w.name, notes: ''} : {key: '', name: name, notes: ''}], arrows: 0, armour: null, label: name};
+      }
+      return null;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(OUTFIT_READER_ENABLED) OR181.install();
+  // ============ END PART H PHASE 18.1 OR181 ============
+
+  // ============ PART H PHASE 18.2 — ASHIGARU AND RIDING ARMOUR ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.2, from the owner's answer to the step 3.5 board
+  // (17 December 2026, card 14: two new types): Ashigaru and Riding armour join unit 17.7's Light, Heavy and Other, with
+  // the book's numbers (Core p.198), and the sheet applies them as it applies Light and Heavy.
+  //   Ashigaru Armor: +3 Armor TN, Reduction 1, no TN rule.
+  //   Riding Armor: +4 Armor TN, Reduction 4; it counts as heavy armour, so Agility and Reflexes Skill rolls are TN +5
+  //   (unit 17.7's Heavy rule, under its own name). Its +12 on horseback, and the TN rule lifted when mounted, wait
+  //   for mounted combat (FT-54): the sheet has no mount.
+  // Added to 17.7 from outside, by property: its TYPES table, typeOf (a 3/1 or 4/4 armour typed into the Armor & TN
+  // fields reads as these), modifiers (the Riding rule) and the Edit window's Type list.
+  // DEPENDS ON unit 17.7 (AR177). Without 17.7 it installs nothing.
+  const MORE_ARMOUR_TYPES_ENABLED = true;
+
+  const AT182 = (function(){
+    const api = {installed: false};
+    api.TYPES = {
+      Ashigaru: {tn: 3, red: 1, rule: ''},
+      Riding: {tn: 4, red: 4, rule: 'counts as heavy armour: Agility and Reflexes Skill rolls TN +5'}
+    };
+    api.enabled = function(){
+      return MORE_ARMOUR_TYPES_ENABLED === true && typeof AR177 === 'object' && !!AR177 && AR177.installed === true &&
+        !!AR177.TYPES;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      Object.keys(api.TYPES).forEach(function(k){ AR177.TYPES[k] = api.TYPES[k]; });
+      const previousTypeOf = AR177.typeOf;
+      AR177.typeOf = function(tn, red){
+        const t = previousTypeOf.apply(this, arguments);
+        if(t !== 'Other') return t;
+        const n = parseInt(tn, 10), r = parseInt(red, 10);
+        if(n === 3 && r === 1) return 'Ashigaru';
+        if(n === 4 && r === 4) return 'Riding';
+        return t;
+      };
+      const previousModifiers = AR177.modifiers;
+      AR177.modifiers = function(context){
+        const out = previousModifiers.apply(this, arguments) || [];
+        const a = AR177.worn();
+        if(!a || a.type !== 'Riding' || !context || typeof ROLL_KINDS !== 'object' || !ROLL_KINDS) return out;
+        if(context.kind === ROLL_KINDS.DAMAGE) return out;
+        if((context.kind === ROLL_KINDS.SKILL || context.kind === ROLL_KINDS.ATTACK) &&
+           /^(agility|reflexes)$/i.test(String(context.traitName || '').trim())){
+          out.push({source: 'adv-config', label: 'Riding armour', rolledDelta: 0, keptDelta: 0, totalDelta: -5,
+            note: String(context.traitName).trim() + ' Skill roll (TN +5)'});
+        }
+        return out;
+      };
+      // The Edit window builds its Type list from three fixed names: the two new ones go before Other.
+      const previousEdit = AR177.edit;
+      AR177.edit = function(i){
+        const result = previousEdit.apply(this, arguments);
+        const body = document.getElementById('stanceInfoBody');
+        const type = body && body.querySelector('select.ar177-type');
+        if(type && !type.querySelector('option[value="Ashigaru"]')){
+          const other = type.querySelector('option[value="Other"]');
+          ['Ashigaru', 'Riding'].forEach(function(t){
+            const o = document.createElement('option');
+            o.value = t; o.textContent = t;
+            type.insertBefore(o, other);
+          });
+          const a = i >= 0 ? AR177.state.owned[i] : null;
+          if(a && api.TYPES[a.type]){ type.value = a.type; type.dispatchEvent(new Event('change')); }
+          Array.from(body.childNodes).forEach(function(n){
+            if(n.nodeType === 3 && /^Light and Heavy use/.test(n.data)) n.data = n.data.replace(/^Light and Heavy use/, 'Light, Heavy, Ashigaru and Riding use');
+          });
+        }
+        return result;
+      };
+      api.installed = true;
+      AR177.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(MORE_ARMOUR_TYPES_ENABLED) AT182.install();
+  // ============ END PART H PHASE 18.2 AT182 ============
+
+  // ============ PART H PHASE 18.3 — THE OUTFIT WHERE IT BELONGS ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.3, from the owner's answers to the step 3.5 board
+  // (17 December 2026, cards 5 to 8): Apply School puts the outfit where it belongs.
+  //   Weapons go into Weapons you own (a Daisho as a Katana and a Wakizashi), armour into Armour you own, the koku
+  //   into Koku and a temple's zeni into Zeni. Card 6, the owner's answer: NOTHING is equipped or worn; the player
+  //   equips and wears on Equipped, as for any weapon added since unit 17.5's revision 1.
+  //   A bow's arrows are Belongings rows ("Arrow — Willow Leaf", the sheet's own arrow rows, Feature 6 (Part C)).
+  //   Clothing, packs, tools and mounts stay in Belongings as "Starting outfit" lines, as before. A line with a choice
+  //   ("any 1 weapon", "Light or Heavy Armor") also stays there until it is chosen (units 18.4 to 18.6 choose it);
+  //   "any 2 weapons" becomes two lines, one pick each.
+  //   Apply School's own status line then says where the outfit went, in place of its "N outfit items added".
+  //   What moved is kept in a receipt (hidden field f_outfit183), so applying another School takes back exactly that:
+  //   the weapons and armour it added, and its koku and zeni (never below 0). The School's own undo still removes its
+  //   Belongings lines, as before.
+  // Hooks, by property: saveSchoolApplied (Apply School's last step, so the outfit's rows are on the sheet),
+  // revertSchoolApplied (the next Apply School's first), setStatus (its message, once, right after), applyData and
+  // resetToBaseline for the receipt.
+  // DEPENDS ON units 18.1 (OR181), 17.5 (OE175) and 17.7 (AR177). Without any of them it installs nothing and Apply
+  // School works as before.
+  const OUTFIT_PLACED_ENABLED = true;
+
+  const OP183 = (function(){
+    const api = {installed: false, FIELD: 'f_outfit183'};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return OUTFIT_PLACED_ENABLED === true && typeof OR181 === 'object' && !!OR181 && OR181.installed === true &&
+        typeof OE175 === 'object' && !!OE175 && OE175.installed === true && typeof AR177 === 'object' && !!AR177 &&
+        AR177.installed === true && typeof makeWeaponRow === 'function' && typeof makeEquipRow === 'function' &&
+        typeof saveSchoolApplied === 'function' && typeof revertSchoolApplied === 'function' &&
+        typeof getSchoolApplied === 'function' && !!$('f_koku') && !!$('weaponsBody') && !!$('equipBody');
+    };
+    const num = function(v){ const n = Number(v); return Number.isFinite(n) ? n : 0; };
+    // ---- The receipt ----
+    api.field = function(){ return $(api.FIELD); };
+    api.receipt = function(){
+      const f = api.field();
+      let r = null;
+      try { r = f && f.value ? JSON.parse(f.value) : null; } catch(e){ r = null; }
+      return r && r.v === 1 && typeof r.school === 'string' && Array.isArray(r.lines) ? r : null;
+    };
+    api.saveReceipt = function(r){
+      const f = api.field();
+      if(f) f.value = r && r.lines && r.lines.length ? JSON.stringify(r) : '';
+    };
+    api.school = function(){
+      const rec = getSchoolApplied();
+      return rec && rec.school ? rec.school : '';
+    };
+    // ---- Moving things ----
+    api.money = function(id, n){
+      const f = $(id);
+      if(!f || !n) return 0;
+      const before = num(f.value);
+      const after = Math.max(0, before + n);
+      f.value = String(after);
+      return after - before;
+    };
+    api.addWeapon = function(w){
+      const lib = w.key ? OR181.weaponLib(w.key) : null;
+      const notes = [w.notes, lib && lib.notes].filter(Boolean).join(' · ');
+      const data = lib ? {key: lib.name, name: w.name || lib.name, skill: lib.skill, size: lib.size,
+        keywords: (lib.keywords || []).join(', '), notes: notes, roll: '', dmg: '', manualAttack: false, manualDamage: false, equipped: false}
+        : {key: '', name: w.name, notes: notes, equipped: false};
+      const tr = makeWeaponRow(data);
+      tr.dataset.oe175 = '0';
+      tr.dataset.op183 = '1';
+      $('weaponsBody').appendChild(tr);
+      return tr;
+    };
+    api.removeWeapon = function(w){
+      const rows = Array.from(document.querySelectorAll('#weaponsBody tr')).filter(function(tr){
+        const n = tr.querySelector('.wp-name');
+        return n && n.value.trim() === w.name;
+      });
+      const tr = rows.find(function(r){ return r.dataset.op183 === '1' && r.dataset.oe175 === '0'; }) ||
+        rows.find(function(r){ return r.dataset.op183 === '1'; }) || rows.find(function(r){ return r.dataset.oe175 === '0'; }) || rows[0];
+      if(tr) tr.remove();
+      return !!tr;
+    };
+    api.addArmour = function(a){
+      const type = AR177.TYPES[a.type] ? a.type : 'Other';
+      const wornBefore = AR177.state.worn;
+      const i = AR177.put(-1, {name: a.name, type: type, tn: a.tn, red: a.red});
+      if(wornBefore < 0 && AR177.state.worn === i) AR177.takeOff();
+      return i;
+    };
+    api.removeArmour = function(a){
+      const i = AR177.state.owned.findIndex(function(x){ return x.name === a.name; });
+      if(i >= 0) AR177.remove(i);
+      return i >= 0;
+    };
+    api.arrowLabel = function(){
+      const lib = (typeof ARROW_LIBRARY !== 'undefined' && Array.isArray(ARROW_LIBRARY)) ?
+        ARROW_LIBRARY.find(function(x){ return x.name === OR181.ARROW; }) : null;
+      return lib && typeof arrowEquipLabel === 'function' ? arrowEquipLabel(lib) : 'Arrow — ' + OR181.ARROW;
+    };
+    api.addRow = function(name, qty, school){
+      const tr = makeEquipRow({name: name, qty: qty, notes: OR181.NOTE, schoolGranted: school || undefined});
+      $('equipBody').appendChild(tr);
+      return tr;
+    };
+    const refresh = function(){
+      if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows();
+      OE175.signature = '';
+      OE175.render();
+    };
+    // Gives what one read line holds and returns its record: {line, weapons, armour, koku, zeni, arrows}.
+    api.give = function(read, school){
+      const rec = {line: read.line, weapons: [], armour: null, koku: 0, zeni: 0, arrows: 0};
+      (read.weapons || []).forEach(function(w){ api.addWeapon(w); rec.weapons.push({key: w.key, name: w.name}); });
+      if(read.arrows){ api.addRow(api.arrowLabel(), read.arrows, school); rec.arrows = read.arrows; }
+      if(read.armour){ api.addArmour(read.armour); rec.armour = {name: read.armour.name, type: read.armour.type}; }
+      if(read.kind === 'koku') rec.koku = api.money('f_koku', read.n);
+      if(read.kind === 'zeni') rec.zeni = api.money('f_zeni', read.n);
+      return rec;
+    };
+    // Takes back what one record gave. Arrow rows carry the School's tag, so its own undo removes them.
+    api.takeBack = function(rec){
+      (rec.weapons || []).forEach(api.removeWeapon);
+      if(rec.armour) api.removeArmour(rec.armour);
+      if(rec.koku) api.money('f_koku', -rec.koku);
+      if(rec.zeni) api.money('f_zeni', -rec.zeni);
+    };
+    api.record = function(school, rec){
+      const r = api.receipt();
+      const out = r && r.school === school ? r : {v: 1, school: school, lines: []};
+      out.lines.push(rec);
+      api.saveReceipt(out);
+    };
+    api.rows = function(school){
+      return Array.from(document.querySelectorAll('#equipBody tr')).filter(function(tr){
+        const notes = tr.querySelector('.eq-notes');
+        return (!school || tr.dataset.schoolGranted === school) && notes && notes.value === OR181.NOTE;
+      });
+    };
+    api.rowName = function(tr){ const n = tr.querySelector('.eq-name'); return n ? n.value.trim() : ''; };
+    // Splits a two-pick choice line into two lines, one pick each.
+    api.splitTwo = function(tr, read, school){
+      if(!read.choice || read.choice.count !== 2) return false;
+      const base = read.line.replace(/\s*\(\d of \d\)$/, '');
+      tr.querySelector('.eq-name').value = base + ' (1 of 2)';
+      const second = makeEquipRow({name: base + ' (2 of 2)', qty: 1, notes: OR181.NOTE, schoolGranted: school || undefined});
+      tr.after(second);
+      return true;
+    };
+    // Apply School's status line, said again with where the outfit went.
+    api.summary = function(school){
+      const r = api.receipt();
+      const lines = r && r.school === school ? r.lines : [];
+      let weapons = 0, armour = 0, koku = 0, zeni = 0;
+      lines.forEach(function(x){ weapons += (x.weapons || []).length; if(x.armour) armour++; koku += x.koku || 0; zeni += x.zeni || 0; });
+      const items = api.rows(school).length, open = api.openChoices(school).length;
+      const parts = [];
+      if(weapons) parts.push(weapons + (weapons === 1 ? ' weapon' : ' weapons'));
+      if(armour) parts.push(armour + ' armour');
+      if(koku) parts.push(koku + ' koku');
+      if(zeni) parts.push(zeni + ' zeni');
+      if(items) parts.push(items + (items === 1 ? ' line' : ' lines') + ' in Belongings');
+      if(!parts.length) return '';
+      return 'outfit placed: ' + parts.join(', ') + (open ? ' (' + open + (open === 1 ? ' choice' : ' choices') + ' still open)' : '') + '.';
+    };
+    // Every line of the School's outfit still in Belongings that belongs elsewhere moves there.
+    api.route = function(school){
+      let moved = 0;
+      api.rows(school).forEach(function(tr){
+        const read = OR181.read(api.rowName(tr));
+        if(read.kind === 'choice'){ if(!/\(\d of \d\)$/.test(read.line)) api.splitTwo(tr, read, school); return; }
+        if(['weapons', 'armour', 'koku', 'zeni'].indexOf(read.kind) < 0) return;
+        api.record(school, api.give(read, school));
+        tr.remove();
+        moved++;
+      });
+      if(moved) refresh();
+      return moved;
+    };
+    // One choice made: the line leaves Belongings and what was picked goes where it belongs (units 18.4 to 18.6).
+    api.choose = function(tr, value, school){
+      const read = OR181.read(api.rowName(tr));
+      if(read.kind !== 'choice') return null;
+      const pick = OR181.pick(read.choice, value);
+      if(!pick) return null;
+      school = school || tr.dataset.schoolGranted || api.school();
+      const rec = api.give({line: read.line, kind: 'weapons', weapons: pick.weapons, arrows: pick.arrows, armour: pick.armour}, school);
+      rec.chose = pick.label;
+      api.record(school, rec);
+      tr.remove();
+      refresh();
+      if(typeof recalcAll === 'function') recalcAll();
+      return rec;
+    };
+    api.openChoices = function(school){
+      return api.rows(school).filter(function(tr){ return OR181.read(api.rowName(tr)).kind === 'choice'; });
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.pendingStatus = '';
+      const field = document.createElement('input');
+      field.type = 'hidden';
+      field.id = api.FIELD;
+      field.value = '';
+      ($('f_koku').closest('.grid') || $('f_koku').parentNode).appendChild(field);
+      const previousSave = saveSchoolApplied;
+      saveSchoolApplied = function(rec){
+        const result = previousSave.apply(this, arguments);
+        if(rec && rec.school){ api.route(rec.school); api.pendingStatus = api.summary(rec.school); }
+        return result;
+      };
+      const previousStatus = setStatus;
+      setStatus = function(msg){
+        const said = api.pendingStatus;
+        api.pendingStatus = '';
+        if(said && typeof msg === 'string' && /\d+ outfit items added\.$/.test(msg)) msg = msg.replace(/\d+ outfit items added\.$/, said);
+        return previousStatus.call(this, msg);
+      };
+      const previousRevert = revertSchoolApplied;
+      revertSchoolApplied = function(){
+        const prev = getSchoolApplied();
+        const r = api.receipt();
+        if(prev && r && r.school === prev.school){
+          r.lines.slice().reverse().forEach(api.takeBack);
+          api.saveReceipt(null);
+          refresh();
+        }
+        return previousRevert.apply(this, arguments);
+      };
+      const previousApply = applyData;
+      applyData = function(data){
+        const result = previousApply.apply(this, arguments);
+        if(result !== false){
+          const has = !!(data && data.fields && Object.prototype.hasOwnProperty.call(data.fields, api.FIELD));
+          if(!has) api.saveReceipt(null);
+        }
+        return result;
+      };
+      if(typeof resetToBaseline === 'function'){
+        const previousReset = resetToBaseline;
+        resetToBaseline = function(){
+          const result = previousReset.apply(this, arguments);
+          api.saveReceipt(null);
+          return result;
+        };
+      }
+      document.body.classList.add('op183-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(OUTFIT_PLACED_ENABLED) OP183.install();
+  // ============ END PART H PHASE 18.3 OP183 ============
+
+  // ============ PART H PHASE 18.4 — THE OUTFIT STEP IN THE WIZARD ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.4, from the owner's answers to the step 3.5 board
+  // (17 December 2026, cards 1 to 3 and 13): the creation wizard gets an Outfit step, for every School, just before
+  // Review.
+  //   "To choose": each choice the outfit leaves (unit 18.3 keeps it as a Belongings line until chosen), in the same
+  //   box as a Skill choice, with Leave for later. "any 1 weapon" offers every weapon of the + Add Weapon list but
+  //   Unarmed, by Skill, then "Something else…" to name one the list lacks; a narrower line offers only its kind.
+  //   "Already on your sheet": where the rest went (Weapons you own, Armour you own, Koku, Zeni, Belongings).
+  //   Next asks once before leaving a choice open, and Review lists it, through Phase 11.2.2's (Part K) own machinery
+  //   (CW1122.openFor and allOpen, wrapped by property). A choice left open is then the character check's (unit 18.5).
+  // WO184.slot() draws one choice's box; units 18.5 and 18.6 reuse it.
+  // DEPENDS ON units 18.3 (OP183) and 18.1, and on Phase 11.2's (Part K) wizard (CW112); Phase 11.2.2's (CW1122)
+  // softly. Without 18.3 or the wizard it installs nothing.
+  const WIZARD_OUTFIT_ENABLED = true;
+
+  const WO184 = (function(){
+    const api = {installed: false, skipped: new Set(), other: ''};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return WIZARD_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.installed === true &&
+        typeof CW112 === 'object' && !!CW112 && Array.isArray(CW112.steps);
+    };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    api.school = function(){
+      const s = (typeof CW112.appliedSchool === 'function' ? CW112.appliedSchool() : '') || OP183.school();
+      return s || '';
+    };
+    api.entry = function(school){
+      return school && typeof findAnySchoolLibraryEntry === 'function' ? findAnySchoolLibraryEntry(school) : null;
+    };
+    const key = function(school, line){ return school + '|' + line; };
+    api.open = function(school){ return OP183.openChoices(school); };
+    api.openLines = function(school, skipped){
+      return api.open(school).map(OP183.rowName).filter(function(line){ return skipped === api.skipped.has(key(school, line)); });
+    };
+    // One choice's box: the line, a select (fixed options, then the pool by Skill, then Something else…) and, when
+    // asked, Leave for later. onChange runs after a pick is made.
+    api.slot = function(tr, school, onChange, withLater){
+      const line = OP183.rowName(tr);
+      const read = OR181.read(line);
+      const box = el('div', 'cw1121-slot wo184-slot');
+      box.dataset.line = line;
+      const label = el('label', 'cw1121-slot-label', line);
+      box.appendChild(label);
+      const sel = el('select', 'cw1121-select wo184-select');
+      const id = 'wo184s' + Math.random().toString(36).slice(2, 8);
+      sel.id = id;
+      label.htmlFor = id;
+      const first = el('option', '', 'Choose…');
+      first.value = '';
+      sel.appendChild(first);
+      read.choice.fixed.forEach(function(f, i){ const o = el('option', '', f.label); o.value = 'f:' + i; sel.appendChild(o); });
+      OR181.pool(read.choice).forEach(function(g){
+        const og = document.createElement('optgroup');
+        og.label = g.skill;
+        g.weapons.forEach(function(w){ const o = el('option', '', w); o.value = 'w:' + w; og.appendChild(o); });
+        sel.appendChild(og);
+      });
+      if(read.choice.other){ const o = el('option', '', 'Something else…'); o.value = 'o:'; sel.appendChild(o); }
+      box.appendChild(sel);
+      const otherRow = el('div', 'wo184-other');
+      otherRow.hidden = true;
+      const other = el('input', 'cw112-input wo184-other-name');
+      other.type = 'text';
+      other.placeholder = 'Name the weapon';
+      other.setAttribute('aria-label', 'Name the weapon');
+      const add = el('button', 'ghost wo184-other-add', 'Add');
+      add.type = 'button';
+      otherRow.append(other, add);
+      box.appendChild(otherRow);
+      const done = function(value){
+        const rec = OP183.choose(tr, value, school);
+        if(rec && onChange) onChange(rec);
+      };
+      sel.addEventListener('change', function(){
+        if(sel.value === 'o:'){ otherRow.hidden = false; other.focus(); return; }
+        otherRow.hidden = true;
+        if(sel.value) done(sel.value);
+      });
+      add.addEventListener('click', function(){ if(other.value.trim()) done('o:' + other.value.trim()); });
+      other.addEventListener('keydown', function(e){ if(e.key === 'Enter' && other.value.trim()){ e.preventDefault(); done('o:' + other.value.trim()); } });
+      if(withLater){
+        const later = el('button', 'ghost wo184-later', 'Leave for later');
+        later.type = 'button';
+        later.addEventListener('click', function(){ api.skipped.add(key(school, line)); if(onChange) onChange(null); });
+        box.appendChild(later);
+      }
+      return box;
+    };
+    // Where the rest of the outfit went, from unit 18.3's receipt and the School's Belongings lines.
+    api.placed = function(school){
+      const r = OP183.receipt();
+      const lines = r && r.school === school ? r.lines : [];
+      const weapons = [], armour = [];
+      let koku = 0, zeni = 0;
+      lines.forEach(function(x){
+        (x.weapons || []).forEach(function(w){ weapons.push(w.name); });
+        if(x.armour) armour.push(x.armour.name);
+        koku += x.koku || 0; zeni += x.zeni || 0;
+      });
+      const items = OP183.rows(school).map(function(tr){
+        const q = tr.querySelector('.eq-qty');
+        const n = OP183.rowName(tr);
+        return OR181.read(n).kind === 'choice' ? '' : n + (q && Number(q.value) > 1 ? ' × ' + q.value : '');
+      }).filter(Boolean);
+      const out = [];
+      if(weapons.length) out.push(['Weapons you own', weapons.join(', ')]);
+      if(armour.length) out.push(['Armour you own', armour.join(', ')]);
+      if(koku) out.push(['Koku', String(koku)]);
+      if(zeni) out.push(['Zeni', String(zeni)]);
+      if(items.length) out.push(['Belongings', items.join(', ')]);
+      return out;
+    };
+    api.list = function(pairs){
+      const ul = el('ul', 'wo184-list');
+      pairs.forEach(function(p){
+        const li = el('li');
+        li.appendChild(el('strong', '', p[0] + ': '));
+        li.appendChild(document.createTextNode(p[1]));
+        ul.appendChild(li);
+      });
+      return ul;
+    };
+    api.step = {
+      id: 'outfit', title: 'Outfit',
+      intro: 'What your School gives you. Choose what the outfit leaves to you; the rest is already on your sheet.',
+      render: function(body){
+        const school = api.school();
+        if(!school){ body.appendChild(el('p', 'cw112-note', 'Choose a School first: its outfit comes with it.')); return; }
+        const entry = api.entry(school);
+        if(entry && !String(entry.outfit || '').trim()){
+          body.appendChild(el('p', 'cw112-note', 'Your School’s book gives it no outfit, so there is nothing to choose or place.'));
+          return;
+        }
+        if(typeof CW1122 === 'object' && CW1122 && typeof CW1122.openBox === 'function') CW1122.openBox(body, 'outfit');
+        const open = api.open(school);
+        if(open.length){
+          body.appendChild(el('h3', 'cw112-sub', 'To choose'));
+          open.forEach(function(tr){
+            const line = OP183.rowName(tr);
+            if(api.skipped.has(key(school, line))){
+              const box = el('div', 'cw1121-slot wo184-slot wo184-left');
+              box.dataset.line = line;
+              box.appendChild(el('span', 'cw1121-slot-label', line));
+              box.appendChild(el('p', 'cw112-note', 'Left for later: the character check on Identity reminds you.'));
+              const again = el('button', 'ghost wo184-again', 'Choose now');
+              again.type = 'button';
+              again.addEventListener('click', function(){ api.skipped.delete(key(school, line)); CW112.render(); });
+              box.appendChild(again);
+              body.appendChild(box);
+            } else body.appendChild(api.slot(tr, school, function(){ CW112.render(); }, true));
+          });
+        } else body.appendChild(el('p', 'cw112-done', 'Nothing to choose: your whole outfit is on your sheet.'));
+        const placed = api.placed(school);
+        if(placed.length){
+          body.appendChild(el('h3', 'cw112-sub', 'Already on your sheet'));
+          body.appendChild(api.list(placed));
+          body.appendChild(el('p', 'cw112-note', 'Nothing is equipped yet: choose what you hold and wear on the Equipment page.'));
+        }
+      },
+      check: function(){ return ''; }
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      const steps = CW112.steps;
+      const review = steps.findIndex(function(s){ return s.id === 'review'; });
+      steps.splice(review < 0 ? steps.length : review, 0, api.step);
+      if(typeof CW1122 === 'object' && CW1122 && typeof CW1122.openFor === 'function'){
+        const previousOpenFor = CW1122.openFor;
+        CW1122.openFor = function(id){
+          if(id === 'outfit') return api.openLines(api.school(), false);
+          return previousOpenFor.apply(this, arguments);
+        };
+        if(typeof CW1122.allOpen === 'function'){
+          const previousAllOpen = CW1122.allOpen;
+          CW1122.allOpen = function(){
+            const out = previousAllOpen.apply(this, arguments);
+            api.openLines(api.school(), true).forEach(function(t){ out.push({step: api.step.title, text: t}); });
+            return out;
+          };
+        }
+      }
+      if(typeof CW112.start === 'function'){
+        const previousStart = CW112.start;
+        CW112.start = function(){ api.skipped.clear(); return previousStart.apply(this, arguments); };
+      }
+      document.body.classList.add('wo184-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(WIZARD_OUTFIT_ENABLED) WO184.install();
+  // ============ END PART H PHASE 18.4 WO184 ============
+
+  // ============ PART H PHASE 18.5 — OUTFIT CHOICES IN THE CHECK ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.5, from the owner's answer to the step 3.5 board
+  // (17 December 2026, card 4): a choice left for later is named by the character check on Identity, and in Manage
+  // mode its line has Choose outfit, which opens the wizard's own choice boxes (unit 18.4) in a window, as Phase
+  // 11.2.5's (Part K) Choose School Skills does. In Play the line is there without the button. While the wizard is
+  // open the check leaves it out: the wizard's Review lists it already.
+  // DEPENDS ON units 18.4 (WO184.slot) and 18.3 (OP183), on Phase 5's (Part J) check (CHARACTER_VALIDATOR_RULES,
+  // validationFinding, renderValidationReport) and Phase 12's (Part K) modes (MODES12). Without them it installs
+  // nothing.
+  const OUTFIT_CHOICES_ENABLED = true;
+
+  const OC185 = (function(){
+    const api = {installed: false, dialog: null, school: '', returnFocus: null};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return OUTFIT_CHOICES_ENABLED === true && typeof WO184 === 'object' && !!WO184 && WO184.installed === true &&
+        typeof OP183 === 'object' && !!OP183 && OP183.installed === true &&
+        typeof CHARACTER_VALIDATOR_RULES !== 'undefined' && Array.isArray(CHARACTER_VALIDATOR_RULES) &&
+        typeof validationFinding === 'function' && typeof renderValidationReport === 'function' &&
+        typeof MODES12 === 'object' && !!MODES12 && typeof MODES12.set === 'function';
+    };
+    const wizardOpen = function(){ return typeof CW112 === 'object' && !!CW112 && typeof CW112.isOpen === 'function' && CW112.isOpen(); };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    api.findings = function(){
+      if(wizardOpen()) return [];
+      const school = OP183.school();
+      if(!school) return [];
+      const lines = OP183.openChoices(school).map(OP183.rowName);
+      if(!lines.length) return [];
+      const f = validationFinding('outfit-choices', 'info',
+        school + ': ' + lines.length + ' outfit choice' + (lines.length === 1 ? '' : 's') + ' still open',
+        'Still to choose: ' + lines.join(' · ') + '.');
+      f.oc185School = school;
+      return [f];
+    };
+    api.decorate = function(){
+      const host = $('validationReport');
+      if(!host) return;
+      host.querySelectorAll('.oc185-open').forEach(function(b){ b.remove(); });
+      if(MODES12.isPlay() || wizardOpen() || typeof validateCharacter !== 'function') return;
+      const findings = validateCharacter().findings;
+      Array.from(host.querySelectorAll('.vr-row')).forEach(function(row, index){
+        const f = findings[index];
+        if(!f || !f.oc185School) return;
+        const button = el('button', 'ghost oc185-open', 'Choose outfit');
+        button.type = 'button';
+        button.dataset.school = f.oc185School;
+        button.addEventListener('click', function(){ api.open(f.oc185School); });
+        const text = row.querySelector('.vr-text') || row;
+        text.appendChild(button);
+      });
+    };
+    api.render = function(){
+      if(!api.dialog) return;
+      const body = $('oc185Body');
+      body.textContent = '';
+      const open = OP183.openChoices(api.school);
+      if(!open.length){ body.appendChild(el('p', 'cw112-done', 'Every outfit choice is made.')); return; }
+      open.forEach(function(tr){ body.appendChild(WO184.slot(tr, api.school, function(){ api.render(); }, false)); });
+    };
+    api.close = function(){
+      if(!api.dialog) return;
+      const dialog = api.dialog;
+      api.dialog = null; api.school = '';
+      if(dialog.open) dialog.close();
+      dialog.remove();
+      if(typeof recalcAll === 'function') recalcAll();
+      if(api.returnFocus && api.returnFocus.isConnected) api.returnFocus.focus();
+      api.returnFocus = null;
+    };
+    api.open = function(school){
+      if(!api.enabled() || MODES12.isPlay() || wizardOpen() || !school) return false;
+      api.close();
+      api.school = school;
+      api.returnFocus = document.activeElement;
+      const dialog = el('dialog', 'oc185-dialog');
+      dialog.id = 'oc185Dialog';
+      dialog.setAttribute('aria-labelledby', 'oc185Title');
+      const title = el('h2', '', school + ' — outfit');
+      title.id = 'oc185Title';
+      const intro = el('p', 'cw112-note', 'Choose now or leave a choice for later. What you choose goes where it belongs: a weapon into Weapons you own, armour into Armour you own.');
+      const body = el('div');
+      body.id = 'oc185Body';
+      const done = el('button', '', 'Done');
+      done.type = 'button';
+      done.id = 'oc185Done';
+      done.addEventListener('click', api.close);
+      dialog.addEventListener('cancel', function(e){ e.preventDefault(); api.close(); });
+      dialog.append(title, intro, body, done);
+      document.body.appendChild(dialog);
+      api.dialog = dialog;
+      if(typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+      api.render();
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      CHARACTER_VALIDATOR_RULES.push({id: 'outfit-choices', fn: api.findings});
+      const previousReport = renderValidationReport;
+      renderValidationReport = function(){ const result = previousReport.apply(this, arguments); api.decorate(); return result; };
+      const previousSet = MODES12.set;
+      MODES12.set = function(){ const result = previousSet.apply(this, arguments); if(MODES12.isPlay()) api.close(); api.decorate(); return result; };
+      document.body.classList.add('oc185-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(OUTFIT_CHOICES_ENABLED) OC185.install();
+  // ============ END PART H PHASE 18.5 OC185 ============
+
+  // ============ PART H PHASE 18.6 — SORT MY OUTFIT ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.6, from the owner's answer to the step 3.5 board
+  // (17 December 2026, card 15: offer to sort, from the check) and the owner's note 1 (an imported character's Light
+  // Armor was missed): a character made before this phase has its whole outfit as "Starting outfit" lines in
+  // Belongings. The character check says so, and in Manage its line has Sort my outfit. The window shows each line
+  // and where it belongs, ticked; a weapon or armour already owned is shown as already there and is not added twice;
+  // the koku asks Add, or Already in my Koku (Add is picked when Koku is 0, Already when it is not); a choice can be
+  // made there, from the wizard's own list, or left for later. Nothing moves until Done; Cancel
+  // leaves everything as it was. What moves is recorded in unit 18.3's receipt, as Apply School's own moves are.
+  // DEPENDS ON units 18.3 (OP183) and 18.1 (OR181), on Phase 5's (Part J) check and Phase 12's (Part K) modes. Without
+  // them it installs nothing.
+  const SORT_OUTFIT_ENABLED = true;
+
+  const SO186 = (function(){
+    const api = {installed: false, dialog: null, returnFocus: null};
+    const $ = function(id){ return document.getElementById(id); };
+    api.enabled = function(){
+      return SORT_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.installed === true &&
+        typeof CHARACTER_VALIDATOR_RULES !== 'undefined' && Array.isArray(CHARACTER_VALIDATOR_RULES) &&
+        typeof validationFinding === 'function' && typeof renderValidationReport === 'function' &&
+        typeof MODES12 === 'object' && !!MODES12 && typeof MODES12.set === 'function';
+    };
+    const wizardOpen = function(){ return typeof CW112 === 'object' && !!CW112 && typeof CW112.isOpen === 'function' && CW112.isOpen(); };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    const MOVES = ['weapons', 'armour', 'koku', 'zeni'];
+    // The School's "Starting outfit" lines (an untagged one too, from a save older than the tag), with their reading.
+    api.lines = function(){
+      const school = OP183.school();
+      return OP183.rows(null).filter(function(tr){
+        return !tr.dataset.schoolGranted || tr.dataset.schoolGranted === school;
+      }).map(function(tr){ return {tr: tr, read: OR181.read(OP183.rowName(tr))}; });
+    };
+    api.movable = function(){ return api.lines().filter(function(x){ return MOVES.indexOf(x.read.kind) >= 0; }); };
+    const ownedWeapons = function(){
+      return Array.from(document.querySelectorAll('#weaponsBody tr .wp-name')).map(function(n){ return n.value.trim().toLowerCase(); });
+    };
+    // What one line would add: the weapons not already owned, the armour if no armour of its type or name is owned.
+    api.plan = function(read){
+      const owned = ownedWeapons();
+      const out = {add: [], have: [], armour: null, haveArmour: null};
+      (read.weapons || []).forEach(function(w){
+        const i = owned.indexOf(w.name.toLowerCase());
+        if(i >= 0){ out.have.push(w.name); owned.splice(i, 1); } else out.add.push(w);
+      });
+      if(read.armour){
+        const a = AR177.state.owned.find(function(x){ return x.name === read.armour.name || x.type === read.armour.type; });
+        if(a) out.haveArmour = a.name; else out.armour = read.armour;
+      }
+      return out;
+    };
+    api.findings = function(){
+      if(wizardOpen()) return [];
+      const n = api.movable().length;
+      if(!n) return [];
+      const f = validationFinding('outfit-sort', 'info', 'Your starting outfit is in Belongings as plain lines',
+        'Sort it: weapons into Weapons you own, armour into Armour you own, koku into Koku.');
+      f.so186 = true;
+      return [f];
+    };
+    api.decorate = function(){
+      const host = $('validationReport');
+      if(!host) return;
+      host.querySelectorAll('.so186-open').forEach(function(b){ b.remove(); });
+      if(MODES12.isPlay() || wizardOpen() || typeof validateCharacter !== 'function') return;
+      const findings = validateCharacter().findings;
+      Array.from(host.querySelectorAll('.vr-row')).forEach(function(row, index){
+        const f = findings[index];
+        if(!f || !f.so186) return;
+        const button = el('button', 'ghost so186-open', 'Sort my outfit');
+        button.type = 'button';
+        button.addEventListener('click', api.open);
+        (row.querySelector('.vr-text') || row).appendChild(button);
+      });
+    };
+    const names = function(list){
+      return list.length === 1 ? 'a ' + list[0] : list.slice(0, -1).map(function(n){ return 'a ' + n; }).join(', ') + ' and a ' + list[list.length - 1];
+    };
+    // One line's box in the window; its control's value says what Done does with it.
+    api.box = function(x, i){
+      const box = el('div', 'cw1121-slot so186-line');
+      box.dataset.line = x.read.line;
+      box.appendChild(el('p', 'cw1121-slot-label', x.read.line));
+      const tick = function(text, checked){
+        const label = el('label', 'so186-tick');
+        const input = el('input');
+        input.type = 'checkbox'; input.checked = checked !== false; input.className = 'so186-move';
+        label.append(input, document.createTextNode(' ' + text));
+        box.appendChild(label);
+      };
+      const read = x.read;
+      if(read.kind === 'koku' || read.kind === 'zeni'){
+        const field = read.kind === 'koku' ? 'f_koku' : 'f_zeni';
+        const word = read.kind === 'koku' ? 'Koku' : 'Zeni';
+        const now = Number(($(field) || {}).value) || 0;
+        [['add', 'Add ' + read.n + ' to your ' + word + ' (now ' + now + ')'], ['have', 'Already in my ' + word]].forEach(function(o, k){
+          const label = el('label', 'so186-tick');
+          const input = el('input');
+          input.type = 'radio'; input.name = 'so186money' + i; input.value = o[0]; input.className = 'so186-money';
+          input.checked = (o[0] === 'add') === (now === 0);
+          label.append(input, document.createTextNode(' ' + o[1]));
+          box.appendChild(label);
+        });
+        return box;
+      }
+      const plan = api.plan(read);
+      const added = plan.add.map(function(w){ return w.name; });
+      if(added.length) tick('Move to Weapons you own as ' + names(added) + (read.arrows ? ', with ' + read.arrows + ' arrows in Belongings' : ''));
+      else if(plan.armour) tick('Move to Armour you own');
+      if(plan.have.length || plan.haveArmour){
+        const have = plan.have.concat(plan.haveArmour ? [plan.haveArmour] : []);
+        box.appendChild(el('p', 'cw112-note so186-have', 'Already ' + (plan.haveArmour && !plan.have.length ? 'in Armour you own' : 'owned') + ': ' + have.join(', ') + '.'));
+        if(!added.length && !plan.armour) tick('Take the line off Belongings');
+      }
+      return box;
+    };
+    // A choice's box: the same options as the wizard's Outfit step (unit 18.4), applied at Done; left at Choose…, it
+    // stays open.
+    api.choiceBox = function(x){
+      const read = x.read;
+      const box = el('div', 'cw1121-slot so186-line so186-choice');
+      box.dataset.line = read.line;
+      box.appendChild(el('p', 'cw1121-slot-label', read.line));
+      const sel = el('select', 'cw1121-select so186-select');
+      sel.setAttribute('aria-label', read.line);
+      const first = el('option', '', 'Choose later');
+      first.value = '';
+      sel.appendChild(first);
+      read.choice.fixed.forEach(function(f, i){ const o = el('option', '', f.label); o.value = 'f:' + i; sel.appendChild(o); });
+      OR181.pool(read.choice).forEach(function(g){
+        const og = document.createElement('optgroup');
+        og.label = g.skill;
+        g.weapons.forEach(function(w){ const o = el('option', '', w); o.value = 'w:' + w; og.appendChild(o); });
+        sel.appendChild(og);
+      });
+      if(read.choice.other){ const o = el('option', '', 'Something else…'); o.value = 'o:'; sel.appendChild(o); }
+      box.appendChild(sel);
+      const other = el('input', 'cw112-input so186-other');
+      other.type = 'text'; other.placeholder = 'Name the weapon'; other.setAttribute('aria-label', 'Name the weapon');
+      other.hidden = true;
+      box.appendChild(other);
+      sel.addEventListener('change', function(){ other.hidden = sel.value !== 'o:'; if(!other.hidden) other.focus(); });
+      return box;
+    };
+    api.close = function(){
+      if(!api.dialog) return;
+      const dialog = api.dialog;
+      api.dialog = null;
+      if(dialog.open) dialog.close();
+      dialog.remove();
+      if(typeof recalcAll === 'function') recalcAll();
+      if(api.returnFocus && api.returnFocus.isConnected) api.returnFocus.focus();
+      api.returnFocus = null;
+    };
+    // Done: each ticked line moves as Apply School would have moved it, recorded in the receipt.
+    api.apply = function(){
+      if(!api.dialog) return 0;
+      const school = OP183.school();
+      let moved = 0;
+      Array.from(api.dialog.querySelectorAll('.so186-line')).forEach(function(box){
+        const x = api.boxes.get(box);
+        if(!x || !x.tr.isConnected) return;
+        const read = x.read;
+        if(read.kind === 'choice'){
+          const sel = box.querySelector('.so186-select'), other = box.querySelector('.so186-other');
+          const value = sel.value === 'o:' ? (other.value.trim() ? 'o:' + other.value.trim() : '') : sel.value;
+          if(value && OP183.choose(x.tr, value, school)) moved++;
+          return;
+        }
+        if(read.kind === 'koku' || read.kind === 'zeni'){
+          const pick = box.querySelector('.so186-money:checked');
+          if(!pick) return;
+          const rec = {line: read.line, weapons: [], armour: null, koku: 0, zeni: 0, arrows: 0, sorted: pick.value};
+          if(pick.value === 'add') rec[read.kind] = OP183.money(read.kind === 'koku' ? 'f_koku' : 'f_zeni', read.n);
+          OP183.record(school, rec);
+          x.tr.remove(); moved++;
+          return;
+        }
+        const tick = box.querySelector('.so186-move');
+        if(!tick || !tick.checked) return;
+        const plan = api.plan(read);
+        const rec = OP183.give({line: read.line, kind: 'weapons', weapons: plan.add, arrows: plan.add.length ? read.arrows : 0, armour: plan.armour}, school);
+        rec.sorted = 'move';
+        OP183.record(school, rec);
+        x.tr.remove(); moved++;
+      });
+      if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows();
+      OE175.signature = ''; OE175.render();
+      return moved;
+    };
+    api.open = function(){
+      if(!api.enabled() || MODES12.isPlay() || wizardOpen()) return false;
+      api.close();
+      api.returnFocus = document.activeElement;
+      api.boxes = new Map();
+      const dialog = el('dialog', 'so186-dialog');
+      dialog.id = 'so186Dialog';
+      dialog.setAttribute('aria-labelledby', 'so186Title');
+      const title = el('h2', '', 'Sort your starting outfit');
+      title.id = 'so186Title';
+      const intro = el('p', 'cw112-note', 'Your School’s outfit is in Belongings as plain lines. Each line below shows where it belongs. Nothing changes until you press Done.');
+      const body = el('div');
+      body.id = 'so186Body';
+      const lines = api.lines();
+      lines.filter(function(x){ return MOVES.indexOf(x.read.kind) >= 0; }).forEach(function(x, i){
+        const box = api.box(x, i);
+        api.boxes.set(box, x);
+        body.appendChild(box);
+      });
+      lines.filter(function(x){ return x.read.kind === 'choice'; }).forEach(function(x){
+        const box = api.choiceBox(x);
+        api.boxes.set(box, x);
+        body.appendChild(box);
+      });
+      const stay = lines.filter(function(x){ return x.read.kind === 'item'; }).map(function(x){ return x.read.line; });
+      if(stay.length){
+        const box = el('div', 'cw1121-slot so186-stay');
+        box.appendChild(el('p', 'cw1121-slot-label', stay.join(', ')));
+        box.appendChild(el('span', '', 'Stay in Belongings'));
+        body.appendChild(box);
+      }
+      const row = el('div', 'so186-buttons');
+      const done = el('button', '', 'Done');
+      done.type = 'button'; done.id = 'so186Done';
+      done.addEventListener('click', function(){ api.apply(); api.close(); });
+      const cancel = el('button', 'ghost', 'Cancel');
+      cancel.type = 'button'; cancel.id = 'so186Cancel';
+      cancel.addEventListener('click', api.close);
+      row.append(done, cancel);
+      dialog.addEventListener('cancel', function(e){ e.preventDefault(); api.close(); });
+      dialog.append(title, intro, body, row);
+      document.body.appendChild(dialog);
+      api.dialog = dialog;
+      if(typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      CHARACTER_VALIDATOR_RULES.push({id: 'outfit-sort', fn: api.findings});
+      const previousReport = renderValidationReport;
+      renderValidationReport = function(){ const result = previousReport.apply(this, arguments); api.decorate(); return result; };
+      const previousSet = MODES12.set;
+      MODES12.set = function(){ const result = previousSet.apply(this, arguments); if(MODES12.isPlay()) api.close(); api.decorate(); return result; };
+      document.body.classList.add('so186-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(SORT_OUTFIT_ENABLED) SO186.install();
+  // ============ END PART H PHASE 18.6 SO186 ============
+
+  // ============ PART H PHASE 18.7 — RUINED CITY SURVIVOR FOLLOWS THE OUTFIT ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), unit 18.7, from the owner's answer to the step 3.5 board
+  // (17 December 2026, card 17: every outfit line): Ruined City Survivor (Strongholds p.92) loses two outfit items and
+  // the outfit's koku. Feature 4.5.40 (Part I) marks Belongings lines Missing and sets the "10 koku" line to 0; since
+  // unit 18.3 a weapon, armour or the koku is no longer a Belongings line, so this follows the line wherever it went:
+  //   a lost weapon or armour leaves Weapons you own or Armour you own, the outfit's koku comes off Koku (no further
+  //   than 0), and removing the entry, or choosing again, puts back what it took. A line still in Belongings is
+  //   marked Missing as before; "any 2 weapons (1 of 2)" counts as its line. The two choices show what a choice line
+  //   became ("any 1 weapon: Naginata").
+  //   While a line is lost, applying another School does not take it back a second time (unit 18.3's takeBack).
+  // Hooks, by property: SUPP4540.markMissing, restoreMissing and survivor.steps; OP183.takeBack.
+  // DEPENDS ON units 18.3 (OP183) and 18.1, and Feature 4.5.40 (Part I, SUPP4540). Without them it installs nothing
+  // and Feature 4.5.40 works as before.
+  const SURVIVOR_OUTFIT_ENABLED = true;
+
+  const RS187 = (function(){
+    const api = {installed: false};
+    api.enabled = function(){
+      return SURVIVOR_OUTFIT_ENABLED === true && typeof OP183 === 'object' && !!OP183 && OP183.installed === true &&
+        typeof SUPP4540 === 'object' && !!SUPP4540 && typeof SUPP4540.markMissing === 'function' &&
+        typeof SUPP4540.restoreMissing === 'function' && !!SUPP4540.survivor;
+    };
+    const norm = function(s){ return String(s == null ? '' : s).trim().replace(/\s+/g, ' ').toLowerCase(); };
+    const base = function(s){ return norm(s).replace(/\s*\(\d of \d\)$/, ''); };
+    const free = function(tr){ return SUPP4540.cell(tr, 'eq-notes').value !== SUPP4540.MISSING_NOTE; };
+    // A receipt line not yet lost whose line is this outfit line.
+    api.receiptLine = function(name, r){
+      return r ? r.lines.find(function(x){ return !x.rs187 && base(x.line) === base(name) && ((x.weapons || []).length || x.armour); }) || null : null;
+    };
+    // Takes what a receipt line gave: [{name, notes, qty, rs187: {...}}], as Feature 4.5.40 records a mark.
+    api.take = function(rec){
+      const gone = {line: rec.line, weapons: [], armour: null};
+      (rec.weapons || []).forEach(function(w){ if(OP183.removeWeapon(w)) gone.weapons.push(w); });
+      if(rec.armour){
+        const i = AR177.state.owned.findIndex(function(x){ return x.name === rec.armour.name; });
+        if(i >= 0){ gone.armour = Object.assign({}, AR177.state.owned[i]); gone.worn = AR177.state.worn === i; AR177.remove(i); }
+      }
+      rec.rs187 = true;
+      return {name: rec.line, notes: OR181.NOTE, qty: '1', rs187: gone};
+    };
+    api.kokuLine = function(r){
+      return r ? r.lines.find(function(x){ return !x.rs187 && x.koku > 0; }) || null : null;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      const S = SUPP4540;
+      const previousMark = S.markMissing;
+      S.markMissing = function(names){
+        const passOn = [], mine = [];
+        const r = OP183.receipt();
+        let receiptChanged = false;
+        (Array.isArray(names) ? names : []).forEach(function(name){
+          const rows = S.equipRows().filter(free);
+          if(rows.some(function(r){ return norm(S.cell(r, 'eq-name').value) === norm(name); })){ passOn.push(name); return; }
+          const rec = api.receiptLine(name, r);
+          if(rec){ mine.push(api.take(rec)); receiptChanged = true; return; }
+          const tr = rows.find(function(r){ return base(S.cell(r, 'eq-name').value) === base(name); });
+          if(tr){
+            mine.push({name: S.cell(tr, 'eq-name').value, notes: S.cell(tr, 'eq-notes').value, qty: String(S.cell(tr, 'eq-qty').value)});
+            S.cell(tr, 'eq-notes').value = S.MISSING_NOTE;
+            S.cell(tr, 'eq-qty').value = '0';
+            return;
+          }
+          passOn.push(name);
+        });
+        const marked = previousMark.call(this, passOn).concat(mine);
+        const k = api.kokuLine(r);
+        if(k){
+          const taken = -OP183.money('f_koku', -k.koku);
+          k.rs187 = true; receiptChanged = true;
+          marked.push({name: k.line, notes: OR181.NOTE, qty: '1', rs187: {koku: taken}});
+        }
+        if(receiptChanged) OP183.saveReceipt(r);
+        if(mine.some(function(m){ return m.rs187; })){ if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows(); OE175.signature = ''; OE175.render(); }
+        return marked;
+      };
+      // OP183.receipt() reads the field afresh each time, so a flag is written back through saveReceipt.
+      const flagged = function(line, on){
+        const r = OP183.receipt();
+        if(!r) return;
+        const x = r.lines.find(function(l){ return l.line === line && !!l.rs187 !== on; });
+        if(x){ if(on) x.rs187 = true; else delete x.rs187; OP183.saveReceipt(r); }
+      };
+      const previousRestore = S.restoreMissing;
+      S.restoreMissing = function(marked){
+        const list = Array.isArray(marked) ? marked : [];
+        const result = previousRestore.call(this, list.filter(function(m){ return !(m && m.rs187); }));
+        let any = false;
+        list.filter(function(m){ return m && m.rs187; }).forEach(function(m){
+          const g = m.rs187;
+          if(g.koku) OP183.money('f_koku', g.koku);
+          (g.weapons || []).forEach(function(w){ OP183.addWeapon(w); });
+          if(g.armour){
+            const wornBefore = AR177.state.worn;
+            const i = AR177.put(-1, g.armour);
+            if(!g.worn && wornBefore < 0 && AR177.state.worn === i) AR177.takeOff();
+          }
+          flagged(m.name, false);
+          any = true;
+        });
+        if(any){ if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows(); OE175.signature = ''; OE175.render(); }
+        return result;
+      };
+      // A lost line is gone already: applying another School does not take it back a second time.
+      const previousTakeBack = OP183.takeBack;
+      OP183.takeBack = function(rec){
+        if(rec && rec.rs187) return;
+        return previousTakeBack.apply(this, arguments);
+      };
+      const previousSteps = S.survivor.steps;
+      S.survivor.steps = function(c){
+        const steps = previousSteps.apply(this, arguments);
+        const r = OP183.receipt();
+        if(!r || !Array.isArray(steps)) return steps;
+        steps.forEach(function(step){
+          (step.options || []).forEach(function(o){
+            const x = r.lines.find(function(l){ return base(l.line) === base(o.value) && l.chose; });
+            if(x) o.label = o.value + ': ' + x.chose;
+          });
+        });
+        return steps;
+      };
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(SURVIVOR_OUTFIT_ENABLED) RS187.install();
+  // ============ END PART H PHASE 18.7 RS187 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -69004,6 +70298,27 @@ return fontkitCache=module.exports;}
   // PART H PHASE 17.14 BEGIN fight-kept-seam
   if(typeof FK1714 === 'object' && FK1714) Object.assign(window.__L5R_TEST__, {FK1714, FIGHT_KEPT_ENABLED});
   // END FK1714 fight-kept-seam
+  // PART H PHASE 18.1 BEGIN outfit-reader-seam
+  if(typeof OR181 === 'object' && OR181) Object.assign(window.__L5R_TEST__, {OR181, OUTFIT_READER_ENABLED});
+  // END OR181 outfit-reader-seam
+  // PART H PHASE 18.2 BEGIN more-armour-types-seam
+  if(typeof AT182 === 'object' && AT182) Object.assign(window.__L5R_TEST__, {AT182, MORE_ARMOUR_TYPES_ENABLED});
+  // END AT182 more-armour-types-seam
+  // PART H PHASE 18.3 BEGIN outfit-placed-seam
+  if(typeof OP183 === 'object' && OP183) Object.assign(window.__L5R_TEST__, {OP183, OUTFIT_PLACED_ENABLED});
+  // END OP183 outfit-placed-seam
+  // PART H PHASE 18.4 BEGIN wizard-outfit-seam
+  if(typeof WO184 === 'object' && WO184) Object.assign(window.__L5R_TEST__, {WO184, WIZARD_OUTFIT_ENABLED});
+  // END WO184 wizard-outfit-seam
+  // PART H PHASE 18.5 BEGIN outfit-choices-seam
+  if(typeof OC185 === 'object' && OC185) Object.assign(window.__L5R_TEST__, {OC185, OUTFIT_CHOICES_ENABLED});
+  // END OC185 outfit-choices-seam
+  // PART H PHASE 18.6 BEGIN sort-outfit-seam
+  if(typeof SO186 === 'object' && SO186) Object.assign(window.__L5R_TEST__, {SO186, SORT_OUTFIT_ENABLED});
+  // END SO186 sort-outfit-seam
+  // PART H PHASE 18.7 BEGIN survivor-outfit-seam
+  if(typeof RS187 === 'object' && RS187) Object.assign(window.__L5R_TEST__, {RS187, SURVIVOR_OUTFIT_ENABLED});
+  // END RS187 survivor-outfit-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

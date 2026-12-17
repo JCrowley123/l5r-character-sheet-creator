@@ -1,0 +1,18 @@
+'use strict';
+const L=require('./lib.cjs'),F=require('./flow.cjs');const path=require('path');
+const OUT=process.argv[3]||require('os').tmpdir();
+(async()=>{const b=await L.chromium.launch();const {c,p}=await L.open(b,true,process.argv[2]);await F.closeList(p);
+ await F.apply(p,'Crane','Kakita','Kakita Bushi');
+ await L.tab(p,'Identity');await L.settle(p);
+ const rep=()=>p.evaluate(()=>[...document.querySelectorAll('#validationReport .vr-row')].map(r=>r.innerText.replace(/\s+/g,' ')).filter(t=>/outfit/i.test(t)));
+ console.log('manage',JSON.stringify(await rep()),await p.locator('.oc185-open').count());
+ await p.locator('.oc185-open').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(OUT,'check-line.png')});
+ await p.click('.oc185-open');await L.settle(p);await p.screenshot({path:path.join(OUT,'check-dialog.png')});
+ console.log('dialog',await p.evaluate(()=>document.getElementById('oc185Dialog').innerText.slice(0,300)));
+ await p.selectOption('#oc185Body .wo184-select','o:');await p.fill('#oc185Body .wo184-other-name','Ono of my father');await p.click('#oc185Body .wo184-other-add');await L.settle(p);
+ console.log('after',await p.evaluate(()=>document.getElementById('oc185Body').innerText));
+ await p.click('#oc185Done');await L.settle(p);
+ console.log('report',JSON.stringify(await rep()),await p.locator('.oc185-open').count(),'focus',await p.evaluate(()=>document.activeElement&&document.activeElement.className));
+ console.log('weapons',JSON.stringify((await F.state(p)).weapons.map(w=>w.name+'/'+w.on+'/'+w.skill)));
+ await L.mode(p,'play');console.log('play buttons',await p.locator('.oc185-open').count());
+ console.log('errors',JSON.stringify(p.errors));await b.close();})();

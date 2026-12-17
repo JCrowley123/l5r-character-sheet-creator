@@ -156,3 +156,7 @@ removability claim available here: not "equivalent", not "all tests still pass" 
 ## Release 8b / SC8 dependency (1 November 2026)
 
 The independently removable layer in `Versions/PART K — Phase 11.2.5 School Choices from the Character Check/` uses this phase to complete starting School choices from Manage. Remove SC8 before removing this prerequisite, or explicitly sever its adapter first. SC8 has its own fragment, switch, seam, remover and tests; removing SC8 alone preserves this phase unchanged.
+
+## Phase 18 (Part H) dependency (17 December 2026)
+
+Units 18.5 (Outfit Choices in the Check) and 18.6 (Sort My Outfit) of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` each push one `info` rule onto `CHARACTER_VALIDATOR_RULES` (`outfit-choices`, `outfit-sort`) and wrap `renderValidationReport` by property to add their Manage-mode buttons, as SC8 does. Both install nothing without this phase. Remove them before removing this prerequisite (the removal chain registry does, newest first).

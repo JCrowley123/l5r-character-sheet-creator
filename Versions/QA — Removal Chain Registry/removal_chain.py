@@ -481,6 +481,23 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999999213-feat-rest.js"),
     Release("PART H — Phase 17 Combat Tab Actions and Wounds/17.14 — The Fight Kept",
             fragment="src/sheet/209.9999999999999999999999214-feat-fight-kept.js"),
+    # Phase 18 (Part H), starting equipment, release 18a: 18.2 depends on 17.7; 18.3 on 18.1, 17.5 and 17.7; 18.4 on 18.3
+    # and Phase 11.2 (Part K); 18.5 on 18.4, Phase 5 (Part J) and Phase 12 (Part K); 18.6 on 18.3 and the same two;
+    # 18.7 on 18.3 and Feature 4.5.40 (Part I). Newest first, so each comes off before what it needs.
+    Release("PART H — Phase 18 Starting Equipment/18.1 — The Outfit Reader",
+            fragment="src/sheet/209.9999999999999999999999301-feat-outfit-reader.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.2 — Ashigaru and Riding Armour",
+            fragment="src/sheet/209.9999999999999999999999302-feat-more-armour-types.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.3 — The Outfit Where It Belongs",
+            fragment="src/sheet/209.9999999999999999999999303-feat-outfit-placed.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.4 — The Outfit Step in the Wizard",
+            fragment="src/sheet/209.9999999999999999999999304-feat-wizard-outfit.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.5 — Outfit Choices in the Check",
+            fragment="src/sheet/209.9999999999999999999999305-feat-outfit-choices.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.6 — Sort My Outfit",
+            fragment="src/sheet/209.9999999999999999999999306-feat-sort-outfit.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.7 — Ruined City Survivor Follows the Outfit",
+            fragment="src/sheet/209.9999999999999999999999307-feat-survivor-outfit.js"),
 )
 
 

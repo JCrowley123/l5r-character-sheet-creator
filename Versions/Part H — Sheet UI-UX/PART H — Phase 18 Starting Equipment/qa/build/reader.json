@@ -1,0 +1,4184 @@
+{
+ "installed": true,
+ "schools": [
+  {
+   "school": "Hida Bushi",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Hiruma Bushi",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow with 20 Arrows or Knife",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Yumi with 20 arrows",
+       "Tanto"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or War Fan",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons"
+      ],
+      "other": false,
+      "fixed": [
+       "War Fan (Tessen)"
+      ],
+      "pool": "Heavy Weapons:4"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Kuni Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "lines": [
+    {
+     "line": "Rugged Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Jade Pendant",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Toritaka Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Yasuki Courtier",
+   "lines": [
+    {
+     "line": "Traditional Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Hiruma Scout [Bushi]",
+   "lines": []
+  },
+  {
+   "school": "Asahina Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Bo",
+     "kind": "weapons",
+     "weapons": [
+      "Bo"
+     ]
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "lines": [
+    {
+     "line": "Light or Ashigaru Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Ashigaru Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Rugged Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow",
+     "kind": "weapons",
+     "weapons": [
+      "Yumi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Trap-making Gear",
+     "kind": "item"
+    },
+    {
+     "line": "Camouflage Face-paint",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Doji Courtier",
+   "lines": [
+    {
+     "line": "Extravagant Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon (or 2 Knives)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [
+       "Two Knives (Tanto)"
+      ],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Kakita Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Kakita Artisan",
+   "lines": [
+    {
+     "line": "Court Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Beautiful Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Art supplies",
+     "kind": "item"
+    },
+    {
+     "line": "Fan",
+     "kind": "item"
+    },
+    {
+     "line": "Steed (Rokugan pony)",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "lines": [
+    {
+     "line": "Traditional Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "lines": [
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Katana",
+     "kind": "weapons",
+     "weapons": [
+      "Katana"
+     ]
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Tanto",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "1 koku",
+     "kind": "koku",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "school": "Tamori Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "The Togashi Tattooed Order [Monk]",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Bo",
+     "kind": "weapons",
+     "weapons": [
+      "Bo"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "The Hoshi Tsurui Zumi Order [Monk]",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Bo",
+     "kind": "weapons",
+     "weapons": [
+      "Bo"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "2 koku",
+     "kind": "koku",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Hitomi Kikage Zumi Order [Monk]",
+   "lines": [
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "4 koku",
+     "kind": "koku",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "school": "Akodo Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "lines": [
+    {
+     "line": "Traditional Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "lines": [
+    {
+     "line": "Traditional Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "lines": [
+    {
+     "line": "Normal clothing",
+     "kind": "item"
+    },
+    {
+     "line": "daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "ten nage-yari",
+     "kind": "weapons",
+     "weapons": [
+      "Nage-yari (10 carried)"
+     ]
+    },
+    {
+     "line": "spear (magari-yari)",
+     "kind": "weapons",
+     "weapons": [
+      "Magari-yari[Yari]"
+     ]
+    },
+    {
+     "line": "any one other spear or polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Spears",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Polearms:5 Spears:5"
+     }
+    },
+    {
+     "line": "light or ashigaru armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Ashigaru Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "traveling pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "4 koku",
+     "kind": "koku",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Agasha Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Bo",
+     "kind": "weapons",
+     "weapons": [
+      "Bo"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "lines": [
+    {
+     "line": "Sensible Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Isawa Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "lines": [
+    {
+     "line": "Sensible Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "tools for chosen specialty",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Shiba Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Bayushi Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Bayushi Courtier",
+   "lines": [
+    {
+     "line": "Extravagant Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "lines": [
+    {
+     "line": "Fine Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Assorted Costumes and Disguises",
+     "kind": "item"
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Black Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow or Knife",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Yumi",
+       "Tanto"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Soshi Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "pack of twenty paper wards",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll/Amulet Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "4 koku",
+     "kind": "koku",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "lines": [
+    {
+     "line": "Extravagant Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "lines": [
+    {
+     "line": "Extravagant clothing",
+     "kind": "item"
+    },
+    {
+     "line": "wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Horse",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Moto Bushi",
+   "lines": [
+    {
+     "line": "Riding or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Riding Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Horse",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    },
+    {
+     "line": "any one weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    }
+   ]
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "lines": [
+    {
+     "line": "Sturdy Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Horse",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "lines": [
+    {
+     "line": "Heavy Armor",
+     "kind": "armour",
+     "armour": "Heavy Armor +10/R5"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 Weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Riding Horse",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Shinjo Bushi",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow",
+     "kind": "weapons",
+     "weapons": [
+      "Yumi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Horse",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "lines": [
+    {
+     "line": "Light or Riding Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Riding Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "Horse",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "lines": [
+    {
+     "line": "Normal clothing",
+     "kind": "item"
+    },
+    {
+     "line": "daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any one spear or polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Spears",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Polearms:5 Spears:5"
+     }
+    },
+    {
+     "line": "light armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "steed",
+     "kind": "item"
+    },
+    {
+     "line": "traveling pack",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Chuda Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "lines": [
+    {
+     "line": "Light Armour",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "lines": [
+    {
+     "line": "Sensible Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Goju Ninja",
+   "lines": [
+    {
+     "line": "Black Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Ninja-to",
+     "kind": "weapons",
+     "weapons": [
+      "Ninja-to"
+     ]
+    },
+    {
+     "line": "Tanto",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "6 Shuriken or Tsubute",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Shuriken (6 carried)",
+       "Tsubute (6 carried)"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "any one weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "50 feet of Rope and Grapple",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "1 koku",
+     "kind": "koku",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "school": "Ninube Shugenja",
+   "lines": [
+    {
+     "line": "Black Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "2 Koku",
+     "kind": "koku",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "lines": [
+    {
+     "line": "Light or Heavy Armour",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "any Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "lines": [
+    {
+     "line": "Sensible Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Horse (Rokugani pony)",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Otomo Courtier",
+   "lines": [
+    {
+     "line": "Traditional Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "10 Koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 Weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Seppun Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bo",
+     "kind": "weapons",
+     "weapons": [
+      "Bo"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Ichiro Bushi",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any Heavy or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Komori Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Heichi Bushi",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any Spear",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Spears"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Spears:5"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Usagi Bushi",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow (with 20 arrows) or Knife",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Yumi with 20 arrows",
+       "Tanto"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "lines": [
+    {
+     "line": "Rugged Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "any 2 weapons",
+     "kind": "choice",
+     "choice": {
+      "count": 2,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Kama",
+     "kind": "weapons",
+     "weapons": [
+      "Kama"
+     ]
+    },
+    {
+     "line": "Tanto",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "4 koku",
+     "kind": "koku",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "school": "Moshi Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Bow and 20 arrows",
+     "kind": "weapons",
+     "weapons": [
+      "Yumi"
+     ],
+     "arrows": 20
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "lines": [
+    {
+     "line": "Ashigaru or Light Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Ashigaru Armor",
+       "Light Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Bow or Knife",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Yumi",
+       "Tanto"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon (or pair of Knives)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [
+       "Two Knives (Tanto)"
+      ],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "lines": [
+    {
+     "line": "Extravagant Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "10 koku",
+     "kind": "koku",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "school": "Toku Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 Weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "2 koku",
+     "kind": "koku",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "lines": [
+    {
+     "line": "Sensible Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Morito Bushi",
+   "lines": [
+    {
+     "line": "Light or Heavy Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Heavy Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Heavy Weapon or Polearm",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [
+       "Heavy Weapons",
+       "Polearms"
+      ],
+      "other": false,
+      "fixed": [],
+      "pool": "Heavy Weapons:4 Polearms:5"
+     }
+    },
+    {
+     "line": "Horse (Rokugani Pony)",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "lines": [
+    {
+     "line": "Robes",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Knife",
+     "kind": "weapons",
+     "weapons": [
+      "Tanto"
+     ]
+    },
+    {
+     "line": "Scroll Satchel",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Suzume Bushi",
+   "lines": [
+    {
+     "line": "Light Armor",
+     "kind": "armour",
+     "armour": "Light Armor +5/R3"
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "3 koku",
+     "kind": "koku",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "lines": [
+    {
+     "line": "Extravagant Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Wakizashi",
+     "kind": "weapons",
+     "weapons": [
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "any 1 weapon",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Calligraphy Set",
+     "kind": "item"
+    },
+    {
+     "line": "5 koku",
+     "kind": "koku",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "lines": [
+    {
+     "line": "Daisho",
+     "kind": "weapons",
+     "weapons": [
+      "Katana",
+      "Wakizashi"
+     ]
+    },
+    {
+     "line": "Light or Ashigaru Armor",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Light Armor",
+       "Ashigaru Armor"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "two other weapons",
+     "kind": "choice",
+     "choice": {
+      "count": 2,
+      "skills": null,
+      "other": true,
+      "fixed": [],
+      "pool": "Kenjutsu:6 Knives:5 Heavy Weapons:4 Polearms:5 Spears:5 Staves:7 Chain Weapons:3 War Fan:1 Kyujutsu:3 Ninjutsu:5 Firearms:2 Cannon:1"
+     }
+    },
+    {
+     "line": "Sturdy Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Traveling Pack",
+     "kind": "item"
+    },
+    {
+     "line": "4 koku",
+     "kind": "koku",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "school": "The Four Temples [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of Heroes [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Shrine of the Seven Thunders [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Temple of Kaimetsu-uo [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Temple of Osano-Wo [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Temples of the Thousand Fortunes [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Order of the Wind [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Wind’s Grace Order [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Fukurokujin’s Eyes [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of the Nameless Gift [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Temple of Persistence [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of Rebirth [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Tengoku’s Fist [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Temple of Heavenly Wisdom [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of Jurojin’s Blessing [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Shrine of Heaven’s Mirror [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "The Order of Eternity [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Shinmaki Order [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "First Dawn Scholars [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Order of the Five Rings [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Fudoist Order [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "school": "Order of Peaceful Repose [Monk]",
+   "lines": [
+    {
+     "line": "Bo (or pair of jo)",
+     "kind": "choice",
+     "choice": {
+      "count": 1,
+      "skills": [],
+      "other": false,
+      "fixed": [
+       "Bo",
+       "Two Jo"
+      ],
+      "pool": ""
+     }
+    },
+    {
+     "line": "coarse plain Traveling Clothing",
+     "kind": "item"
+    },
+    {
+     "line": "Scroll Satchel with passages from the Tao",
+     "kind": "item"
+    },
+    {
+     "line": "2 zeni",
+     "kind": "zeni",
+     "n": 2
+    }
+   ]
+  }
+ ]
+}

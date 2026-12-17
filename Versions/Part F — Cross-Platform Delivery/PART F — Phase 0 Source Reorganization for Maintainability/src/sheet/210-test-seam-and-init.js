@@ -1196,6 +1196,27 @@
   // PART H PHASE 17.14 BEGIN fight-kept-seam
   if(typeof FK1714 === 'object' && FK1714) Object.assign(window.__L5R_TEST__, {FK1714, FIGHT_KEPT_ENABLED});
   // END FK1714 fight-kept-seam
+  // PART H PHASE 18.1 BEGIN outfit-reader-seam
+  if(typeof OR181 === 'object' && OR181) Object.assign(window.__L5R_TEST__, {OR181, OUTFIT_READER_ENABLED});
+  // END OR181 outfit-reader-seam
+  // PART H PHASE 18.2 BEGIN more-armour-types-seam
+  if(typeof AT182 === 'object' && AT182) Object.assign(window.__L5R_TEST__, {AT182, MORE_ARMOUR_TYPES_ENABLED});
+  // END AT182 more-armour-types-seam
+  // PART H PHASE 18.3 BEGIN outfit-placed-seam
+  if(typeof OP183 === 'object' && OP183) Object.assign(window.__L5R_TEST__, {OP183, OUTFIT_PLACED_ENABLED});
+  // END OP183 outfit-placed-seam
+  // PART H PHASE 18.4 BEGIN wizard-outfit-seam
+  if(typeof WO184 === 'object' && WO184) Object.assign(window.__L5R_TEST__, {WO184, WIZARD_OUTFIT_ENABLED});
+  // END WO184 wizard-outfit-seam
+  // PART H PHASE 18.5 BEGIN outfit-choices-seam
+  if(typeof OC185 === 'object' && OC185) Object.assign(window.__L5R_TEST__, {OC185, OUTFIT_CHOICES_ENABLED});
+  // END OC185 outfit-choices-seam
+  // PART H PHASE 18.6 BEGIN sort-outfit-seam
+  if(typeof SO186 === 'object' && SO186) Object.assign(window.__L5R_TEST__, {SO186, SORT_OUTFIT_ENABLED});
+  // END SO186 sort-outfit-seam
+  // PART H PHASE 18.7 BEGIN survivor-outfit-seam
+  if(typeof RS187 === 'object' && RS187) Object.assign(window.__L5R_TEST__, {RS187, SURVIVOR_OUTFIT_ENABLED});
+  // END RS187 survivor-outfit-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

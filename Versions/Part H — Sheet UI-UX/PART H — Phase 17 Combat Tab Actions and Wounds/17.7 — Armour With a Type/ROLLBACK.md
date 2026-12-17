@@ -40,4 +40,7 @@ It adds the save field noted below and no storage key. Its names: `ARMOUR_TYPE_E
 
 **Who depends on this unit:**
 
-- None.
+- Phase 18 (Part H), starting equipment: unit 18.2 (`AT182`) adds the Ashigaru and Riding types to `AR177.TYPES` and
+  wraps `typeOf`, `modifiers` and `edit` by property; units 18.3, 18.6 and 18.7 put, take off and remove armour through
+  `put`, `takeOff` and `remove`. Each installs nothing without this unit; remove them first (the removal chain registry
+  does, newest first).

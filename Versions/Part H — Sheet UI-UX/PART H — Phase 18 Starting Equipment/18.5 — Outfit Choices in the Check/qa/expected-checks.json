@@ -1,0 +1,13 @@
+{
+ "unit": "18.5",
+ "marker": "PART H PHASE 18.5",
+ "checks": [
+  "OC185-INSTALLED",
+  "OC185-CHECK-NAMES-IT",
+  "OC185-PLAY-LINE-NO-BUTTON",
+  "OC185-WINDOW",
+  "OC185-CHOSEN-PLACED",
+  "OC185-NOT-WHILE-WIZARD",
+  "OC185-NO-ERRORS"
+ ]
+}

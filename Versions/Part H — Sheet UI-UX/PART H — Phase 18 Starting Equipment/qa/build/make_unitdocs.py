@@ -1,0 +1,110 @@
+"""Phase 18 (Part H): writes each unit's ROLLBACK.md and README.md from the table below and units.py, with the check
+count read from the unit's own expected-checks.json. Re-run after a unit changes.
+   python -X utf8 -B make_unitdocs.py"""
+import json
+from pathlib import Path
+from units import U, PHASE_DIR
+
+D = {
+ '18.1': dict(
+  what='reads a School\'s outfit line by line: what each line is (a weapon, armour, koku, zeni, a choice or an item) and what it names in the sheet\'s own lists',
+  board='cards 9 to 14 (Knife is a Tanto; a Bow is a Yumi with its arrows counted; counts in Notes, pairs as two; a magari-yari as a Yari; "any 1 weapon" offers every weapon and Something else; the book\'s numbers for armour)',
+  sees='Nothing by itself: it is the reading the other units use. Daisho reads as a Katana and a Wakizashi; Knife as a Tanto; Bow as a Yumi, with its arrows counted ("Bow and 20 arrows"); "spear (magari-yari)" as a Yari named Magari-yari; "ten nage-yari" as one Nage-yari with "10 carried" in its Notes; "pair of jo" and "2 Knives" as two weapons. "any 1 weapon" offers every weapon of the + Add Weapon list but Unarmed, by Skill, and Something else…; "any Spear", "Heavy Weapon or Polearm" and the like offer only their kinds. Armour lines carry the book\'s numbers (Light +5/3, Heavy +10/5, Ashigaru +3/1, Riding +4/4).',
+  built='One object, `OR181`, with no element and no stylesheet. `read(line)` and `readOutfit(outfit)` return each line\'s kind and contents; `pool(choice)` the weapons a choice offers, in the + Add Weapon order (`WEAPON_SKILL_ORDER`); `pick(choice, value)` what a picked option gives. All 105 Schools\' outfits read with no weapon or armour left as a plain item (the one "Fan" is a Kakita Artisan\'s, not a war fan).',
+  file_extra='', names='`OUTFIT_READER_ENABLED`, `OR181`', trunk='`WEAPON_LIBRARY`, `WEAPON_SKILL_ORDER`.',
+  needs=['None.'],
+  by=['18.3 (`OP183`), 18.4 (`WO184`), 18.6 (`SO186`) and 18.7 (`RS187`) read the outfit through it; each installs nothing without it.'],
+  save='', switch_off='Nothing installs, and every unit that reads through it (18.3 to 18.7) installs nothing either: the sheet is as before Phase 18.'),
+ '18.2': dict(
+  what='Ashigaru and Riding armour join Light, Heavy and Other, with the book\'s numbers',
+  board='card 14 (two new types)',
+  sees='Armour you own\'s Edit window offers Light, Heavy, Ashigaru, Riding and Other. Ashigaru Armor is +3 Armor TN, Reduction 1, no TN rule. Riding Armor is +4, Reduction 4 and counts as heavy armour: the TN of every Agility or Reflexes Skill roll, attacks included, is 5 higher ("Riding armour" in the roll window, −5 to the total), never damage (Core p.198). An armour typed as 3/1 or 4/4 into the Armor & TN fields reads as Ashigaru or Riding. Riding armour\'s +12 on horseback, and its rule lifted when mounted, wait for mounted combat (FT-54).',
+  built='Added to unit 17.7 from outside, by property: its `TYPES` table (two entries), `typeOf`, `modifiers` (the Riding rule, through the same adv-config seat) and `edit` (the two options inserted before Other, and the window\'s line "Light, Heavy, Ashigaru and Riding use the book\'s numbers"). No element, no stylesheet, no save field: the type is saved in 17.7\'s own `f_armour177`.',
+  file_extra='', names='`MORE_ARMOUR_TYPES_ENABLED`, `AT182`', trunk='`ROLL_KINDS`.',
+  needs=['17.7 (`AR177`: `TYPES`, `typeOf`, `modifiers`, `edit`, `render`, `state`, `worn`): without it this unit installs nothing.'],
+  by=['None. (Unit 18.3 places an Ashigaru or Riding armour as Other, with the same numbers, when this unit is absent.)'],
+  save='A save made with it can hold an armour of type Ashigaru or Riding in `f_armour177`; without the unit, 17.7 reads it as Other with its numbers (its own rule for an unknown type).',
+  switch_off='Nothing installs: the Edit window offers Light, Heavy and Other, as before.'),
+ '18.3': dict(
+  what='Apply School puts the outfit where it belongs, with nothing equipped or worn',
+  board='cards 5 to 8 (where the outfit goes; card 6 answered "Nothing equipped"; a Daisho is a Katana and a Wakizashi; koku into Koku, zeni into Zeni)',
+  sees='After Apply School (by hand, or the wizard\'s School step): the outfit\'s weapons are in Weapons you own (a Daisho as a Katana and a Wakizashi), its armour in Armour you own, its koku added to Koku and a temple\'s zeni to Zeni. Nothing is equipped or worn: the player equips and wears on Equipped, as for any weapon added since unit 17.5\'s revision 1. A bow\'s arrows are a Belongings row ("Arrow — Willow Leaf", the sheet\'s own arrow rows). Clothing, packs, tools and mounts stay in Belongings as "Starting outfit" lines, as before; so does a choice until it is chosen ("any 2 weapons" becomes two lines, one pick each). The status line says where it went: "outfit placed: 2 weapons, 1 armour, 10 koku, 3 lines in Belongings (1 choice still open)." Applying another School takes back exactly what this one gave (never below 0 for money) and places the new School\'s outfit.',
+  built='Wraps `saveSchoolApplied` (Apply School\'s last step, when the outfit\'s Belongings rows exist) to route each row the reader (18.1) says belongs elsewhere; wraps `revertSchoolApplied` (the next Apply School\'s first step) to take it back; wraps `setStatus` once, for Apply School\'s message; `applyData` and `resetToBaseline` for its field. What moved is kept in a receipt, the hidden field `f_outfit183` (JSON `{v:1, school, lines}`), so the trunk\'s save, load and reset carry it. Weapons are made with the trunk\'s `makeWeaponRow` (owned, `data-oe175="0"`, marked `data-op183`); armour through 17.7\'s `put`, taken off again if nothing was worn before.',
+  file_extra='', names='`OUTFIT_PLACED_ENABLED`, `OP183`, `op183-on`, the hidden field `f_outfit183` and the row attribute `data-op183`', trunk='`makeWeaponRow()`, `makeEquipRow()`, `refreshAllWeaponRows()`, `saveSchoolApplied()`, `revertSchoolApplied()`, `getSchoolApplied()`, `setStatus()`, `applyData()`, `resetToBaseline()`, `recalcAll()`, `f_koku`, `f_zeni`, `#weaponsBody`, `#equipBody`, and Feature 6\'s (Part C) arrow rows (`ARROW_LIBRARY`, `arrowEquipLabel()`).',
+  needs=['18.1 (`OR181`): without it this unit installs nothing.', '17.5 (`OE175`: `installed`, `signature`, `render`, the row flag `data-oe175`): without it this unit installs nothing.', '17.7 (`AR177`: `put`, `takeOff`, `remove`, `state`, `TYPES`): without it this unit installs nothing.'],
+  by=['18.4 (`WO184`), 18.5 (through 18.4), 18.6 (`SO186`) and 18.7 (`RS187`): each installs nothing without it.'],
+  save='A save made with it keeps `f_outfit183`; without the unit the sheet ignores it. Its weapons, armour and koku are ordinary rows and numbers and stay.',
+  switch_off='Nothing installs: Apply School puts every outfit line into Belongings, as before.'),
+ '18.4': dict(
+  what='the creation wizard gets an Outfit step, for every School, just before Review',
+  board='cards 1 to 3 and 13 (an Outfit step; for every School; just before Review; a choice left for later)',
+  sees='An Outfit step just before Review. "To choose": each choice the outfit leaves, in the same box as a Skill choice, with Leave for later; "any 1 weapon" lists every weapon but Unarmed by Skill, then Something else… to name one the list lacks. "Already on your sheet": Weapons you own, Armour you own, Koku, Zeni and Belongings, as unit 18.3 placed them, and "Nothing is equipped yet: choose what you hold and wear on the Equipment page." Next asks once before leaving a choice open ("Leave for later ›"); Review lists it under Outfit. A School with no outfit in its book (the Hiruma Scout) says so.',
+  built='One step object pushed into `CW112.steps` before Review, from outside. `CW1122.openFor` and `allOpen` (Phase 11.2.2, Part K) are wrapped by property, so the wizard\'s own Next reminder and Review list take the Outfit choices. A pick goes through 18.3\'s `OP183.choose`, so it is placed and recorded as Apply School\'s own lines are. `WO184.slot()` draws one choice\'s box; 18.5 reuses it. The boxes use the Skills step\'s classes (`cw1121-slot`, `cw1121-select`); its own rules are under `html body.wo184-on`.',
+  file_extra='', names='`WIZARD_OUTFIT_ENABLED`, `WO184`, `wo184-on` and the `wo184-*` classes', trunk='`findAnySchoolLibraryEntry()`.',
+  needs=['18.3 (`OP183`) and 18.1 (`OR181`): without 18.3 this unit installs nothing.', 'Phase 11.2 (Part K), the creation wizard (`CW112`: `steps`, `render`, `appliedSchool`, `start`): without it this unit installs nothing.', 'Phase 11.2.2 (Part K) (`CW1122`: `openFor`, `allOpen`, `openBox`), soft: without it the step works, but Next does not ask and Review does not list it.', 'Phase 11.2.1\'s (Part K) stylesheet, for the look of the boxes only (`cw1121-slot`, `cw1121-select`, `cw1121-slot-label`).'],
+  by=['18.5 (`OC185`) draws its boxes with `WO184.slot()`; it installs nothing without this unit.'],
+  save='', switch_off='Nothing installs: the wizard has no Outfit step, and the outfit is placed by 18.3 all the same.'),
+ '18.5': dict(
+  what='a choice left for later is named by the character check, with Choose outfit in Manage',
+  board='card 4 (a choice left for later is fixed in Manage mode)',
+  sees='The character check on Identity: "Kakita Bushi: 1 outfit choice still open — Still to choose: any 1 weapon." In Manage mode the line has Choose outfit, which opens the wizard\'s own choice boxes in a window (as Choose School Skills does); a pick goes where it belongs, and Done closes it. In Play the line is there without the button. While the wizard is open the check leaves it out: the wizard\'s Review lists it already.',
+  built='One rule pushed onto Phase 5\'s (Part J) `CHARACTER_VALIDATOR_RULES` (`outfit-choices`, info). `renderValidationReport` and `MODES12.set` are wrapped to add or take away the button, as Phase 11.2.5 (Part K) does for School Skills. The window is a `<dialog id="oc185Dialog">` drawn with 18.4\'s `WO184.slot()`; its rules are under `html body.oc185-on`.',
+  file_extra='', names='`OUTFIT_CHOICES_ENABLED`, `OC185`, `oc185-on`, `#oc185Dialog`, `#oc185Body`, `#oc185Done` and the `oc185-*` classes', trunk='`recalcAll()`.',
+  needs=['18.4 (`WO184.slot`) and 18.3 (`OP183`): without them this unit installs nothing.', 'Phase 5 (Part J), the character check (`CHARACTER_VALIDATOR_RULES`, `validationFinding`, `validateCharacter`, `renderValidationReport`): without it this unit installs nothing.', 'Phase 12 (Part K), Play and Manage modes (`MODES12.set`, `isPlay`): without it this unit installs nothing.', 'Phase 11.2 (Part K) (`CW112.isOpen`), soft.'],
+  by=['None.'], save='', switch_off='Nothing installs: a choice left for later stays a Belongings line, without a check line.'),
+ '18.6': dict(
+  what='a character made before Phase 18 is offered Sort my outfit from the character check',
+  board='card 15 (offer to sort, from the check), and the owner\'s note 1 (an imported character\'s Light Armor was missed)',
+  sees='For a character whose outfit is still "Starting outfit" lines in Belongings: the check says "Your starting outfit is in Belongings as plain lines — Sort it: weapons into Weapons you own, armour into Armour you own, koku into Koku." In Manage its line has Sort my outfit. The window lists each line and where it belongs, ticked ("Move to Armour you own"; "Move to Weapons you own as a Katana and a Wakizashi"). A weapon or armour already owned is shown as "Already owned: Katana." and is not added twice. The koku asks "Add 10 to your Koku (now 0)" or "Already in my Koku" (Add is picked when Koku is 0, Already when it is not). A choice can be made there or left; clothing and packs "Stay in Belongings". Nothing moves until Done; Cancel leaves everything as it was.',
+  built='One rule pushed onto Phase 5\'s check (`outfit-sort`, info), the button added as 18.5\'s is, and a `<dialog id="so186Dialog">`. Done moves each ticked line through 18.3\'s own functions (`give`, `choose`, `money`) and records it in 18.3\'s receipt, so applying another School later takes it back as it would an outfit placed by Apply School. Its rules are under `html body.so186-on`.',
+  file_extra='', names='`SORT_OUTFIT_ENABLED`, `SO186`, `so186-on`, `#so186Dialog`, `#so186Body`, `#so186Done`, `#so186Cancel` and the `so186-*` classes', trunk='`recalcAll()`, `refreshAllWeaponRows()`, `f_koku`, `f_zeni`, `#weaponsBody`.',
+  needs=['18.3 (`OP183`) and 18.1 (`OR181`): without them this unit installs nothing.', '17.5 (`OE175.render`) and 17.7 (`AR177.state`), through 18.3.', 'Phase 5 (Part J), the character check, and Phase 12 (Part K), the modes, as 18.5.', 'Phase 11.2 (Part K) (`CW112.isOpen`), soft.'],
+  by=['None.'], save='', switch_off='Nothing installs: an older character\'s outfit stays as Belongings lines.'),
+ '18.7': dict(
+  what='Ruined City Survivor loses two outfit lines wherever they went',
+  board='card 17 (every outfit line)',
+  sees='Ruined City Survivor (Strongholds of the Empire p.92) still asks for two outfit lines, now every line of the outfit; a choice shows what it became ("any 1 weapon: Naginata"). A lost weapon or armour leaves Weapons you own or Armour you own, and the outfit\'s koku comes off Koku (no further than 0); a line still in Belongings is marked Missing, as before. Choosing again, or removing the Disadvantage, puts back what it took. While a line is lost, applying another School does not take it back a second time.',
+  built='Wraps Feature 4.5.40\'s (Part I) `SUPP4540.markMissing`, `restoreMissing` and `survivor.steps` by property, and 18.3\'s `OP183.takeBack`. What it took is recorded in 4.5.40\'s own `marked` list (each with the string name, notes and quantity 4.5.40 checks, plus what to put back), and the receipt line is flagged while it is lost. No element, no stylesheet.',
+  file_extra='', names='`SURVIVOR_OUTFIT_ENABLED`, `RS187`', trunk='`refreshAllWeaponRows()`, `f_koku`.',
+  needs=['18.3 (`OP183`: `receipt`, `saveReceipt`, `money`, `addWeapon`, `removeWeapon`, `takeBack`) and 18.1 (`OR181.NOTE`): without 18.3 this unit installs nothing.', 'Feature 4.5.40 (Part I) (`SUPP4540`: `markMissing`, `restoreMissing`, `survivor`, `equipRows`, `cell`, `MISSING_NOTE`): without it this unit installs nothing.', '17.5 (`OE175.render`) and 17.7 (`AR177.put`, `remove`, `takeOff`, `state`).'],
+  by=['None.'],
+  save='A save made with it keeps, in the Disadvantage\'s own configuration, what was taken; without the unit, 4.5.40 restores what it can find by name (Belongings lines) and ignores the rest.',
+  switch_off='Nothing installs: Ruined City Survivor marks only Belongings lines, as before (since 18.3, the outfit\'s koku is in Koku and is not taken).'),
+}
+
+for u in U:
+    d = D[u['id']]
+    folder = PHASE_DIR / u['folder']
+    files = [('Fragment', '`' + u['js'] + '`. Holds `' + u['tag'] + '` and the switch `' + u['switch'] + '`.')]
+    if u['css']: files.append(('Stylesheet', '`' + u['css'] + '` (every rule under `html body.' + u['tag'].lower() + '-on`).'))
+    files += [('Manifest', 'The entries naming ' + ('those files' if u['css'] else 'that file') + ', after the previous unit\'s.'),
+              ('Shared block', '`src/sheet/210-test-seam-and-init.js`, block `' + u['slug'] + '` (a guarded `Object.assign`), before the Init line.'),
+              ('Registry', 'Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`.')]
+    title = u['folder']
+    rb = ['# Removing ' + title, '',
+          u['id'] + ' is one independently removable unit of Phase 18 (Part H), starting equipment: ' + d['what'] + '.', '',
+          '- **Marker:** `PART H PHASE ' + u['id'] + '`.', '- **Tag:** `' + u['tag'] + '`.', '- **Switch:** `' + u['switch'] + '`.', '',
+          '## What it owns', '', '| Kind | Item |', '|---|---|'] + ['| ' + k + ' | ' + v + ' |' for k, v in files] + ['',
+          ('It adds the save field noted below and no storage key.' if 'f_outfit183' in d['names'] else 'It adds no save field and no storage key.') + ' Its names: ' + d['names'] + '.', '',
+          '## How to remove it', '',
+          '1. Copy the Phase 0 tree to an external scratch folder (never the live tree).',
+          '2. From this folder, run `python -B qa/remove-phase.py <scratch copy>` (later units come off first, through the removal',
+          '   chain registry).', '3. Run the scratch copy\'s `build/recombine.py --verify`.', '',
+          '**Switching it off instead:** set `' + u['switch'] + ' = false` in its fragment. ' + d['switch_off']]
+    if d['save']: rb += ['', '**' + d['save'].split(';')[0].split(',')[0] + '**' + d['save'][len(d['save'].split(';')[0].split(',')[0]):] if False else '', d['save']]
+    rb += ['', '## Dependencies (declared)', '', '- **Trunk:** ' + d['trunk'], '', '**What it needs from other removable work:**', ''] + ['- ' + x for x in d['needs']] + \
+          ['', '**Who depends on this unit:**', ''] + ['- ' + x for x in d['by']] + ['']
+    rb = [l for i, l in enumerate(rb) if not (l == '' and i and rb[i - 1] == '')]
+    (folder / 'ROLLBACK.md').write_bytes(('\n'.join(rb)).encode('utf-8'))
+    pins = json.loads((folder / 'qa' / 'expected-checks.json').read_text(encoding='utf-8'))['checks']
+    harness = next((folder / 'qa').glob('*-harness.cjs')).name
+    rd = ['# ' + title, '',
+          'Phase 18 (Part H), starting equipment (step 3.5 after Phase 15), unit ' + u['id'] + ': approved by the owner on 17 December 2026 (the step 3.5 board, ' + d['board'] + ').',
+          'Release: 18a. Marker `PART H PHASE ' + u['id'] + '`, switch `' + u['switch'] + '`.', '',
+          '## What the player sees', '', d['sees'], '', '## How it is built', '', d['built'], '',
+          '## Checks', '', '`qa/' + harness + '` (' + str(len(pins)) + ' checks, pinned in `qa/expected-checks.json`). Run with the QA',
+          'environment (Versions/CLAUDE.md): `node "qa/' + harness + '" [sheet.html]`. The checks pass on this unit\'s own stage of the',
+          'removal chain, without the units after it (`../qa/build/stages-check.py`).', '',
+          'Removal proof, the device round and qualification are recorded in the phase README.', '']
+    (folder / 'README.md').write_bytes(('\n'.join(rd)).encode('utf-8'))
+    print('wrote', u['id'], len(pins))

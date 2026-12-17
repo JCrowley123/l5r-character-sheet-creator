@@ -110,3 +110,7 @@ Release 15a A11 (`Part H — Sheet UI-UX/PART H — Phase 15 Implementation/Rele
 the × shows only in Manage), and it wraps `MODES12.set` by property, guarded, so the picture frame's name and tab stop
 follow the mode. Without this phase the sheet is always in Manage and the "Add picture" frame always shows. Its own
 ROLLBACK.md declares it.
+
+## Phase 18 (Part H) dependency (17 December 2026)
+
+Units 18.5 and 18.6 of `Versions/Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/` wrap `MODES12.set` by property and read `MODES12.isPlay()`, so their check-line buttons (Choose outfit, Sort my outfit) show only in Manage. Both install nothing without this phase; remove them first (the removal chain registry does, newest first).

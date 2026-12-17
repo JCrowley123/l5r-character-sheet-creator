@@ -41,6 +41,9 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
 **Who depends on this unit:**
 
 - 17.6 (sets `OE175.slotLines`, `OE175.equip`, and from revision 1 `OE175.handLines` and `OE175.canDraw`) and 17.7 (pushes a Worn slot onto `OE175.slotDecorators`) install nothing without it.
+- Phase 18 (Part H), starting equipment, units 18.3 (`OP183`), 18.6 and 18.7: they add the outfit's weapons as
+  owned only (`data-oe175="0"`) and redraw the cards (`OE175.signature`, `OE175.render()`). Each installs nothing without
+  this unit; remove them first (the removal chain registry does, newest first).
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 

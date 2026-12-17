@@ -1,0 +1,22 @@
+'use strict';
+const L=require('./lib.cjs'),F=require('./flow.cjs');const path=require('path');
+const OUT=process.argv[3]||require('os').tmpdir();
+(async()=>{const b=await L.chromium.launch();const {c,p}=await L.open(b,true,process.argv[2],'kakitaOld');
+ await L.mode(p,'management');await L.tab(p,'Identity');await L.settle(p);
+ const rep=()=>p.evaluate(()=>[...document.querySelectorAll('#validationReport .vr-row')].map(r=>r.innerText.replace(/\s+/g,' ')).filter(t=>/outfit/i.test(t)));
+ console.log('check',JSON.stringify(await rep()));
+ await p.locator('.so186-open').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(OUT,'sort-line.png')});
+ await p.click('.so186-open');await L.settle(p);await p.screenshot({path:path.join(OUT,'sort-window.png')});
+ console.log('window',await p.evaluate(()=>document.getElementById('so186Dialog').innerText));
+ await p.click('#so186Cancel');await L.settle(p);console.log('after cancel',JSON.stringify((await F.state(p)).items.length));
+ await p.click('.so186-open');await L.settle(p);
+ await p.selectOption('#so186Body .so186-select','w:Bo');
+ await p.click('#so186Done');await L.settle(p);
+ const s=await F.state(p);console.log('after done',JSON.stringify({w:s.weapons.map(w=>w.name+'/'+w.on),a:s.armour,items:s.items.map(i=>i.name),koku:s.koku}));
+ console.log('check now',JSON.stringify(await rep()));
+ // Ruined City Survivor on the sorted character: Daisho and Light Armor.
+ const r=await p.evaluate(()=>{const T=window.__L5R_TEST__;const S=T.SUPP4540;const m=S.markMissing(['Daisho','Light Armor']);
+   const st=()=>({w:[...document.querySelectorAll('#weaponsBody tr .wp-name')].map(n=>n.value),a:T.AR177.state.owned.map(x=>x.name),koku:document.getElementById('f_koku').value,rec:JSON.parse(document.getElementById('f_outfit183').value).lines.filter(l=>l.rs187).map(l=>l.line)});
+   const lost=st();const opts=S.survivor.steps({}).map(s=>(s.options||[]).map(o=>o.label));S.restoreMissing(m);return {marked:m,lost,back:st(),opts};});
+ console.log('survivor',JSON.stringify(r));
+ console.log('errors',JSON.stringify(p.errors));await b.close();})();

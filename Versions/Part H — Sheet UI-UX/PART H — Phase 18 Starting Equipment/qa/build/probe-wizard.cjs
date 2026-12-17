@@ -1,0 +1,17 @@
+'use strict';
+const L=require('./lib.cjs'),F=require('./flow.cjs');const path=require('path');
+const OUT=process.argv[3]||require('os').tmpdir();
+(async()=>{const b=await L.chromium.launch();const {c,p}=await L.open(b,true,process.argv[2]);
+ const w=await F.wizardTo(p,'Kakita Aiko','Crane','Kakita','Kakita Bushi');
+ console.log('steps',JSON.stringify(await p.evaluate(()=>window.__L5R_TEST__.CW112.steps.map(s=>s.title))));
+ console.log('reached',await F.wizardStep(p,w,'Outfit'));
+ await L.settle(p);await p.screenshot({path:path.join(OUT,'wiz-outfit.png'),fullPage:false});
+ console.log('body',await p.evaluate(()=>document.getElementById('cw112Body').innerText));
+ await w.next();await L.settle(p);console.log('after next',await w.title(),await p.evaluate(()=>document.getElementById('cw112Next').textContent+' | '+document.getElementById('cw112Reason').textContent));
+ await p.screenshot({path:path.join(OUT,'wiz-outfit-nudge.png')});
+ await p.selectOption('#cw112Body .wo184-select','w:Naginata');await L.wait(300);await L.settle(p);
+ console.log('after pick',await p.evaluate(()=>document.getElementById('cw112Body').innerText));
+ await p.screenshot({path:path.join(OUT,'wiz-outfit-picked.png')});
+ await w.next();console.log('now',await w.title());console.log('review',await p.evaluate(()=>(document.getElementById('cw1122Still')||{}).innerText||''));
+ console.log('state',JSON.stringify(await F.state(p)));
+ console.log('errors',JSON.stringify(p.errors));await b.close();})();
