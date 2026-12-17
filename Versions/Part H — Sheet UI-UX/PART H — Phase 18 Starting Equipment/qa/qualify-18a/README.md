@@ -33,8 +33,8 @@ The [fourteen negative tests](VARIANT-PINS.md) require exact failure lists. The 
 cover all seven units, comparing every reported line and the exit code. Units 18.1, 18.3, 18.4 and 18.5 reported
 20, 42, 3 and 4 lines outside their own blocks, every one a later unit's use declared in both ROLLBACK files: 18.1 is
 read by 18.3, 18.4, 18.6 and 18.7; 18.3 by 18.4, 18.5, 18.6 and 18.7; 18.4 by 18.5; 18.5 by 18.6. The other three
-reported none. The trial run of the removal
-stage passed (`pre-run-removal-trial.log`).
+reported none. The trial run of the removal stage passed (`pre-run-removal-trial.log`), and the trial registry test
+passed all 11 tests (`pre-run-registry-trial.log`).
 
 ## Chain 1
 
