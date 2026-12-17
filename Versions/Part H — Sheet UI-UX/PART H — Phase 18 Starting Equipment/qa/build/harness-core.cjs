@@ -158,6 +158,11 @@ SECTIONS['18.3'] = async (b, sheet, check) => {
       const old = JSON.parse(JSON.stringify(d)); delete old.fields.f_outfit183; S.applyData(old);
       return {kept: !!kept && kept === after, older: document.getElementById('f_outfit183').value}; });
     check('OP183-SAVED-AND-OPENED', re.kept && re.older === '', re);
+    // A Hida Bushi's +1 Stamina makes Apply School's recalculation write a status of its own before Apply School's
+    // message: the summary still takes the message's place (found in the device-round rehearsal, 17 December 2026).
+    await F.apply(p, 'Crab', null, 'Hida Bushi');
+    const hida = await T(p, () => document.getElementById('statusMsg').textContent);
+    check('OP183-STATUS-AFTER-RECALC', /^Applied Hida Bushi: .*outfit placed: 2 weapons, 3 koku, 4 lines in Belongings \(2 choices still open\)\.$/.test(hida) && !/outfit items added/.test(hida), hida);
     noErrors(check, 'OP183-PHONE-NO-ERRORS', p);
     await c.close();
   }

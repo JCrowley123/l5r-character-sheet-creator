@@ -13,7 +13,7 @@ Wraps `saveSchoolApplied` (Apply School's last step, when the outfit's Belonging
 
 ## Checks
 
-`qa/outfit-placed-harness.cjs` (15 checks, pinned in `qa/expected-checks.json`). Run with the QA
+`qa/outfit-placed-harness.cjs` (16 checks, pinned in `qa/expected-checks.json`). Run with the QA
 environment (Versions/CLAUDE.md): `node "qa/outfit-placed-harness.cjs" [sheet.html]`. The checks pass on this unit's own stage of the
 removal chain, without the units after it (`../qa/build/stages-check.py`).
 

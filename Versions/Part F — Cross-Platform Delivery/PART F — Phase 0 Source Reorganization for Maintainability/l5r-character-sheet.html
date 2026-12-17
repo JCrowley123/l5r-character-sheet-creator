@@ -68349,15 +68349,20 @@ return fontkitCache=module.exports;}
         if(rec && rec.school){ api.route(rec.school); api.pendingStatus = api.summary(rec.school); }
         return result;
       };
+      // Only Apply School's own message takes the summary: the recalculation Apply School runs between the two can
+      // write a status of its own (a Hida Bushi's +1 Stamina does), which must leave the summary waiting.
       const previousStatus = setStatus;
       setStatus = function(msg){
         const said = api.pendingStatus;
-        api.pendingStatus = '';
-        if(said && typeof msg === 'string' && /\d+ outfit items added\.$/.test(msg)) msg = msg.replace(/\d+ outfit items added\.$/, said);
+        if(said && typeof msg === 'string' && /\d+ outfit items added\.$/.test(msg)){
+          api.pendingStatus = '';
+          msg = msg.replace(/\d+ outfit items added\.$/, said);
+        }
         return previousStatus.call(this, msg);
       };
       const previousRevert = revertSchoolApplied;
       revertSchoolApplied = function(){
+        api.pendingStatus = '';
         const prev = getSchoolApplied();
         const r = api.receipt();
         if(prev && r && r.school === prev.school){
