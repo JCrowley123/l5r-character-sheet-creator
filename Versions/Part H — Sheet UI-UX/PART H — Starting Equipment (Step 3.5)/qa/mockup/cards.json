@@ -1,0 +1,247 @@
+{
+ "sha": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+ "bytes": 18211009,
+ "captured": "2026-12-17T01:58:03.954Z",
+ "shots": {
+  "n1-wizard-school": {
+   "viewport": true
+  },
+  "a1-wizard-outfit": {
+   "viewport": true
+  },
+  "n4-check-skill": {
+   "sel": "#validationReport .vr-row:has(.sc8-open)",
+   "box": {
+    "x": 0,
+    "y": 423.75,
+    "width": 390,
+    "height": 197.40625
+   }
+  },
+  "a4-check-outfit": {
+   "sel": "#mockOutfitRow",
+   "box": {
+    "x": 0,
+    "y": 402.15625,
+    "width": 390,
+    "height": 218.5
+   }
+  },
+  "n5-items": {
+   "sel": "#mockItems",
+   "box": {
+    "x": 17,
+    "y": 220,
+    "width": 356,
+    "height": 624
+   }
+  },
+  "n5-owned": {
+   "sels": [
+    "#oe175Equipped",
+    "#oe175Owned",
+    "#ar177Armour"
+   ],
+   "box": {
+    "x": 17,
+    "y": 220.359375,
+    "width": 356,
+    "height": 497.8125
+   }
+  },
+  "n6-equipped": {
+   "sels": [
+    "#oe175Equipped"
+   ],
+   "box": {
+    "x": 17,
+    "y": 220.359375,
+    "width": 356,
+    "height": 243.9375
+   }
+  },
+  "n7-owned": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 220.296875,
+    "width": 356,
+    "height": 128.9375
+   }
+  },
+  "n7-items": {
+   "sel": "#mockItems",
+   "box": {
+    "x": 17,
+    "y": 220,
+    "width": 356,
+    "height": 624
+   }
+  },
+  "n8-items": {
+   "sel": "#mockItems",
+   "box": {
+    "x": 17,
+    "y": 220,
+    "width": 356,
+    "height": 624
+   }
+  },
+  "n8-money": {
+   "sel": "#mockMoney",
+   "box": {
+    "x": 13,
+    "y": 216.171875,
+    "width": 364,
+    "height": 200.828125
+   }
+  },
+  "a15-sort-window": {
+   "sel": "#sc8Dialog",
+   "box": {
+    "x": 15,
+    "y": 40.65625,
+    "width": 360,
+    "height": 762.6875
+   }
+  },
+  "a5-owned": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour"
+   ],
+   "box": {
+    "x": 17,
+    "y": 203.96875,
+    "width": 356,
+    "height": 467.703125
+   }
+  },
+  "a7-owned": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 203.96875,
+    "width": 356,
+    "height": 236.421875
+   }
+  },
+  "a6-equipped": {
+   "sels": [
+    "#oe175Equipped"
+   ],
+   "box": {
+    "x": 17,
+    "y": 204.25,
+    "width": 356,
+    "height": 273.71875
+   }
+  },
+  "a5-items": {
+   "sel": "#mockItems",
+   "box": {
+    "x": 17,
+    "y": 204.5,
+    "width": 356,
+    "height": 459.96875
+   }
+  },
+  "a8-money": {
+   "sel": "#mockMoney",
+   "box": {
+    "x": 13,
+    "y": 199.671875,
+    "width": 364,
+    "height": 200.828125
+   }
+  }
+ },
+ "wizardOutfitLine": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 10 koku",
+ "steps": [
+  "Name",
+  "Clan",
+  "Family",
+  "School",
+  "Rings & Traits",
+  "Skills",
+  "Advantages & Disadvantages",
+  "Review"
+ ],
+ "slotHtml": 1667,
+ "wizardErrors": [],
+ "itemsNow": [
+  [
+   "Light Armor",
+   "1",
+   "Starting outfit"
+  ],
+  [
+   "Sturdy Clothing",
+   "1",
+   "Starting outfit"
+  ],
+  [
+   "Daisho",
+   "1",
+   "Starting outfit"
+  ],
+  [
+   "any 1 weapon",
+   "1",
+   "Starting outfit"
+  ],
+  [
+   "Traveling Pack",
+   "1",
+   "Starting outfit"
+  ],
+  [
+   "10 koku",
+   "1",
+   "Starting outfit"
+  ]
+ ],
+ "kokuNow": "0",
+ "checkRows": [
+  "ℹKakita Bushi: 1 free Skill choice still openStill to choose: Any one Bugei or High Skill. Choose these as this School’s Skills in Manage.Choose School Skills",
+  "ℹ40 XP unspentNot a problem — noted in case the character was meant to be finished."
+ ],
+ "equipIds": {
+  "items": "mockItems",
+  "money": "mockMoney"
+ },
+ "after": {
+  "weapons": [
+   [
+    "Katana",
+    "1"
+   ],
+   [
+    "Wakizashi",
+    "0"
+   ]
+  ],
+  "armour": {
+   "owned": [
+    {
+     "name": "Light Armor",
+     "type": "Light",
+     "tn": 5,
+     "red": 3
+    }
+   ],
+   "worn": 0
+  },
+  "tn": "25",
+  "items": [
+   "Sturdy Clothing",
+   "Traveling Pack"
+  ]
+ },
+ "sheetErrors": [],
+ "dialogs": []
+}
