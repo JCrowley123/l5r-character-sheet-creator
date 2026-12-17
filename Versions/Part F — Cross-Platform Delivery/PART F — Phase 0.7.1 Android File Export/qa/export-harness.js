@@ -1,9 +1,9 @@
 // Phase 0.7.1 (Part F): the Android file export's page half, checked in the test browser.
 //
-//   node export-harness.js <page.html> <l5r_file_export.js> [start|after|none|inert]
+//   node export-harness.js <page.html> <l5r_file_export.js> [start|after|none|inert] [old|new]
 //
 // Loads the real page the app ships (dist/index.html) in Chromium, made to look like Android's web
-// view (no Web Share, no save picker, a touch screen), with a stand-in for the app's half
+// view (no Web Share, a touch screen), with a stand-in for the app's half
 // (window.L5RAndroidFileExport) that records each file it is handed and answers as Android would.
 // Then presses the sheet's real buttons: the ⋯ menu's Export JSON, a Characters row's Export JSON,
 // Print / Export PDF's Save PDF and Open PDF to print, and a row's Export to PDF.
@@ -12,6 +12,12 @@
 //   after  it runs once the page has loaded (the fallback for older web views)            all pass
 //   none   no page half: the fault as the player saw it; the hand-off checks must FAIL
 //   inert  the page half with no app half (as on the website): it must change nothing    all pass
+//
+// The web view (default old):
+//   old    no save picker, as on BlueStacks' Pie and Nougat
+//   new    a save picker of its own that ends at once as cancelled, as Android 13's web view (158)
+//          did in the app (BlueStacks, 16 December 2026): Save PDF said "Cancelled." with no Save
+//          screen, because the sheet tries that picker first
 //
 // The oracle for each file is the page's own data (collectData, the saved characters, the
 // file names its own functions make), never the code under test.
@@ -24,11 +30,13 @@ const fs = require('fs');
 const pagePath = path.resolve(process.argv[2] || '');
 const shimPath = path.resolve(process.argv[3] || '');
 const mode = process.argv[4] || 'start';
+const webview = process.argv[5] || 'old';
 if (!fs.existsSync(pagePath) || !fs.existsSync(shimPath)) {
-  console.error('usage: node export-harness.js <page.html> <l5r_file_export.js> [start|after|none|inert]');
+  console.error('usage: node export-harness.js <page.html> <l5r_file_export.js> [start|after|none|inert] [old|new]');
   process.exit(2);
 }
 if (!['start', 'after', 'none', 'inert'].includes(mode)) { console.error('unknown mode ' + mode); process.exit(2); }
+if (!['old', 'new'].includes(webview)) { console.error('unknown web view ' + webview); process.exit(2); }
 const shim = fs.readFileSync(shimPath, 'utf8');
 
 const results = [];
@@ -38,11 +46,19 @@ function check(id, got, want = true) {
   console.log((ok ? 'PASS ' : 'FAIL ') + id + (ok ? '' : '  got ' + JSON.stringify(got) + '  expected ' + JSON.stringify(want)));
 }
 
-// Android's web view: no Web Share, no save picker. Removed before anything else runs.
+// Android's web view: no Web Share; no save picker (old) or one that gives up at once (new).
+// Set before anything else runs. window.__webviewPicker keeps the web view's own, to tell it apart.
 const WEBVIEW = `(() => {
   try { delete Navigator.prototype.share; } catch (e) {}
   try { delete Navigator.prototype.canShare; } catch (e) {}
   try { delete window.showSaveFilePicker; delete Window.prototype.showSaveFilePicker; } catch (e) {}
+  if (${JSON.stringify(webview)} === 'new') {
+    const picker = function showSaveFilePicker() {
+      return Promise.reject(new DOMException('The user aborted a request.', 'AbortError'));
+    };
+    Object.defineProperty(window, 'showSaveFilePicker', { value: picker, configurable: true, writable: true, enumerable: true });
+    Object.defineProperty(window, '__webviewPicker', { value: picker });
+  }
 })();`;
 
 // The stand-in for FileExportPlugin.java. window.__fake.mode decides Android's answer.
@@ -145,12 +161,19 @@ async function closePdfWindow(page) {
       const env = await page.evaluate(() => ({
         coarse: matchMedia('(pointer: coarse)').matches,
         picker: typeof window.showSaveFilePicker,
+        webviewsPicker: window.showSaveFilePicker === window.__webviewPicker,
         seam: window.__L5R_ANDROID_EXPORT__ ? window.__L5R_ANDROID_EXPORT__.version : null,
+        seamPicker: window.__L5R_ANDROID_EXPORT__ ? window.__L5R_ANDROID_EXPORT__.picker : null,
         share: typeof navigator.share,
         inPage: document.documentElement.outerHTML.includes('L5RAndroidFileExport')
       }));
       check('AX-ENV-TOUCH', env.coarse);
-      check('AX-ENV-NO-PICKER', env.picker, 'undefined');
+      // The page sees no save picker in the app; on the website (inert) the web view keeps its own.
+      if (mode === 'inert') {
+        check('AX-INERT-PICKER-UNTOUCHED', [env.picker, env.webviewsPicker], [webview === 'new' ? 'function' : 'undefined', true]);
+      } else {
+        check('AX-ENV-NO-PICKER', env.picker, 'undefined');
+      }
       check('AX-PAGE-HAS-NO-ANDROID-CODE', env.inPage, false);
 
       if (mode === 'inert') {
@@ -176,6 +199,7 @@ async function closePdfWindow(page) {
       }
 
       check('AX-SEAM', env.seam, mode === 'none' ? null : '0.7.1');
+      check('AX-SEAM-PICKER', env.seamPicker, mode === 'none' ? null : (webview === 'new' ? 'hidden' : 'none'));
       check('AX-SHARE-SUPPLIED', env.share, mode === 'none' ? 'undefined' : 'function');
 
       // 1. The ⋯ menu's Export JSON: the share-aware path, saved.
@@ -294,8 +318,8 @@ async function closePdfWindow(page) {
   }
 })().then(() => {
   const passed = results.filter(r => r.ok).length;
-  const expected = mode === 'inert' ? 9 : 34;
-  console.log(`${passed}/${results.length} checks passed (mode ${mode})`);
+  const expected = mode === 'inert' ? 9 : 35;
+  console.log(`${passed}/${results.length} checks passed (mode ${mode}, ${webview} web view)`);
   if (results.length !== expected) console.log(`expected ${expected} checks, ran ${results.length}`);
   process.exitCode = passed === results.length && results.length === expected ? 0 : 1;
 }).catch(e => { console.error(e); process.exitCode = 1; });

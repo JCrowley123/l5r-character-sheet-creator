@@ -47,7 +47,7 @@ Measured 16 December 2026: **64 of 64 files byte-identical, and the PDF fix's RO
 byte-identical.** Five spoilt copies each make it fail for the right reason: a stray line in
 MainActivity, another phase's marker inside the block, a change to another Phase 0.7 file, an own
 file with its marker taken off, and an edit to the PDF fix's ROLLBACK outside the note. Those are
-in `check_unit.py` (32 checks).
+in `check_unit.py` (34 checks).
 
 If a later phase has added its own marked block to `MainActivity.java`, the token comparison will
 refuse. That is on purpose. Remove this phase's block by hand, leaving the other phase's, and compare.
@@ -83,10 +83,13 @@ both ROLLBACK files.** In the Android app only, the page half reads that dialog'
 function of the sheet's. It answers the three browser features the sheet already uses to save a
 file: `navigator.share` with a file (Phase 11's Characters export on touch, and the PDF dialog's
 Save PDF); a click on an `<a download>` blob link (Phase 7's `VersionManager.download`, and the PDF
-writer's download); and `window.open` on a PDF (the PDF dialog's Open PDF to print). If a later
-change makes the sheet save a file some other way, the Android app could stop exporting again,
-while the website still works. `qa/run-checks.py` presses the sheet's real buttons in a browser set
-up like Android's, so run it after any change to how the sheet exports. It is not yet part of the
+writer's download); and `window.open` on a PDF (the PDF dialog's Open PDF to print). It also hides
+the web view's own `showSaveFilePicker` in the app, because the PDF dialog's Save PDF tries that
+first and the app cannot serve it (revision 1, after Android 13's web view failed in BlueStacks).
+If a later change makes the sheet save a file some other way, the Android app could stop exporting
+again, while the website still works. `qa/run-checks.py` presses the sheet's real buttons in a
+browser set up like Android's web views, old and new, so run it after any change to how the sheet
+exports. It is not yet part of the
 web suite; adding it is a decision for the owner.
 
 **Who depends on this phase:** nothing. No other phase calls it or reads its seam

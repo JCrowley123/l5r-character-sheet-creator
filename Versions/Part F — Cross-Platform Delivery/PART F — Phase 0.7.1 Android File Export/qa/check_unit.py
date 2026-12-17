@@ -12,6 +12,8 @@ Phase 0.7.1 (Part F) -- the unit's own checks that need no browser and no Androi
   - the unit is wired as declared: marker, switch, registration name, the names the two halves use
     to find each other, and the page listener handed to the bridge after Capacitor has built it
     (checked to fail on the code of 1.0.1008, which did nothing on a device for that reason);
+  - Open PDF to print says so, in an Android message, when the phone cannot print (checked to fail
+    on the code of 1.0.1010, which said "PDF opened." with nothing opened on Android 13);
   - its files are LF only;
   - the removal proof passes, and fails on each spoilt copy.
 
@@ -96,6 +98,19 @@ def listener_wiring_ok(plugin):
         "addWebViewListener(pageListener)" in start and "listening" in start
 
 
+def print_failure_ok(plugin):
+    """Open PDF to print on a phone that cannot print must say so. PrintManager.print() returns no
+    print job there (BlueStacks' Android 13 logs "Feature android.software.print not available"),
+    which 1.0.1010 took for a print screen opened; and the sheet has already written its own
+    message by then, so Android says it, in a Toast (the owner's choice, 16 December 2026)."""
+    body = method_body(plugin, "private void startPrint(")
+    helper = method_body(plugin, "private void cannotPrint(")
+    return bool(body and helper) and "PrintJob job = printManager.print(" in body and \
+        "if (job == null)" in body and body.count("cannotPrint(") >= 3 and \
+        "settle(id, \"error\"" not in body and \
+        "Toast.makeText(" in helper and "settle(id, \"error\", message)" in helper
+
+
 def main():
     py = sys.executable
 
@@ -178,6 +193,12 @@ def main():
     built_1008 = git("show", "cc448957:" + repo_rel(rel07(PLUGIN)))
     check("UX-PAGE-LISTENER-CHECK-CATCHES-1.0.1008", "addWebViewListener(" in built_1008 and
           not listener_wiring_ok(built_1008))
+    check("UX-PRINT-SAYS-WHEN-IT-CANNOT", print_failure_ok(plugin))
+    # The same check on the code 1.0.1010 was built from (aed79006), which said "PDF opened." with
+    # nothing opened on BlueStacks' Android 13: it must fail.
+    built_1010 = git("show", "aed79006:" + repo_rel(rel07(PLUGIN)))
+    check("UX-PRINT-CHECK-CATCHES-1.0.1010", "printManager.print(" in built_1010 and
+          not print_failure_ok(built_1010))
 
     # ---- LF only ----
     files = [rel07(ACTIVITY), rel07(PLUGIN), rel07(SCRIPT), rel07("ROLLBACK.md"), os.path.join(PDF_FIX, "ROLLBACK.md")]
@@ -199,7 +220,7 @@ def main():
 
     passed = sum(results)
     print("%d/%d checks passed" % (passed, len(results)))
-    return 0 if passed == len(results) == 32 else 1
+    return 0 if passed == len(results) == 34 else 1
 
 
 if __name__ == "__main__":

@@ -4,10 +4,12 @@
  * app ships the website's page byte for byte (Phase 0.7's rule), and this script is added by the
  * app beside the page, not written into it.
  *
- * Android's web view cannot hand a file to the phone. It has no Web Share, no save picker, and
- * nowhere for a download to go, so the sheet's exports did nothing in the app. The sheet hands
- * out files in three ways. Each is caught here and passed to the app (window.L5RAndroidFileExport),
- * which opens Android's own screens, as the owner chose on 16 December 2026:
+ * Android's web view cannot hand a file to the phone. It has no Web Share and nowhere for a
+ * download to go, so the sheet's exports did nothing in the app. Older web views have no save
+ * picker either; newer ones have one the app cannot serve, which is hidden here (see 0. below).
+ * The sheet hands out files in three ways. Each is caught here and passed to the app
+ * (window.L5RAndroidFileExport), which opens Android's own screens, as the owner chose on
+ * 16 December 2026:
  *
  *   1. navigator.share({files}): the sheet's share-aware exports, Export JSON on a touch screen
  *      (the Characters list, Phase 11 (Part K)) and Save PDF (the PS7 bugfix). Supplied only where
@@ -105,6 +107,24 @@
     else waiting.reject(new Error(detail || 'The file could not be saved.'));
     return true;
   };
+
+  // ---- 0. The web view's own save picker, hidden ----
+  // Newer web views have a save picker of their own (showSaveFilePicker; found on Android 13's,
+  // version 158, in BlueStacks on 16 December 2026). The sheet's Save PDF tries it before anything
+  // else, but the app cannot serve it: Capacitor answers every file request with an "open a file"
+  // picker, and there it ended at once as cancelled, with no Save screen ("Cancelled. Your PDF is
+  // ready when you need it."). Hidden in the app only, so Save PDF takes the share path below to
+  // Android's Save screen, as on web views that have no picker. The website keeps it: without the
+  // app's half this script stops above. api.picker says what was found: none, hidden or kept.
+  var hadPicker = typeof window.showSaveFilePicker === 'function';
+  if (hadPicker) {
+    try {
+      define(window, 'showSaveFilePicker', undefined);
+    } catch (e) {
+      try { window.showSaveFilePicker = undefined; } catch (e2) { /* left as it is */ }
+    }
+  }
+  api.picker = !hadPicker ? 'none' : (typeof window.showSaveFilePicker === 'function' ? 'kept' : 'hidden');
 
   // ---- 1. Web Share, for one JSON or PDF file ----
   function oneFile(data) {

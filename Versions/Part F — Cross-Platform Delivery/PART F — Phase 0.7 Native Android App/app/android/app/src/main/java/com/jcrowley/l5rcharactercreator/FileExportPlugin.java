@@ -13,6 +13,7 @@
 //   - save() opens Android's Save screen (ACTION_CREATE_DOCUMENT: Downloads, Drive, any folder)
 //     and writes the file where the player chose;
 //   - print() opens Android's print screen with the PDF the sheet made (a printer, or Save as PDF);
+//     on a phone that cannot print, Android says so in a short message instead;
 //   - settle() tells the page how it ended, so the sheet's own messages ("Export cancelled.",
 //     "PDF shared or saved.") come out right.
 //
@@ -40,10 +41,12 @@ import android.print.PageRange;
 import android.print.PrintAttributes;
 import android.print.PrintDocumentAdapter;
 import android.print.PrintDocumentInfo;
+import android.print.PrintJob;
 import android.print.PrintManager;
 import android.util.Base64;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebView;
+import android.widget.Toast;
 
 import androidx.activity.result.ActivityResult;
 import androidx.activity.result.ActivityResultLauncher;
@@ -232,23 +235,40 @@ public class FileExportPlugin extends Plugin {
     // ---- Print: Android's print screen, with the PDF the sheet made ----
     private void startPrint(String id, String name, byte[] bytes) {
         if (bytes == null) {
-            settle(id, "error", "The PDF could not be read.");
+            cannotPrint(id, "The PDF could not be read. Prepare it again.");
             return;
         }
         Activity activity = getActivity();
         PrintManager printManager = activity == null ? null : (PrintManager) activity.getSystemService(Context.PRINT_SERVICE);
         if (printManager == null) {
-            settle(id, "error", "This phone cannot print.");
+            cannotPrint(id, CANNOT_PRINT);
             return;
         }
         String fileName = cleanName(name, ".pdf");
         String jobName = fileName.substring(0, fileName.length() - ".pdf".length());
         try {
-            printManager.print(jobName, new PdfPrintAdapter(fileName, bytes), null);
+            // No print job means no print screen: a phone without printing (BlueStacks' Android 13,
+            // 16 December 2026) logs "Feature android.software.print not available" and returns none.
+            PrintJob job = printManager.print(jobName, new PdfPrintAdapter(fileName, bytes), null);
+            if (job == null) {
+                cannotPrint(id, CANNOT_PRINT);
+                return;
+            }
             settle(id, "printing", null);
         } catch (RuntimeException e) {
-            settle(id, "error", "The print screen could not be opened.");
+            cannotPrint(id, "The print screen could not be opened. Use Save PDF instead.");
         }
+    }
+
+    private static final String CANNOT_PRINT = "This phone cannot print. Use Save PDF instead.";
+
+    // The sheet has already said "PDF opened. Use the PDF viewer's Print command." by the time
+    // Android answers (window.open must answer at once), so the page cannot show this; Android says
+    // it instead, in a short message over the app (the owner's choice, 16 December 2026).
+    private void cannotPrint(String id, String message) {
+        Activity activity = getActivity();
+        if (activity != null) Toast.makeText(activity, message, Toast.LENGTH_LONG).show();
+        settle(id, "error", message);
     }
 
     // Hands the finished PDF to the print screen as it is: the sheet has already laid out its pages.

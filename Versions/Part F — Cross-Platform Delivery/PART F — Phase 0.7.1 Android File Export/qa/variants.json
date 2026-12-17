@@ -1,21 +1,30 @@
 {
-  "_about": "Phase 0.7.1 (Part F): what each run of export-harness.js must give. 'checks' is the number run; 'fails' the exact checks that must fail (empty: all pass). Each variant is the page half with one deliberate fault, made by replacing 'find' with 'replace' (it must occur once). Pinned 16 December 2026 after reading each failure.",
+  "_about": "Phase 0.7.1 (Part F): what each run of export-harness.js must give. 'checks' is the number run; 'fails' the exact checks that must fail (empty: all pass). 'webview' is the web view the harness stands in for: old (no save picker: BlueStacks' Pie and Nougat) or new (a save picker of its own that ends at once as cancelled: Android 13's web view 158). Each variant is the page half with one deliberate fault, made by replacing 'find' with 'replace' (it must occur once), run in mode start. Each earlier build is the page half as it was at that commit. Pinned 16 December 2026 after reading each failure; the new web view runs, the keeps-picker variant and the 1.0.1010 run added the same day, after Android 13's Save PDF failed in BlueStacks.",
   "page": "dist/index.html",
+  "checks": 35,
   "modes": {
     "start": {
-      "checks": 34,
+      "mode": "start",
+      "webview": "old",
+      "checks": 35,
       "fails": []
     },
     "after": {
-      "checks": 34,
+      "mode": "after",
+      "webview": "old",
+      "checks": 35,
       "fails": []
     },
     "inert": {
+      "mode": "inert",
+      "webview": "old",
       "checks": 9,
       "fails": []
     },
     "none": {
-      "checks": 34,
+      "mode": "none",
+      "webview": "old",
+      "checks": 35,
       "fails": [
         "AX-MENU-JSON-HANDED",
         "AX-MENU-JSON-NAME",
@@ -44,6 +53,57 @@
         "AX-MOUSE-JSON-IS-THE-CHARACTER"
       ],
       "why": "no page half: the fault as the player saw it; every hand-off check fails"
+    },
+    "start (new web view)": {
+      "mode": "start",
+      "webview": "new",
+      "checks": 35,
+      "fails": []
+    },
+    "after (new web view)": {
+      "mode": "after",
+      "webview": "new",
+      "checks": 35,
+      "fails": []
+    },
+    "inert (new web view)": {
+      "mode": "inert",
+      "webview": "new",
+      "checks": 9,
+      "fails": []
+    },
+    "none (new web view)": {
+      "mode": "none",
+      "webview": "new",
+      "checks": 35,
+      "fails": [
+        "AX-ENV-NO-PICKER",
+        "AX-MENU-JSON-HANDED",
+        "AX-MENU-JSON-NAME",
+        "AX-MENU-JSON-IS-THE-CHARACTER",
+        "AX-MENU-JSON-MESSAGE",
+        "AX-MENU-JSON-CANCEL-HANDED",
+        "AX-MENU-JSON-CANCEL-MESSAGE",
+        "AX-MENU-JSON-ERROR-RETRIES-AS-DOWNLOAD",
+        "AX-ROW-JSON-HANDED",
+        "AX-ROW-JSON-NAME",
+        "AX-ROW-JSON-IS-THAT-CHARACTER",
+        "AX-PDF-SAVE-HANDED",
+        "AX-PDF-SAVE-NAME",
+        "AX-PDF-SAVE-IS-A-PDF",
+        "AX-PDF-SAVE-MESSAGE",
+        "AX-PRINT-HANDED",
+        "AX-PRINT-NAME",
+        "AX-PRINT-IS-A-PDF",
+        "AX-PRINT-NO-NEW-WINDOW",
+        "AX-ROW-PDF-HANDED",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE",
+        "AX-MOUSE-JSON-DOWNLOAD-HANDED",
+        "AX-MOUSE-JSON-NAME",
+        "AX-MOUSE-JSON-IS-THE-CHARACTER"
+      ],
+      "why": "no page half on the new web view: every hand-off check fails, the page sees the web view's own picker, and Save PDF says 'Cancelled.' at once, as on Android 13 (so the cancel message passes by chance)"
     }
   },
   "variants": {
@@ -62,7 +122,8 @@
         "AX-MOUSE-JSON-NAME",
         "AX-MOUSE-JSON-IS-THE-CHARACTER"
       ],
-      "why": "the page lets a JSON link go straight after its click, so a page half that does not keep the file loses every download and the PDF opened to print; the share path still works"
+      "why": "the page lets a JSON link go straight after its click, so a page half that does not keep the file loses every download and the PDF opened to print; the share path still works",
+      "webview": "old"
     },
     "no-share": {
       "find": "if (typeof navigator.share !== 'function') {",
@@ -77,7 +138,8 @@
         "AX-CALL-COUNT",
         "AX-RUNS-TWICE-HANDS-ONCE"
       ],
-      "why": "without Web Share every file still reaches the Save screen through the download path, but the sheet's messages are wrong ('Exported JSON.' after a cancel, 'PDF sent to your browser downloads.')"
+      "why": "without Web Share every file still reaches the Save screen through the download path, but the sheet's messages are wrong ('Exported JSON.' after a cancel, 'PDF sent to your browser downloads.')",
+      "webview": "old"
     },
     "cancel-as-saved": {
       "find": "if (outcome === 'saved' || outcome === 'printing') waiting.resolve(outcome);",
@@ -86,7 +148,8 @@
         "AX-MENU-JSON-CANCEL-MESSAGE",
         "AX-PDF-SAVE-CANCEL-MESSAGE"
       ],
-      "why": "a cancel reported as a save: only the two cancel messages are wrong"
+      "why": "a cancel reported as a save: only the two cancel messages are wrong",
+      "webview": "old"
     },
     "no-print": {
       "find": "if (!blob || typeOf(blob) !== 'application/pdf') return open.apply(window, arguments);",
@@ -99,7 +162,51 @@
         "AX-CALL-COUNT",
         "AX-RUNS-TWICE-HANDS-ONCE"
       ],
-      "why": "Open PDF to print not caught: the print checks fail, and the test browser opens a window the phone could not"
+      "why": "Open PDF to print not caught: the print checks fail, and the test browser opens a window the phone could not",
+      "webview": "old"
+    },
+    "keeps-picker": {
+      "find": "define(window, 'showSaveFilePicker', undefined);",
+      "replace": "/* variant: keeps the picker */",
+      "webview": "new",
+      "fails": [
+        "AX-ENV-NO-PICKER",
+        "AX-SEAM-PICKER",
+        "AX-PDF-SAVE-HANDED",
+        "AX-PDF-SAVE-NAME",
+        "AX-PDF-SAVE-IS-A-PDF",
+        "AX-PDF-SAVE-MESSAGE",
+        "AX-ROW-PDF-HANDED",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE"
+      ],
+      "why": "the web view's own save picker left in place: Save PDF and a row's Export PDF end at once as 'Cancelled.' with nothing handed to the app, the fault found on Android 13; JSON and Open PDF to print still work"
+    }
+  },
+  "earlier": {
+    "1.0.1010 on the new web view": {
+      "commit": "aed79006",
+      "webview": "new",
+      "fails": [
+        "AX-ENV-NO-PICKER",
+        "AX-SEAM-PICKER",
+        "AX-PDF-SAVE-HANDED",
+        "AX-PDF-SAVE-NAME",
+        "AX-PDF-SAVE-IS-A-PDF",
+        "AX-PDF-SAVE-MESSAGE",
+        "AX-ROW-PDF-HANDED",
+        "AX-CALL-COUNT",
+        "AX-RUNS-TWICE-HANDS-ONCE"
+      ],
+      "why": "the page half 1.0.1010 was built from, on the web view it failed on: the same checks as keeps-picker (its seam has no 'picker' at all), so the harness reproduces what Android 13 showed"
+    },
+    "1.0.1010 on the old web view": {
+      "commit": "aed79006",
+      "webview": "old",
+      "fails": [
+        "AX-SEAM-PICKER"
+      ],
+      "why": "the same page half on a web view with no picker: only the new seam field is missing, as Pie and Nougat passed every row on 1.0.1010"
     }
   }
 }

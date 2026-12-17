@@ -4,12 +4,16 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (16 December 2026): the BlueStacks re-check passed on 1.0.1010; the player's phone is next.**
-APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half into the page
-(see *The first device check* below). Corrected the same day, and 1.0.1010 passed every row
-BlueStacks can run (see *The BlueStacks re-check* below). Every check that can run on the laptop
-passes as pinned (numbers below), including a new one that fails on 1.0.1008's code. The device
-check is `DEVICE-CHECKS.md`, and the owner's Claude Doc it mirrors.
+**Status (16 December 2026): revision 1 built; its APK goes back into BlueStacks next, then the
+player's phone.** APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
+into the page (see *The first device check* below). Corrected the same day, and 1.0.1010 passed
+every row on Pie and Nougat (see *The BlueStacks re-check* below). On Android 13 it failed: Save PDF
+said "Cancelled." at once, because that newer web view has a save picker of its own that the app
+cannot serve, and on a phone without printing Open PDF to print said "PDF opened." with nothing
+opened. Revision 1 fixes both, on the owner's choices (see *The Android 13 round, and revision 1*
+below). Every check that can run on the laptop passes as pinned (numbers below), including new ones
+that fail on 1.0.1008's and 1.0.1010's code. The device check is `DEVICE-CHECKS.md`, and the
+owner's Claude Doc it mirrors.
 
 ---
 
@@ -26,6 +30,7 @@ The page saves a file in one of three ways, and Android's WebView supports none 
 | `navigator.share()` with the file (Export JSON on touch; Save PDF) | the share sheet | WebView has no `navigator.share`, so the page falls through |
 | `<a download>` on a blob address (Export JSON's fallback; Save PDF's last step) | a download | WebView asks the app what to do with a download; Phase 0.7's app had no answer, so nothing happened |
 | `window.open()` on the PDF (Open PDF to print) | a new tab with the browser's PDF viewer | WebView has no tabs; Capacitor hands it to nobody, so nothing happened |
+| `window.showSaveFilePicker()` (Save PDF tries it first) | a save dialog, where the browser has one | older WebViews have none, so the page moves on; newer ones (Android 13's, version 158) have one the app cannot serve, and it ends at once as cancelled (found in revision 1's round) |
 
 Every export route in the sheet goes through one of these. They are: the ⋯ menu's Export JSON, the
 Characters row's Export JSON, Print / Export PDF's Save PDF and Open PDF to print, and the
@@ -40,6 +45,7 @@ reached while the PDF dialog is on.
 | Save PDF (in Print / Export PDF) | Android's **Save** screen, for the PDF | the sheet says `PDF shared or saved.` |
 | Open PDF to print | Android's **print** screen, with the PDF in it | choose a printer, or **Save as PDF** |
 | Back, on the Save screen | — | the sheet says `Export cancelled.` (JSON) or `Cancelled. Your PDF is ready when you need it.` (PDF) |
+| Open PDF to print, on a phone that cannot print | a short Android message: `This phone cannot print. Use Save PDF instead.` | the dialog still shows the page's own words (revision 1) |
 
 The messages are the page's own, word for word, because the page is unchanged. One reads oddly in
 the app: after **Open PDF to print** the dialog says `PDF opened. Use the PDF viewer’s Print
@@ -52,8 +58,8 @@ Two halves, both inside Phase 0.7's Android project:
 
 | File | Half | What it does |
 |---|---|---|
-| `app/android/app/src/main/java/com/jcrowley/l5rcharactercreator/FileExportPlugin.java` | the app's half | A Capacitor plugin. Opens Android's Save screen (`ACTION_CREATE_DOCUMENT`) and writes the file where the player chose; opens Android's print screen (`PrintManager`) with the PDF. Puts the page's half into the page each time a page loads. Holds the switch. |
-| `app/android/app/src/main/res/raw/l5r_file_export.js` | the page's half | Runs in the app's page, never on the website. Supplies `navigator.share` for one JSON or PDF file; catches a click on an `<a download>` whose address is a JSON or PDF blob; catches `window.open` on a PDF blob. Each one hands the file to the app's half and reports back to the page exactly as the browser would: saved, cancelled (an `AbortError`, which the page already treats as "you cancelled") or failed. |
+| `app/android/app/src/main/java/com/jcrowley/l5rcharactercreator/FileExportPlugin.java` | the app's half | A Capacitor plugin. Opens Android's Save screen (`ACTION_CREATE_DOCUMENT`) and writes the file where the player chose; opens Android's print screen (`PrintManager`) with the PDF, or, when there is none to open, says so in a short Android message (a Toast). Puts the page's half into the page each time a page loads. Holds the switch. |
+| `app/android/app/src/main/res/raw/l5r_file_export.js` | the page's half | Runs in the app's page, never on the website. Hides the web view's own `showSaveFilePicker` where it has one; supplies `navigator.share` for one JSON or PDF file; catches a click on an `<a download>` whose address is a JSON or PDF blob; catches `window.open` on a PDF blob. Each one hands the file to the app's half and reports back to the page exactly as the browser would: saved, cancelled (an `AbortError`, which the page already treats as "you cancelled") or failed. |
 | `MainActivity.java` (one marked block) | wiring | Registers the plugin before Capacitor starts, by its name, so the activity still compiles if the plugin's file is removed. |
 
 The page's half is not in the page. The app puts it there after the page loads (on Android's
@@ -70,9 +76,10 @@ nothing included.
 
 ### The seam
 
-`window.__L5R_ANDROID_EXPORT__` in the app's page: `{version: '0.7.1', log: [...], pending: {...}}`.
-`log` lists each hand-off (method, name, type, size, outcome). It is for the checks and for anyone
-debugging on a device. Nothing in the sheet reads it.
+`window.__L5R_ANDROID_EXPORT__` in the app's page: `{version: '0.7.1', log: [...], pending: {...},
+picker: ...}`. `log` lists each hand-off (method, name, type, size, outcome). `picker` says what was
+found of the web view's own save picker: `none`, `hidden`, or `kept` (could not be hidden). It is
+for the checks and for anyone debugging on a device. Nothing in the sheet reads it.
 
 ### Names agreed between the halves
 
@@ -113,20 +120,28 @@ All run on the laptop, against the page the APK ships. One command runs them all
 `qa/run-checks.py`. It ends with `ALL CHECKS AS PINNED` only when every run gives exactly what
 `qa/variants.json` pins.
 
-| Run | Result (16 December 2026) |
-|---|---|
-| `check_unit.py`: the website untouched, only this phase's files changed, the wiring (with the page listener's timing, and that check failing on 1.0.1008's code), LF only, the removal proof and its five spoilt copies | 32/32 |
-| `export-harness.js start` (the page's half put in before the page's own scripts run) | 34/34 |
-| `export-harness.js after` (put in once the page has loaded; the app may do either, depending on timing) | 34/34 |
-| `export-harness.js inert` (switch off: nothing changes) | 9/9 |
-| `export-harness.js none` (no page half: the bug as reported) | 9/34; the 25 hand-off checks fail, as pinned |
-| Variant *forgets files* (blob addresses not remembered) | 24/34, as pinned |
-| Variant *no share* (the share route left out) | 26/34, as pinned |
-| Variant *cancel as saved* (a cancel reported as a save) | 32/34, as pinned |
-| Variant *no print* (window.open left alone) | 28/34, as pinned |
+Each harness run is made on two web views: *old*, with no save picker (BlueStacks' Pie and
+Nougat), and *new*, with a save picker of its own that ends at once as cancelled (Android 13's
+web view 158, as measured in the app).
 
-**The harness** (`qa/export-harness.js`) opens the real page in Chromium with the share API and the
-save picker taken away, as in Android's WebView. It adds a stand-in for the
+| Run | Result (16 December 2026, revision 1) |
+|---|---|
+| `check_unit.py`: the website untouched, only this phase's files changed, the wiring (with the page listener's timing, and that check failing on 1.0.1008's code), the no-print message (and that check failing on 1.0.1010's code), LF only, the removal proof and its five spoilt copies | 34/34 |
+| `export-harness.js start` (the page's half put in before the page's own scripts run), old and new | 35/35, 35/35 |
+| `export-harness.js after` (put in once the page has loaded; the app may do either, depending on timing), old and new | 35/35, 35/35 |
+| `export-harness.js inert` (switch off: nothing changes, the new web view's picker included), old and new | 9/9, 9/9 |
+| `export-harness.js none` (no page half: the bug as reported), old and new | 10/35 each; 25 hand-off checks fail, as pinned (on the new web view Save PDF says "Cancelled.", as Android 13 did) |
+| Variant *forgets files* (blob addresses not remembered) | 25/35, as pinned |
+| Variant *no share* (the share route left out) | 27/35, as pinned |
+| Variant *cancel as saved* (a cancel reported as a save) | 33/35, as pinned |
+| Variant *no print* (window.open left alone) | 29/35, as pinned |
+| Variant *keeps picker* (the web view's own save picker left in place), new web view | 26/35, as pinned: the Android 13 fault |
+| 1.0.1010's page half (`aed79006`), new web view | 26/35, the same 9 checks as *keeps picker*: the harness reproduces what Android 13 showed |
+| 1.0.1010's page half (`aed79006`), old web view | 34/35; only the new seam field is missing, as Pie and Nougat passed |
+
+**The harness** (`qa/export-harness.js`) opens the real page in Chromium with the share API taken
+away, as in Android's WebView, and the save picker either taken away (old) or replaced by one that
+gives up at once (new). It adds a stand-in for the
 app's half that records each hand-off and answers saved, cancelled or failed. Then it presses the
 sheet's real buttons with a test character called *Sairyū* (the accent is on purpose). It checks
 what was handed over (the method, the file name, that the JSON is that character, that the PDF
@@ -137,7 +152,9 @@ still hands each file over once, and that the page raises no error.
 **What these checks cannot cover.** The Java half is not run by them. It compiles, and the
 harness's stand-in mimics its answers, but the real Save screen, the real print screen and the file
 written to the phone are only proved on a device. The first device check showed what that gap
-costs: every laptop check passed on 1.0.1008, and on a device nothing happened.
+costs: every laptop check passed on 1.0.1008, and on a device nothing happened. Android 13 showed it
+again from the other side: the harness stood in for one kind of web view, and phones have more than
+one.
 
 ### The first device check (16 December 2026)
 
@@ -172,7 +189,7 @@ installed), so the print rows may fail there for BlueStacks' reasons, not the ap
 - **Pie (Android 9, 64-bit):** rows 1–8 and 10–12 pass. Row 9 was not run there, because no app on
   Pie opens PDFs. The PDF it saved was opened on the laptop instead: 5 pages, the character's sheet.
 - **Nougat (Android 7.1.1, 32-bit):** rows 2, 7 and 11 pass.
-- **Android 13:** not run; the instance was not running.
+- **Android 13:** not run in that round (the instance was not running); see the next section.
 
 Seen on the way:
 
@@ -186,6 +203,57 @@ Seen on the way:
 - BlueStacks hands out ADB ports in the order its instances start. Port 5556 was Android 13 at
   19:14 and Nougat at 20:55. Check `getprop ro.build.version.release` rather than trusting a port.
 
+### The Android 13 round, and revision 1 (16 December 2026)
+
+The owner chose to run Android 13 before the player's phone. It had 1.0.1008; 1.0.1010 was installed
+over it with the owner's OK (`adb install -r`; no uninstall asked). It had no saved character, so
+the Sairyū file exported on Nougat was copied to its Downloads and imported.
+
+On 1.0.1010:
+
+- **Pass:** Import JSON; the ⋯ menu's Export JSON (Save screen named `Sairyū.l5r.json`; saved;
+  `Exported "Sairyū.l5r.json".`); Back on the Save screen (`Export cancelled.`, no file); a
+  Characters row's Export JSON. Android 13 names a second copy `Sairyū.l5r (1).json`, with the
+  number before the last extension (Android 9 puts it after).
+- **Fail: Save PDF**, from the ⋯ menu's Print and from a row's Export PDF. Prepare PDF worked (4
+  pages), then Save PDF said `Cancelled. Your PDF is ready when you need it.` at once, with no Save
+  screen and no `CREATE_DOCUMENT` in the log. The row's Export JSON reaching the Save screen showed
+  the share route was in place, which left one thing the page tries first: `showSaveFilePicker`.
+  Android 13's web view (version 158, updated through the Play Store like a phone's) has one, and
+  Pie's and Nougat's do not. Capacitor 8.5.1's `BridgeWebChromeClient.onShowFileChooser` has no save
+  mode: it answers every file request with the "open a file" picker, so the web view's save picker
+  cannot work in the app. A player's phone, with an up-to-date web view, would very likely have hit
+  this.
+- **Fail, BlueStacks' own: Open PDF to print.** The log says `Feature android.software.print not
+  available`: Android hands back no print job and opens nothing. The app took that for a print
+  screen opened, and the sheet said `PDF opened. Use the PDF viewer’s Print command.` The app's
+  "This phone cannot print." message could never show, because the sheet writes its own message
+  before Android answers (`window.open` must answer at once). Real phones almost always print.
+
+**Revision 1, on the owner's choices (16 December 2026):**
+
+- **Save PDF: hide the web view's save picker in the app (chosen).** The page's half hides
+  `window.showSaveFilePicker` when the app's half is there, so Save PDF takes the share route to
+  Android's Save screen, the route already proved on Pie and Nougat. The website keeps its picker:
+  without the app's half the script stops first (checked: *inert*, new web view). *Set aside:*
+  serving the picker natively, by answering the web view's save request with the Save screen. That
+  keeps the web view's own picker, but means replacing part of Capacitor's web view handling, which
+  file import also uses: a bigger and riskier change for the same Save screen.
+- **No printing: an Android message (chosen).** When Android hands back no print job, or the print
+  screen cannot open, or the PDF cannot be read, the app shows a short Android message (a Toast):
+  `This phone cannot print. Use Save PDF instead.` (or what went wrong) and tells the page it failed.
+  The sheet's own words are unchanged. *Set aside:* leaving it, since real phones print.
+
+The harness now runs every mode on both web views, and two new pinned runs prove the fault is
+reproduced: the *keeps picker* variant, and 1.0.1010's own page half, fail the same 9 checks on the
+new web view, with Save PDF saying `Cancelled.` as on the device. `check_unit.py` checks the no-print
+message (`UX-PRINT-SAYS-WHEN-IT-CANNOT`) and that the same check fails on 1.0.1010's code
+(`UX-PRINT-CHECK-CATCHES-1.0.1010`). The Java was compiled on the laptop against stand-in Android
+classes before pushing; the APK build compiles it for real.
+
+Left in BlueStacks' Android 13 by this round: the imported Sairyū, and in Downloads
+`Sairyū.l5r.json`, `Sairyū.l5r (1).json` and `Sairyū.l5r (2).json`.
+
 ### How to run them
 
 ```bash
@@ -195,7 +263,7 @@ export PYTHONUTF8=1
 unset NODE_OPTIONS
 export PATH="/c/Users/jcrow/AppData/Local/Python/pythoncore-3.14-64:$PATH"   # real Python first
 cd "Versions/Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export"
-python qa/run-checks.py          # about 4 minutes
+python qa/run-checks.py          # about 8 minutes
 ```
 
 `check_unit.py` rebuilds `dist/` through Phase 0.7's own `build_android.py`, the same path the APK
