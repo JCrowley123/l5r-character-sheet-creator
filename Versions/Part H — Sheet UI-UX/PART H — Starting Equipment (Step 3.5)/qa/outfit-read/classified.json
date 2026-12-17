@@ -1,0 +1,4534 @@
+{
+ "rows": [
+  {
+   "school": "The Four Temples [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Four Temples [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Four Temples [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Four Temples [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Order of Heroes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Order of Heroes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Heroes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Heroes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Shrine of the Seven Thunders [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Shrine of the Seven Thunders [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Shrine of the Seven Thunders [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Shrine of the Seven Thunders [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Temple of Kaimetsu-uo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Temple of Kaimetsu-uo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Kaimetsu-uo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Kaimetsu-uo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Temple of Osano-Wo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Temple of Osano-Wo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Osano-Wo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Osano-Wo [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Temples of the Thousand Fortunes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Temples of the Thousand Fortunes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Temples of the Thousand Fortunes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Temples of the Thousand Fortunes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Order of the Wind [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Order of the Wind [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Order of the Wind [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Order of the Wind [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Wind’s Grace Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Wind’s Grace Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Wind’s Grace Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Wind’s Grace Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Fukurokujin’s Eyes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Fukurokujin’s Eyes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Fukurokujin’s Eyes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Fukurokujin’s Eyes [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Order of the Nameless Gift [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Order of the Nameless Gift [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of the Nameless Gift [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Order of the Nameless Gift [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Temple of Persistence [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Temple of Persistence [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Temple of Persistence [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Temple of Persistence [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Order of Rebirth [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Order of Rebirth [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Rebirth [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Rebirth [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Tengoku’s Fist [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Tengoku’s Fist [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Tengoku’s Fist [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Tengoku’s Fist [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Temple of Heavenly Wisdom [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Temple of Heavenly Wisdom [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Heavenly Wisdom [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Temple of Heavenly Wisdom [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Order of Jurojin’s Blessing [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Order of Jurojin’s Blessing [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Jurojin’s Blessing [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Jurojin’s Blessing [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Shrine of Heaven’s Mirror [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Shrine of Heaven’s Mirror [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Shrine of Heaven’s Mirror [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Shrine of Heaven’s Mirror [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "The Order of Eternity [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "The Order of Eternity [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Eternity [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "The Order of Eternity [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Shinmaki Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Shinmaki Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shinmaki Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Shinmaki Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "First Dawn Scholars [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "First Dawn Scholars [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "First Dawn Scholars [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "First Dawn Scholars [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Order of the Five Rings [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Order of the Five Rings [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Order of the Five Rings [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Order of the Five Rings [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Fudoist Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Fudoist Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Fudoist Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Fudoist Order [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Order of Peaceful Repose [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Bo (or pair of jo)",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Order of Peaceful Repose [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "coarse plain Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Order of Peaceful Repose [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "Scroll Satchel with passages from the Tao",
+   "form": "item"
+  },
+  {
+   "school": "Order of Peaceful Repose [Monk]",
+   "group": "BROTHERHOOD_SCHOOL_LIBRARY",
+   "line": "2 zeni",
+   "form": "money-zeni",
+   "amount": 2
+  },
+  {
+   "school": "Hiruma Scout [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "",
+   "form": "empty-outfit"
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "Light or Ashigaru Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Ashigaru"
+   ]
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "two other weapons",
+   "form": "any-two-weapons"
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "group": "MISSING_BASIC_SCHOOL_DATA",
+   "line": "4 koku",
+   "form": "money-koku",
+   "amount": 4
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Hida Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Hida Pragmatist [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Bow with 20 Arrows or Knife",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Hiruma Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Heavy Weapon or War Fan",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kaiu Engineer [Artisan/Bushi]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Shugenja",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Rugged Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Jade Pendant",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kuni Witch-Hunter [Monk]",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traditional Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yasuki Courtier",
+   "group": "SCHOOL_LIBRARY.Crab",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Bo",
+   "form": "weapon-known",
+   "weapon": "Bo",
+   "caseDiffers": false
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Asahina Shugenja",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Iron Warrior [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Light or Ashigaru Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Ashigaru"
+   ]
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Rugged Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Bow",
+   "form": "bow"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Trap-making Gear",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Camouflage Face-paint",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Daidoji Scout [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Extravagant Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Doji Courtier",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "any 1 weapon (or 2 Knives)",
+   "form": "any-weapon-or-2-knives"
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Doji Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Bushi",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Court Robes",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Beautiful Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Art supplies",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Fan",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Steed (Rokugan pony)",
+   "form": "mount"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kakita Artisan",
+   "group": "SCHOOL_LIBRARY.Crane",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traditional Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kitsuki Investigator [Courtier]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Mirumoto Bushi",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Katana",
+   "form": "weapon-known",
+   "weapon": "Katana",
+   "caseDiffers": false
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Tanto",
+   "form": "weapon-known",
+   "weapon": "Tanto",
+   "caseDiffers": false
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Mirumoto Taoist Swordsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "1 koku",
+   "form": "money-koku",
+   "amount": 1
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Tamori Shugenja",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "The Togashi Tattooed Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "The Togashi Tattooed Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Bo",
+   "form": "weapon-known",
+   "weapon": "Bo",
+   "caseDiffers": false
+  },
+  {
+   "school": "The Togashi Tattooed Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "The Togashi Tattooed Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "The Hoshi Tsurui Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "The Hoshi Tsurui Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Bo",
+   "form": "weapon-known",
+   "weapon": "Bo",
+   "caseDiffers": false
+  },
+  {
+   "school": "The Hoshi Tsurui Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "The Hoshi Tsurui Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "2 koku",
+   "form": "money-koku",
+   "amount": 2
+  },
+  {
+   "school": "The Hitomi Kikage Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Hitomi Kikage Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "The Hitomi Kikage Zumi Order [Monk]",
+   "group": "SCHOOL_LIBRARY.Dragon",
+   "line": "4 koku",
+   "form": "money-koku",
+   "amount": 4
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Akodo Bushi",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traditional Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Bard [Courtier]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traditional Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Ikoma Lion’s Shadow [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kitsu Shugenja",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Normal clothing",
+   "form": "item"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "ten nage-yari",
+   "form": "weapon-count"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "spear (magari-yari)",
+   "form": "weapon-unknown"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "any one other spear or polearm",
+   "form": "any-of-skill"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "light or ashigaru armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Ashigaru"
+   ]
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "traveling pack",
+   "form": "item"
+  },
+  {
+   "school": "Lion Elite Spearmen [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Matsu Beastmaster [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "4 koku",
+   "form": "money-koku",
+   "amount": 4
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Matsu Berserker [Bushi]",
+   "group": "SCHOOL_LIBRARY.Lion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Agasha Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Bo",
+   "form": "weapon-known",
+   "weapon": "Bo",
+   "caseDiffers": false
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Asako Henshin [Monk]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Sensible Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Asako Loremaster [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Isawa Shugenja",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Sensible Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "tools for chosen specialty",
+   "form": "item"
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Shiba Artisan [Courtier]",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Shiba Bushi",
+   "group": "SCHOOL_LIBRARY.Phoenix",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Bayushi Bushi",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Extravagant Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Bayushi Courtier",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Fine Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Assorted Costumes and Disguises",
+   "form": "item"
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Shosuro Actor [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Sturdy Black Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Bow or Knife",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Shosuro Infiltrator [Ninja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Soshi Magistrate [Bushi]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Soshi Shugenja",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "pack of twenty paper wards",
+   "form": "item"
+  },
+  {
+   "school": "Yogo Wardmaster [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Scorpion",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Scroll/Amulet Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Horiuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "4 koku",
+   "form": "money-koku",
+   "amount": 4
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Extravagant Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Ide Emissary [Courtier]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Extravagant clothing",
+   "form": "item"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": true
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Iuchi Shugenja",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Riding or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Riding",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Moto Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any one weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Sturdy Traveling Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Moto Death Priest [Shugenja]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Heavy Armor",
+   "form": "armour",
+   "types": [
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any 1 Weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Riding Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Moto Vindicator [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Bow",
+   "form": "bow"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Shinjo Bushi",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Light or Riding Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Riding"
+   ]
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Horse",
+   "form": "mount"
+  },
+  {
+   "school": "Utaku Battle Maiden [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "Normal clothing",
+   "form": "item"
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "any one spear or polearm",
+   "form": "any-of-skill"
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "light armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "steed",
+   "form": "mount"
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "traveling pack",
+   "form": "item"
+  },
+  {
+   "school": "Utaku Mounted Infantry [Bushi]",
+   "group": "SCHOOL_LIBRARY.Unicorn",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Light Armour",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Daigotsu Bushi",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Sensible Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Daigotsu Courtier",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Black Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Ninja-to",
+   "form": "weapon-known",
+   "weapon": "Ninja-to",
+   "caseDiffers": false
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Tanto",
+   "form": "weapon-known",
+   "weapon": "Tanto",
+   "caseDiffers": false
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "6 Shuriken or Tsubute",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "any one weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "50 feet of Rope and Grapple",
+   "form": "item"
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Goju Ninja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "1 koku",
+   "form": "money-koku",
+   "amount": 1
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Black Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Ninube Shugenja",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "2 Koku",
+   "form": "money-koku",
+   "amount": 2
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Light or Heavy Armour",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "any Heavy Weapon or Polearm",
+   "form": "any-of-skill"
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "The Order of the Spider Monks [Monk]",
+   "group": "SCHOOL_LIBRARY.Spider",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Sensible Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Horse (Rokugani pony)",
+   "form": "mount"
+  },
+  {
+   "school": "Miya Herald [Courtier]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Otomo Courtier",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Traditional Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Otomo Courtier",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Otomo Courtier",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Otomo Courtier",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Otomo Courtier",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "10 Koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "any 1 Weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Seppun Guardsman [Bushi]",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Bo",
+   "form": "weapon-known",
+   "weapon": "Bo",
+   "caseDiffers": false
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Seppun Shugenja",
+   "group": "SCHOOL_LIBRARY.Imperial",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "any Heavy or Polearm",
+   "form": "any-of-skill"
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Ichiro Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Badger",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Komori Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Bat",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "any Spear",
+   "form": "any-of-skill"
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Heichi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Boar",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Tonbo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Toritaka Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Kitsune Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Fox",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "Bow (with 20 arrows) or Knife",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Usagi Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Hare",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Rugged Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "any 2 weapons",
+   "form": "any-two-weapons"
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Kama",
+   "form": "weapon-known",
+   "weapon": "Kama",
+   "caseDiffers": false
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Tanto",
+   "form": "weapon-known",
+   "weapon": "Tanto",
+   "caseDiffers": false
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Mantis Brawler [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "4 koku",
+   "form": "money-koku",
+   "amount": 4
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Moshi Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Bow and 20 arrows",
+   "form": "bow"
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Tsuruchi Archer [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Ashigaru or Light Armor",
+   "form": "armour-choice",
+   "types": [
+    "Ashigaru",
+    "Light"
+   ]
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Bow or Knife",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Tsuruchi Bounty Hunter [Bushi]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "any 1 weapon (or pair of Knives)",
+   "form": "any-weapon-or-2-knives"
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Extravagant Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Courtier",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Yoritomo Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis",
+   "line": "10 koku",
+   "form": "money-koku",
+   "amount": 10
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "any 1 Weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Toku Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Fuzake Shugenja",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey",
+   "line": "2 koku",
+   "form": "money-koku",
+   "amount": 2
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole",
+   "line": "Sensible Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Tsi Smith [Artisan]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Light or Heavy Armor",
+   "form": "armour-choice",
+   "types": [
+    "Light",
+    "Heavy"
+   ]
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Heavy Weapon or Polearm",
+   "form": "weapon-or"
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Horse (Rokugani Pony)",
+   "form": "mount"
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Morito Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Ox",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "Robes",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "Knife",
+   "form": "knife"
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "Scroll Satchel",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Chuda Shugenja [Snake]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Snake",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "Light Armor",
+   "form": "armour",
+   "types": [
+    "Light"
+   ]
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "Sturdy Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "Daisho",
+   "form": "daisho"
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "Traveling Pack",
+   "form": "item"
+  },
+  {
+   "school": "Suzume Bushi",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow",
+   "line": "3 koku",
+   "form": "money-koku",
+   "amount": 3
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise",
+   "line": "Extravagant Clothing",
+   "form": "item"
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise",
+   "line": "Wakizashi",
+   "form": "weapon-known",
+   "weapon": "Wakizashi",
+   "caseDiffers": false
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise",
+   "line": "any 1 weapon",
+   "form": "any-weapon"
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise",
+   "line": "Calligraphy Set",
+   "form": "item"
+  },
+  {
+   "school": "Kasuga Smuggler [Courtier]",
+   "group": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise",
+   "line": "5 koku",
+   "form": "money-koku",
+   "amount": 5
+  }
+ ],
+ "byForm": {
+  "weapon-or": {
+   "count": 34,
+   "schools": [
+    "The Four Temples [Monk]",
+    "The Order of Heroes [Monk]",
+    "The Shrine of the Seven Thunders [Monk]",
+    "The Temple of Kaimetsu-uo [Monk]",
+    "The Temple of Osano-Wo [Monk]",
+    "The Temples of the Thousand Fortunes [Monk]",
+    "Order of the Wind [Monk]",
+    "Wind’s Grace Order [Monk]",
+    "Fukurokujin’s Eyes [Monk]",
+    "The Order of the Nameless Gift [Monk]",
+    "Temple of Persistence [Monk]",
+    "The Order of Rebirth [Monk]",
+    "Tengoku’s Fist [Monk]",
+    "The Temple of Heavenly Wisdom [Monk]",
+    "The Order of Jurojin’s Blessing [Monk]",
+    "The Shrine of Heaven’s Mirror [Monk]",
+    "The Order of Eternity [Monk]",
+    "Shinmaki Order [Monk]",
+    "First Dawn Scholars [Monk]",
+    "Order of the Five Rings [Monk]",
+    "Fudoist Order [Monk]",
+    "Order of Peaceful Repose [Monk]",
+    "Hida Bushi",
+    "Hida Pragmatist [Bushi]",
+    "Hiruma Bushi",
+    "Kaiu Engineer [Artisan/Bushi]",
+    "Daidoji Iron Warrior [Bushi]",
+    "Matsu Berserker [Bushi]",
+    "Shosuro Infiltrator [Ninja]",
+    "Moto Bushi",
+    "Goju Ninja",
+    "Usagi Bushi",
+    "Tsuruchi Bounty Hunter [Bushi]",
+    "Morito Bushi"
+   ],
+   "lines": [
+    "Bo (or pair of jo)",
+    "Heavy Weapon or Polearm",
+    "Bow with 20 Arrows or Knife",
+    "Heavy Weapon or War Fan",
+    "Bow or Knife",
+    "6 Shuriken or Tsubute",
+    "Bow (with 20 arrows) or Knife"
+   ]
+  },
+  "item": {
+   "count": 253,
+   "schools": [
+    "The Four Temples [Monk]",
+    "The Order of Heroes [Monk]",
+    "The Shrine of the Seven Thunders [Monk]",
+    "The Temple of Kaimetsu-uo [Monk]",
+    "The Temple of Osano-Wo [Monk]",
+    "The Temples of the Thousand Fortunes [Monk]",
+    "Order of the Wind [Monk]",
+    "Wind’s Grace Order [Monk]",
+    "Fukurokujin’s Eyes [Monk]",
+    "The Order of the Nameless Gift [Monk]",
+    "Temple of Persistence [Monk]",
+    "The Order of Rebirth [Monk]",
+    "Tengoku’s Fist [Monk]",
+    "The Temple of Heavenly Wisdom [Monk]",
+    "The Order of Jurojin’s Blessing [Monk]",
+    "The Shrine of Heaven’s Mirror [Monk]",
+    "The Order of Eternity [Monk]",
+    "Shinmaki Order [Monk]",
+    "First Dawn Scholars [Monk]",
+    "Order of the Five Rings [Monk]",
+    "Fudoist Order [Monk]",
+    "Order of Peaceful Repose [Monk]",
+    "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+    "Hida Bushi",
+    "Hida Pragmatist [Bushi]",
+    "Hiruma Bushi",
+    "Kaiu Engineer [Artisan/Bushi]",
+    "Kuni Shugenja",
+    "Kuni Witch-Hunter [Monk]",
+    "Toritaka Bushi",
+    "Yasuki Courtier",
+    "Asahina Shugenja",
+    "Daidoji Iron Warrior [Bushi]",
+    "Daidoji Scout [Bushi]",
+    "Doji Courtier",
+    "Doji Magistrate [Bushi]",
+    "Kakita Bushi",
+    "Kakita Artisan",
+    "Kitsuki Investigator [Courtier]",
+    "Mirumoto Bushi",
+    "Mirumoto Taoist Swordsman [Bushi]",
+    "Tamori Shugenja",
+    "The Togashi Tattooed Order [Monk]",
+    "The Hoshi Tsurui Zumi Order [Monk]",
+    "The Hitomi Kikage Zumi Order [Monk]",
+    "Akodo Bushi",
+    "Ikoma Bard [Courtier]",
+    "Ikoma Lion’s Shadow [Bushi]",
+    "Kitsu Shugenja",
+    "Lion Elite Spearmen [Bushi]",
+    "Matsu Beastmaster [Bushi]",
+    "Matsu Berserker [Bushi]",
+    "Agasha Shugenja",
+    "Asako Henshin [Monk]",
+    "Asako Loremaster [Courtier]",
+    "Isawa Shugenja",
+    "Shiba Artisan [Courtier]",
+    "Shiba Bushi",
+    "Bayushi Bushi",
+    "Bayushi Courtier",
+    "Shosuro Actor [Ninja]",
+    "Shosuro Infiltrator [Ninja]",
+    "Soshi Magistrate [Bushi]",
+    "Soshi Shugenja",
+    "Yogo Wardmaster [Shugenja]",
+    "Horiuchi Shugenja",
+    "Ide Emissary [Courtier]",
+    "Iuchi Shugenja",
+    "Moto Bushi",
+    "Moto Death Priest [Shugenja]",
+    "Moto Vindicator [Bushi]",
+    "Shinjo Bushi",
+    "Utaku Battle Maiden [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "Chuda Shugenja",
+    "Daigotsu Bushi",
+    "Daigotsu Courtier",
+    "Goju Ninja",
+    "Ninube Shugenja",
+    "The Order of the Spider Monks [Monk]",
+    "Miya Herald [Courtier]",
+    "Otomo Courtier",
+    "Seppun Guardsman [Bushi]",
+    "Seppun Shugenja",
+    "Ichiro Bushi",
+    "Komori Shugenja",
+    "Heichi Bushi",
+    "Tonbo Shugenja",
+    "Kitsune Shugenja",
+    "Usagi Bushi",
+    "Mantis Brawler [Bushi]",
+    "Moshi Shugenja",
+    "Tsuruchi Archer [Bushi]",
+    "Tsuruchi Bounty Hunter [Bushi]",
+    "Yoritomo Bushi",
+    "Yoritomo Courtier",
+    "Yoritomo Shugenja",
+    "Toku Bushi",
+    "Fuzake Shugenja",
+    "Tsi Smith [Artisan]",
+    "Morito Bushi",
+    "Chuda Shugenja [Snake]",
+    "Suzume Bushi",
+    "Kasuga Smuggler [Courtier]"
+   ],
+   "lines": [
+    "coarse plain Traveling Clothing",
+    "Scroll Satchel with passages from the Tao",
+    "Sturdy Clothing",
+    "Traveling Pack",
+    "Robes",
+    "Scroll Satchel",
+    "Rugged Clothing",
+    "Jade Pendant",
+    "Traditional Clothing",
+    "Calligraphy Set",
+    "Trap-making Gear",
+    "Camouflage Face-paint",
+    "Extravagant Clothing",
+    "Court Robes",
+    "Beautiful Clothing",
+    "Art supplies",
+    "Fan",
+    "Normal clothing",
+    "traveling pack",
+    "Sensible Clothing",
+    "tools for chosen specialty",
+    "Fine Clothing",
+    "Assorted Costumes and Disguises",
+    "Sturdy Black Clothing",
+    "pack of twenty paper wards",
+    "Scroll/Amulet Satchel",
+    "Extravagant clothing",
+    "Sturdy Traveling Clothing",
+    "Black Clothing",
+    "50 feet of Rope and Grapple"
+   ]
+  },
+  "money-zeni": {
+   "count": 22,
+   "schools": [
+    "The Four Temples [Monk]",
+    "The Order of Heroes [Monk]",
+    "The Shrine of the Seven Thunders [Monk]",
+    "The Temple of Kaimetsu-uo [Monk]",
+    "The Temple of Osano-Wo [Monk]",
+    "The Temples of the Thousand Fortunes [Monk]",
+    "Order of the Wind [Monk]",
+    "Wind’s Grace Order [Monk]",
+    "Fukurokujin’s Eyes [Monk]",
+    "The Order of the Nameless Gift [Monk]",
+    "Temple of Persistence [Monk]",
+    "The Order of Rebirth [Monk]",
+    "Tengoku’s Fist [Monk]",
+    "The Temple of Heavenly Wisdom [Monk]",
+    "The Order of Jurojin’s Blessing [Monk]",
+    "The Shrine of Heaven’s Mirror [Monk]",
+    "The Order of Eternity [Monk]",
+    "Shinmaki Order [Monk]",
+    "First Dawn Scholars [Monk]",
+    "Order of the Five Rings [Monk]",
+    "Fudoist Order [Monk]",
+    "Order of Peaceful Repose [Monk]"
+   ],
+   "lines": [
+    "2 zeni"
+   ]
+  },
+  "empty-outfit": {
+   "count": 1,
+   "schools": [
+    "Hiruma Scout [Bushi]"
+   ],
+   "lines": [
+    ""
+   ]
+  },
+  "daisho": {
+   "count": 37,
+   "schools": [
+    "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+    "Hida Bushi",
+    "Hida Pragmatist [Bushi]",
+    "Hiruma Bushi",
+    "Kaiu Engineer [Artisan/Bushi]",
+    "Kuni Witch-Hunter [Monk]",
+    "Toritaka Bushi",
+    "Daidoji Iron Warrior [Bushi]",
+    "Daidoji Scout [Bushi]",
+    "Doji Magistrate [Bushi]",
+    "Kakita Bushi",
+    "Mirumoto Bushi",
+    "Akodo Bushi",
+    "Ikoma Lion’s Shadow [Bushi]",
+    "Lion Elite Spearmen [Bushi]",
+    "Matsu Beastmaster [Bushi]",
+    "Matsu Berserker [Bushi]",
+    "Shiba Bushi",
+    "Bayushi Bushi",
+    "Shosuro Infiltrator [Ninja]",
+    "Soshi Magistrate [Bushi]",
+    "Moto Bushi",
+    "Moto Vindicator [Bushi]",
+    "Shinjo Bushi",
+    "Utaku Battle Maiden [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "Daigotsu Bushi",
+    "Seppun Guardsman [Bushi]",
+    "Ichiro Bushi",
+    "Heichi Bushi",
+    "Usagi Bushi",
+    "Tsuruchi Bounty Hunter [Bushi]",
+    "Yoritomo Bushi",
+    "Toku Bushi",
+    "Morito Bushi",
+    "Suzume Bushi"
+   ],
+   "lines": [
+    "Daisho",
+    "daisho"
+   ]
+  },
+  "armour-choice": {
+   "count": 20,
+   "schools": [
+    "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+    "Hida Bushi",
+    "Hida Pragmatist [Bushi]",
+    "Hiruma Bushi",
+    "Kaiu Engineer [Artisan/Bushi]",
+    "Daidoji Iron Warrior [Bushi]",
+    "Daidoji Scout [Bushi]",
+    "Lion Elite Spearmen [Bushi]",
+    "Matsu Berserker [Bushi]",
+    "Shosuro Infiltrator [Ninja]",
+    "Moto Bushi",
+    "Shinjo Bushi",
+    "Utaku Battle Maiden [Bushi]",
+    "The Order of the Spider Monks [Monk]",
+    "Ichiro Bushi",
+    "Heichi Bushi",
+    "Usagi Bushi",
+    "Tsuruchi Archer [Bushi]",
+    "Tsuruchi Bounty Hunter [Bushi]",
+    "Morito Bushi"
+   ],
+   "lines": [
+    "Light or Ashigaru Armor",
+    "Light or Heavy Armor",
+    "Ashigaru or Light Armor",
+    "light or ashigaru armor",
+    "Riding or Heavy Armor",
+    "Light or Riding Armor",
+    "Light or Heavy Armour"
+   ]
+  },
+  "any-two-weapons": {
+   "count": 2,
+   "schools": [
+    "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+    "Mantis Brawler [Bushi]"
+   ],
+   "lines": [
+    "two other weapons",
+    "any 2 weapons"
+   ]
+  },
+  "money-koku": {
+   "count": 83,
+   "schools": [
+    "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+    "Hida Bushi",
+    "Hida Pragmatist [Bushi]",
+    "Hiruma Bushi",
+    "Kaiu Engineer [Artisan/Bushi]",
+    "Kuni Shugenja",
+    "Kuni Witch-Hunter [Monk]",
+    "Toritaka Bushi",
+    "Yasuki Courtier",
+    "Asahina Shugenja",
+    "Daidoji Iron Warrior [Bushi]",
+    "Daidoji Scout [Bushi]",
+    "Doji Courtier",
+    "Doji Magistrate [Bushi]",
+    "Kakita Bushi",
+    "Kakita Artisan",
+    "Kitsuki Investigator [Courtier]",
+    "Mirumoto Bushi",
+    "Mirumoto Taoist Swordsman [Bushi]",
+    "Tamori Shugenja",
+    "The Togashi Tattooed Order [Monk]",
+    "The Hoshi Tsurui Zumi Order [Monk]",
+    "The Hitomi Kikage Zumi Order [Monk]",
+    "Akodo Bushi",
+    "Ikoma Bard [Courtier]",
+    "Ikoma Lion’s Shadow [Bushi]",
+    "Kitsu Shugenja",
+    "Lion Elite Spearmen [Bushi]",
+    "Matsu Beastmaster [Bushi]",
+    "Matsu Berserker [Bushi]",
+    "Agasha Shugenja",
+    "Asako Henshin [Monk]",
+    "Asako Loremaster [Courtier]",
+    "Isawa Shugenja",
+    "Shiba Artisan [Courtier]",
+    "Shiba Bushi",
+    "Bayushi Bushi",
+    "Bayushi Courtier",
+    "Shosuro Actor [Ninja]",
+    "Shosuro Infiltrator [Ninja]",
+    "Soshi Magistrate [Bushi]",
+    "Soshi Shugenja",
+    "Yogo Wardmaster [Shugenja]",
+    "Horiuchi Shugenja",
+    "Ide Emissary [Courtier]",
+    "Iuchi Shugenja",
+    "Moto Bushi",
+    "Moto Death Priest [Shugenja]",
+    "Moto Vindicator [Bushi]",
+    "Shinjo Bushi",
+    "Utaku Battle Maiden [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "Chuda Shugenja",
+    "Daigotsu Bushi",
+    "Daigotsu Courtier",
+    "Goju Ninja",
+    "Ninube Shugenja",
+    "The Order of the Spider Monks [Monk]",
+    "Miya Herald [Courtier]",
+    "Otomo Courtier",
+    "Seppun Guardsman [Bushi]",
+    "Seppun Shugenja",
+    "Ichiro Bushi",
+    "Komori Shugenja",
+    "Heichi Bushi",
+    "Tonbo Shugenja",
+    "Kitsune Shugenja",
+    "Usagi Bushi",
+    "Mantis Brawler [Bushi]",
+    "Moshi Shugenja",
+    "Tsuruchi Archer [Bushi]",
+    "Tsuruchi Bounty Hunter [Bushi]",
+    "Yoritomo Bushi",
+    "Yoritomo Courtier",
+    "Yoritomo Shugenja",
+    "Toku Bushi",
+    "Fuzake Shugenja",
+    "Tsi Smith [Artisan]",
+    "Morito Bushi",
+    "Chuda Shugenja [Snake]",
+    "Suzume Bushi",
+    "Kasuga Smuggler [Courtier]"
+   ],
+   "lines": [
+    "4 koku",
+    "3 koku",
+    "5 koku",
+    "10 koku",
+    "1 koku",
+    "2 koku",
+    "2 Koku",
+    "10 Koku"
+   ]
+  },
+  "weapon-known": {
+   "count": 49,
+   "schools": [
+    "Kuni Shugenja",
+    "Yasuki Courtier",
+    "Asahina Shugenja",
+    "Doji Courtier",
+    "Kakita Artisan",
+    "Kitsuki Investigator [Courtier]",
+    "Mirumoto Taoist Swordsman [Bushi]",
+    "Tamori Shugenja",
+    "The Togashi Tattooed Order [Monk]",
+    "The Hoshi Tsurui Zumi Order [Monk]",
+    "Ikoma Bard [Courtier]",
+    "Kitsu Shugenja",
+    "Agasha Shugenja",
+    "Asako Henshin [Monk]",
+    "Asako Loremaster [Courtier]",
+    "Isawa Shugenja",
+    "Shiba Artisan [Courtier]",
+    "Bayushi Courtier",
+    "Soshi Shugenja",
+    "Yogo Wardmaster [Shugenja]",
+    "Horiuchi Shugenja",
+    "Ide Emissary [Courtier]",
+    "Iuchi Shugenja",
+    "Moto Death Priest [Shugenja]",
+    "Chuda Shugenja",
+    "Daigotsu Courtier",
+    "Goju Ninja",
+    "Ninube Shugenja",
+    "Miya Herald [Courtier]",
+    "Otomo Courtier",
+    "Seppun Shugenja",
+    "Komori Shugenja",
+    "Tonbo Shugenja",
+    "Kitsune Shugenja",
+    "Mantis Brawler [Bushi]",
+    "Moshi Shugenja",
+    "Tsuruchi Archer [Bushi]",
+    "Yoritomo Courtier",
+    "Yoritomo Shugenja",
+    "Fuzake Shugenja",
+    "Tsi Smith [Artisan]",
+    "Chuda Shugenja [Snake]",
+    "Kasuga Smuggler [Courtier]"
+   ],
+   "lines": [
+    "Wakizashi",
+    "Bo",
+    "Katana",
+    "Tanto",
+    "wakizashi",
+    "Ninja-to",
+    "Kama"
+   ]
+  },
+  "knife": {
+   "count": 20,
+   "schools": [
+    "Kuni Shugenja",
+    "Kuni Witch-Hunter [Monk]",
+    "Yasuki Courtier",
+    "Daidoji Scout [Bushi]",
+    "Kitsuki Investigator [Courtier]",
+    "Ikoma Bard [Courtier]",
+    "Kitsu Shugenja",
+    "Shosuro Actor [Ninja]",
+    "Soshi Shugenja",
+    "Yogo Wardmaster [Shugenja]",
+    "Horiuchi Shugenja",
+    "Shinjo Bushi",
+    "Chuda Shugenja",
+    "Ninube Shugenja",
+    "Otomo Courtier",
+    "Tonbo Shugenja",
+    "Kitsune Shugenja",
+    "Moshi Shugenja",
+    "Fuzake Shugenja",
+    "Chuda Shugenja [Snake]"
+   ],
+   "lines": [
+    "Knife"
+   ]
+  },
+  "armour": {
+   "count": 17,
+   "schools": [
+    "Toritaka Bushi",
+    "Doji Magistrate [Bushi]",
+    "Kakita Bushi",
+    "Mirumoto Bushi",
+    "Akodo Bushi",
+    "Matsu Beastmaster [Bushi]",
+    "Shiba Bushi",
+    "Bayushi Bushi",
+    "Soshi Magistrate [Bushi]",
+    "Moto Vindicator [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "Daigotsu Bushi",
+    "Seppun Guardsman [Bushi]",
+    "Yoritomo Bushi",
+    "Toku Bushi",
+    "Suzume Bushi"
+   ],
+   "lines": [
+    "Light Armor",
+    "Heavy Armor",
+    "light armor",
+    "Light Armour"
+   ]
+  },
+  "any-weapon": {
+   "count": 31,
+   "schools": [
+    "Toritaka Bushi",
+    "Daidoji Scout [Bushi]",
+    "Doji Courtier",
+    "Kakita Bushi",
+    "Mirumoto Bushi",
+    "Tamori Shugenja",
+    "Akodo Bushi",
+    "Ikoma Lion’s Shadow [Bushi]",
+    "Matsu Beastmaster [Bushi]",
+    "Agasha Shugenja",
+    "Isawa Shugenja",
+    "Shiba Bushi",
+    "Bayushi Bushi",
+    "Bayushi Courtier",
+    "Soshi Magistrate [Bushi]",
+    "Ide Emissary [Courtier]",
+    "Iuchi Shugenja",
+    "Moto Bushi",
+    "Moto Death Priest [Shugenja]",
+    "Moto Vindicator [Bushi]",
+    "Utaku Battle Maiden [Bushi]",
+    "Daigotsu Bushi",
+    "Goju Ninja",
+    "Seppun Guardsman [Bushi]",
+    "Komori Shugenja",
+    "Yoritomo Courtier",
+    "Yoritomo Shugenja",
+    "Toku Bushi",
+    "Suzume Bushi",
+    "Kasuga Smuggler [Courtier]"
+   ],
+   "lines": [
+    "any 1 weapon",
+    "any one weapon",
+    "any 1 Weapon"
+   ]
+  },
+  "bow": {
+   "count": 3,
+   "schools": [
+    "Daidoji Scout [Bushi]",
+    "Shinjo Bushi",
+    "Tsuruchi Archer [Bushi]"
+   ],
+   "lines": [
+    "Bow",
+    "Bow and 20 arrows"
+   ]
+  },
+  "any-weapon-or-2-knives": {
+   "count": 2,
+   "schools": [
+    "Doji Magistrate [Bushi]",
+    "Yoritomo Bushi"
+   ],
+   "lines": [
+    "any 1 weapon (or 2 Knives)",
+    "any 1 weapon (or pair of Knives)"
+   ]
+  },
+  "mount": {
+   "count": 10,
+   "schools": [
+    "Kakita Artisan",
+    "Iuchi Shugenja",
+    "Moto Bushi",
+    "Moto Death Priest [Shugenja]",
+    "Moto Vindicator [Bushi]",
+    "Shinjo Bushi",
+    "Utaku Battle Maiden [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "Miya Herald [Courtier]",
+    "Morito Bushi"
+   ],
+   "lines": [
+    "Steed (Rokugan pony)",
+    "Horse",
+    "Riding Horse",
+    "steed",
+    "Horse (Rokugani pony)",
+    "Horse (Rokugani Pony)"
+   ]
+  },
+  "weapon-count": {
+   "count": 1,
+   "schools": [
+    "Lion Elite Spearmen [Bushi]"
+   ],
+   "lines": [
+    "ten nage-yari"
+   ]
+  },
+  "weapon-unknown": {
+   "count": 1,
+   "schools": [
+    "Lion Elite Spearmen [Bushi]"
+   ],
+   "lines": [
+    "spear (magari-yari)"
+   ]
+  },
+  "any-of-skill": {
+   "count": 5,
+   "schools": [
+    "Lion Elite Spearmen [Bushi]",
+    "Utaku Mounted Infantry [Bushi]",
+    "The Order of the Spider Monks [Monk]",
+    "Ichiro Bushi",
+    "Heichi Bushi"
+   ],
+   "lines": [
+    "any one other spear or polearm",
+    "any one spear or polearm",
+    "any Heavy Weapon or Polearm",
+    "any Heavy or Polearm",
+    "any Spear"
+   ]
+  }
+ }
+}

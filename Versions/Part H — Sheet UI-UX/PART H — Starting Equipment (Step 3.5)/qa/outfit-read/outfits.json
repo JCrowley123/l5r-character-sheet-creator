@@ -1,0 +1,1038 @@
+{
+ "schools": [
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[0]",
+   "name": "The Four Temples [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[1]",
+   "name": "The Order of Heroes [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[2]",
+   "name": "The Shrine of the Seven Thunders [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[3]",
+   "name": "The Temple of Kaimetsu-uo [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[4]",
+   "name": "The Temple of Osano-Wo [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[5]",
+   "name": "The Temples of the Thousand Fortunes [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[6]",
+   "name": "Order of the Wind [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[7]",
+   "name": "Wind’s Grace Order [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[8]",
+   "name": "Fukurokujin’s Eyes [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[9]",
+   "name": "The Order of the Nameless Gift [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[10]",
+   "name": "Temple of Persistence [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[11]",
+   "name": "The Order of Rebirth [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[12]",
+   "name": "Tengoku’s Fist [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[13]",
+   "name": "The Temple of Heavenly Wisdom [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[14]",
+   "name": "The Order of Jurojin’s Blessing [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[15]",
+   "name": "The Shrine of Heaven’s Mirror [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[16]",
+   "name": "The Order of Eternity [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[17]",
+   "name": "Shinmaki Order [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[18]",
+   "name": "First Dawn Scholars [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[19]",
+   "name": "Order of the Five Rings [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[20]",
+   "name": "Fudoist Order [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "BROTHERHOOD_SCHOOL_LIBRARY[21]",
+   "name": "Order of Peaceful Repose [Monk]",
+   "outfit": "Bo (or pair of jo), coarse plain Traveling Clothing, Scroll Satchel with passages from the Tao, 2 zeni",
+   "source": ""
+  },
+  {
+   "where": "MISSING_BASIC_SCHOOL_DATA[0]",
+   "name": "Hiruma Scout [Bushi]",
+   "outfit": "",
+   "source": "Imperial Histories 1 p.147 (no outfit specified)"
+  },
+  {
+   "where": "MISSING_BASIC_SCHOOL_DATA[1]",
+   "name": "Yotsu Bushi School (Heroes of Rokugan) [Bushi]",
+   "outfit": "Daisho, Light or Ashigaru Armor, two other weapons, Sturdy Clothing, Traveling Pack, 4 koku",
+   "source": "Imperial Histories 1 p.276; Tiger Clan in the Heroes of Rokugan alternate timeline"
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[0]",
+   "name": "Hida Bushi",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[1]",
+   "name": "Hida Pragmatist [Bushi]",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[2]",
+   "name": "Hiruma Bushi",
+   "outfit": "Ashigaru or Light Armor, Sturdy Clothing, Daisho, Bow with 20 Arrows or Knife, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[3]",
+   "name": "Kaiu Engineer [Artisan/Bushi]",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or War Fan, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[4]",
+   "name": "Kuni Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[5]",
+   "name": "Kuni Witch-Hunter [Monk]",
+   "outfit": "Rugged Clothing, Daisho, Knife, Jade Pendant, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[6]",
+   "name": "Toritaka Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crab[7]",
+   "name": "Yasuki Courtier",
+   "outfit": "Traditional Clothing, Wakizashi, Knife, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[0]",
+   "name": "Asahina Shugenja",
+   "outfit": "Robes, Bo, Wakizashi, Scroll Satchel, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[1]",
+   "name": "Daidoji Iron Warrior [Bushi]",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[2]",
+   "name": "Daidoji Scout [Bushi]",
+   "outfit": "Light or Ashigaru Armor, Rugged Clothing, Daisho, Bow, Knife, any 1 weapon, Trap-making Gear, Camouflage Face-paint, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[3]",
+   "name": "Doji Courtier",
+   "outfit": "Extravagant Clothing, Wakizashi, any 1 weapon, Calligraphy Set, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[4]",
+   "name": "Doji Magistrate [Bushi]",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon (or 2 Knives), Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[5]",
+   "name": "Kakita Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Crane[6]",
+   "name": "Kakita Artisan",
+   "outfit": "Court Robes, Beautiful Clothing, Wakizashi, Art supplies, Fan, Steed (Rokugan pony), Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[0]",
+   "name": "Kitsuki Investigator [Courtier]",
+   "outfit": "Traditional Clothing, Wakizashi, Knife, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[1]",
+   "name": "Mirumoto Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[2]",
+   "name": "Mirumoto Taoist Swordsman [Bushi]",
+   "outfit": "Sturdy Clothing, Katana, Wakizashi, Tanto, Traveling Pack, 1 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[3]",
+   "name": "Tamori Shugenja",
+   "outfit": "Robes, Wakizashi, any 1 weapon, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[4]",
+   "name": "The Togashi Tattooed Order [Monk]",
+   "outfit": "Robes, Bo, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[5]",
+   "name": "The Hoshi Tsurui Zumi Order [Monk]",
+   "outfit": "Robes, Bo, Traveling Pack, 2 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Dragon[6]",
+   "name": "The Hitomi Kikage Zumi Order [Monk]",
+   "outfit": "Sturdy Clothing, Traveling Pack, 4 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[0]",
+   "name": "Akodo Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[1]",
+   "name": "Ikoma Bard [Courtier]",
+   "outfit": "Traditional Clothing, Wakizashi, Knife, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[2]",
+   "name": "Ikoma Lion’s Shadow [Bushi]",
+   "outfit": "Traditional Clothing, Daisho, any 1 weapon, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[3]",
+   "name": "Kitsu Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[4]",
+   "name": "Lion Elite Spearmen [Bushi]",
+   "outfit": "Normal clothing, daisho, ten nage-yari, spear (magari-yari), any one other spear or polearm, light or ashigaru armor, traveling pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[5]",
+   "name": "Matsu Beastmaster [Bushi]",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 4 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Lion[6]",
+   "name": "Matsu Berserker [Bushi]",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[0]",
+   "name": "Agasha Shugenja",
+   "outfit": "Robes, Wakizashi, any 1 weapon, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[1]",
+   "name": "Asako Henshin [Monk]",
+   "outfit": "Robes, Bo, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[2]",
+   "name": "Asako Loremaster [Courtier]",
+   "outfit": "Sensible Clothing, Wakizashi, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[3]",
+   "name": "Isawa Shugenja",
+   "outfit": "Robes, Wakizashi, any 1 weapon, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[4]",
+   "name": "Shiba Artisan [Courtier]",
+   "outfit": "Sensible Clothing, Wakizashi, tools for chosen specialty, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Phoenix[5]",
+   "name": "Shiba Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[0]",
+   "name": "Bayushi Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[1]",
+   "name": "Bayushi Courtier",
+   "outfit": "Extravagant Clothing, Wakizashi, any 1 weapon, Calligraphy Set, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[2]",
+   "name": "Shosuro Actor [Ninja]",
+   "outfit": "Fine Clothing, Assorted Costumes and Disguises, Knife, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[3]",
+   "name": "Shosuro Infiltrator [Ninja]",
+   "outfit": "Ashigaru or Light Armor, Sturdy Black Clothing, Daisho, Bow or Knife, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[4]",
+   "name": "Soshi Magistrate [Bushi]",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[5]",
+   "name": "Soshi Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Scorpion[6]",
+   "name": "Yogo Wardmaster [Shugenja]",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, pack of twenty paper wards, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[0]",
+   "name": "Horiuchi Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll/Amulet Satchel, Traveling Pack, 4 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[1]",
+   "name": "Ide Emissary [Courtier]",
+   "outfit": "Extravagant Clothing, Wakizashi, any 1 weapon, Calligraphy Set, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[2]",
+   "name": "Iuchi Shugenja",
+   "outfit": "Extravagant clothing, wakizashi, Scroll Satchel, any 1 weapon, Calligraphy Set, Traveling Pack, Horse, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[3]",
+   "name": "Moto Bushi",
+   "outfit": "Riding or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Traveling Pack, Horse, 10 koku, any one weapon",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[4]",
+   "name": "Moto Death Priest [Shugenja]",
+   "outfit": "Sturdy Traveling Clothing, Wakizashi, any 1 weapon, Traveling Pack, Horse, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[5]",
+   "name": "Moto Vindicator [Bushi]",
+   "outfit": "Heavy Armor, Sturdy Clothing, Daisho, any 1 Weapon, Traveling Pack, Riding Horse, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[6]",
+   "name": "Shinjo Bushi",
+   "outfit": "Ashigaru or Light Armor, Sturdy Clothing, Daisho, Bow, Knife, Traveling Pack, Horse, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[7]",
+   "name": "Utaku Battle Maiden [Bushi]",
+   "outfit": "Light or Riding Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, Horse, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Unicorn[8]",
+   "name": "Utaku Mounted Infantry [Bushi]",
+   "outfit": "Normal clothing, daisho, any one spear or polearm, light armor, steed, traveling pack, 5 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[0]",
+   "name": "Chuda Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[1]",
+   "name": "Daigotsu Bushi",
+   "outfit": "Light Armour, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[2]",
+   "name": "Daigotsu Courtier",
+   "outfit": "Sensible Clothing, Wakizashi, Calligraphy Set, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[3]",
+   "name": "Goju Ninja",
+   "outfit": "Black Clothing, Ninja-to, Tanto, 6 Shuriken or Tsubute, any one weapon, 50 feet of Rope and Grapple, Traveling Pack, 1 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[4]",
+   "name": "Ninube Shugenja",
+   "outfit": "Black Clothing, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 2 Koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Spider[5]",
+   "name": "The Order of the Spider Monks [Monk]",
+   "outfit": "Light or Heavy Armour, Sturdy Clothing, any Heavy Weapon or Polearm, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Imperial[0]",
+   "name": "Miya Herald [Courtier]",
+   "outfit": "Sensible Clothing, Wakizashi, Calligraphy Set, Horse (Rokugani pony), 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Imperial[1]",
+   "name": "Otomo Courtier",
+   "outfit": "Traditional Clothing, Wakizashi, Knife, Calligraphy Set, 10 Koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Imperial[2]",
+   "name": "Seppun Guardsman [Bushi]",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 Weapon, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "SCHOOL_LIBRARY.Imperial[3]",
+   "name": "Seppun Shugenja",
+   "outfit": "Robes, Wakizashi, Bo, Scroll Satchel, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Badger[0]",
+   "name": "Ichiro Bushi",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, any Heavy or Polearm, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Bat[0]",
+   "name": "Komori Shugenja",
+   "outfit": "Robes, Wakizashi, any 1 weapon, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Boar[0]",
+   "name": "Heichi Bushi",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, any Spear, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Dragonfly[0]",
+   "name": "Tonbo Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Falcon[0]",
+   "name": "Toritaka Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Fox[0]",
+   "name": "Kitsune Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Hare[0]",
+   "name": "Usagi Bushi",
+   "outfit": "Ashigaru or Light Armor, Sturdy Clothing, Daisho, Bow (with 20 arrows) or Knife, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[0]",
+   "name": "Mantis Brawler [Bushi]",
+   "outfit": "Rugged Clothing, any 2 weapons, Kama, Tanto, Traveling Pack, 4 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[1]",
+   "name": "Moshi Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[2]",
+   "name": "Tsuruchi Archer [Bushi]",
+   "outfit": "Ashigaru or Light Armor, Sturdy Clothing, Bow and 20 arrows, Wakizashi, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[3]",
+   "name": "Tsuruchi Bounty Hunter [Bushi]",
+   "outfit": "Ashigaru or Light Armor, Sturdy Clothing, Daisho, Bow or Knife, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[4]",
+   "name": "Yoritomo Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon (or pair of Knives), Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[5]",
+   "name": "Yoritomo Courtier",
+   "outfit": "Extravagant Clothing, Wakizashi, any 1 weapon, Calligraphy Set, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Mantis[6]",
+   "name": "Yoritomo Shugenja",
+   "outfit": "Robes, Wakizashi, any 1 weapon, Scroll Satchel, Traveling Pack, 10 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey[0]",
+   "name": "Toku Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 Weapon, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Monkey[1]",
+   "name": "Fuzake Shugenja",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 2 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Oriole[0]",
+   "name": "Tsi Smith [Artisan]",
+   "outfit": "Sensible Clothing, Wakizashi, Calligraphy Set, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Ox[0]",
+   "name": "Morito Bushi",
+   "outfit": "Light or Heavy Armor, Sturdy Clothing, Daisho, Heavy Weapon or Polearm, Horse (Rokugani Pony), Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Snake[0]",
+   "name": "Chuda Shugenja [Snake]",
+   "outfit": "Robes, Wakizashi, Knife, Scroll Satchel, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Sparrow[0]",
+   "name": "Suzume Bushi",
+   "outfit": "Light Armor, Sturdy Clothing, Daisho, any 1 weapon, Traveling Pack, 3 koku",
+   "source": ""
+  },
+  {
+   "where": "MINOR_CLAN_SCHOOL_LIBRARY.Tortoise[0]",
+   "name": "Kasuga Smuggler [Courtier]",
+   "outfit": "Extravagant Clothing, Wakizashi, any 1 weapon, Calligraphy Set, 5 koku",
+   "source": ""
+  }
+ ],
+ "weapons": [
+  {
+   "name": "Katana",
+   "skill": "Kenjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Samurai"
+   ]
+  },
+  {
+   "name": "Ninja-to",
+   "skill": "Kenjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "No-dachi",
+   "skill": "Kenjutsu",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Parangu",
+   "skill": "Kenjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Peasant"
+   ]
+  },
+  {
+   "name": "Scimitar",
+   "skill": "Kenjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Wakizashi",
+   "skill": "Kenjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Samurai"
+   ]
+  },
+  {
+   "name": "Aiguchi",
+   "skill": "Knives",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Tanto",
+   "skill": "Knives",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Jitte",
+   "skill": "Knives",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Sai",
+   "skill": "Knives",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Kama",
+   "skill": "Knives",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Peasant"
+   ]
+  },
+  {
+   "name": "Dai Tsuchi",
+   "skill": "Heavy Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Masakari",
+   "skill": "Heavy Weapons",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Ono",
+   "skill": "Heavy Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Tetsubo",
+   "skill": "Heavy Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Bisento",
+   "skill": "Polearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Nagamaki",
+   "skill": "Polearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Naginata",
+   "skill": "Polearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": [
+    "Samurai"
+   ]
+  },
+  {
+   "name": "Sasumata",
+   "skill": "Polearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Sodegarami",
+   "skill": "Polearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Kumade",
+   "skill": "Spears",
+   "size": "Large",
+   "cat": "",
+   "keywords": [
+    "Peasant"
+   ]
+  },
+  {
+   "name": "Mai Chong",
+   "skill": "Spears",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Lance",
+   "skill": "Spears",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Nage-yari",
+   "skill": "Spears",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Yari",
+   "skill": "Spears",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Bo",
+   "skill": "Staves",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Jo",
+   "skill": "Staves",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Machi-kanshisha",
+   "skill": "Staves",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Nunchaku",
+   "skill": "Staves",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Peasant"
+   ]
+  },
+  {
+   "name": "Sang Kauw (Crescent Blade)",
+   "skill": "Staves",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Sang Kauw (Shield)",
+   "skill": "Staves",
+   "size": "Medium",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Tonfa",
+   "skill": "Staves",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Peasant"
+   ]
+  },
+  {
+   "name": "Kusarigama",
+   "skill": "Chain Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Kyoketsu-shoge",
+   "skill": "Chain Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Manrikigusari",
+   "skill": "Chain Weapons",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "War Fan (Tessen)",
+   "skill": "War Fan",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Dai-kyu",
+   "skill": "Kyujutsu",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Han-kyu",
+   "skill": "Kyujutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Yumi",
+   "skill": "Kyujutsu",
+   "size": "Large",
+   "cat": "",
+   "keywords": []
+  },
+  {
+   "name": "Blowgun",
+   "skill": "Ninjutsu",
+   "size": "Medium",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "Shuriken",
+   "skill": "Ninjutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "Tsubute",
+   "skill": "Ninjutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "Nageteppo (Smoke)",
+   "skill": "Ninjutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "Nageteppo (Incendiary)",
+   "skill": "Ninjutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Ninja"
+   ]
+  },
+  {
+   "name": "Pistol",
+   "skill": "Firearms",
+   "size": "Small",
+   "cat": "",
+   "keywords": [
+    "Gaijin"
+   ]
+  },
+  {
+   "name": "Musket",
+   "skill": "Firearms",
+   "size": "Large",
+   "cat": "",
+   "keywords": [
+    "Gaijin"
+   ]
+  },
+  {
+   "name": "Cannon",
+   "skill": "Cannon",
+   "size": "Large",
+   "cat": "",
+   "keywords": [
+    "Gaijin"
+   ]
+  },
+  {
+   "name": "Unarmed",
+   "skill": "Jiujutsu",
+   "size": "Small",
+   "cat": "",
+   "keywords": []
+  }
+ ],
+ "arrows": [
+  "Willow Leaf",
+  "Armor Piercing",
+  "Flesh Cutter",
+  "Humming Bulb",
+  "Rope Cutter"
+ ],
+ "ar": {
+  "Light": {
+   "tn": 5,
+   "red": 3,
+   "rule": "Athletics and Stealth TN +5"
+  },
+  "Heavy": {
+   "tn": 10,
+   "red": 5,
+   "rule": "Agility and Reflexes Skill rolls TN +5"
+  },
+  "Other": {
+   "tn": 0,
+   "red": 0,
+   "rule": ""
+  }
+ },
+ "seamKeys": 912,
+ "pageErrors": []
+}
