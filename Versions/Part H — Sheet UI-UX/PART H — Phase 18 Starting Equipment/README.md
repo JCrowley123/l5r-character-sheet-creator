@@ -106,12 +106,14 @@ as before. Measured: each of the three harnesses passes in full on `451c53e4` an
 32/32, 52/52, 31/31. Two harnesses (Cycle 5's `sw-checks.js` and `notice-checks.js`) refused to run because the Phase 0
 tree was rebuilt during the run; they compare the sheet with the tree's build.
 
+**Again on the final build `451c53e4` (17 December 2026): 8,371 of 8,371**, 262 harnesses, none failing
+(`qa/build/older-suite-451c53e4.log`).
+
 ## Still to do
 
-1. Every older check again, on the final build `451c53e4`.
-2. The device round, on the owner's word: push the six preview branches (`qa/build/previews.py --push`; made
+1. The device round, on the owner's word: push the six preview branches (`qa/build/previews.py --push`; made
    locally from `40d9eaed`, each build checked against `stages.json`) and send the test character. The checklist
    is ready: Claude Doc https://claude.ai/artifact/5iqaH4Qzg3u6ySiM1P98sX, 35 checks, mirrored in
    `DEVICE-CHECKS.md`; test character `qa/device/P18 Kakita Aiko (made before Phase 18).json`.
-3. Qualification (every stage first time) and going live, on the owner's word.
-4. Release 18b.
+2. Qualification (every stage first time) and going live, on the owner's word.
+3. Release 18b.
