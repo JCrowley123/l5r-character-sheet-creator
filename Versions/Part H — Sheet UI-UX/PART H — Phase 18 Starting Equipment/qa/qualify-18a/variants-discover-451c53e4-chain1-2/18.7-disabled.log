@@ -1,0 +1,9 @@
+Phase 18 (Part H) 18.7: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-swqqdv6d\index.html 5804a292971f76a5c58976e79e9f7cf8fc6ca7b4cbe5ccb73957a1fae86b444d 18282671
+FAIL RS187-INSTALLED
+FAIL RS187-EVERY-LINE-OFFERED [["Light Armor","Light Armor"],["Sturdy Clothing","Sturdy Clothing"],["Daisho","Daisho"],["any 1 weapon","any 1 weapon"],["Traveling Pack","Traveling Pack"]]
+FAIL RS187-LOST-WHEREVER-THEY-WENT {"weapons":[{"name":"Katana","on":"0","skill":"Kenjutsu","notes":"Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."},{"name":"Wakizashi","on":"0","skill":"Kenjutsu","notes":"May be thrown up to 20 feet."},{"name":"Naginata","on":"0","skill":"Polearms","notes":""}],"armour":{"owned":[{"name":"Light Armor","type":"Light","tn":5,"red":3}],"worn":
+FAIL RS187-SAVED-AND-OPENED {"value":"Daisho and Light Armor","marked":[],"cost":4,"still":0}
+FAIL RS187-CHANGE-PUTS-BACK {"weapons":[{"name":"Katana","on":"0","skill":"Kenjutsu","notes":"Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."},{"name":"Wakizashi","on":"0","skill":"Kenjutsu","notes":"May be thrown up to 20 feet."},{"name":"Naginata","on":"0","skill":"Polearms","notes":""}],"armour":{"owned":[{"name":"Light Armor","type":"Light","tn":5,"red":3}],"worn":
+FAIL RS187-LOST-NOT-TAKEN-TWICE {"koku":"0","w":[]}
+PASS RS187-NO-ERRORS
+1/7 checks passed

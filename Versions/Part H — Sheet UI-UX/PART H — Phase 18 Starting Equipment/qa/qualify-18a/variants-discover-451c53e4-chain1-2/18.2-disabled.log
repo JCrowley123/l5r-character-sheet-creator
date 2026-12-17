@@ -1,0 +1,11 @@
+Phase 18 (Part H) 18.2: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-ditm12sx\index.html df6bd3468b157365c3ceaff247a768ed74091b4b60c22a989f48a8f3987ed11f 18282671
+FAIL AT182-INSTALLED
+FAIL AT182-BOOK-NUMBERS {"types":["Light","Heavy","Other"],"n":[[5,3],[10,5],null,null],"of":["Other","Other","Light","Heavy","Other"]}
+FAIL AT182-TYPED-NUMBERS-READ ["Other","Other","Light","Heavy","Other"]
+FAIL AT182-EDIT-OFFERS-BOTH {"opts":["Light","Heavy","Other"],"tn":"5","red":"3","locked":true,"text":"NameTypeLightHeavyOtherArmor TN bonusReductionSaveLight and Heavy use the book's numbers (Core p.198). Other takes its own numbers and no TN rule."}
+FAIL AT182-RIDING-WORN-WRITES {"state":{"owned":[{"name":"Riding Armor","type":"Other","tn":5,"red":3}],"worn":0},"fields":["Riding Armor","5","3"],"ag":[],"atk":[],"dmg":[],"aw":[]}
+FAIL AT182-RIDING-COUNTS-AS-HEAVY {"state":{"owned":[{"name":"Riding Armor","type":"Other","tn":5,"red":3}],"worn":0},"fields":["Riding Armor","5","3"],"ag":[],"atk":[],"dmg":[],"aw":[]}
+FAIL AT182-ASHIGARU-NO-RULE {"fields":["0","0"],"mods":[],"reload":["Other 5/3","Other 3/1"],"worn":null}
+FAIL AT182-RELOAD-KEEPS {"fields":["0","0"],"mods":[],"reload":["Other 5/3","Other 3/1"],"worn":null}
+FAIL AT182-NO-ERRORS {"e":["TypeError: Cannot read properties of undefined (reading 'tn')"],"d":[]}
+0/9 checks passed

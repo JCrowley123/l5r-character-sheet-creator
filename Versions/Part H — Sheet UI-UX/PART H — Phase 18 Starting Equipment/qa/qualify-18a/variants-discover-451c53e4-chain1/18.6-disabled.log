@@ -1,0 +1,13 @@
+Phase 18 (Part H) 18.6: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-vy4ni7gc\index.html d71b6a9135591e88d70136ad63fc266e7e58bd48dee4cfba5015c5488824788f 18282671
+FAIL SO186-INSTALLED
+FAIL SO186-CHECK-OFFERS []
+FAIL SO186-ONE-REMINDER ["ℹ Kakita Bushi: 1 outfit choice still open Still to choose: any 1 weapon. CHOOSE OUTFIT"]
+FAIL SO186-MANAGE-ONLY 0
+FAIL HARNESS-ERROR page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.so186-open')[22m
+
+    at SECTIONS.18.6 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:311:13)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:406:9)
+FAIL EXPECTED-IDS {"missing":["SO186-WINDOW-SHOWS-WHERE","SO186-CANCEL-CHANGES-NOTHING","SO186-DONE-SORTS","SO186-NO-ERRORS","SO186-ALREADY-OWNED-NOT-TWICE","SO186-LAPTOP-NO-ERRORS","SO186-THEN-THE-CHOICE"],"extra":[],"count":4,"want":11}
+0/5 checks passed
