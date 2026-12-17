@@ -1,4 +1,7 @@
-// 18a retained suite: Phase 17's 17b candidate suite (8,371), run on the tree with the seven units removed (17b as live). Every changed harness keeps its full count.
+// 18a retained suite, chain 2 (owner's word, 17 December 2026): 17b as live less the two live-site files, built the way 17b's
+// retained suite is: 17b's four units (17.11-17.14) followed by 17b's own retained suite (8,205), 8,298 in all. Chain 1 used
+// 17b's candidate suite (8,371), which still holds Cycle 5's sw-checks.js and notice-checks.js; they run only on the live
+// tree's own build. Every changed harness keeps its full count.
 'use strict';
 const path = require('path'), {spawnSync} = require('child_process');
 if (!process.argv[2]) throw new Error('Pass the built sheet path.');
@@ -7,7 +10,11 @@ let passed = 0, total = 0, failed = 0;
 const P18 = path.resolve(__dirname, '../..');
 const P17 = path.resolve(__dirname, '../../../PART H — Phase 17 Combat Tab Actions and Wounds');
 const suites = [
-  [path.join(P17, "qa/qualify-17b/current-suite-runner.js"), 8371]
+  [path.join(P17, "17.11 — The Wounds Window/qa/wounds-window-harness.cjs"), 19],
+  [path.join(P17, "17.12 — The Wound Log/qa/wound-log-harness.cjs"), 23],
+  [path.join(P17, "17.13 — Rest/qa/rest-harness.cjs"), 24],
+  [path.join(P17, "17.14 — The Fight Kept/qa/fight-kept-harness.cjs"), 27],
+  [path.join(P17, "qa/qualify-17b/retained-suite-runner.js"), 8205]
 ];
 for (const [file, expected] of suites) {
   const run = spawnSync(process.execPath, [file, sheet], {
@@ -24,7 +31,7 @@ for (const [file, expected] of suites) {
   if (run.status !== 0 || run.error) failed++;
 }
 console.log('COMBINED ' + passed + '/' + total + ' checks passed');
-process.exitCode = total === 8371 && passed === total && failed === 0 ? 0 : 1;
+process.exitCode = total === 8298 && passed === total && failed === 0 ? 0 : 1;
 
 module.exports.changedHarnesses = {
   "PART I — Phase 4.5.35 Initiative Score/qa/initiative-score-harness.js": 20,

@@ -89,3 +89,17 @@ Nothing here has been changed. Chain 1's records above stay as they are.
 4. `qualified-chain.txt` becomes 2. `retained-list.json` is listed again and must be 260 files and 8,298 checks,
    equal to 17b's four plus 17b's retained list.
 5. Chain 2 runs every stage again from the start, as 17b's chain 2 did. The frozen build stays `451c53e4`.
+
+## The correction, approved 17 December 2026
+
+The owner chose "Yes, full chain 2" over rerunning only the two full passes (about 3 hours, but chain 1's five stages
+would then have counted, which no earlier release has done). All five items above are made as proposed:
+
+- `retained-suite-runner.js` runs 17b's four unit files and then 17b's retained runner, requiring 8,298.
+  `flat-suite-runner.js` and `final-qa.py` expect 8,298 for the retained pass and 8,457 for the candidate.
+- `qualify-before-full.py` and `run-final-twice.py` use the lock `full-launched-451c53e4-chain2.txt`. Chain 1's
+  `full-launched.txt` is kept. `run-final-twice.py` accepts only chain 2 with runs 2 and 3. `qualified-chain.txt` is 2.
+- [The retained list](retained-list.json) was listed again (no file launched): 260 files and 8,298 checks, in order
+  exactly 17b's four unit files followed by 17b's retained list. As a set it is chain 1's list less the two live-site
+  files and nothing else. The candidate list is unchanged (8,457 in 269 files). Each of the 93 retained
+  `changedHarnesses` entries occurs exactly once. Every script passes a syntax check.

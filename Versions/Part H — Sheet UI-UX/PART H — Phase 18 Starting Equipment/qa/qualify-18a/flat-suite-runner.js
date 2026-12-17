@@ -88,6 +88,8 @@
  *   8,371, three older wizard harnesses made conditional on 18.4 at their full counts); --retained runs the tree with the
  *   seven removed, exactly 17b as live, with 17b's candidate list (8,371). No allowed failure in either run. Leaf
  *   handling is unchanged.
+ *   Chain 2 (owner's word, 17 December 2026): --retained is 17b as live less the two live-site leaves, 8,298 (17b's four
+ *   units' 93 plus 17b's retained 8,205), as every release since 7a. Chain 1 gave it 17b's candidate list (8,371).
  * --list records the exact invocation order without launching any harnesses.
  */
 'use strict';
@@ -271,7 +273,7 @@ function main(argv) {
   const retained = argv.includes('--retained'), listOnly = argv.includes('--list');
   const entry = retained ? path.resolve(__dirname, 'retained-suite-runner.js')
     : path.resolve(__dirname, 'current-suite-runner.js');
-  const expected = retained ? 8371 : 8457;
+  const expected = retained ? 8298 : 8457;
   // Fresh execution only. Fingerprints label evidence; prior outputs are never reused.
   const hash = value => crypto.createHash('sha256').update(value).digest('hex');
   const repo = path.dirname(VERSIONS);

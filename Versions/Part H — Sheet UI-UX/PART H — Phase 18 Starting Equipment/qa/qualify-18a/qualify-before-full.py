@@ -16,7 +16,8 @@ PREFIX=(Q/'qualified-sha256.txt').read_text().strip()[:8]
 CHAIN=(Q/'qualified-chain.txt').read_text().strip()
 assert CHAIN.isdigit() and int(CHAIN)>=1
 TAG=PREFIX+'-chain'+CHAIN
-LOCK='full-launched.txt'
+# Chain 1's lock was full-launched.txt; from chain 2 each chain has its own (owner's word, 17 December 2026).
+LOCK='full-launched.txt' if CHAIN=='1' else 'full-launched-'+TAG+'.txt'
 STATE=Q/('qualification-'+TAG+'.json')
 assert not (Q/LOCK).exists(), 'The full run is single-use.'
 assert not STATE.exists(), 'One qualification chain only; retain and investigate failures.'

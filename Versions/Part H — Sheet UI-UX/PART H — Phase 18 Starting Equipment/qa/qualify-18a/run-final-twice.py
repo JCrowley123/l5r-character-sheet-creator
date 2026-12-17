@@ -9,9 +9,11 @@ Q = Path(__file__).resolve().parent
 first = int(sys.argv[1])
 # Phase 18 (Part H), starting equipment, release 18a: one full qualification, runs 1 and 2, after the chain. Phase 17's (17b) run-final-twice.py,
 # opened only by this candidate's one chain record, which must have passed every stage, the 4x CPU screen included.
-assert first == 1, 'Release 18a has one full qualification: runs 1 and 2 only'
-# Each chain's records carry its number as well as the build's prefix, from chain 1.
-tag = (Q / 'qualified-sha256.txt').read_text().strip()[:8] + '-chain' + (Q / 'qualified-chain.txt').read_text().strip()
+# Each chain's records carry its number as well as the build's prefix, from chain 1. Chain 1 ran final-run-1 (failed in its
+# retained pass, kept); chain 2 (owner's word, 17 December 2026) runs final-run-2 and final-run-3 with its own lock.
+chain = (Q / 'qualified-chain.txt').read_text().strip()
+assert (chain, first) == ('2', 2), 'Release 18a chain 2: runs 2 and 3 only'
+tag = (Q / 'qualified-sha256.txt').read_text().strip()[:8] + '-chain' + chain
 qualified = json.loads((Q / ('qualification-' + tag + '.json')).read_bytes())
 assert qualified.get('passed') is True
 assert [(s['label'], s['exit']) for s in qualified['stages']] == [('removal-final', 0), ('chain-final', 0), ('variants-final', 0), ('dependencies', 0), ('under-load-final', 0)]
@@ -21,7 +23,7 @@ source = next(d for d in Q.parents if (d / 'BUILD-LEDGER.md').is_file() and (d /
 assert qualified['sha256'] == (Q / 'qualified-sha256.txt').read_text().strip() == hashlib.sha256(source.read_bytes()).hexdigest()
 power = (ctypes.c_byte * 12)()
 assert ctypes.windll.kernel32.GetSystemPowerStatus(ctypes.byref(power)) and power[0] == 1, 'Mains power required'
-lock = Q / 'full-launched.txt'
+lock = Q / ('full-launched-' + tag + '.txt')
 with lock.open('x', encoding='utf-8') as marker:
     marker.write(datetime.datetime.now(datetime.timezone.utc).isoformat() + '\n')
 os.environ['NODE_PATH'] = 'C:/Users/jcrow/l5r-qa-tools/node_modules'

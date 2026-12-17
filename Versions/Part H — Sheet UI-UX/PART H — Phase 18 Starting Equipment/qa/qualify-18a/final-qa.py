@@ -1,5 +1,5 @@
 """Phase 18 (Part H), starting equipment, release 18a: candidate 8,457; remove the seven units to 17b as live exactly
-(bc6fff00); retained 8,371. Phase 17's final-qa.py (17b) with this release's constants. Fresh run folders only; no retry.
+(bc6fff00); retained 8,298 (17b as live less the two live-site files; chain 1 used 8,371). Phase 17's final-qa.py (17b) with this release's constants. Fresh run folders only; no retry.
 No allowed failure in either run."""
 from pathlib import Path
 import datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
@@ -12,7 +12,7 @@ NODE = os.environ.get('L5R_NODE', r'C:\Program Files\nodejs\node.exe')
 BEFORE = 'bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf'
 BEFORE_BYTES = 18211009
 LAST_KEPT = 'PART H — Phase 17 Combat Tab Actions and Wounds/17.14 — The Fight Kept'
-CANDIDATE, RETAINED, LAYERS = 8457, 8371, 7
+CANDIDATE, RETAINED, LAYERS = 8457, 8298, 7
 OUT = Q / ('final-run-' + next(a.split('=', 1)[1] for a in sys.argv if a.startswith('--run=')) if any(a.startswith('--run=') for a in sys.argv) else 'final')
 assert '--resume' not in sys.argv, 'Fresh runs only'
 OUT.mkdir(exist_ok=False)
