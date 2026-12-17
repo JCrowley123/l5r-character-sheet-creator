@@ -4,8 +4,10 @@ Step 3.4 of the work order after Phase 15. In the Android app, **Export JSON** a
 **Save PDF** and **Open PDF to print** did nothing. A player reported it on 14 December 2026, on
 APK 1.0.1000. This phase makes all three work in the app. The website is not changed in any way.
 
-**Status (17 December 2026): revision 1 (APK 1.0.1012) passed its BlueStacks re-check on
-Android 13 and Nougat; the player's phone is next.** APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
+**Status (17 December 2026): qualified, every stage first time (`qa/qualify/README.md`); going live on
+the owner's word.** Revision 1 (APK 1.0.1012) passed its BlueStacks re-check on Android 13 and Nougat. The
+owner skipped the player's phone round ("let's skip the players tests for now and assume that they pass") and
+accepted the unit on BlueStacks' results. APK 1.0.1008 did nothing in BlueStacks: the app's half never put the page's half
 into the page (see *The first device check* below). Corrected the same day, and 1.0.1010 passed
 every row on Pie and Nougat (see *The BlueStacks re-check* below). On Android 13 it failed: Save PDF
 said "Cancelled." at once, because that newer web view has a save picker of its own that the app

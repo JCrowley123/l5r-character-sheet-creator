@@ -1,0 +1,6 @@
+Stage 5, the candidate's own APK build (read 2026-12-17T00:26:01Z)
+run #1014 Android APK, commit 5292876c8d117fa04f4f1f3f0da06c1b45f56a4f, attempt 1
+status completed, conclusion success, 2026-12-17T00:23:21Z to 2026-12-17T00:25:27Z
+https://github.com/JCrowley123/l5r-character-sheet-creator/actions/runs/49940821766
+Stage 5: PASSED
+Not a stage, kept for the record: run #1013 (commit 1cda8eca, docs only) failed at 'Build the signed APK' after 81 s; its annotation says only 'Process completed with exit code 1' and its log needs a GitHub sign-in (HTTP 403). Run #1009 failed the same way and passed on re-run.

@@ -1,0 +1,21 @@
+Stage 2 started 2026-12-17T00:24:06Z on 5292876c
+unit checks                                  34/34 checks passed
+harness start                                35/35 passed, 0 failing as pinned: OK
+harness after                                35/35 passed, 0 failing as pinned: OK
+harness inert                                9/9 passed, 0 failing as pinned: OK
+harness none                                 10/35 passed, 25 failing as pinned: OK
+harness start (new web view)                 35/35 passed, 0 failing as pinned: OK
+harness after (new web view)                 35/35 passed, 0 failing as pinned: OK
+harness inert (new web view)                 9/9 passed, 0 failing as pinned: OK
+harness none (new web view)                  10/35 passed, 25 failing as pinned: OK
+variant forgets-files                        25/35 passed, 10 failing as pinned: OK
+variant no-share                             27/35 passed, 8 failing as pinned: OK
+variant cancel-as-saved                      33/35 passed, 2 failing as pinned: OK
+variant no-print                             29/35 passed, 6 failing as pinned: OK
+variant keeps-picker                         26/35 passed, 9 failing as pinned: OK
+earlier 1.0.1010 on the new web view         26/35 passed, 9 failing as pinned: OK
+earlier 1.0.1010 on the old web view         34/35 passed, 1 failing as pinned: OK
+ALL CHECKS AS PINNED
+exit code 0
+Stage 2 ended 2026-12-17T00:30:42Z
+Stage 2: PASSED

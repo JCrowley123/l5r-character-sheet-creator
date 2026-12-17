@@ -1,0 +1,21 @@
+Stage 4 started 2026-12-17T00:32:22Z on 5292876c
+accepted APK C:/Users/jcrow/Downloads/l5r-sheet-apk/l5r-sheet-1.0.1012.apk (13801706 bytes, SHA-256 b987b19eab0168b62897db8026668434e7e90a570bb36813b3197e172f52a907)
+earlier APK  C:/Users/jcrow/Downloads/l5r-sheet-apk/l5r-sheet-1.0.1010.apk (13801178 bytes)
+PASS STAGE4-PAGE-HALF: found ['res/C8.js'], candidate's file SHA-256 4992ac0d9386d449a278640870eb05be93e631f2a0960f1153bb1659b221ab88
+build_android.py exit code 0
+  www icons/apple-touch-icon.png              53970  eec3013643fc215f
+  www icons/icon-192.png                      77235  c1d32dba7431e267
+  www icons/icon-512.png                     527472  40f465458d243c6e
+  www icons/icon-maskable-512.png            306850  40ed677ac84c95e0
+  www index.html                           18217786  aad8e06e7826a86b
+  www manifest.webmanifest                      892  56b6099e94b91c3b
+PASS STAGE4-WEB-FILES: 6 files equal; missing []; differ []; extra ['cordova.js', 'cordova_plugins.js']
+  permissions, accepted: ['android.permission.DUMP', 'android.permission.INTERNET']
+  permissions, earlier:  ['android.permission.DUMP', 'android.permission.INTERNET']
+PASS STAGE4-PERMISSIONS-UNCHANGED
+  certificate, accepted: e4757a8f8687a7b72b16a37c66fa011b05a58447b23357aa129a3ea89fac21ac (v2)
+  certificate, earlier:  e4757a8f8687a7b72b16a37c66fa011b05a58447b23357aa129a3ea89fac21ac (v2)
+PASS STAGE4-SAME-SIGNING-CERTIFICATE
+Stage 4: PASSED (4/4)
+exit code 0
+Stage 4 ended 2026-12-17T00:32:30Z

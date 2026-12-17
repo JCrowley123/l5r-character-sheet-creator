@@ -1,0 +1,12 @@
+Stage 1, the candidate (2026-12-17T00:23:34Z)
+candidate 5292876c8d117fa04f4f1f3f0da06c1b45f56a4f
+-- git diff --name-only 0fa7a43f 5292876c8d117fa04f4f1f3f0da06c1b45f56a4f
+"Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7.1 Android File Export/DEVICE-CHECKS.md"
+"Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7.1 Android File Export/README.md"
+"Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7.1 Android File Export/qa/qualify/README.md"
+cfec2496 is an ancestor: yes
+origin/main cfec24962cc013eeb73b643d1d25db5aa11bd5c3
+worktree changes: 1
+branch on GitHub: 5292876c8d117fa04f4f1f3f0da06c1b45f56a4f
+Note: the one worktree change counted above is this log itself (stage1-candidate.log), created by tee before git status ran; git status --porcelain afterwards listed only it. The candidate's tracked files were unchanged.
+Stage 1: PASSED

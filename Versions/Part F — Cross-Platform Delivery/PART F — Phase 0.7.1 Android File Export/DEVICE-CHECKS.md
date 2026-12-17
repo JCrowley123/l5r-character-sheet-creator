@@ -51,7 +51,7 @@ Getting it onto each device:
 | 12 | Characters → a character's ⋯ → Export PDF → Prepare PDF → Save PDF: the Save screen opens, and Save works | | | |
 | 13 | BlueStacks: rows 2, 7 and 11 again on Nougat 32-bit and Android 13 (on the phone: mark Not run) (optional). BlueStacks’ Android 13 has no print service installed, so there row 11 passes if Android says "This phone cannot print. Use Save PDF instead." | | | |
 
-**Decision:** (Accept / Revise / Remove)
+**Decision:** (Accept / Revise / Remove). **Accept**, 17 December 2026, on BlueStacks' results (Pie, Nougat, Android 13). The owner skipped the player's phone round: "let's skip the players tests for now and assume that they pass", so that column is Not run on every row. The filled-in results are in the Claude Doc and in the README's device-check sections; this file stays the blank checklist.
 
 A question for your comments, if you have a view: after Open PDF to print, back in the sheet, the
 dialog says "PDF opened. Use the PDF viewer’s Print command." Those are the website's words, left

@@ -1,0 +1,29 @@
+Stage 3 started 2026-12-17T00:30:49Z on 5292876c
+removal proof against Phase 0.7 at cfec2496
+  removed   : FileExportPlugin.java, l5r_file_export.js
+  restored  : MainActivity.java, ROLLBACK.md, the PDF fix's ROLLBACK.md
+  files     : 64 at cfec2496, 64 after removal, 64 byte-identical
+  PDF fix   : ROLLBACK.md byte-identical
+REMOVAL-CHECK PASSED: Phase 0.7.1 off gives back Phase 0.7 and the PDF fix's ROLLBACK exactly
+exit code 0
+Stage 3 ended 2026-12-17T00:30:53Z
+
+The pin's last clause (the rebuilt page is unchanged) is not something remove_0_7_1.py --check tests: it compares Phase 0.7's files only. Tested here once, first time, 2026-12-17T00:31:51Z: a scratch git worktree of 5292876c, the unit removed there with --apply, then Phase 0.7's own build_android.py (which runs build.py).
+restore  Versions\Part F — Cross-Platform Delivery\PART F — Phase 0.7 Native Android App\app\android\app\src\main\java\com\jcrowley\l5rcharactercreator\MainActivity.java
+restore  Versions\Part F — Cross-Platform Delivery\PART F — Phase 0.7 Native Android App\ROLLBACK.md
+restore  Versions\BUGFIX — PDF Save and Print Workflow\ROLLBACK.md
+
+Phase 0.7.1 removed from Phase 0.7's folder and the PDF fix's ROLLBACK. Now delete:
+  C:\Users\jcrow\AppData\Local\Temp\claude\s\063743913652\scratchpad\stage3-page\Versions\Part F — Cross-Platform Delivery\PART F — Phase 0.7.1 Android File Export
+-- git status in the scratch worktree after --apply (the unit's own folder is deleted by hand after it, per ROLLBACK.md; left here)
+ M "Versions/BUGFIX \342\200\224 PDF Save and Print Workflow/ROLLBACK.md"
+ M "Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7 Native Android App/ROLLBACK.md"
+ D "Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7 Native Android App/app/android/app/src/main/java/com/jcrowley/l5rcharactercreator/FileExportPlugin.java"
+ M "Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7 Native Android App/app/android/app/src/main/java/com/jcrowley/l5rcharactercreator/MainActivity.java"
+ D "Versions/Part F \342\200\224 Cross-Platform Delivery/PART F \342\200\224 Phase 0.7 Native Android App/app/android/app/src/main/res/raw/l5r_file_export.js"
+build_android.py exit code 0
+application bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf = live
+site page   aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d = live
+app page    aad8e06e7826a86bd06a587d09ae8f51fe746de6ba45110365ab439152e31f0d = live
+Page clause: PASSED
+Stage 3: PASSED

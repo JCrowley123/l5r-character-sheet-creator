@@ -1,5 +1,8 @@
 # Phase 0.7.1 qualification
 
+**Qualified, 17 December 2026: every stage passed on its first attempt** (results below the pins). Candidate
+`5292876c`.
+
 **Written 17 December 2026, before any stage ran (Claude).** The owner's word, 17 December: "let's skip the players
 tests for now and assume that they pass. Let's move onto the qualifying and the go live". The device round's decision
 is Accept on BlueStacks' results (Pie, Nougat, Android 13); the player's phone column is Not run (the Claude Doc and
@@ -49,3 +52,15 @@ As release 17b's: Phase 17's `qa/verify-live.py` (the seven deployed files must 
 harnesses, 7,897 checks, on the downloaded production files) and the Older School Choices browser smoke (22/22). Its
 outputs are copied into this folder's `qa/live/`, and Phase 17's own evidence files are put back as they were. Plus:
 the Android APK run on `main` must succeed.
+
+## Results, 17 December 2026
+
+Every stage passed the first time. Nothing was re-run and no check was changed. The logs are beside this file.
+
+| # | Stage | UTC | Outcome |
+|---|---|---|---|
+| 1 | The candidate | 00:23 | Passed. Since `0fa7a43f`, only this unit's `README.md`, `DEVICE-CHECKS.md` and this file; `cfec2496` an ancestor; GitHub's branch at `5292876c`. The one worktree change the log counts is the log itself, made by `tee` before `git status` ran (`stage1-candidate.log`) |
+| 2 | Every laptop check | 00:24–00:31 | Passed: `ALL CHECKS AS PINNED`, exit code 0. Unit checks 34/34; the harness 35/35 (start, after) and 9/9 (inert) on both web views; mode none 10/35 on both, as pinned; variants 25, 27, 33, 29 and 26 of 35, as pinned; 1.0.1010's page half 26/35 (new web view) and 34/35 (old), as pinned (`stage2-run-checks.log`) |
+| 3 | The removal | 00:31–00:32 | Passed. Phase 0.7's 64 files and the PDF fix's `ROLLBACK.md` byte-identical to `cfec2496`. The pin's last clause, the rebuilt page, is not tested by `--check` (it compares files), so it was tested once, separately: the unit removed with `--apply` in a scratch worktree of `5292876c`, then `build_android.py`; application `bc6fff00…`, site page and app page `aad8e06e…`, all the live hashes (`stage3-removal.log`) |
+| 4 | The accepted APK is the candidate's | 00:32 | Passed 4/4. 1.0.1012's page half (`res/C8.js`) is the candidate's file; its six web files equal a fresh build's, plus the two empty Capacitor stubs; the same permissions as 1.0.1010 (INTERNET, and DUMP, which is the permission Android requires of callers of AndroidX's profile-installer receiver, not one the app asks for); the same signing certificate, `e4757a8f…ac21ac` (`stage4-apk.log`, `stage4_apk.py`) |
+| 5 | The candidate's own APK build | 00:23–00:25 | Passed: run #1014, commit `5292876c`, attempt 1, success. Run #1013 (the docs-only commit before it, not a stage) failed at "Build the signed APK"; its log needs a GitHub sign-in. #1009 failed the same way and passed on re-run (`stage5-ci.log`) |
