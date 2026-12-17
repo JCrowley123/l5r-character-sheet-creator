@@ -1,0 +1,28 @@
+{
+ "board": "step3.5",
+ "round": 1,
+ "artifact": "cd44b64f-17bd-4a06-b8ca-c2e9f9f6842c",
+ "read": "2026-12-17, answers collection via db_list, 19 documents, no NOTE",
+ "answers": {
+  "wiz-step": {"choice": "approve", "word": "Approve", "updated": "2026-12-17T02:07:32.639Z"},
+  "wiz-who": {"choice": "every", "word": "Every School", "updated": "2026-12-17T02:08:03.778Z"},
+  "wiz-where": {"choice": "review", "word": "Just before Review", "updated": "2026-12-17T02:08:35.364Z"},
+  "wiz-later": {"choice": "approve", "word": "Approve", "updated": "2026-12-17T02:08:47.745Z"},
+  "go-owned": {"choice": "approve", "word": "Approve", "updated": "2026-12-17T02:10:13.824Z"},
+  "go-equip": {"choice": "none", "word": "Nothing equipped", "updated": "2026-12-17T02:11:09.404Z", "version": 2},
+  "go-daisho": {"choice": "approve", "word": "Approve", "updated": "2026-12-17T02:11:19.097Z"},
+  "go-money": {"choice": "approve", "word": "Approve", "updated": "2026-12-17T02:11:40.225Z"},
+  "rd-knife": {"choice": "tanto", "word": "Tanto", "updated": "2026-12-17T02:12:13.415Z"},
+  "rd-bow": {"choice": "yumi", "word": "Yumi, arrows counted", "updated": "2026-12-17T02:13:01.747Z"},
+  "rd-count": {"choice": "notes", "word": "Count in Notes, pairs as two", "updated": "2026-12-17T02:13:35.624Z"},
+  "rd-missing": {"choice": "yari", "word": "As a Yari", "updated": "2026-12-17T02:14:41.855Z"},
+  "rd-any": {"choice": "all", "word": "Every weapon, and Something else", "updated": "2026-12-17T02:15:10.721Z"},
+  "rd-armour": {"choice": "types", "word": "Two new types", "updated": "2026-12-17T02:15:29.149Z"},
+  "old-sort": {"choice": "sort", "word": "Offer to sort, from the check", "updated": "2026-12-17T02:15:49.677Z"},
+  "oth-stolen": {"choice": "same", "word": "Sorted the same way", "updated": "2026-12-17T02:16:06.440Z"},
+  "oth-survivor": {"choice": "all", "word": "Every outfit line", "updated": "2026-12-17T02:16:25.334Z"},
+  "oth-ascetic": {"choice": "apply", "word": "Leave koku and Pack out", "updated": "2026-12-17T02:16:41.593Z"},
+  "oth-daikoku": {"choice": "apply", "word": "Take the koku off", "updated": "2026-12-17T02:17:01.708Z"}
+ },
+ "phase": "Phase 18, Part H (owner, in chat, 17 December 2026)"
+}

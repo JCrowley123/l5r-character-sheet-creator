@@ -1,8 +1,8 @@
 # Step 3.5 after Phase 15 — starting equipment (design)
 
-**Status, 17 December 2026:** design round 1 out for the owner's answers. The outfit read is done
-(`OUTFIT-READ.md`); the board (19 cards) is made; the units below are **provisional**, written to the board's
-recommendations, and are revised once the answers are in. Nothing is built. Building starts only on the owner's word.
+**Status, 17 December 2026:** design round 1 **answered** by the owner (02:07–02:17 UTC): 18 cards as recommended,
+card 6 changed to **Nothing equipped**. The owner named the build **Phase 18, Part H**. The units below are revised to
+the answers and wait for the owner's word; nothing is built. Building starts only on that word.
 
 This folder follows steps 2 and 3 (`PART H — Stats Header (Step 2)`, `PART H — Combat Tab Actions and Wounds
 (Step 3)`): it is a design record, not a build folder. The build gets its own folder and phase number at kickoff.
@@ -40,33 +40,96 @@ Belongings as "Starting outfit", and 17.7 only turns the Armor & TN fields into 
 - Cards with words in place of pictures ask about a rule with nothing new on screen (14 of the 19 cards are
   questions; 5 ask to approve one change).
 
-## Round 1: cards and answers (answers pending)
+## Round 1: cards and answers (answered 17 December 2026)
 
 | # | Card | Recommended | Owner's answer |
 |---|---|---|---|
-| 1 | The wizard gets an Outfit step: its choices, and where everything else went | Approve | |
-| 2 | Which Schools see the Outfit step | Every School | |
-| 3 | Where the Outfit step sits | Just before Review | |
-| 4 | A choice left for later: the check on Identity names it, and Manage has Choose outfit | Approve | |
-| 5 | Weapons go into Weapons you own and armour into Armour you own, not Belongings | Approve | |
-| 6 | What the outfit puts in your hands and on your body | Armour worn, first weapon in hand | |
-| 7 | A Daisho gives a Katana and a Wakizashi | Approve | |
-| 8 | The outfit's koku goes into Koku, and a temple's 2 zeni into Zeni | Approve | |
-| 9 | "Knife" becomes a Tanto | Tanto | |
-| 10 | "Bow" becomes a Yumi, and "20 arrows" are counted | Yumi, arrows counted | |
-| 11 | Counts and pairs ("ten nage-yari", "6 Shuriken or Tsubute", "2 Knives", "pair of jo") | Count in Notes, pairs as two | |
-| 12 | A weapon the sheet does not have: "spear (magari-yari)" | As a Yari | |
-| 13 | What "any 1 weapon" offers | Every weapon, and Something else | |
-| 14 | Ashigaru and Riding armour become armour types, with the book's numbers | Two new types | |
-| 15 | An older character: the check offers to sort the outfit, and nothing moves until you say | Offer to sort, from the check | |
-| 16 | Stolen Identity's outfit is sorted the same way | Sorted the same way | |
-| 17 | Ruined City Survivor marks outfit lines Missing wherever they went | Every outfit line | |
-| 18 | Ascetic: the outfit's koku and Traveling Pack are left out | Leave koku and Pack out | |
-| 19 | The curse of Daikoku takes one koku off the outfit's | Take the koku off | |
+| 1 | The wizard gets an Outfit step: its choices, and where everything else went | Approve | Approve |
+| 2 | Which Schools see the Outfit step | Every School | Every School |
+| 3 | Where the Outfit step sits | Just before Review | Just before Review |
+| 4 | A choice left for later: the check on Identity names it, and Manage has Choose outfit | Approve | Approve |
+| 5 | Weapons go into Weapons you own and armour into Armour you own, not Belongings | Approve | Approve |
+| 6 | What the outfit puts in your hands and on your body | Armour worn, first weapon in hand | **Nothing equipped** (not the recommendation; see below) |
+| 7 | A Daisho gives a Katana and a Wakizashi | Approve | Approve |
+| 8 | The outfit's koku goes into Koku, and a temple's 2 zeni into Zeni | Approve | Approve |
+| 9 | "Knife" becomes a Tanto | Tanto | Tanto |
+| 10 | "Bow" becomes a Yumi, and "20 arrows" are counted | Yumi, arrows counted | Yumi, arrows counted |
+| 11 | Counts and pairs ("ten nage-yari", "6 Shuriken or Tsubute", "2 Knives", "pair of jo") | Count in Notes, pairs as two | Count in Notes, pairs as two |
+| 12 | A weapon the sheet does not have: "spear (magari-yari)" | As a Yari | As a Yari |
+| 13 | What "any 1 weapon" offers | Every weapon, and Something else | Every weapon, and Something else |
+| 14 | Ashigaru and Riding armour become armour types, with the book's numbers | Two new types | Two new types |
+| 15 | An older character: the check offers to sort the outfit, and nothing moves until you say | Offer to sort, from the check | Offer to sort, from the check |
+| 16 | Stolen Identity's outfit is sorted the same way | Sorted the same way | Sorted the same way |
+| 17 | Ruined City Survivor marks outfit lines Missing wherever they went | Every outfit line | Every outfit line |
+| 18 | Ascetic: the outfit's koku and Traveling Pack are left out | Leave koku and Pack out | Leave koku and Pack out |
+| 19 | The curse of Daikoku takes one koku off the outfit's | Take the koku off | Take the koku off |
 
-The options on each question card, each with its case for and against, are on the board and in
-`qa/mockup/build_board.py` (`CARDS`). Once the owner answers, the options not chosen are copied here with their
-pros and cons (memory `record-options-weighed.md`).
+All 19 answered in the board's `answers` collection (read with `db_list`); no "Anything else" note. Card 6 was
+answered twice: its stored document is at version 2, Nothing equipped.
+
+### What card 6's answer changes
+
+The outfit **owns** its weapons and armour and **equips nothing**: no weapon in a hand, no armour worn, and the Armor
+TN leaves the armour out until the player wears it on Equipped (as for any weapon added since Phase 17.5's revision
+1). Two "after" pictures on the board showed more than that and follow card 6 instead:
+
+- Card 1, the wizard's Outfit step: the list says "Light Armor", not "Light Armor, worn".
+- Card 15, the Sort my outfit window: the armour's tick says "Move to Armour you own", without "and wear it".
+
+Phase 17.7's `put()` wears armour added while none is worn; the outfit's armour goes in without being worn, so 18.3
+needs 17.7 to offer that (declared as a dependency below).
+
+## The options weighed (the owner's choices, with the others kept)
+
+The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options
+not chosen and their case as the board put it:
+
+- **2, Which Schools see the Outfit step — chosen: every School** (one step for everyone; it shows where the outfit
+  went, which is new; against: one more Next for the 32 Schools with nothing to choose). Not chosen: *only the 73
+  Schools with a choice* — one step fewer for the others, as the Spells step shows only for a Shugenja; against:
+  where the outfit went is then seen only on the Equipment page.
+- **3, Where the step sits — chosen: just before Review** (the weapon can follow the Skills taken; an Ascetic or
+  Daikoku chosen under Disadvantages is already known; against: some steps after the School it belongs to). Not
+  chosen: *straight after School* — beside the School it comes from; against: chosen before Skills and
+  Disadvantages.
+- **6, What the outfit equips — chosen: nothing equipped** (the most hands-off; against, as the board said: two
+  things to set before a first fight, and the Armor TN leaves out armour plainly worn). Not chosen: *armour worn,
+  first weapon in the main hand* (recommended) — a new character can fight from the Combat page at once; against:
+  the sheet decides what is in hand. *Armour worn, weapons owned only* — Phase 17.5's rule for any weapon added;
+  against: the Combat page has no weapon until the player equips one.
+- **9, "Knife" — chosen: Tanto** (the samurai's knife; the daisho stand holds daisho and tanto, Core p.205). Not
+  chosen: *Aiguchi* — the other plain knife; against: a less familiar name. *Choose among the five Knives each time*
+  — true to "a knife"; against: one more choice for 26 Schools, most of them courtiers and shugenja.
+- **10, "Bow" — chosen: Yumi, with "20 arrows" counted as Willow Leaf** (the basic bow, Core p.200; the standard
+  arrow, p.199). Not chosen: *Yumi, arrows left out* — fires uncounted, as a bow with no arrows does today; against:
+  the outfit's 20 arrows are lost. *Choose among the three bows* — against: one more choice, and the Dai-kyu is a
+  mounted archer's bow.
+- **11, Counts and pairs — chosen: one weapon with the count in Notes; a pair as two weapons** (a short list; both
+  hands can hold one of a pair; against: thrown weapons are not counted down). Not chosen: *one row per piece* —
+  against: ten Nage-yari rows for one School. *One weapon, count dropped* — simplest; against: the number is lost.
+- **12, The magari-yari — chosen: a Yari named Magari-yari** (the outfit calls it a spear; against: no book read
+  gives it numbers of its own). Not chosen: *name only, dice typed by the player* (the Weapons card's custom weapon)
+  — against: the player looks up and types its numbers. *Left in Belongings* — against: the one outfit weapon that
+  never reaches Combat.
+- **13, "any 1 weapon" — chosen: every weapon in + Add Weapon's list by Skill (no Unarmed), plus "Something else…"**
+  (the book says any; the shape chosen for resistances, question 9). Not chosen: *only the weapons of Skills the
+  character has* — shorter; against: the book does not limit it. *The list without Something else* — simpler;
+  against: a weapon from a book the sheet lacks cannot be chosen. Narrower lines offer only their kind either way.
+- **14, Ashigaru and Riding armour — chosen: two new armour types with the book's numbers** (applied as Light and
+  Heavy are; Riding's +12 mounted waits for FT-54). Not chosen: *Other armour with the numbers filled in* — smaller;
+  against: no TN rule for Riding armour. *Other, typed by the player* — against: remember, not remind.
+- **15, Older characters — chosen: the check offers Sort my outfit; nothing moves until Done.** Not chosen: *sorted
+  automatically when the save opens, with Undo* — nothing to do; against: a save changes without a word, and koku
+  already counted could be counted twice. *Left as they are* — against: note 1 stays for every older character.
+- **16, Stolen Identity — chosen: sorted the same way** (one rule for every outfit; against: a little more to
+  build). Not chosen: *left in Belongings* — against: the same missed-armour problem for this Advantage.
+- **17, Ruined City Survivor — chosen: every outfit line, wherever it went; put back if the entry goes** (the rule
+  as written). Not chosen: *Belongings lines only, koku off Koku* — smaller; against: a lost Katana could not be
+  chosen. (Without one or the other the entry breaks: its koku line no longer exists.)
+- **18, Ascetic — chosen: the outfit's koku and Traveling Pack left out; chosen later, it offers once to take them
+  back.** Not chosen: *a reminder on the row* — against: remember, not remind. *No change.*
+- **19, Daikoku — chosen: one koku less goes into Koku; chosen later, the row offers once to take one off, with a
+  receipt.** Not chosen: *keep the reminder* — nothing to build; against: remember, not remind.
 
 ## Measured
 
@@ -104,35 +167,35 @@ pros and cons (memory `record-options-weighed.md`).
 - Wealthy and Zakyo Toshi Citizen work as now, on a Koku that now also holds the outfit's koku.
 - Print, Search and the Library show the outfit text as today.
 
-## Provisional units (to the recommendations; revised after the answers)
+## Units (revised to the answers, 17 December; waiting for the owner's word)
 
-Proposed as **Phase 18 (Part H)**, after Phases 16 and 17 (steps 2 and 3), one build folder
-`PART H — Phase 18 Starting Equipment`. The alternative is Part K (the wizard's Part, e.g. Phase 11.2.7): most of the
-work lands on Phase 17's Equipment cards, so Part H fits better; **the owner's call**. Each unit is its own fragment
-with its own marker (`PART H PHASE 18.n`), kill switch, `ROLLBACK.md` section, harness and Removal Chain Registry
-entry, per `Versions/CLAUDE.md`; dependencies declared both ways.
+**Phase 18, Part H** (the owner, 17 December), after Phases 16 and 17 (steps 2 and 3), one build folder
+`PART H — Phase 18 Starting Equipment`. Part K (the wizard's Part, e.g. Phase 11.2.7) was the alternative; not
+chosen, because most of the work lands on Phase 17's Equipment cards. Each unit is its own fragment with its own
+marker (`PART H PHASE 18.n`), kill switch, `ROLLBACK.md` section, harness and Removal Chain Registry entry, per
+`Versions/CLAUDE.md`; every dependency declared in both phases' `ROLLBACK.md` before shipping.
 
 | Unit | What | Cards | Depends on | Points |
 |---|---|---|---|---|
-| 18.1 | The outfit reader: one pure function turns an outfit string into weapons, armour, money, choices and belongings (Daisho, Knife, Bow and arrows, counts and pairs, magari-yari, armour types). No screen. Its harness reads all 105 Schools | 7, 9–12 | trunk libraries | 5 |
-| 18.2 | Ashigaru and Riding armour types | 14 | 17.7 | 3 |
-| 18.3 | Apply School puts the outfit where it belongs, wears the armour and equips the first weapon, adds koku and zeni with a receipt; another School takes it all back | 5–8 | 18.1, 18.2, 17.5, 17.7, Feature 6 (arrows) | 8 |
-| 18.4 | The wizard's Outfit step: the choices, Leave for later, and where everything went | 1–3, 13 | 18.3, 11.2.1/11.2.2 | 6 |
-| 18.5 | Open outfit choices in the character check, Choose outfit in Manage | 4 | 18.4, 11.2.5 (SC8) | 4 |
-| 18.6 | Older characters: Sort my outfit, from the check | 15 | 18.3, 18.5 | 6 |
-| 18.7 | Stolen Identity's outfit sorted the same way | 16 | 18.3, 4.5.40 | 3 |
-| 18.8 | Ruined City Survivor across every outfit line | 17 | 18.3, 4.5.40 | 3 |
-| 18.9 | Ascetic leaves out the koku and Traveling Pack | 18 | 18.3, Ascetic (trunk) | 3 |
-| 18.10 | Daikoku takes one koku off, with a receipt | 19 | 18.3, 4.5.11 | 2 |
+| 18.1 | The outfit reader: one pure function turns an outfit string into weapons, armour, money, choices and belongings (Daisho, Knife as Tanto, Bow as Yumi with Willow Leaf arrows, counts in Notes and pairs as two, the magari-yari as a Yari, armour types). No screen. Its harness reads all 105 Schools | 7, 9–12 | trunk libraries | 5 |
+| 18.2 | Ashigaru (+3, Reduction 1) and Riding (+4, Reduction 4, counts as heavy, Agility and Reflexes rolls TN +5) armour types | 14 | 17.7 | 3 |
+| 18.3 | Apply School puts the outfit where it belongs: weapons and armour owned, **nothing equipped or worn**; koku and zeni added with a receipt; arrows as Belongings rows; another School takes it all back | 5, 6, 7, 8 | 18.1, 18.2, 17.5, 17.7 (armour added unworn), Feature 6 (arrows) | 7 |
+| 18.4 | The wizard's Outfit step for every School, just before Review: the choices ("any 1 weapon" = every weapon by Skill plus Something else…), Leave for later, and where everything went | 1, 2, 3, 13 | 18.3, 11.2.1/11.2.2 | 6 |
+| 18.5 | Open outfit choices in the character check; Choose outfit in Manage | 4 | 18.4, 11.2.5 (SC8) | 4 |
+| 18.6 | Older characters: Sort my outfit, from the check; nothing moves until Done; koku Add or Already in my Koku | 15 | 18.3, 18.5 | 6 |
+| 18.7 | Ruined City Survivor across every outfit line, wherever it went; put back if the entry goes | 17 | 18.3, 4.5.40 | 3 |
+| 18.8 | Stolen Identity's outfit sorted the same way | 16 | 18.3, 4.5.40 | 3 |
+| 18.9 | Ascetic leaves out the koku and Traveling Pack; chosen later, offers once to take them back | 18 | 18.3, Ascetic (trunk) | 3 |
+| 18.10 | Daikoku: one koku less; chosen later, offers once to take one off, with a receipt | 19 | 18.3, 4.5.11 | 2 |
 
-Releases: **18a** = 18.1–18.6 (the owner's notes), **18b** = 18.7–18.10 (the other rules), each with its own device
-round (checklist in the standard Claude Doc style) and qualification. 18.8 must ship with 18.3 or before it goes
-live, because routing koku breaks Ruined City Survivor's koku mark (above): if 18b follows later, 18a carries a
-one-line holding fix for it.
+Releases: **18a** = 18.1–18.7 (the owner's notes, with Ruined City Survivor moved in: routing koku would break its
+koku mark, so it must go live with 18.3 rather than behind a holding fix), **18b** = 18.8–18.10 (the other rules).
+Each release has its own device round (checklist in the standard Claude Doc style), qualification and go-live.
 
-**Re-estimate:** design round about 5 points (meter 29% at the start, 33% with the board made); build 43, device
-rounds, qualification, go-live and records about 10: **about 58 points (45–75)**, over the first 40 (25–60) because
-the old-character sorting and the four other rules (about 17 together) were not costed then. Without 18b: about 45.
+**Re-estimate:** design round about 5 points (meter 29% at the start, 34% with the answers recorded); build 42
+(18a 34, 18b 8); device rounds, qualification, go-live and records about 10: **about 57 points (45–75)**, over the
+first 40 (25–60) because sorting older characters and the other rules were not costed then. Card 6's answer saves
+about a point in 18.3. 18a alone, with its share of the rounds: about 45.
 
 ## Files
 
@@ -141,5 +204,5 @@ the old-character sorting and the four other rules (about 17 together) were not 
   `classify.cjs` (forms), `pdfgrep.py` (book look-ups), `outfits.json`, `classified.json`.
 - `qa/mockup/` — `cards.cjs` (pictures and facts), `probe.cjs` (Equipment page layout), `build_board.py`,
   `board-template.html` (15b group 3's, as steps 2 and 3 used it), `check-board.cjs`, `common.cjs`, `run.sh`,
-  `cards.json`, `board-checks.json`.
+  `cards.json`, `board-checks.json`, `answers.json` (the owner's answers as read).
 - `mockups/` — the board.
