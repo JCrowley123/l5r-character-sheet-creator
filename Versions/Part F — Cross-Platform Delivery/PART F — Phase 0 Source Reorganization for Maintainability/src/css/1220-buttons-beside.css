@@ -1,0 +1,31 @@
+/* PART H PHASE 18.16 — Phase 18, unit 18.16: buttons beside the name on wider screens. From 768 px wide (an iPad held
+   upright, a laptop), each row of Weapons you own and Armour you own keeps its buttons beside the name and grey line, the
+   three in one width so they form columns; on a phone they stay under the line (unit 17.7's revision 1 and unit 18.14,
+   Phase 17 and Phase 18 (Part H)). And each fact of an armour row's grey line is one piece, moved to the next line whole.
+   Every rule waits for body.bb1816-on. */
+html body.bb1816-on #ar177Armour .bb1816-fact {
+  display: inline-block;
+  max-width: 100%;
+}
+@media screen and (min-width: 768px) {
+  html body.bb1816-on #oe175Owned .ar177-own,
+  html body.bb1816-on #ar177Armour .ar177-own {
+    flex-wrap: nowrap;
+  }
+  html body.bb1816-on #oe175Owned .ar177-own .oe175-nm,
+  html body.bb1816-on #ar177Armour .ar177-own .oe175-nm {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  html body.bb1816-on #oe175Owned .ar177-btns,
+  html body.bb1816-on #ar177Armour .ar177-btns {
+    flex: none;
+    flex-wrap: nowrap;
+    width: auto;
+    margin-top: 0;
+  }
+  html body.bb1816-on #oe175Owned .ar177-btns .oe175-btn,
+  html body.bb1816-on #ar177Armour .ar177-btns .oe175-btn {
+    min-width: 88px;
+  }
+}

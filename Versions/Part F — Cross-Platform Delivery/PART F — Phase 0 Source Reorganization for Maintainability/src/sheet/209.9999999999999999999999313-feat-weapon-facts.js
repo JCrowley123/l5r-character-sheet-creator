@@ -7,10 +7,16 @@
   // ("Range 250 ft"), and for a weapon with no damage dice (the Blowgun) "Damage flat". The figures are the ones the
   // Weapons card's own Attack and Damage boxes hold, which are what its dice roll; a weapon of your own shows what you
   // typed. Each fact is kept whole (no-break spaces), so a long line wraps between facts, never inside one.
+  // Revision 1 (18 December 2026, the owner's answer to the release 18b revision board, card 2: both lists): in Weapons
+  // you own each fact is drawn as a piece of its own, so a fact that does not fit moves to the next line whole; only a
+  // fact wider than its whole column may break, and only before its bracket ("Damage 4k2", then "(Willow Leaf)"); each
+  // "·" stays with the fact before it, so no line starts with one. (Device round check 13: with this unit alone the
+  // facts sit beside Equip and Remove, and "(Willow Leaf" broke from its ")".)
   // The Attack & Damage window (the i with the sums) also gives each weapon's own rule after them (the Katana's Void,
   // the Wakizashi's throw), as each weapon's window gives it today.
-  // Hooks, by property: OE175.ownLine (unit 17.5's grey line, also the Hands window's "Also yours"), and
-  // showCombatFormulaInfo (as Phase 16's Armor TN breakdown already rebinds it).
+  // Hooks, by property: OE175.ownLine (unit 17.5's grey line, also the Hands window's "Also yours"), OE175.ownedRow
+  // (each row of Weapons you own, to draw its line fact by fact), and showCombatFormulaInfo (as Phase 16's Armor TN
+  // breakdown already rebinds it).
   // DEPENDS ON unit 17.5 (OE175), Phase 17 (Part H).
   const WEAPON_FACTS_ENABLED = true;
 
@@ -54,6 +60,20 @@
       return out.filter(Boolean);
     };
     api.line = function(tr){ return api.facts(tr).map(api.whole).join(' · '); };
+    // Revision 1: one fact as drawn in a row: no-break spaces but for the one before a bracket, and the "·" after it
+    // joined on with a no-break space.
+    api.piece = function(fact, last){ return api.whole(fact).split(api.NB + '(').join(' (') + (last ? '' : api.NB + '·'); };
+    // Revision 1: a row's grey line, fact by fact (each a span kept whole by the stylesheet), plain spaces between them.
+    api.dress = function(small, facts){
+      if(!small || !facts.length) return false;
+      small.textContent = '';
+      small.classList.add('wf1813-facts');
+      facts.forEach(function(f, i){
+        if(i) small.appendChild(document.createTextNode(' '));
+        small.appendChild(el('span', 'wf1813-fact', api.piece(f, i === facts.length - 1)));
+      });
+      return true;
+    };
     // Each owned weapon's own rule, once per weapon and text.
     api.rules = function(){
       const seen = new Set();
@@ -86,6 +106,13 @@
       if(api.installed || !api.enabled()) return false;
       api.previousOwnLine = OE175.ownLine;
       OE175.ownLine = function(tr){ return api.line(tr); };
+      const previousRow = OE175.ownedRow;
+      OE175.ownedRow = function(tr, i){
+        const row = previousRow.apply(this, arguments);
+        const small = row && row.querySelector('.oe175-nm > small:not([class])');
+        if(small) api.dress(small, api.facts(tr));
+        return row;
+      };
       const previousFormula = showCombatFormulaInfo;
       showCombatFormulaInfo = function(which){
         const result = previousFormula.apply(this, arguments);

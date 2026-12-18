@@ -74,17 +74,20 @@ unit(id='18.11', folder='18.11 — The Add Weapon Window', tag='AW1811', switch=
      js=J + '11-feat-add-weapon-window.js', css='src/css/1217-add-weapon-window.css',
      note='+ Add Weapon opens a window: Search, a Skill list, then the weapons', release='18b')
 unit(id='18.12', folder='18.12 — A Weapon of Your Own', tag='OW1812', switch='OWN_WEAPON_ENABLED', short='own-weapon',
-     js=J + '12-feat-own-weapon.js', css=None,
+     js=J + '12-feat-own-weapon.js', css='src/css/1217.5-own-weapon.css',
      note="Something else... at the foot of the Add weapon window: a weapon of your own", release='18b')
 unit(id='18.13', folder="18.13 — Each Weapon's Facts on Its Row", tag='WF1813', switch='WEAPON_FACTS_ENABLED', short='weapon-facts',
      js=J + '13-feat-weapon-facts.js', css='src/css/1218-weapon-facts.css',
      note="each weapon's Attack, Damage, range and size on its row; its own rule in the Attack and Damage window", release='18b')
 unit(id='18.14', folder='18.14 — Edit on Each Weapon', tag='EW1814', switch='EDIT_WEAPON_ENABLED', short='edit-weapon',
-     js=J + '14-feat-edit-weapon.js', css=None,
+     js=J + '14-feat-edit-weapon.js', css='src/css/1218.5-edit-weapon.css',
      note='Edit on each weapon, as armour has', release='18b')
 unit(id='18.15', folder='18.15 — One Weapons List', tag='WL1815', switch='ONE_WEAPON_LIST_ENABLED', short='one-weapon-list',
      js=J + '15-feat-one-weapon-list.js', css='src/css/1219-one-weapon-list.css',
      note='one weapons list on screen: the Weapons card is not drawn, its i moves to Weapons you own', release='18b')
+unit(id='18.16', folder='18.16 — Buttons Beside the Name on Wider Screens', tag='BB1816', switch='BUTTONS_BESIDE_ENABLED', short='buttons-beside',
+     js=J + '16-feat-buttons-beside.js', css='src/css/1220-buttons-beside.css',
+     note="Edit, Equip and Remove beside the name from 768 px wide, in both lists; Armour you own's facts kept whole", release='18b')
 
 
 def by_id(uid):

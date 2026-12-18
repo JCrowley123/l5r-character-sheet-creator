@@ -1,0 +1,5 @@
+Phase 18 (Part H) release 18b revision 1: every older check (release 18a's qualification flat-suite-runner.js: 17b's 8,371 and 18a's 86)
+on a copy of the final build sha256 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9, 18 December 2026
+
+COMBINED 8457/8457 checks passed
+FLAT_SUITE_RESULT={"expected":8457,"passed":8457,"total":8457,"leafTotal":8457,"wrapperCount":129,"leafCount":269,"leafFailures":0,"reused":0,"executed":269,"fingerprint":"88ac6db48db4d7cd1a23a44fbb1746bfc95ae4c49fd2a2b66f4e1122a47fb6cc","navigationTimeoutMs":60000,"pass":true,"allowedFailure":null}

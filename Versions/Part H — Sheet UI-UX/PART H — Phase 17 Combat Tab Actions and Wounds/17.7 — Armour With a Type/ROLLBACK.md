@@ -49,3 +49,16 @@ It adds the save field noted below and no storage key. Its names: `ARMOUR_TYPE_E
   `ar177-remove`), and 18.14 gives each weapon row `ar177-own` and an `ar177-btns` line. These styles wait for
   `body.ar177-on`, so without this unit those windows and rows still work, unstyled. Remove them first all the same
   (the removal chain registry does, newest first).
+- Phase 18 (Part H), release 18b's revision (18 December 2026): unit 18.16 (`BB1816`) wraps `AR177.render` by
+  property, to draw each Armour you own row's grey line fact by fact, and from 768 px wide keeps this unit's
+  `ar177-own` rows on one line with their `ar177-btns` beside the name (its own stylesheet, under `body.bb1816-on`).
+  It installs nothing without this unit (`AR177.installed`); remove it first (the removal chain registry does).
+
+## Phase 18 (Part H), release 18b's revision (18 December 2026)
+
+One check in this unit's own harness (`qa/build/harness-core.cjs`, section 17.7) follows unit 18.16. With 18.16
+installed (`BB1816.installed`), `AR177-OWN-LINE` expects the armour's grey line drawn fact by fact: the same words and
+order ("Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5"), each fact's spaces no-break and each
+"·" joined to the fact before it by a no-break space. Without it the check runs exactly as before. None is relaxed.
+Measured: 16/16 on the build with all of 18b (`20396fa0`), on 18b without 18.16 (`44310b7c`), and on 18a's
+(`451c53e4`). Declared in 18.16's `ROLLBACK.md`.

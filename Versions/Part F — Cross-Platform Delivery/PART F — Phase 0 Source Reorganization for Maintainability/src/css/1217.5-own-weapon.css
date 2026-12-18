@@ -1,0 +1,27 @@
+/* PART H PHASE 18.12 — Phase 18, unit 18.12: a weapon of your own. Its form is unit 17.7's window and fields; revision 1
+   (18 December 2026) adds this stylesheet: "Give it a name." centred above Save, larger, semibold, in the maroon the
+   creation wizard's messages use (the real maroon, not the Clan colour); and the Notes box, which grows to show the
+   whole note, drawn as the window's other boxes. Every rule waits for body.ow1812-on. */
+html body.ow1812-on #ow1812Win .ow1812-need {
+  margin: 6px 0 10px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #7c2620;
+}
+html body.ow1812-on #ow1812Win textarea.ow1812-notes {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 10px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.35;
+  resize: none;
+  overflow: hidden;
+}

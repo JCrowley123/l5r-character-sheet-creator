@@ -1232,6 +1232,9 @@
   // PART H PHASE 18.15 BEGIN one-weapon-list-seam
   if(typeof WL1815 === 'object' && WL1815) Object.assign(window.__L5R_TEST__, {WL1815, ONE_WEAPON_LIST_ENABLED});
   // END WL1815 one-weapon-list-seam
+  // PART H PHASE 18.16 BEGIN buttons-beside-seam
+  if(typeof BB1816 === 'object' && BB1816) Object.assign(window.__L5R_TEST__, {BB1816, BUTTONS_BESIDE_ENABLED});
+  // END BB1816 buttons-beside-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

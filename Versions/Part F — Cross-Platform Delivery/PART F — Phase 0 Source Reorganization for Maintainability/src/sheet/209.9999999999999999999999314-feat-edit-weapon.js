@@ -8,9 +8,12 @@
   // is a weapon in the list makes it that weapon, as typing it in the card does; any other name only renames it, so a
   // katana you name stays a katana and its dice are still worked out (the card would have made it a weapon of your
   // own, rolling whatever its boxes last held).
+  // Revision 1 (18 December 2026, the owner's answer to the release 18b revision board, card 3): Notes is a box that
+  // wraps and grows to show the whole note (one line of text: Enter adds nothing, a line break pasted in becomes a
+  // space, as the Weapons card's own Notes box keeps it). Its stylesheet is its own and styles that box only.
   // Hooks, by property: OE175.ownedRow (unit 17.5's row), OE175.askRemove for Remove.
   // DEPENDS ON unit 17.5 (OE175) and, for its look, unit 17.7 (ar177-own, ar177-btns and the window's classes),
-  // Phase 17 (Part H). No stylesheet of its own: the row and the window are 17.7's.
+  // Phase 17 (Part H). The row and the rest of the window are 17.7's.
   const EDIT_WEAPON_ENABLED = true;
 
   const EW1814 = (function(){
@@ -96,6 +99,22 @@
       if(typeof setStatus === 'function') setStatus('Saved ' + OE175.name(tr) + '.');
       return true;
     };
+    // Revision 1: a Notes box that grows to show its whole note, and keeps it one line of text.
+    api.fit = function(box){
+      box.style.height = 'auto';
+      box.style.height = (box.scrollHeight + 2) + 'px';
+    };
+    api.notesBox = function(cls, value){
+      const box = el('textarea', cls);
+      box.rows = 1;
+      box.value = String(value == null ? '' : value).replace(/[\r\n]+/g, ' ');
+      box.addEventListener('keydown', function(e){ if(e.key === 'Enter' && !e.isComposing) e.preventDefault(); });
+      box.addEventListener('input', function(){
+        if(/[\r\n]/.test(box.value)){ const at = box.selectionStart; box.value = box.value.replace(/[\r\n]+/g, ' '); box.selectionStart = box.selectionEnd = at; }
+        api.fit(box);
+      });
+      return box;
+    };
     api.edit = function(tr){
       if(!tr || !tr.isConnected) return false;
       const linked = !!val(tr, '.wp-key');
@@ -127,7 +146,7 @@
       const size = field('Size', el('select', 'ew1814-size'));
       (api.SIZES.indexOf(curSize) < 0 && curSize ? [curSize] : []).concat(api.SIZES).forEach(function(t){ const o = el('option', '', t); o.value = t; size.appendChild(o); });
       size.value = curSize || 'Medium';
-      const notes = text('Notes', 'ew1814-notes', val(tr, '.wp-notes'), '');
+      const notes = field('Notes', api.notesBox('ew1814-notes', val(tr, '.wp-notes')));
       const acts = el('div', 'ar177-acts');
       const ok = el('button', 'ghost ar177-save', 'Save');
       ok.type = 'button';
@@ -142,6 +161,7 @@
       acts.appendChild(rm);
       box.appendChild(acts);
       body.prepend(box);
+      api.fit(notes);
       return true;
     };
     api.install = function(){

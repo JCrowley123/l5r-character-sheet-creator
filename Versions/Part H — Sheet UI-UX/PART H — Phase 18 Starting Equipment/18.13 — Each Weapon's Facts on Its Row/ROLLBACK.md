@@ -47,4 +47,4 @@ before. None is relaxed. Measured on 18 December 2026: each harness passes in fu
 
 | Harness | Check | With this unit installed, the check requires |
 |---|---|---|
-| Phase 17 (Part H), unit 17.5, `qa/build/harness-core.cjs` (run by `owned-equipped-harness.cjs`) | `OE175-OWNED-LIST` | the grey line under each weapon gives its Skill, then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"); the names, badges and Equip/Unequip are as before |
+| Phase 17 (Part H), unit 17.5, `qa/build/harness-core.cjs` (run by `owned-equipped-harness.cjs`) | `OE175-OWNED-LIST` | the grey line under each weapon gives its Skill, then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"), each "·" joined to the fact before it by a no-break space (revision 1); the names, badges and Equip/Unequip are as before |

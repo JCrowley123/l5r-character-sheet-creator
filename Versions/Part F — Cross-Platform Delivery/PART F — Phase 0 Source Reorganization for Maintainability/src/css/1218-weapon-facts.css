@@ -1,6 +1,7 @@
 /* PART H PHASE 18.13 — Phase 18, unit 18.13: each weapon's facts on its row. The grey line is unit 17.5's own; this
    styles the weapons' own rules added to the Attack & Damage window: a small-capitals heading, each weapon's name in
-   bold, its rule as plain text. Every rule waits for body.wf1813-on. */
+   bold, its rule as plain text; and (revision 1) each fact of a row's line as a piece kept whole. Every rule waits for
+   body.wf1813-on. */
 html body.wf1813-on .wf1813-rules {
   margin-top: 14px;
   white-space: normal;
@@ -18,4 +19,10 @@ html body.wf1813-on .wf1813-name {
 }
 html body.wf1813-on .wf1813-text {
   margin: 0;
+}
+/* Revision 1 (18 December 2026): each fact of a row of Weapons you own is one piece, moved to the next line whole; one
+   wider than its column breaks inside itself, only at its one plain space (before a bracket). */
+html body.wf1813-on #oe175Owned .wf1813-fact {
+  display: inline-block;
+  max-width: 100%;
 }

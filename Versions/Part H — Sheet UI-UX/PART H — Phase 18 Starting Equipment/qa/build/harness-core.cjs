@@ -418,6 +418,14 @@ const rowOf = (p, name) => T(p, n => { const tr = [...document.querySelectorAll(
   const v = s => (tr.querySelector(s) || {}).value; return {name: v('.wp-name'), key: v('.wp-key'), skill: v('.wp-skill'), roll: v('.wp-roll'), dmg: v('.wp-dmg'), size: v('.wp-size'), notes: v('.wp-notes'),
     manualAttack: tr.dataset.manualAttack, manualDamage: tr.dataset.manualDamage, on: tr.dataset.oe175}; }, name);
 const setAgility = (p, n) => T(p, n => { const e = document.getElementById('trait_agility'); e.value = String(n); e.dispatchEvent(new Event('input', {bubbles: true})); e.dispatchEvent(new Event('change', {bubbles: true})); window.__L5R_TEST__.recalcAll(); }, n);
+// The lines of an element's text as the screen breaks them (no-break spaces read as spaces), at its own width or a set one.
+const screenLines = (p, sel, width) => T(p, ([sel, width]) => { const el = typeof sel === 'string' ? document.querySelector(sel) : null; if (!el) return null;
+  if (width) el.style.width = width + 'px';
+  const lines = []; let top = null, cur = ''; const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+  while ((n = w.nextNode())) for (let i = 0; i < n.length; i++) { const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); const q = r.getClientRects()[0];
+    if (q && top !== null && q.top > top + 4) { lines.push(cur); cur = ''; } if (q && (top === null || q.top > top + 4)) top = q.top; cur += n.data[i]; }
+  lines.push(cur); if (width) el.style.width = '';
+  return lines.map(l => l.split(String.fromCharCode(160)).join(' ').trim()).filter(Boolean); }, [sel, width || 0]);
 const openAdd = async p => { await p.evaluate(() => document.getElementById('oe175Owned').scrollIntoView({block: 'center'})); await p.locator('#oe175Owned .oe175-add').click(); await wait(300); };
 const fits = p => T(p, () => { const body = document.getElementById('stanceInfoBody'), box = body.getBoundingClientRect();
   const out = [...body.querySelectorAll('button, input, select')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > box.right + 1 || r.left < box.left - 1); }).length;
@@ -500,6 +508,20 @@ SECTIONS['18.12'] = async (b, sheet, check) => {
   await p.locator('#ow1812Win .ar177-save').click(); await wait(200);
   const need = await T(p, () => ({win: !!document.getElementById('ow1812Win'), need: !document.querySelector('#ow1812Win .ow1812-need').hidden}));
   check('OW1812-NEEDS-A-NAME', need.win && need.need && (await weaponData(p)).length === before, need);
+  // Revision 1 (board card 1): centred above Save, 15 px, semibold, the wizard's maroon; the cursor in Name.
+  const ms = await T(p, () => { const n = document.querySelector('#ow1812Win .ow1812-need'), cs = getComputedStyle(n), r = document.createRange(); r.selectNodeContents(n);
+    const t = r.getBoundingClientRect(), box = document.getElementById('ow1812Win').getBoundingClientRect(), save = document.querySelector('#ow1812Win .ar177-save').getBoundingClientRect();
+    return {size: cs.fontSize, weight: cs.fontWeight, color: cs.color, align: cs.textAlign, mid: Math.round((t.left + t.right) / 2 - (box.left + box.right) / 2), above: t.bottom <= save.top,
+      focus: !!document.activeElement && document.activeElement.classList.contains('ow1812-name')}; });
+  check('OW1812-NAME-MESSAGE-STANDS-OUT', ms.size === '15px' && ms.weight === '600' && ms.color === 'rgb(124, 38, 32)' && ms.align === 'center' && Math.abs(ms.mid) <= 2 && ms.above && ms.focus, ms);
+  // Revision 1 (board card 3): Notes wraps and grows to show the whole note, and keeps it one line of text.
+  const NOTE = 'A gift from my grandfather on my gempukku; it has never been drawn in anger, and I mean to keep it that way.';
+  const nb = () => T(p, () => { const x = document.querySelector('#ow1812Win .ow1812-notes'); return {tag: x.tagName, h: Math.round(x.getBoundingClientRect().height), sh: x.scrollHeight, ch: x.clientHeight, v: x.value}; });
+  const n0 = await nb();
+  await p.fill('#ow1812Win .ow1812-notes', NOTE); await wait(100); const n1 = await nb();
+  await p.locator('#ow1812Win .ow1812-notes').press('End'); await p.locator('#ow1812Win .ow1812-notes').press('Enter'); await wait(50); const n2 = await nb();
+  await p.fill('#ow1812Win .ow1812-notes', 'one\ntwo'); await wait(50); const n3 = await nb();
+  check('OW1812-NOTES-GROWS', n0.tag === 'TEXTAREA' && n0.h <= 46 && n1.h > 80 && n1.sh <= n1.ch + 1 && n1.v === NOTE && n2.v === NOTE && n3.v === 'one two' && n3.h <= 46, {n0, n1, n2, n3});
   await p.fill('#ow1812Win .ow1812-name', "Grandfather's no-dachi"); await p.selectOption('#ow1812Win .ow1812-skill', 'Kenjutsu');
   await p.fill('#ow1812Win .ow1812-attack', '6k3'); await p.fill('#ow1812Win .ow1812-damage', '5k2'); await p.selectOption('#ow1812Win .ow1812-size', 'Large');
   await p.fill('#ow1812Win .ow1812-notes', 'Forged by the Kakita'); await p.locator('#ow1812Win .ar177-save').click(); await wait(400);
@@ -525,7 +547,10 @@ SECTIONS['18.13'] = async (b, sheet, check) => {
   const r1 = await ownRows(p);
   const plain = s => s.split(NB).join(' ');
   check('WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW', same(r1.map(r => plain(r.sub)), ['Kenjutsu · Attack 4k3 · Damage 5k2 · Medium', 'Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium']), r1);
-  check('WF1813-EACH-FACT-KEPT-WHOLE', r1[1].sub.split(' · ').every(f => !f.includes(' ')) && r1[1].sub.includes('Range' + NB + '20' + NB + 'ft'), r1[1].sub);
+  // Revision 1 (board card 2): each fact one piece kept whole, its "·" joined on; plain spaces only between pieces.
+  const pieces = await T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-list > .oe175-own')].map(r => [...r.querySelectorAll('.oe175-nm > small .wf1813-fact')].map(x => [x.textContent, getComputedStyle(x).display])));
+  check('WF1813-EACH-FACT-KEPT-WHOLE', same(pieces[1].map(x => x[0]), ['Kenjutsu' + NB + '·', 'Attack' + NB + '4k3' + NB + '·', 'Damage' + NB + '4k2' + NB + '·', 'Range' + NB + '20' + NB + 'ft' + NB + '·', 'Medium']) &&
+    pieces.every(r => r.length > 2 && r.every(x => x[1] === 'inline-block' && !x[0].includes(' '))), pieces);
   check('WF1813-NO-I-ON-THE-ROWS', !(await T(p, () => document.querySelector('#oe175Owned .oe175-list .sk-info-btn, #oe175Owned .oe175-list .wp-info-btn'))), null);
   await setAgility(p, 4); await wait(250);
   const r2 = await ownRows(p), kat = await rowOf(p, 'Katana');
@@ -540,6 +565,15 @@ SECTIONS['18.13'] = async (b, sheet, check) => {
   check('WF1813-NO-DAMAGE-DICE', blow.dmg === '' && sub('Blowgun') === 'Ninjutsu · Attack ' + blow.roll + ' · Damage flat · Medium' &&
     sub('Naginata') === 'Polearms · Attack ' + nag.roll + ' · Damage ' + nag.dmg + ' · Large' && !!blow.roll && !!nag.dmg, [sub('Blowgun'), sub('Naginata'), blow, nag]);
   check('WF1813-YOUR-OWN-AS-TYPED', sub('Heirloom blade') === 'Kenjutsu · Damage 4k2 · Medium', sub('Heirloom blade'));
+  // Revision 1 (device round check 13): in a column as narrow as 18.13 alone gives it on the iPhone (148 px beside Equip
+  // and Remove), a fact moves to the next line whole; one wider than the column breaks only before its bracket; no line
+  // starts with a "·" or a ")".
+  const yi = r3.findIndex(r => r.name === 'Yumi') + 1;
+  const narrow = await screenLines(p, '#oe175Owned .oe175-list > .oe175-own:nth-child(' + yi + ') .oe175-nm > small', 148);
+  const all = [];
+  for (let i = 1; i <= r3.length; i++) all.push(await screenLines(p, '#oe175Owned .oe175-list > .oe175-own:nth-child(' + i + ') .oe175-nm > small', 148));
+  check('WF1813-NARROW-COLUMN', same(narrow, ['Kyujutsu · Attack ' + yumi.roll + ' ·', 'Damage ' + yumi.dmg, '(Willow Leaf) ·', 'Range 250 ft · Large']) &&
+    all.every(ls => ls.every(l => !/^[·)]/.test(l))), {narrow, all});
   await T(p, () => window.__L5R_TEST__.OE175.handsWindow()); await wait(200);
   const hw = await T(p, () => [...document.querySelectorAll('#stanceInfoBody .oe175-hw .oe175-own .oe175-nm > small:not(.oe175-why)')].map(x => x.textContent));
   check('WF1813-HANDS-WINDOW-SAME-LINE', same(hw.slice(0, 2).map(plain), [plain(r3[0].sub), plain(r3[1].sub)]), hw);
@@ -573,7 +607,7 @@ SECTIONS['18.14'] = async (b, sheet, check) => {
   check('EW1814-BUTTONS-UNDER-THE-NAME', rows.length === 2 && rows.every(r => /ar177-own/.test(r.cls) && /ar177-btns/.test(r.line) && r.loose === 0) &&
     same(rows[0].btns, ['Edit', 'Unequip', 'Remove']) && same(rows[1].btns, ['Edit', 'Equip', 'Remove']), rows);
   const edit = async i => { await p.locator('#oe175Owned .oe175-list > .oe175-own').nth(i).locator('.ew1814-btns button').first().click(); await wait(250); };
-  const form = () => T(p, () => Object.fromEntries([...document.querySelectorAll('#ew1814Win .ar177-field')].map(f => { const x = f.querySelector('input, select'); return [f.querySelector('span').textContent, x.value + (x.placeholder ? '|' + x.placeholder : '')]; })));
+  const form = () => T(p, () => Object.fromEntries([...document.querySelectorAll('#ew1814Win .ar177-field')].map(f => { const x = f.querySelector('input, select, textarea'); return [f.querySelector('span').textContent, x.value + (x.placeholder ? '|' + x.placeholder : '')]; })));
   const fill = (cls, v) => p.fill('#ew1814Win .' + cls, v);
   const save = async () => { await p.locator('#ew1814Win .ar177-save').click(); await wait(350); };
   await edit(0);
@@ -581,9 +615,23 @@ SECTIONS['18.14'] = async (b, sheet, check) => {
   check('EW1814-FORM', w0.title === 'Edit weapon' && w0.sub === 'Katana' && same(Object.keys(f0), ['Name', 'Skill', 'Attack', 'Damage', 'Size', 'Notes']) &&
     f0.Name === 'Katana|Weapon name' && f0.Skill === 'Kenjutsu' && f0.Attack === '|4k3' && f0.Damage === '|5k2' && f0.Size === 'Medium' &&
     same(await T(p, () => [...document.querySelectorAll('#ew1814Win .ar177-acts button')].map(x => x.textContent)), ['Save', 'Remove']), {f0, w0});
+  // Revision 1 (board card 3): Notes wraps and grows to show the Katana's whole note; the window still fits the screen.
+  const nt = await T(p, () => { const x = document.querySelector('#ew1814Win .ew1814-notes'), m = document.querySelector('#stanceInfoOverlay .roll-modal').getBoundingClientRect();
+    const tr = document.querySelector('#weaponsBody tr');
+    return {tag: x.tagName, h: Math.round(x.getBoundingClientRect().height), sh: x.scrollHeight, ch: x.clientHeight, same: x.value === tr.querySelector('.wp-notes').value, len: x.value.length,
+      fits: m.top >= 0 && m.bottom <= window.innerHeight}; });
+  check('EW1814-NOTES-SHOWS-ALL', nt.tag === 'TEXTAREA' && nt.len > 60 && nt.same && nt.h > 80 && nt.sh <= nt.ch + 1 && nt.fits, nt);
   const d0 = await weaponData(p);
   await save();
   check('EW1814-NOTHING-CHANGED-NOTHING-MOVES', same(await weaponData(p), d0), null);
+  await edit(0);
+  const nbox = '#ew1814Win .ew1814-notes';
+  await p.locator(nbox).press('End'); await p.locator(nbox).press('Enter'); await wait(50);
+  const kept = await T(p, s => document.querySelector(s).value, nbox);
+  await p.fill(nbox, 'Short'); await wait(50);
+  const short = await T(p, s => Math.round(document.querySelector(s).getBoundingClientRect().height), nbox);
+  await closeWin(p);
+  check('EW1814-NOTES-ONE-LINE-AND-SHRINKS', kept === (await rowOf(p, 'Katana')).notes && short <= 46 && same(await weaponData(p), d0), {kept, short});
   await edit(0); await fill('ew1814-attack', '6k3'); await save();
   const typed = await rowOf(p, 'Katana');
   await setAgility(p, 4); await wait(200);
@@ -658,6 +706,47 @@ SECTIONS['18.15'] = async (b, sheet, check) => {
       check('WL1815-PRINT-KEEPS-THE-CARD', pr !== 'none', pr);
     }
     noErrors(check, 'WL1815-NO-ERRORS' + tag, p);
+    await c.close();
+  }
+};
+
+// ---------------- 18.16 — Buttons beside the name on wider screens ----------------
+SECTIONS['18.16'] = async (b, sheet, check) => {
+  const rowsOf = p => T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-list > .oe175-own, #ar177Armour .ar177-own')].map(r => {
+    const nm = r.querySelector('.oe175-nm'), bx = r.querySelector('.ar177-btns'), rr = r.getBoundingClientRect(), n = nm.getBoundingClientRect(), bb = bx ? bx.getBoundingClientRect() : null;
+    return {list: r.closest('#ar177Armour') ? 'armour' : 'weapons', name: nm.firstChild.textContent, h: Math.round(rr.height),
+      beside: !!bb && bb.left >= n.right - 1 && bb.top < n.bottom, under: !!bb && bb.top >= n.bottom - 1, inside: !!bb && bb.right <= rr.right + 1 && bb.left >= rr.left - 1,
+      btns: bx ? [...bx.querySelectorAll('button')].map(x => { const q = x.getBoundingClientRect(); return [x.textContent, Math.round(q.left), Math.round(q.width)]; }) : []}; }));
+  for (const view of ['phone', 'laptop', 'ipad']) {
+    const {c, p} = await kakita(b, sheet, view === 'phone');
+    if (view === 'ipad') { await p.setViewportSize({width: 768, height: 1024}); await wait(300); }
+    if (view === 'phone') check('BB1816-INSTALLED', await has(p, 'BB1816'));
+    // Three weapons (a Yumi added) with the Katana equipped, and the outfit's Light Armor.
+    await T(p, () => { const S = window.__L5R_TEST__, q = document.getElementById('weaponQuickAdd'); q.value = 'Yumi'; q.dispatchEvent(new Event('change', {bubbles: true}));
+      S.OE175.equip(document.querySelector('#weaponsBody tr')); }); await wait(400);
+    const rows = await rowsOf(p), page = await T(p, () => document.documentElement.scrollWidth <= window.innerWidth);
+    const lists = rows.map(r => r.list + ':' + r.name).join();
+    if (view === 'phone') {
+      check('BB1816-PHONE-BUTTONS-UNDER', lists === 'weapons:Katana,weapons:Wakizashi,weapons:Yumi,armour:Light Armor' && rows.every(r => r.under && r.inside) && page, rows);
+      const facts = await T(p, () => { const s = document.querySelector('#ar177Armour .ar177-own .oe175-nm > small');
+        return {cls: s.className, pieces: [...s.querySelectorAll('.bb1816-fact')].map(x => [x.textContent, getComputedStyle(x).display]), text: s.textContent.split(String.fromCharCode(160)).join(' ')}; });
+      const lines = await screenLines(p, '#ar177Armour .ar177-own .oe175-nm > small');
+      check('BB1816-ARMOUR-FACTS-WHOLE', facts.text === 'Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5' && facts.pieces.length === 4 && facts.pieces.every(x => x[1] === 'inline-block') &&
+        same(lines, ['Light armour · +5 Armor TN · Reduction 3 ·', 'Athletics and Stealth TN +5']), {facts, lines});
+      await T(p, () => window.__L5R_TEST__.AR177.wear(0)); await wait(300);
+      const worn = await T(p, () => { const r = document.querySelector('#ar177Armour .ar177-own'); return {badge: (r.querySelector('.oe175-badge') || {}).textContent, n: r.querySelectorAll('.oe175-nm > small .bb1816-fact').length}; });
+      check('BB1816-ARMOUR-REDRAWN', worn.badge === 'Worn' && worn.n === 4, worn);
+    } else {
+      const tag = view === 'laptop' ? 'LAPTOP' : 'IPAD';
+      check('BB1816-' + tag + '-BUTTONS-BESIDE', lists === 'weapons:Katana,weapons:Wakizashi,weapons:Yumi,armour:Light Armor' && rows.every(r => r.beside && r.inside && r.btns.length === 3) && page &&
+        (view === 'ipad' || rows.every(r => r.h <= 60)), rows);
+      if (view === 'laptop') {
+        const cols = [0, 1, 2].map(i => new Set(rows.map(r => r.btns[i][1])).size), widths = new Set(rows.flatMap(r => r.btns.map(x => x[2])));
+        check('BB1816-LAPTOP-BUTTONS-IN-COLUMNS', cols.every(n => n === 1) && widths.size === 1 && [...widths][0] >= 88 &&
+          same(rows.map(r => r.btns.map(x => x[0]).join('/')), ['Edit/Unequip/Remove', 'Edit/Equip/Remove', 'Edit/Equip/Remove', 'Edit/Wear/Remove']), {cols, widths: [...widths], rows});
+      }
+    }
+    noErrors(check, 'BB1816-NO-ERRORS-' + view.toUpperCase(), p);
     await c.close();
   }
 };

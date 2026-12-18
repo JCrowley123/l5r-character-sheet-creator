@@ -24,7 +24,12 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   Accept 18.11, 18.12, 18.15; Revise 18.13, 18.14; comments on checks 7 and 16, and in the chat (Edit, Equip and Remove
   beside the name on wide screens, weapons and armour). Revision board made 18 December on the owner's word ("Yes,
   make the board"): https://claude.ai/artifact/6F4XPA3H53SuB5vAqbyCS2, four cards; ANSWERED 18 December, all four as
-  recommended (below). Next, on the owner's word: build the revisions, then a device re-check of the changed units.
+  recommended (below). **Revisions BUILT 18 December** on the owner's word ("Yes, build them"): 18.12, 18.13 and 18.14
+  revised, and a new unit 18.16 (buttons beside the name from 768 px, both lists; Armour you own's facts kept whole).
+  Own checks 75/75 on the full build (`20396fa0`) and on each unit's own stage; removal chain byte-identical through
+  18a (`451c53e4`) to 17b (`bc6fff00`); older checks 8,457/8,457 on the final build after two more checks were made to follow 18.13's
+  revision and 18.16 ("Measured at build, release 18b revision 1" and "Older checks" below). Next, on the owner's word:
+  a device re-check of the changed units.
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -45,10 +50,11 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
 | Unit | Folder | Tag · switch | What the player sees | Checks |
 |---|---|---|---|---|
 | 18.11 | `18.11 — The Add Weapon Window` | `AW1811` · `ADD_WEAPON_WINDOW_ENABLED` | + Add Weapon opens a window, as + Add Armour does: Search, a Skill list, then every weapon with its Skill, size and dice; choosing one adds it owned, not equipped | 16 |
-| 18.12 | `18.12 — A Weapon of Your Own` | `OW1812` · `OWN_WEAPON_ENABLED` | Something else… at the foot of that list: Name, Skill, Attack, Damage, Size, Notes | 8 |
-| 18.13 | `18.13 — Each Weapon's Facts on Its Row` | `WF1813` · `WEAPON_FACTS_ENABLED` | No i on the rows: "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium" under each weapon (a bow's arrow, a range, "Damage flat"); each weapon's own rule in the Attack & Damage window | 13 |
-| 18.14 | `18.14 — Edit on Each Weapon` | `EW1814` · `EDIT_WEAPON_ENABLED` | Edit, Equip and Remove on a line under each weapon, as armour has; Edit's window changes name, Skill, dice, size and notes | 12 |
+| 18.12 | `18.12 — A Weapon of Your Own` | `OW1812` · `OWN_WEAPON_ENABLED` | Something else… at the foot of that list: Name, Skill, Attack, Damage, Size, Notes; revision 1: "Give it a name." centred, larger, in the wizard's maroon; Notes grows to show the whole note | 10 |
+| 18.13 | `18.13 — Each Weapon's Facts on Its Row` | `WF1813` · `WEAPON_FACTS_ENABLED` | No i on the rows: "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium" under each weapon (a bow's arrow, a range, "Damage flat"); each weapon's own rule in the Attack & Damage window; revision 1: each fact drawn whole, breaking only before its bracket in a narrow column | 14 |
+| 18.14 | `18.14 — Edit on Each Weapon` | `EW1814` · `EDIT_WEAPON_ENABLED` | Edit, Equip and Remove on a line under each weapon, as armour has; Edit's window changes name, Skill, dice, size and notes; revision 1: Notes grows to show the whole note | 14 |
 | 18.15 | `18.15 — One Weapons List` | `WL1815` · `ONE_WEAPON_LIST_ENABLED` | One list on screen: the Weapons card is not drawn (print keeps it), its i at the end of the Weapons you own heading, its window's last sentence saying where adding and typing dice are now | 11 |
+| 18.16 | `18.16 — Buttons Beside the Name on Wider Screens` | `BB1816` · `BUTTONS_BESIDE_ENABLED` | From 768 px wide (an iPad held upright, a laptop), Edit, Equip and Remove beside the name in Weapons you own and Armour you own, the three in one width so they form columns; the phone keeps them under the line. Armour you own's facts kept whole, as 18.13's | 10 |
 
 Each unit's folder has its README (what the player sees, how it is built) and ROLLBACK.md (what it owns, how to
 remove it, its declared dependencies both ways).
@@ -124,6 +130,18 @@ automatically; a number typed in Edit's Attack or Damage box is rolled exactly a
   Phase 11.2, 11.2.1 (look only), 11.2.2 and 12 (Part K), Feature 4.5.40 (Part I).
 - **Removal Chain Registry:** the seven units added after 17.14 (212 releases).
 
+**Release 18b, revision 1** (18 December 2026, on the owner's word "Yes, build them", from the revision board's four
+answers): 18.12, 18.13 and 18.14 change in their own fragments, 18.12 and 18.14 gain a stylesheet each
+(`1217.5-own-weapon.css`, `1218.5-edit-weapon.css`, each under its unit's body class), and a new unit, **18.16**, adds
+fragment `…9316` and `1220-buttons-beside.css`, with one guarded seam block. Still no trunk line edited. 18.13 now also
+wraps `OE175.ownedRow` (each row's grey line drawn fact by fact); `OE175.ownLine` returns the same string as before, so
+the Hands window and the redraw signature are unchanged. 18.16 wraps `AR177.render` by property (each armour line drawn
+fact by fact) and, under `@media screen and (min-width: 768px)`, keeps both lists' rows on one line. Two choices made
+while building, each kept small: the Notes boxes hold one line of text, as the Weapons card's own Notes box does (Enter
+adds nothing, a pasted line break becomes a space), since that box cannot keep a line break; and the facts are drawn
+whole only in the two lists the board named (the Hands window keeps its plain line, where each fact already stays whole
+unless it is wider than the column).
+
 ## Measured at build, release 18b (18 December 2026)
 
 - **Own checks:** 60/60 on the full build `5acd0dd4` (18,316,591 bytes): 18.11 16, 18.12 8, 18.13 13, 18.14 12,
@@ -147,6 +165,38 @@ automatically; a number typed in Edit's Attack or Damage box is rolled exactly a
   and two of its checks that follow 18.13 and 18.14), 17.7 (look only), 16.5, Release 15b B12.3 and B18, Release 15a
   A20, and BUGFIX — Printed Weapon Columns (one or two checks each that follow 18.15).
 - **Removal Chain Registry:** the five units added after 18.7 (217 releases).
+
+## Measured at build, release 18b revision 1 (18 December 2026)
+
+- **Own checks:** 75/75 on the full build `20396fa0` (18,328,030 bytes): 18.11 16, 18.12 10 (+2: `OW1812-NAME-MESSAGE-STANDS-OUT`,
+  `OW1812-NOTES-GROWS`), 18.13 14 (+1: `WF1813-NARROW-COLUMN`; `WF1813-EACH-FACT-KEPT-WHOLE` now asks for whole pieces),
+  18.14 14 (+2: `EW1814-NOTES-SHOWS-ALL`, `EW1814-NOTES-ONE-LINE-AND-SHRINKS`), 18.15 11, 18.16 10 (phone, laptop and an
+  iPad held upright, 768 × 1024); release 18a's 86 again; 161 in all. **Stages:** each of the thirteen units' checks
+  passes on its own stage, without the units after it (`stages-check.py`: STAGES PASSED).
+- **The new checks catch what the device round found.** Run on the builds before the revision: `WF1813-NARROW-COLUMN`
+  fails on stage 10 as it was (`fec55ff7`) with the iPhone's own lines ("Damage 4k2 (Willow Leaf", then ") · Range 250
+  ft · Large"), as does `WF1813-EACH-FACT-KEPT-WHOLE`; `OW1812-NAME-MESSAGE-STANDS-OUT` (13 px, grey, at the left),
+  `OW1812-NOTES-GROWS` and `EW1814-NOTES-SHOWS-ALL` (a one-line box) fail on `5acd0dd4`. All pass on `20396fa0`.
+- **Removal chain** (`chain.py`), newest first, every rebuild verified byte-identical to its sources:
+
+  | Stage | After | SHA-256 | Bytes |
+  |---|---|---|---|
+  | 7 | 18.7 (release 18a, as live) | `451c53e4…` | 18,282,670 |
+  | 8 | 18.11 | `e7c2be39…` (unchanged) | 18,290,174 |
+  | 9 | 18.12 | `5186b15e…` | 18,297,898 |
+  | 10 | 18.13 | `45ca7ead…` | 18,306,063 |
+  | 11 | 18.14 | `8777f0e4…` | 18,317,702 |
+  | 12 | 18.15 | `44310b7c…` | 18,322,739 |
+  | 13 | 18.16 | `20396fa0…` | 18,328,030 |
+
+  Removing the six gives `451c53e4`, byte-identical to the live build; removing all thirteen gives `bc6fff00` (17b).
+- **Dependencies** (`dependencies.py`): 18.12, 18.13, 18.15 and 18.16 exit 0; 18.11 (7 lines, in 18.12 and 18.15) and
+  18.14 (2 lines, in 18.15) exit 1 exactly as before, as declared. 17.5's and 17.7's `ROLLBACK.md` now name 18.16 (and
+  18.13's new wrap of `OE175.ownedRow`) among the units that build on them.
+- **Removal Chain Registry:** 18.16 added after 18.15 (218 releases).
+- **Looked at** (`20396fa0`, the test browser): on the laptop each row is one line with the buttons in columns; on an
+  iPad held upright the same, the Yumi's and the armour's lines wrapping between facts; on the iPhone the buttons under
+  the line, the Katana's whole note in Edit's Notes, "Give it a name." centred in maroon above Save.
 
 ## Found by rehearsing the device round (17 December 2026)
 
@@ -229,6 +279,18 @@ before. None is relaxed. Measured: each of the six harnesses passes in full on t
 **Again on the final build `5acd0dd4` (18 December 2026): 8,457 of 8,457**, 269 harnesses, none failing
 (`qa/build/older-suite-5acd0dd4.log`).
 
+**Release 18b, revision 1 (18 December 2026).** The first run on the revised build `20396fa0`: 8,455 of 8,457. Two
+failures, each a check of the exact text of a grey line that the revision changes on purpose: 17.5's `OE175-OWNED-LIST`
+(its 18.13 branch expected " · " between facts, where each "·" is now joined to the fact before it) and 17.7's
+`AR177-OWN-LINE` (the armour line, now drawn fact by fact by 18.16). The first now expects the joined "·" while 18.13
+is installed; the second is conditional on 18.16, expecting the same words drawn fact by fact. Without the unit each
+runs exactly as before; none is relaxed. Declared in 18.13's and 18.16's `ROLLBACK.md` and in 17.5's and 17.7's.
+Measured: 17.5's harness 21/21 and 17.7's 16/16 on `20396fa0`, on 18b without 18.16 (`44310b7c`), on 18b without
+18.13 to 18.16 (`5186b15e`) and on 18a's build (`451c53e4`).
+
+**Again on the final build `20396fa0` (18 December 2026): 8,457 of 8,457**, 269 harnesses, none failing
+(`qa/build/older-suite-20396fa0.log`).
+
 ## Still to do
 
 1. The device round. DONE 17 December 2026: 70 of 70 Pass, Accept for all seven units (`DEVICE-CHECKS.md` mirrors the
@@ -264,7 +326,9 @@ before. None is relaxed. Measured: each of the six harnesses passes in full on t
    checked against `stages.json`) and pushed (`previews.py --only 18.11,…,18.15`, then `--push`); checklist Doc
    https://claude.ai/artifact/BpQsagBCR8GDsigwTaHcnF, 24 checks, mirrored in `DEVICE-CHECKS-18B.md`; test character
    `qa/device/P18b Kakita Aiko (made on release 18a).json`. Round DONE 18 December 2026 (result in
-   `DEVICE-CHECKS-18B.md`): Revise 18.13 and 18.14; four changes to put on a revision board.
+   `DEVICE-CHECKS-18B.md`): Revise 18.13 and 18.14; four changes to put on a revision board. Board answered 18
+   December, all four as recommended; revisions BUILT the same day (18.12, 18.13, 18.14 revised; new unit 18.16). Next,
+   on the owner's word: a device re-check of 18.12, 18.13, 18.14 and 18.16, then qualification and going live.
 
 ## Production (release 18a)
 

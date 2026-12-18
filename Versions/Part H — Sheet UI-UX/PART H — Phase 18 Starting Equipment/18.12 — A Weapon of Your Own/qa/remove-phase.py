@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Surgical removal of Phase 18 (Part H), unit 18.12 (PART H PHASE 18.12): Something else... at the foot of the Add weapon window: a weapon of your own. Refuses live trees and unsafe paths.
-Removes this unit's fragment, their manifest entries and its one marked seam
+Removes this unit's fragments, their manifest entries and its one marked seam
 block, preserving all surrounding bytes. Written for Phase 18 from Release 15b B13's remover (constants only)."""
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ import sys
 # ---- This unit ----
 MARKER = "PART H PHASE 18.12"
 TAG = "OW1812"
-FRAGMENTS = ('src/sheet/209.9999999999999999999999312-feat-own-weapon.js',)
+FRAGMENTS = ('src/sheet/209.9999999999999999999999312-feat-own-weapon.js', 'src/css/1217.5-own-weapon.css')
 SHARED_BLOCKS = {'src/sheet/210-test-seam-and-init.js': ('own-weapon-seam',)}
 HANDBACK = {}
 SURFACE_RE = re.compile(r"(?<![\w+/])(?:OWN_WEAPON_ENABLED|OW1812|ow1812[\w-]*)(?![\w+/])")

@@ -49,6 +49,10 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
   `OE175.ownedRow` and calls `OE175.askRemove`; 18.15 (`WL1815`) replaces `OE175.askRemove` and moves the Attack &
   Damage i into the Weapons you own heading (`OE175.owned`); 18.12 and 18.15 install nothing without 18.11. Each
   installs nothing without this unit; remove them first (the removal chain registry does, newest first).
+- Phase 18 (Part H), release 18b's revision (18 December 2026): 18.13 (`WF1813`) also wraps `OE175.ownedRow`, to draw
+  each row's grey line fact by fact; unit 18.16 (`BB1816`) installs nothing without this unit (`OE175.installed`) and
+  styles this unit's `oe175-nm` and `oe175-btn` in Weapons you own from 768 px wide. Remove them first (the removal
+  chain registry does, newest first).
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 
@@ -63,7 +67,9 @@ before. None is relaxed.
 
 Two checks in this unit's own harness (`qa/build/harness-core.cjs`, section 17.5) follow release 18b's units 18.13 and
 18.14. With 18.13 installed (`WF1813.installed`), `OE175-OWNED-LIST` expects each weapon's grey line to give its Skill,
-then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"). With 18.14 installed
+then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"), each "·" joined to the fact
+before it by a no-break space (18.13's revision 1, 18 December 2026; measured: 21/21 on the build with all of 18b,
+`20396fa0`, on 18b without 18.13 to 18.16, `5186b15e`, and on 18a's, `451c53e4`). With 18.14 installed
 (`EW1814.installed`), `OE175-OWNED-LIST` reads Equip or Unequip from the second button, after Edit, and
 `OE175-REMOVE-ON-EACH-ROW` expects three buttons, Edit first and Remove last, still inside the row. Without them each
 check runs exactly as before. Declared in 18.13's and 18.14's `ROLLBACK.md`.

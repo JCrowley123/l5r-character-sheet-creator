@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Surgical removal of Phase 18 (Part H), unit 18.14 (PART H PHASE 18.14): Edit on each weapon, as armour has. Refuses live trees and unsafe paths.
-Removes this unit's fragment, their manifest entries and its one marked seam
+Removes this unit's fragments, their manifest entries and its one marked seam
 block, preserving all surrounding bytes. Written for Phase 18 from Release 15b B13's remover (constants only)."""
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ import sys
 # ---- This unit ----
 MARKER = "PART H PHASE 18.14"
 TAG = "EW1814"
-FRAGMENTS = ('src/sheet/209.9999999999999999999999314-feat-edit-weapon.js',)
+FRAGMENTS = ('src/sheet/209.9999999999999999999999314-feat-edit-weapon.js', 'src/css/1218.5-edit-weapon.css')
 SHARED_BLOCKS = {'src/sheet/210-test-seam-and-init.js': ('edit-weapon-seam',)}
 HANDBACK = {}
 SURFACE_RE = re.compile(r"(?<![\w+/])(?:EDIT_WEAPON_ENABLED|EW1814|ew1814[\w-]*)(?![\w+/])")

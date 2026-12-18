@@ -219,13 +219,14 @@ SECTIONS['17.5'] = async (b, sheet, check) => {
       const hs = await has(p, 'HS176');
       // Phase 18 (Part H), units 18.13 and 18.14, declared in their ROLLBACK.md: with 18.13 installed the grey line under
       // each weapon gives its Attack and Damage between the Skill and the size ("Kenjutsu · Attack 6k3 · Damage 6k2 ·
-      // Medium"); with 18.14 installed each row's buttons are Edit, then Equip or Unequip, then Remove. Without them the
-      // original expectations apply unchanged.
+      // Medium"), each "·" joined to the fact before it by a no-break space (18.13's revision 1, 18 December 2026); with
+      // 18.14 installed each row's buttons are Edit, then Equip or Unequip, then Remove. Without them the original
+      // expectations apply unchanged.
       const wf = await has(p, 'WF1813'), ew = await has(p, 'EW1814');
       const own = await T(p, ew => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(r => { const b = [...r.querySelectorAll('button')];
         return [r.querySelector('.oe175-nm').firstChild.textContent, (r.querySelector('.oe175-badge') || {}).textContent || '',
         (r.querySelector('.oe175-nm small') || {}).textContent || '', ew ? (b[0].textContent === 'Edit' ? b[1].textContent : 'NO-EDIT') : b[0].textContent].join('|'); }), ew);
-      const line = (row, skill, size) => { const s = row.split('|')[2]; return wf ? s.startsWith(skill + ' · Attack') && s.endsWith(' · ' + size) : s === skill + ' · ' + size; };
+      const line = (row, skill, size) => { const s = row.split('|')[2]; return wf ? s.startsWith(skill + '\u00a0· Attack') && s.endsWith('\u00a0· ' + size) : s === skill + ' · ' + size; };
       const at = (row, name, badge, eq) => row.split('|')[0] === name && row.split('|')[1] === badge && row.split('|')[3] === eq;
       check('OE175-OWNED-LIST', own.length === 3 && at(own[0], 'Katana', 'Main hand', 'Unequip') && line(own[0], 'Kenjutsu', 'Medium') && own[1].startsWith('Wakizashi|Off hand|') && own[1].endsWith('|Unequip') &&
         (hs ? at(own[2], 'Yumi', '', 'Equip') && line(own[2], 'Kyujutsu', 'Large') : own[2].endsWith('|Unequip')), own);
@@ -362,7 +363,12 @@ SECTIONS['17.7'] = async (b, sheet, check) => {
       return n.firstChild.textContent + ' ' + ((n.querySelector('small') || {}).textContent || '') + ' ' + w.querySelector('button').textContent; })()}; });
   const s0 = await st();
   check('AR177-OLD-ARMOUR-WORN', s0.state.owned.length === 1 && s0.state.owned[0].type === 'Light' && s0.state.worn === 0 && s0.worn === 'Light Armor +5 Armor TN · Reduction 3 Change', s0);
-  check('AR177-OWN-LINE', await T(p, () => document.querySelector('#ar177Armour .ar177-own small').textContent === 'Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5'),
+  // Phase 18 (Part H), unit 18.16, declared in its ROLLBACK.md: with 18.16 installed the line is drawn fact by fact, each
+  // fact's spaces no-break and each "·" joined to the fact before it by a no-break space. Without it, unchanged.
+  const bb = await has(p, 'BB1816');
+  const ownLine = bb ? ['Light armour', '+5 Armor TN', 'Reduction 3', 'Athletics and Stealth TN +5'].map((f, i, a) => f.split(' ').join('\u00a0') + (i < a.length - 1 ? '\u00a0·' : '')).join(' ')
+    : 'Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5';
+  check('AR177-OWN-LINE', await T(p, w => document.querySelector('#ar177Armour .ar177-own small').textContent === w, ownLine),
     await T(p, () => (document.querySelector('#ar177Armour .ar177-own small') || {}).textContent));
   await p.click('#ar177Armour .add-row-btn'); await waitOverlay(p, 'stanceInfoOverlay');
   await p.fill('.ar177-name', 'Lacquered Plate'); await p.selectOption('.ar177-type', 'Heavy');

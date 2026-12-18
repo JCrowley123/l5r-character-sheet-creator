@@ -11,7 +11,8 @@
 | Kind | Item |
 |---|---|
 | Fragment | `src/sheet/209.9999999999999999999999314-feat-edit-weapon.js`. Holds `EW1814` and the switch `EDIT_WEAPON_ENABLED`. |
-| Manifest | The entries naming that file, after the previous unit's. |
+| Stylesheet | `src/css/1218.5-edit-weapon.css` (every rule under `html body.ew1814-on`). |
+| Manifest | The entries naming those files, after the previous unit's. |
 | Shared block | `src/sheet/210-test-seam-and-init.js`, block `edit-weapon-seam` (a guarded `Object.assign`), before the Init line. |
 | Registry | Its `CHAIN` entry in `QA — Removal Chain Registry/removal_chain.py`. |
 

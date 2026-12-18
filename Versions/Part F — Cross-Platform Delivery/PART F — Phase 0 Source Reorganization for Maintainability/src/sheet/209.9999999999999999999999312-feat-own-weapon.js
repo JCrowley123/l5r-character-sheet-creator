@@ -4,6 +4,10 @@
   // weapon the list does not have: Name, Skill, Attack, Damage, Size and Notes, then Save, as Add armour asks for its
   // Other armour's own numbers. It is the Weapons card's own kind of row for such a weapon (a row with no library key),
   // so it rolls what you give it, exactly as a blank row typed in always has, and it starts owned, not equipped.
+  // Revision 1 (18 December 2026, the owner's answers to the release 18b revision board, cards 1 and 3): "Give it a
+  // name." stands out (centred above Save, larger, semibold, in the maroon the creation wizard's messages use), and
+  // Notes is a box that wraps and grows to show the whole note (one line of text: Enter adds nothing, a line break
+  // pasted in becomes a space, as the Weapons card's own Notes box keeps it). Its stylesheet is its own.
   // Hooks: AW1811.extras (unit 18.11's list), makeWeaponRow and refreshAllWeaponRows (the Weapons card's own row
   // factory, as its + Add Weapon uses it).
   // DEPENDS ON unit 18.11 (AW1811), and on unit 17.5 (OE175) through it. Its window is unit 17.7's (Phase 17 (Part H)).
@@ -39,6 +43,22 @@
       if(typeof setStatus === 'function') setStatus('Added ' + name + '.');
       return tr;
     };
+    // Revision 1: a Notes box that grows to show its whole note, and keeps it one line of text.
+    api.fit = function(box){
+      box.style.height = 'auto';
+      box.style.height = (box.scrollHeight + 2) + 'px';
+    };
+    api.notesBox = function(cls, value){
+      const box = el('textarea', cls);
+      box.rows = 1;
+      box.value = String(value == null ? '' : value).replace(/[\r\n]+/g, ' ');
+      box.addEventListener('keydown', function(e){ if(e.key === 'Enter' && !e.isComposing) e.preventDefault(); });
+      box.addEventListener('input', function(){
+        if(/[\r\n]/.test(box.value)){ const at = box.selectionStart; box.value = box.value.replace(/[\r\n]+/g, ' '); box.selectionStart = box.selectionEnd = at; }
+        api.fit(box);
+      });
+      return box;
+    };
     api.form = function(){
       if(typeof populateInfoOverlay !== 'function') return false;
       populateInfoOverlay('Add weapon', 'A weapon of your own', 'A weapon of your own rolls the Attack and Damage you give it, as today.');
@@ -62,7 +82,7 @@
       const size = field('Size', el('select', 'ow1812-size'));
       api.SIZES.forEach(function(t){ const o = el('option', '', t); o.value = t; size.appendChild(o); });
       size.value = 'Medium';
-      const notes = text('Notes', 'ow1812-notes', '');
+      const notes = field('Notes', api.notesBox('ow1812-notes', ''));
       const need = el('p', 'oe175-note ow1812-need', 'Give it a name.');
       need.hidden = true;
       box.appendChild(need);
@@ -77,6 +97,7 @@
       acts.appendChild(ok);
       box.appendChild(acts);
       body.prepend(box);
+      api.fit(notes);
       return true;
     };
     api.install = function(){

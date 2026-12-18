@@ -510,6 +510,10 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999999314-feat-edit-weapon.js"),
     Release("PART H — Phase 18 Starting Equipment/18.15 — One Weapons List",
             fragment="src/sheet/209.9999999999999999999999315-feat-one-weapon-list.js"),
+    # 18.16 (release 18b's revision, the buttons beside the name on wider screens) depends on 17.7 and 17.5, and on 18.14
+    # for its look on the weapons' rows.
+    Release("PART H — Phase 18 Starting Equipment/18.16 — Buttons Beside the Name on Wider Screens",
+            fragment="src/sheet/209.9999999999999999999999316-feat-buttons-beside.js"),
 )
 
 
