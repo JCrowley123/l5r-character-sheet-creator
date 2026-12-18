@@ -1,0 +1,649 @@
+{
+ "sha": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+ "bytes": 18282670,
+ "captured": "2026-12-18T15:17:34.092Z",
+ "shots": {
+  "n1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour",
+    "#weaponsDetails"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 582.703125
+   }
+  },
+  "a1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 535.3125
+   }
+  }
+ },
+ "start": [
+  [
+   "Katana",
+   "1"
+  ],
+  [
+   "Wakizashi",
+   "0"
+  ],
+  [
+   "Naginata",
+   "0"
+  ]
+ ],
+ "groups": [
+  {
+   "skill": "Kenjutsu",
+   "weapons": [
+    "Katana (3k2, Medium)",
+    "Ninja-to (2k2, Medium)",
+    "No-dachi (3k3, Large)",
+    "Parangu (2k2, Medium)",
+    "Scimitar (2k3, Medium)",
+    "Wakizashi (2k2, Medium)"
+   ]
+  },
+  {
+   "skill": "Knives",
+   "weapons": [
+    "Aiguchi (1k1, Small)",
+    "Tanto (1k1, Small)",
+    "Jitte (1k1, Small)",
+    "Sai (1k1, Small)",
+    "Kama (0k2, Small)"
+   ]
+  },
+  {
+   "skill": "Heavy Weapons",
+   "weapons": [
+    "Dai Tsuchi (5k2, Large)",
+    "Masakari (2k3, Medium)",
+    "Ono (0k4, Large)",
+    "Tetsubo (3k3, Large)"
+   ]
+  },
+  {
+   "skill": "Polearms",
+   "weapons": [
+    "Bisento (3k3, Large)",
+    "Nagamaki (2k3, Large)",
+    "Naginata (3k2, Large)",
+    "Sasumata (0k2, Large)",
+    "Sodegarami (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "Spears",
+   "weapons": [
+    "Kumade (1k1, Large)",
+    "Mai Chong (0k3, Large)",
+    "Lance (3k4, Large)",
+    "Nage-yari (1k2, Medium)",
+    "Yari (2k2, Large)"
+   ]
+  },
+  {
+   "skill": "Staves",
+   "weapons": [
+    "Bo (1k2, Large)",
+    "Jo (0k2, Medium)",
+    "Machi-kanshisha (0k2, Medium)",
+    "Nunchaku (1k2, Small)",
+    "Sang Kauw (Crescent Blade) (1k2, Medium)",
+    "Sang Kauw (Shield) (2k1, Medium)",
+    "Tonfa (0k3, Medium)"
+   ]
+  },
+  {
+   "skill": "Chain Weapons",
+   "weapons": [
+    "Kusarigama (0k2, Large)",
+    "Kyoketsu-shoge (0k1, Large)",
+    "Manrikigusari (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "War Fan",
+   "weapons": [
+    "War Fan (Tessen) (0k1, Small)"
+   ]
+  },
+  {
+   "skill": "Kyujutsu",
+   "weapons": [
+    "Dai-kyu (Str 4, Arrow, Large)",
+    "Han-kyu (Str 1, Arrow, Small)",
+    "Yumi (Str 3, Arrow, Large)"
+   ]
+  },
+  {
+   "skill": "Ninjutsu",
+   "weapons": [
+    "Blowgun (0k0, Medium)",
+    "Shuriken (1k1, Small)",
+    "Tsubute (1k1, Small)",
+    "Nageteppo (Smoke) (1k1, Small)",
+    "Nageteppo (Incendiary) (3k2, Small)"
+   ]
+  },
+  {
+   "skill": "Firearms",
+   "weapons": [
+    "Pistol (3k2, Small)",
+    "Musket (4k3, Large)"
+   ]
+  },
+  {
+   "skill": "Cannon",
+   "weapons": [
+    "Cannon (10k10, Large)"
+   ]
+  },
+  {
+   "skill": "Jiujutsu",
+   "weapons": [
+    "Unarmed (0k1, Small)"
+   ]
+  }
+ ],
+ "cards": [
+  "oe175Equipped",
+  "oe175Owned",
+  "ar177Armour",
+  "weaponsDetails"
+ ],
+ "windows": {
+  "Katana": "Katana — Kenjutsu\nPrinted DR 3k2 · Keywords: Medium, Samurai\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 5k2\n• Katana base DR 3k2.\n• Strength +2 → 5k2.\n\nSpend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).",
+  "Wakizashi": "Wakizashi — Kenjutsu\nPrinted DR 2k2 · Keywords: Medium, Samurai\nRange: 20 ft\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Wakizashi base DR 2k2.\n• Strength +2 → 4k2.\n\nMay be thrown up to 20 feet.",
+  "Naginata": "Naginata — Polearms\nPrinted DR 3k2 · Keywords: Large, Samurai\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k2\n• Naginata base DR 3k2.\n• Strength +2 → 5k2."
+ },
+ "formulaWindow": {
+  "stance": "Attack & Damage\nWEAPONS\n✕\nAttack = Weapon Skill Rank + Trait, keep Trait. Damage = weapon DR + Strength (Perception for gunpowder weapons; a bow's own Strength rating for bows), plus any Mastery bonus your Skill Rank has unlocked. Pick a weapon from the dropdown to fill its DR, Size and Skill automatically; typing over the Attack or Damage box switches that row to manual and rolls exactly what you typed.",
+  "confirm": null
+ },
+ "subline": {
+  "tag": "SMALL",
+  "cls": "",
+  "text": "Kenjutsu · Medium"
+ },
+ "formula": "Attack = Weapon Skill Rank + Trait, keep Trait. Damage = weapon DR + Strength (Perception for gunpowder weapons; a bow's own Strength rating for bows), plus any Mastery bonus your Skill Rank has unlocked. Pick a weapon from the dropdown to fill its DR, Size and Skill automatically; typing over the Attack or Damage box switches that row to manual and rolls exactly what you typed.",
+ "ownRules": {
+  "Katana": [
+   "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."
+  ],
+  "Wakizashi": [
+   "May be thrown up to 20 feet."
+  ],
+  "Naginata": []
+ },
+ "rows": [
+  {
+   "name": "Katana",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "5k2",
+   "size": "Medium"
+  },
+  {
+   "name": "Wakizashi",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium"
+  },
+  {
+   "name": "Naginata",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "5k2",
+   "size": "Large"
+  }
+ ],
+ "all": [
+  {
+   "nm": "Katana",
+   "name": "Katana",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "5k2",
+   "size": "Medium",
+   "window": "Katana — Kenjutsu\nPrinted DR 3k2 · Keywords: Medium, Samurai\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 5k2\n• Katana base DR 3k2.\n• Strength +2 → 5k2.\n\nSpend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."
+  },
+  {
+   "nm": "Ninja-to",
+   "name": "Ninja-to",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium",
+   "window": "Ninja-to — Kenjutsu\nPrinted DR 2k2 · Keywords: Medium, Ninja\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Ninja-to base DR 2k2.\n• Strength +2 → 4k2.\n\nCounts as a Small weapon for concealment. Blade breaks if it inflicts more than 40 Wounds in one attack."
+  },
+  {
+   "nm": "No-dachi",
+   "name": "No-dachi",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "5k3",
+   "size": "Large",
+   "window": "No-dachi — Kenjutsu\nPrinted DR 3k3 · Keywords: Large\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 5k3\n• No-dachi base DR 3k3.\n• Strength +2 → 5k3."
+  },
+  {
+   "nm": "Parangu",
+   "name": "Parangu",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium",
+   "window": "Parangu — Kenjutsu\nPrinted DR 2k2 · Keywords: Medium, Peasant\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Parangu base DR 2k2.\n• Strength +2 → 4k2.\n\nBlade breaks if it inflicts more than 30 Wounds in one attack."
+  },
+  {
+   "nm": "Scimitar",
+   "name": "Scimitar",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k3",
+   "size": "Medium",
+   "window": "Scimitar — Kenjutsu\nPrinted DR 2k3 · Keywords: Medium\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k3\n• Scimitar base DR 2k3.\n• Strength +2 → 4k3."
+  },
+  {
+   "nm": "Wakizashi",
+   "name": "Wakizashi",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium",
+   "window": "Wakizashi — Kenjutsu\nPrinted DR 2k2 · Keywords: Medium, Samurai\nRange: 20 ft\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Wakizashi base DR 2k2.\n• Strength +2 → 4k2.\n\nMay be thrown up to 20 feet."
+  },
+  {
+   "nm": "Aiguchi",
+   "name": "Aiguchi",
+   "skill": "Knives",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Aiguchi — Knives\nPrinted DR 1k1 · Keywords: Small\nRange: 20 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Knives — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Aiguchi base DR 1k1.\n• Strength +2 → 3k1.\n\nKnives may be thrown up to 20 feet."
+  },
+  {
+   "nm": "Tanto",
+   "name": "Tanto",
+   "skill": "Knives",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Tanto — Knives\nPrinted DR 1k1 · Keywords: Small\nRange: 20 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Knives — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Tanto base DR 1k1.\n• Strength +2 → 3k1.\n\nKnives may be thrown up to 20 feet."
+  },
+  {
+   "nm": "Jitte",
+   "name": "Jitte",
+   "skill": "Knives",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Jitte — Knives\nPrinted DR 1k1 · Keywords: Small\nRange: 20 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Knives — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Jitte base DR 1k1.\n• Strength +2 → 3k1.\n\nIdeal for disarming. Knives may be thrown up to 20 feet."
+  },
+  {
+   "nm": "Sai",
+   "name": "Sai",
+   "skill": "Knives",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Sai — Knives\nPrinted DR 1k1 · Keywords: Small\nRange: 20 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Knives — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Sai base DR 1k1.\n• Strength +2 → 3k1.\n\nIdeal for disarming. Knives may be thrown up to 20 feet."
+  },
+  {
+   "nm": "Kama",
+   "name": "Kama",
+   "skill": "Knives",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Small",
+   "window": "Kama — Knives\nPrinted DR 0k2 · Keywords: Small, Peasant\nRange: 20 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Knives — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k2\n• Kama base DR 0k2.\n• Strength +2 → 2k2.\n\nKnives may be thrown up to 20 feet."
+  },
+  {
+   "nm": "Dai Tsuchi",
+   "name": "Dai Tsuchi",
+   "skill": "Heavy Weapons",
+   "roll": "3k3",
+   "dmg": "7k2",
+   "size": "Large",
+   "window": "Dai Tsuchi — Heavy Weapons\nPrinted DR 5k2 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Heavy Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 7k2\n• Dai Tsuchi base DR 5k2.\n• Strength +2 → 7k2.\n\nTwo-handed."
+  },
+  {
+   "nm": "Masakari",
+   "name": "Masakari",
+   "skill": "Heavy Weapons",
+   "roll": "3k3",
+   "dmg": "4k3",
+   "size": "Medium",
+   "window": "Masakari — Heavy Weapons\nPrinted DR 2k3 · Keywords: Medium\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Heavy Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 4k3\n• Masakari base DR 2k3.\n• Strength +2 → 4k3.\n\nOne-handed axe."
+  },
+  {
+   "nm": "Ono",
+   "name": "Ono",
+   "skill": "Heavy Weapons",
+   "roll": "3k3",
+   "dmg": "2k4",
+   "size": "Large",
+   "window": "Ono — Heavy Weapons\nPrinted DR 0k4 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Heavy Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k4\n• Ono base DR 0k4.\n• Strength +2 → 2k4.\n\nTwo-handed."
+  },
+  {
+   "nm": "Tetsubo",
+   "name": "Tetsubo",
+   "skill": "Heavy Weapons",
+   "roll": "3k3",
+   "dmg": "5k3",
+   "size": "Large",
+   "window": "Tetsubo — Heavy Weapons\nPrinted DR 3k3 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Heavy Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k3\n• Tetsubo base DR 3k3.\n• Strength +2 → 5k3.\n\nTwo-handed."
+  },
+  {
+   "nm": "Bisento",
+   "name": "Bisento",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "5k3",
+   "size": "Large",
+   "window": "Bisento — Polearms\nPrinted DR 3k3 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k3\n• Bisento base DR 3k3.\n• Strength +2 → 5k3."
+  },
+  {
+   "nm": "Nagamaki",
+   "name": "Nagamaki",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "4k3",
+   "size": "Large",
+   "window": "Nagamaki — Polearms\nPrinted DR 2k3 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 4k3\n• Nagamaki base DR 2k3.\n• Strength +2 → 4k3."
+  },
+  {
+   "nm": "Naginata",
+   "name": "Naginata",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "5k2",
+   "size": "Large",
+   "window": "Naginata — Polearms\nPrinted DR 3k2 · Keywords: Large, Samurai\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k2\n• Naginata base DR 3k2.\n• Strength +2 → 5k2."
+  },
+  {
+   "nm": "Sasumata",
+   "name": "Sasumata",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Large",
+   "window": "Sasumata — Polearms\nPrinted DR 0k2 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k2\n• Sasumata base DR 0k2.\n• Strength +2 → 2k2.\n\nMay be used to initiate and maintain a grapple."
+  },
+  {
+   "nm": "Sodegarami",
+   "name": "Sodegarami",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Large",
+   "window": "Sodegarami — Polearms\nPrinted DR 1k1 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Sodegarami base DR 1k1.\n• Strength +2 → 3k1.\n\nMay be used to initiate and maintain a grapple."
+  },
+  {
+   "nm": "Kumade",
+   "name": "Kumade",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Large",
+   "window": "Kumade — Spears\nPrinted DR 1k1 · Keywords: Large, Peasant\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Spears — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Kumade base DR 1k1.\n• Strength +2 → 3k1.\n\nBreaks if it inflicts more than 25 Wounds in a single attack."
+  },
+  {
+   "nm": "Mai Chong",
+   "name": "Mai Chong",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "2k3",
+   "size": "Large",
+   "window": "Mai Chong — Spears\nPrinted DR 0k3 · Keywords: Large\nRange: 25 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Spears — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k3\n• Mai Chong base DR 0k3.\n• Strength +2 → 2k3.\n\nCan be thrown accurately up to 25 feet."
+  },
+  {
+   "nm": "Lance",
+   "name": "Lance",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "5k4",
+   "size": "Large",
+   "window": "Lance — Spears\nPrinted DR 3k4 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Spears — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k4\n• Lance base DR 3k4.\n• Strength +2 → 5k4.\n\nListed DR applies only from horseback directly following a Move Action; otherwise DR 1k2. Melee without a Move Action raises attack TN by +5 mounted, +10 on foot. Shatters if it inflicts more than 30 Wounds in one attack."
+  },
+  {
+   "nm": "Nage-yari",
+   "name": "Nage-yari",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "3k2",
+   "size": "Medium",
+   "window": "Nage-yari — Spears\nPrinted DR 1k2 · Keywords: Medium\nRange: 50 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Spears — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k2\n• Nage-yari base DR 1k2.\n• Strength +2 → 3k2.\n\nMay be thrown accurately up to 50 feet."
+  },
+  {
+   "nm": "Yari",
+   "name": "Yari",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "4k2",
+   "size": "Large",
+   "window": "Yari — Spears\nPrinted DR 2k2 · Keywords: Large\nRange: 30 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Spears — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 4k2\n• Yari base DR 2k2.\n• Strength +2 → 4k2.\n\nTwo-handed on foot, one-handed mounted. Thrown to a maximum of 30 feet at DR 1k2."
+  },
+  {
+   "nm": "Bo",
+   "name": "Bo",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "3k2",
+   "size": "Large",
+   "window": "Bo — Staves\nPrinted DR 1k2 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k2\n• Bo base DR 1k2.\n• Strength +2 → 3k2.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Jo",
+   "name": "Jo",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Medium",
+   "window": "Jo — Staves\nPrinted DR 0k2 · Keywords: Medium\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k2\n• Jo base DR 0k2.\n• Strength +2 → 2k2.\n\nOften used in pairs. Staves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Machi-kanshisha",
+   "name": "Machi-kanshisha",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Medium",
+   "window": "Machi-kanshisha — Staves\nPrinted DR 0k2 · Keywords: Medium\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k2\n• Machi-kanshisha base DR 0k2.\n• Strength +2 → 2k2.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Nunchaku",
+   "name": "Nunchaku",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "3k2",
+   "size": "Small",
+   "window": "Nunchaku — Staves\nPrinted DR 1k2 · Keywords: Small, Peasant\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k2\n• Nunchaku base DR 1k2.\n• Strength +2 → 3k2.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Sang Kauw",
+   "name": "Sang Kauw (Crescent Blade)",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "3k2",
+   "size": "Medium",
+   "window": "Sang Kauw (Crescent Blade) — Staves\nPrinted DR 1k2 · Keywords: Medium\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k2\n• Sang Kauw (Crescent Blade) base DR 1k2.\n• Strength +2 → 3k2.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Sang Kauw",
+   "name": "Sang Kauw (Crescent Blade)",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "3k2",
+   "size": "Medium",
+   "window": "Sang Kauw (Crescent Blade) — Staves\nPrinted DR 1k2 · Keywords: Medium\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k2\n• Sang Kauw (Crescent Blade) base DR 1k2.\n• Strength +2 → 3k2.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Tonfa",
+   "name": "Tonfa",
+   "skill": "Staves",
+   "roll": "3k3",
+   "dmg": "2k3",
+   "size": "Medium",
+   "window": "Tonfa — Staves\nPrinted DR 0k3 · Keywords: Medium, Peasant\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Staves — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k3\n• Tonfa base DR 0k3.\n• Strength +2 → 2k3.\n\nStaves: double the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Kusarigama",
+   "name": "Kusarigama",
+   "skill": "Chain Weapons",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Large",
+   "window": "Kusarigama — Chain Weapons\nPrinted DR 0k2 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Chain Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k2\n• Kusarigama base DR 0k2.\n• Strength +2 → 2k2.\n\nDR 0k2 with the kama end, DR 0k1 with the weighted end."
+  },
+  {
+   "nm": "Kyoketsu-shoge",
+   "name": "Kyoketsu-shoge",
+   "skill": "Chain Weapons",
+   "roll": "3k3",
+   "dmg": "2k1",
+   "size": "Large",
+   "window": "Kyoketsu-shoge — Chain Weapons\nPrinted DR 0k1 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Chain Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k1\n• Kyoketsu-shoge base DR 0k1.\n• Strength +2 → 2k1.\n\nDouble the target’s Armor TN bonus from armor."
+  },
+  {
+   "nm": "Manrikigusari",
+   "name": "Manrikigusari",
+   "skill": "Chain Weapons",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Large",
+   "window": "Manrikigusari — Chain Weapons\nPrinted DR 1k1 · Keywords: Large\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Chain Weapons — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Manrikigusari base DR 1k1.\n• Strength +2 → 3k1."
+  },
+  {
+   "nm": "War Fan",
+   "name": "War Fan (Tessen)",
+   "skill": "War Fan",
+   "roll": "3k3",
+   "dmg": "2k1",
+   "size": "Small",
+   "window": "War Fan (Tessen) — War Fan\nPrinted DR 0k1 · Keywords: Small\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in War Fan — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k1\n• War Fan (Tessen) base DR 0k1.\n• Strength +2 → 2k1."
+  },
+  {
+   "nm": "Dai-kyu",
+   "name": "Dai-kyu",
+   "skill": "Kyujutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Large",
+   "window": "Dai-kyu — Kyujutsu\nPrinted DR 0k0 · Keywords: Large\nRange: 500 ft\nLoaded with: Willow Leaf — DR 2k2, 1 bu\nArrow special rules: None\nIn your quiver: 0\n\nATTACK ROLL — 4k3\nKyujutsu Rank 1 + Reflexes 3 = 4 rolled, keep 3 (Reflexes) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Dai-kyu base DR 0k0.\n• Willow Leaf arrow DR 2k2 → 2k2.\n• Bow Strength +2 (bow rating 4 capped by your Strength 2) → 4k2.\n\nMinimum Strength 3 to wield. +10 to the TN of all attack rolls if used on foot."
+  },
+  {
+   "nm": "Han-kyu",
+   "name": "Han-kyu",
+   "skill": "Kyujutsu",
+   "roll": "4k3",
+   "dmg": "3k2",
+   "size": "Small",
+   "window": "Han-kyu — Kyujutsu\nPrinted DR 0k0 · Keywords: Small\nRange: 100 ft\nLoaded with: Willow Leaf — DR 2k2, 1 bu\nArrow special rules: None\nIn your quiver: 0\n\nATTACK ROLL — 4k3\nKyujutsu Rank 1 + Reflexes 3 = 4 rolled, keep 3 (Reflexes) → 4k3.\n\nDAMAGE ROLL — 3k2\n• Han-kyu base DR 0k0.\n• Willow Leaf arrow DR 2k2 → 2k2.\n• Bow Strength +1 → 3k2.\n\n+10 to the TN of all attack rolls if used from horseback."
+  },
+  {
+   "nm": "Yumi",
+   "name": "Yumi",
+   "skill": "Kyujutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Large",
+   "window": "Yumi — Kyujutsu\nPrinted DR 0k0 · Keywords: Large\nRange: 250 ft\nLoaded with: Willow Leaf — DR 2k2, 1 bu\nArrow special rules: None\nIn your quiver: 0\n\nATTACK ROLL — 4k3\nKyujutsu Rank 1 + Reflexes 3 = 4 rolled, keep 3 (Reflexes) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Yumi base DR 0k0.\n• Willow Leaf arrow DR 2k2 → 2k2.\n• Bow Strength +2 (bow rating 3 capped by your Strength 2) → 4k2.\n\n+10 to the TN of all attack rolls if used from horseback."
+  },
+  {
+   "nm": "Blowgun",
+   "name": "Blowgun",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "auto",
+   "size": "Medium",
+   "window": "Blowgun — Ninjutsu\nPrinted DR 0k0 · Keywords: Medium, Ninja\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Ninjutsu — roll and keep Agility or Reflexes 3 alone → 3k3.\n\nDAMAGE ROLL — —\n• Blowgun base DR 0k0.\n• Flat DR — no Trait is added to this weapon.\n• Ninjutsu mastery damage bonus not applied — Blowgun's own printed rules already account for it.\n\nDR is 1 Wound flat below Ninjutsu 3. Triple the target’s Armor TN bonus from armor. Reloading is a Free Action."
+  },
+  {
+   "nm": "Shuriken",
+   "name": "Shuriken",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Shuriken — Ninjutsu\nPrinted DR 1k1 · Keywords: Small, Ninja\nRange: 25 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Ninjutsu — roll and keep Agility or Reflexes 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Shuriken base DR 1k1.\n• Strength +2 → 3k1.\n\nMay be thrown up to 25 feet."
+  },
+  {
+   "nm": "Tsubute",
+   "name": "Tsubute",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "3k1",
+   "size": "Small",
+   "window": "Tsubute — Ninjutsu\nPrinted DR 1k1 · Keywords: Small, Ninja\nRange: 30 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Ninjutsu — roll and keep Agility or Reflexes 3 alone → 3k3.\n\nDAMAGE ROLL — 3k1\n• Tsubute base DR 1k1.\n• Strength +2 → 3k1.\n\nMay be thrown up to 30 feet."
+  },
+  {
+   "nm": "Nageteppo",
+   "name": "Nageteppo (Smoke)",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "1k1",
+   "size": "Small",
+   "window": "Nageteppo (Smoke) — Ninjutsu\nPrinted DR 1k1 · Keywords: Small, Ninja\nRange: 30 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Ninjutsu — roll and keep Agility or Reflexes 3 alone → 3k3.\n\nDAMAGE ROLL — 1k1\n• Nageteppo (Smoke) base DR 1k1.\n• Flat DR — no Trait is added to this weapon.\n• Ninjutsu mastery damage bonus not applied — Nageteppo (Smoke)'s own printed rules already account for it.\n\nThrown as a Simple Action. Creates a 15ft blinding smoke cloud for 5 Rounds. A direct hit inflicts 1k1 per Round for two Rounds."
+  },
+  {
+   "nm": "Nageteppo",
+   "name": "Nageteppo (Smoke)",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "1k1",
+   "size": "Small",
+   "window": "Nageteppo (Smoke) — Ninjutsu\nPrinted DR 1k1 · Keywords: Small, Ninja\nRange: 30 ft\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Ninjutsu — roll and keep Agility or Reflexes 3 alone → 3k3.\n\nDAMAGE ROLL — 1k1\n• Nageteppo (Smoke) base DR 1k1.\n• Flat DR — no Trait is added to this weapon.\n• Ninjutsu mastery damage bonus not applied — Nageteppo (Smoke)'s own printed rules already account for it.\n\nThrown as a Simple Action. Creates a 15ft blinding smoke cloud for 5 Rounds. A direct hit inflicts 1k1 per Round for two Rounds."
+  },
+  {
+   "nm": "Pistol",
+   "name": "Pistol",
+   "skill": "Firearms",
+   "roll": "2k2",
+   "dmg": "5k2",
+   "size": "Small",
+   "window": "Pistol — Firearms\nPrinted DR 3k2 · Keywords: Small, Gaijin\nRange: 20 ft\n\nATTACK ROLL — 2k2\nUnskilled: no ranks in Firearms — roll and keep Intelligence 2 alone → 2k2.\n\nDAMAGE ROLL — 5k2\n• Pistol base DR 3k2.\n• Perception +2 → 5k2.\n\nDR is modified by Perception, not Strength. Ignores armor’s Armor TN bonus and all Reduction. Possession is an Imperial crime."
+  },
+  {
+   "nm": "Musket",
+   "name": "Musket",
+   "skill": "Firearms",
+   "roll": "2k2",
+   "dmg": "6k3",
+   "size": "Large",
+   "window": "Musket — Firearms\nPrinted DR 4k3 · Keywords: Large, Gaijin\nRange: 150 ft\n\nATTACK ROLL — 2k2\nUnskilled: no ranks in Firearms — roll and keep Intelligence 2 alone → 2k2.\n\nDAMAGE ROLL — 6k3\n• Musket base DR 4k3.\n• Perception +2 → 6k3.\n\nDR is modified by Perception, not Strength. Ignores armor’s Armor TN bonus and all Reduction. A bladed musket may be used in melee with Polearms at DR 2k2. Possession is an Imperial crime."
+  },
+  {
+   "nm": "Cannon",
+   "name": "Cannon",
+   "skill": "Cannon",
+   "roll": "2k2",
+   "dmg": "10k10",
+   "size": "Large",
+   "window": "Cannon — Cannon\nPrinted DR 10k10 · Keywords: Large, Gaijin\nRange: 1200 ft\n\nATTACK ROLL — 2k2\nUnskilled: no ranks in Cannon — roll and keep Intelligence 2 alone → 2k2.\n\nDAMAGE ROLL — 10k10\n• Cannon base DR 10k10.\n• Flat DR — no Trait is added to this weapon.\n\nCrew 4 (2 at half rate of fire); cannot be operated alone. Roundshot inflicts full damage, then 5k5 to anything in a 30ft line beyond the target. Ignores Armor TN bonuses and all Reduction."
+  },
+  {
+   "nm": "Unarmed",
+   "name": "Unarmed",
+   "skill": "Jiujutsu",
+   "roll": "3k3",
+   "dmg": "2k1",
+   "size": "Small",
+   "window": "Unarmed — Jiujutsu\nPrinted DR 0k1 · Keywords: Small\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Jiujutsu — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 2k1\n• Unarmed base DR 0k1.\n• Strength +2 → 2k1.\n\nUnarmed strike. Jiujutsu mastery raises unarmed damage at Ranks 3 and 7 (free-text mastery — not auto-applied)."
+  }
+ ],
+ "rowsAfter": 3
+}

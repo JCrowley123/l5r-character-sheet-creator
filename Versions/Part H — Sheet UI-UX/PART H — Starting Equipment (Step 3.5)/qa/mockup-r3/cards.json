@@ -1,7 +1,7 @@
 {
  "sha": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
  "bytes": 18282670,
- "captured": "2026-12-18T14:45:59.739Z",
+ "captured": "2026-12-18T15:19:40.339Z",
  "shots": {
   "n1-equipment": {
    "sels": [
@@ -14,7 +14,8 @@
     "y": 521.078125,
     "width": 356,
     "height": 582.703125
-   }
+   },
+   "width": 390
   },
   "a1-equipment": {
    "sels": [
@@ -26,7 +27,8 @@
     "y": 521.078125,
     "width": 356,
     "height": 535.3125
-   }
+   },
+   "width": 390
   },
   "now-row-i": {
    "sels": [
@@ -37,7 +39,8 @@
     "y": 499.96875,
     "width": 356,
     "height": 471.75
-   }
+   },
+   "width": 390
   },
   "a-name": {
    "sels": [
@@ -48,7 +51,8 @@
     "y": 499.96875,
     "width": 356,
     "height": 448.921875
-   }
+   },
+   "width": 390
   },
   "a-window": {
    "viewport": true
@@ -62,7 +66,8 @@
     "y": 499.96875,
     "width": 356,
     "height": 448.921875
-   }
+   },
+   "width": 390
   },
   "b-window": {
    "viewport": true
@@ -76,7 +81,8 @@
     "y": 499.96875,
     "width": 356,
     "height": 448.921875
-   }
+   },
+   "width": 390
   },
   "c-edit-window": {
    "viewport": true
@@ -90,9 +96,61 @@
     "y": 499.96875,
     "width": 356,
     "height": 448.921875
-   }
+   },
+   "width": 390
   },
   "d-window": {
+   "viewport": true
+  },
+  "bl-one-390": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 182.953125,
+    "width": 356,
+    "height": 1159.65625
+   },
+   "width": 390
+  },
+  "bl-one-360": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 13,
+    "y": 182.8125,
+    "width": 334,
+    "height": 1175.90625
+   },
+   "width": 360
+  },
+  "bl-two-390": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 182.953125,
+    "width": 356,
+    "height": 1291.40625
+   },
+   "width": 390
+  },
+  "bl-two-360": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 13,
+    "y": 182.8125,
+    "width": 334,
+    "height": 1291.40625
+   },
+   "width": 360
+  },
+  "bl-window": {
    "viewport": true
   }
  },
@@ -279,6 +337,235 @@
   "Kenjutsu · Attack 4k3 · Damage 4k2 · Medium",
   "Polearms · Attack 3k3 · Damage 5k2 · Large"
  ],
+ "longAdded": [
+  "Yumi",
+  "Kusarigama",
+  "Masakari",
+  "Blowgun",
+  "Lance"
+ ],
+ "long": [
+  {
+   "name": "Katana",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "5k2",
+   "size": "Medium",
+   "attack": "4k3",
+   "damage": "5k2",
+   "arrow": "",
+   "range": "",
+   "rules": [
+    "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Wakizashi",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium",
+   "attack": "4k3",
+   "damage": "4k2",
+   "arrow": "",
+   "range": "20 ft",
+   "rules": [
+    "May be thrown up to 20 feet."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Naginata",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "5k2",
+   "size": "Large",
+   "attack": "3k3",
+   "damage": "5k2",
+   "arrow": "",
+   "range": "",
+   "rules": [],
+   "linked": true
+  },
+  {
+   "name": "Yumi",
+   "skill": "Kyujutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Large",
+   "attack": "4k3",
+   "damage": "4k2",
+   "arrow": "Willow Leaf",
+   "range": "250 ft",
+   "rules": [
+    "+10 to the TN of all attack rolls if used from horseback."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Kusarigama",
+   "skill": "Chain Weapons",
+   "roll": "3k3",
+   "dmg": "2k2",
+   "size": "Large",
+   "attack": "3k3",
+   "damage": "2k2",
+   "arrow": "",
+   "range": "",
+   "rules": [
+    "DR 0k2 with the kama end, DR 0k1 with the weighted end."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Masakari",
+   "skill": "Heavy Weapons",
+   "roll": "3k3",
+   "dmg": "4k3",
+   "size": "Medium",
+   "attack": "3k3",
+   "damage": "4k3",
+   "arrow": "",
+   "range": "",
+   "rules": [
+    "One-handed axe."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Blowgun",
+   "skill": "Ninjutsu",
+   "roll": "3k3",
+   "dmg": "",
+   "size": "Medium",
+   "attack": "3k3",
+   "damage": "flat",
+   "arrow": "",
+   "range": "",
+   "rules": [
+    "DR is 1 Wound flat below Ninjutsu 3. Triple the target’s Armor TN bonus from armor. Reloading is a Free Action."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Lance",
+   "skill": "Spears",
+   "roll": "3k3",
+   "dmg": "5k4",
+   "size": "Large",
+   "attack": "3k3",
+   "damage": "5k4",
+   "arrow": "",
+   "range": "",
+   "rules": [
+    "Listed DR applies only from horseback directly following a Move Action; otherwise DR 1k2. Melee without a Move Action raises attack TN by +5 mounted, +10 on foot. Shatters if it inflicts more than 30 Wounds in one attack."
+   ],
+   "linked": true
+  },
+  {
+   "name": "Grandfather’s no-dachi of the Kakita forge",
+   "skill": "Kenjutsu",
+   "roll": "6k3",
+   "dmg": "5k2",
+   "size": "Large",
+   "attack": "6k3",
+   "damage": "5k2",
+   "arrow": "",
+   "range": "",
+   "rules": [],
+   "linked": false
+  }
+ ],
+ "longLines": [
+  {
+   "name": "Katana",
+   "one": "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium",
+   "two": [
+    "Kenjutsu · Medium",
+    "Attack 4k3 · Damage 5k2"
+   ]
+  },
+  {
+   "name": "Wakizashi",
+   "one": "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium",
+   "two": [
+    "Kenjutsu · Medium · Range 20 ft",
+    "Attack 4k3 · Damage 4k2"
+   ]
+  },
+  {
+   "name": "Naginata",
+   "one": "Polearms · Attack 3k3 · Damage 5k2 · Large",
+   "two": [
+    "Polearms · Large",
+    "Attack 3k3 · Damage 5k2"
+   ]
+  },
+  {
+   "name": "Yumi",
+   "one": "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) · Range 250 ft · Large",
+   "two": [
+    "Kyujutsu · Large · Range 250 ft",
+    "Attack 4k3 · Damage 4k2 (Willow Leaf)"
+   ]
+  },
+  {
+   "name": "Kusarigama",
+   "one": "Chain Weapons · Attack 3k3 · Damage 2k2 · Large",
+   "two": [
+    "Chain Weapons · Large",
+    "Attack 3k3 · Damage 2k2"
+   ]
+  },
+  {
+   "name": "Masakari",
+   "one": "Heavy Weapons · Attack 3k3 · Damage 4k3 · Medium",
+   "two": [
+    "Heavy Weapons · Medium",
+    "Attack 3k3 · Damage 4k3"
+   ]
+  },
+  {
+   "name": "Blowgun",
+   "one": "Ninjutsu · Attack 3k3 · Damage flat · Medium",
+   "two": [
+    "Ninjutsu · Medium",
+    "Attack 3k3 · Damage flat"
+   ]
+  },
+  {
+   "name": "Lance",
+   "one": "Spears · Attack 3k3 · Damage 5k4 · Large",
+   "two": [
+    "Spears · Large",
+    "Attack 3k3 · Damage 5k4"
+   ]
+  },
+  {
+   "name": "Grandfather’s no-dachi of the Kakita forge",
+   "one": "Kenjutsu · Attack 6k3 · Damage 5k2 · Large",
+   "two": [
+    "Kenjutsu · Large",
+    "Attack 6k3 · Damage 5k2"
+   ]
+  }
+ ],
+ "longRows": [
+  "KatanaMain handKenjutsu · MediumAttack 4k3 · Damage 5k2EditUnequipRemove",
+  "WakizashiOff handKenjutsu · Medium · Range 20 ftAttack 4k3 · Damage 4k2EditUnequipRemove",
+  "NaginataPolearms · LargeAttack 3k3 · Damage 5k2EditEquipRemove",
+  "YumiKyujutsu · Large · Range 250 ftAttack 4k3 · Damage 4k2 (Willow Leaf)EditEquipRemove",
+  "KusarigamaChain Weapons · LargeAttack 3k3 · Damage 2k2EditEquipRemove",
+  "MasakariHeavy Weapons · MediumAttack 3k3 · Damage 4k3EditEquipRemove",
+  "BlowgunNinjutsu · MediumAttack 3k3 · Damage flatEditEquipRemove",
+  "LanceSpears · LargeAttack 3k3 · Damage 5k4EditEquipRemove",
+  "Grandfather’s no-dachi of the Kakita forgeKenjutsu · LargeAttack 6k3 · Damage 5k2EditEquipRemove"
+ ],
+ "longWindowHeight": {
+  "scroll": 819,
+  "client": 819
+ },
  "sheetErrors": [],
  "dialogs": []
 }

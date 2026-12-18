@@ -30,6 +30,18 @@ assert OWN['Katana'][0].startswith('Spend 1 Void Point') and OWN['Wakizashi'] ==
 assert A['windows']['Katana'].startswith('Katana — Kenjutsu\nPrinted DR 3k2') and 'ATTACK ROLL — 4k3' in A['windows']['Katana']
 assert A['formula'].startswith('Attack = Weapon Skill Rank + Trait, keep Trait.'), A['formula']
 
+LL = {x['name']: x for x in A['longLines']}
+assert A['longAdded'] == ['Yumi', 'Kusarigama', 'Masakari', 'Blowgun', 'Lance'], A['longAdded']
+assert LL['Yumi']['one'] == 'Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) · Range 250 ft · Large', LL['Yumi']
+assert LL['Blowgun']['two'] == ['Ninjutsu · Medium', 'Attack 3k3 · Damage flat'], LL['Blowgun']
+assert LL['Masakari']['one'] == 'Heavy Weapons · Attack 3k3 · Damage 4k3 · Medium' and len(LL) == 9, LL
+assert A['longRows'][0].startswith('KatanaMain hand') and A['longRows'][1].startswith('WakizashiOff hand'), A['longRows'][:2]
+ALL = json.loads((HERE / 'probe-long.json').read_text(encoding='utf-8'))['all']
+LINES = sorted(len(' · '.join([x['skill'], 'Attack ' + x['roll'], 'Damage ' + x['dmg'], x['size']])) for x in ALL)
+assert len(ALL) == 48 and LINES[-1] == 48, (len(ALL), LINES[-3:])
+RULED = [r for r in A['long'] if r['rules']]
+assert len(RULED) == 7, [r['name'] for r in RULED]
+
 
 def P(name, cap, kind):
     return ('pic', name, cap, kind)
@@ -52,10 +64,28 @@ CARDS = [
          lines=['Your answer to round 2’s card 4: “the i beside each name looks a bit cluttered when you have multiple weapons with multiple tool tips; is there an alternative?” Each weapon’s window gives its Skill and dice, how Attack and Damage are worked out, and the weapon’s own rule (the Katana’s Void, the Wakizashi’s throw). Card 1 already puts one i on the heading: the Attack & Damage sums, from the Weapons card.',
                 'A · Tap the name. For: nothing added to the row, and the whole window as today. Against: a name you can tap is less plain than an i; only the dotted line says so.',
                 'B · Attack and Damage on the row’s own second line, and the heading’s i gives each weapon’s own rule under the sums. For: the numbers you play with are on the row with nothing to open, and the card keeps one i. Against: the working (Rank + Agility…) leaves the Equipment page; the roll preview still shows it each time you roll (Phase 4, Part G). A weapon’s rule is in the heading’s list, not beside it.',
+                'Why I recommend B: the Attack and Damage you choose a weapon by are on its row, worked out by the sheet, with nothing to open or remember; the card keeps one i, your own rule, which is what takes away the clutter; Armour you own already shows its numbers this way (Armor TN and Reduction on the line under the name, no i on each armour), so the two lists would match; and nothing is lost: the working is in the roll preview each time you roll, and each weapon’s own rule is in the heading’s i.',
                 'C · Inside Edit. For: no new control. Against: reading about a weapon means opening its edit form, and the fields start lower down. Edit works in Play too (the Equipment rows are not locked in Play).',
                 'D · All in the heading’s i. For: one control and nothing lost. Against: one long window to read through for one weapon, and nothing more on the row.'],
          options=[('name', 'A · Tap the name'), ('facts', 'B · Attack and Damage on the row'), ('edit', 'C · Inside Edit'),
                   ('heading', 'D · All in the heading’s i'), ('change', 'Something else')], rec='facts',
+         note='What should it be?'),
+    dict(id='row-layout', part='', group='Option B with longer weapons · a question',
+         title='If B: Attack and Damage on one line, as Armour you own has, or on two lines',
+         where='Equipment, Weapons you own, the line under each weapon’s name',
+         places=[('Now: Armour you own already shows its numbers on the line under the name', [P('a1-equipment', 'Now: Armour you own (below the weapons)', 'now')]),
+                 ('Nine weapons, iPhone width (390)', [P('bl-one-390', 'One line, as armour (recommended)', 'after'),
+                                                       P('bl-two-390', 'Two lines', 'after')]),
+                 ('Nine weapons, a smaller Android phone (360)', [P('bl-one-360', 'One line, as armour (recommended)', 'after'),
+                                                                   P('bl-two-360', 'Two lines', 'after')]),
+                 ('The heading’s i with these nine weapons', [P('bl-window', 'The sums, then seven weapons’ own rules; it scrolls', 'after')])],
+         lines=[f'Your question: how B looks with longer, more complex weapons. I measured all {len(ALL)} weapons in the sheet’s list: the longest line is {LINES[-1]} characters (Heavy Weapons and Chain Weapons). Bows add the arrow they are loaded with; the Blowgun has no damage dice (the sheet adds no Trait to it), so its line says “Damage flat” and its rule is in the heading’s i; a weapon of your own can have a long name, which wraps as names do today.',
+                'The pictures: Kakita Aiko with nine weapons. Her Katana (main hand) and Wakizashi (off hand), the Naginata, a Yumi, a Kusarigama, a Masakari, a Blowgun, a Lance, and a no-dachi of her own with a long name.',
+                'A ranged weapon also shows its range (Wakizashi 20 ft, Yumi 250 ft). Each fact is kept whole, so a line breaks between facts, never inside one.',
+                'One line, as Armour you own (recommended). For: the same pattern as the armour list below it, so the page reads one way; a short weapon takes one line. Against: a long weapon wraps, so Attack and Damage are not always in the same place.',
+                'Two lines: Skill, size and range, then Attack and Damage. For: Attack and Damage sit in the same place on every weapon. Against: every weapon takes a line more, and it no longer matches the armour list (making armour match would be its own question).',
+                'Either way, the heading’s i grows with your weapons: with these nine it gives the sums and seven weapons’ own rules, and on a phone it scrolls (the Blowgun’s and the Lance’s rules are below the fold).'],
+         options=[('one', 'One line, as armour'), ('two', 'Two lines'), ('change', 'Something else')], rec='one',
          note='What should it be?'),
 ]
 
@@ -87,7 +117,7 @@ for n, c in enumerate(CARDS, 1):
         for kind, what, cap, k in figs:
             body = img(what, pname + ': ' + cap) if kind == 'pic' else f'<div class="txt {k}">{E(what)}</div>'
             made.append(f'<figure><figcaption class="{k}">{E(cap)}</figcaption>{body}</figure>')
-        parts.append(f'<div class="place"><p class="pname">{E(pname)}</p><div class="pair">' + ''.join(made) + '</div></div>')
+        parts.append(f'<div class="place"><p class="pname">{E(pname)}</p><div class="pair' + (' one' if len(made) == 1 else '') + '">' + ''.join(made) + '</div></div>')
     parts.append('<ul class="lines">' + ''.join(f'<li>{E(l)}</li>' for l in c['lines']) + '</ul>')
     btns = ''.join(f'<label class="opt"><input type="radio" name="r-{cid}" id="r-{cid}-{v}" value="{v}"><span>{E(t)}'
                    f'{"<small>Recommended</small>" if v == c["rec"] else ""}</span></label>' for v, t in c['options'])
@@ -98,13 +128,15 @@ body = ''.join(parts)  # one card: no list of cards
 
 SINCE = [
     'Round 2 (answered 17 December): one weapons list; + Add Weapon opens a window with Search and a Skill list; Something else… adds a weapon of your own; Edit on each weapon, as armour has; weapons first, as 18b. Card 4, an i beside each weapon: “Change it”.',
+    '18 December: you like B, and asked how it looks with longer, more complex weapons and why I recommend it. Card 2 answers the first (it matters only if you choose B); card 1 now gives the reasons.',
     'So this card replaces round 2’s unit 18.13 (the i on each weapon, about 2 points). Whichever you choose stays about that size (B and D about 3), and 18b stays about 25 points.',
 ]
 NOTICED = [
     'The heading’s i is card 1’s, approved in round 2: the Attack & Damage sums. B and D add to its window; A and C leave it as it is.',
-    'B’s line fits one line on a phone for these three weapons; a long Skill name and larger dice may wrap to a second line.',
+    'With these three weapons B’s line fits on one line; card 2 shows longer ones.',
     'A weapon of your own (card 3) has no library entry, so its window says it rolls what you typed; under B its row shows what you typed.',
-    'Armour you own’s rows are not changed by this card.',
+    'Armour you own’s rows are not changed by these cards. Its line can break inside a fact on a phone (“Athletics / and Stealth TN +5”); keeping its facts whole would be a separate change.',
+    '“Damage flat” is drawn from the sheet’s own words for the Blowgun (“Flat DR — no Trait is added”); the wording can change at build.',
 ]
 
 
@@ -123,8 +155,8 @@ tpl = swap(tpl, '<p class="kicker">Release 15b · Group 3 · Reference text</p>'
 tpl = swap(tpl, '<h1>The Clan &amp; School page, and three fixes in Search</h1>', '<h1>Each weapon’s information, without an i on every row</h1>')
 lede_at = tpl.index('<p class="lede">')
 lede_end = tpl.index('</p>', lede_at) + 4
-tpl = tpl[:lede_at] + ('<p class="lede">One card, from your answer to round 2’s card 4. It shows round 2’s design (an i on each weapon), '
-                       'then four alternatives, each beside the window it opens; my recommendation is marked. Nothing is built until you answer.</p>') + tpl[lede_end:]
+tpl = tpl[:lede_at] + ('<p class="lede">Card 1, from your answer to round 2’s card 4, shows round 2’s design (an i on each weapon) and four alternatives; card 2, from your question on B, shows it with longer weapons. '
+                       'My recommendation is marked on each. Nothing is built until you answer.</p>') + tpl[lede_end:]
 tpl = swap(tpl, '<h2>Since the audit (31 October)</h2>', '<h2>Where this comes from</h2>')
 foot_at = tpl.index('from the live sheet (B18 live)')
 foot_end = tpl.index('</p>', foot_at)
@@ -143,7 +175,7 @@ page = (tpl.replace('{{CARDS}}', body).replace('{{TOTAL}}', str(len(CARDS)))
         .replace('{{IDS}}', json.dumps(ids, ensure_ascii=False))
         .replace('{{WORDS}}', json.dumps({c['id']: dict(c['options']) for c in CARDS}, ensure_ascii=False)))
 assert '{{' not in page
-assert len(CARDS) == 1 and len(CARDS[0]['options']) == 5
+assert len(CARDS) == 2 and len(CARDS[0]['options']) == 5 and len(CARDS[1]['options']) == 3
 TITLE = '<title>Phase 18 Weapon Information Board</title>'
 SEARCH = ('A one-card mock-up board for a character sheet: today’s weapon rows beside four ways to show each weapon’s information, '
           'with one answer to pick. Reads like a design review or sign-off sheet.')

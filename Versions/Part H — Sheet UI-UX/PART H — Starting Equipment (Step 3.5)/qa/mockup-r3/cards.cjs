@@ -11,15 +11,15 @@ const facts = {sha: C.sha, bytes: C.bytes, captured: new Date().toISOString(), s
 const RING = 'outline:3px solid #1d4fd6;outline-offset:2px;border-radius:6px';
 // A picture of one or more elements. The sheet scrolls inside its carousel page, not the document, so a tall card is
 // pictured in a phone window made tall for the picture (same width, 390), then the window goes back to 844.
-async function shotPage(p, name, sels, pad) {
-  pad = pad || 8;
-  await p.setViewportSize({width: 390, height: 2400}); await settle(p);
+async function shotPage(p, name, sels, pad, width) {
+  pad = pad || 8; width = width || 390;
+  await p.setViewportSize({width, height: 2600}); await settle(p);
   const box = await p.evaluate(([sels, pad]) => { const es = sels.map(s => document.querySelector(s)).filter(Boolean); if (!es.length) return null;
     es[0].scrollIntoView({block: 'start'}); const rs = es.map(e => e.getBoundingClientRect());
     const x = Math.max(0, Math.min(...rs.map(r => r.left)) - pad), y = Math.max(0, Math.min(...rs.map(r => r.top)) - pad);
     return {x, y, width: Math.min(innerWidth - x, Math.max(...rs.map(r => r.right)) + pad - x), height: Math.min(innerHeight - y, Math.max(...rs.map(r => r.bottom)) + pad - y)}; }, [sels, pad]);
   if (!box) throw new Error('no elements ' + sels.join(' '));
-  await settle(p); await p.screenshot({path: path.join(OUT, name + '.png'), clip: box}); facts.shots[name] = {sels, box};
+  await settle(p); await p.screenshot({path: path.join(OUT, name + '.png'), clip: box}); facts.shots[name] = {sels, box, width};
   await p.setViewportSize({width: 390, height: 844}); await settle(p);
 }
 async function view(p, name) { await settle(p); await p.screenshot({path: path.join(OUT, name + '.png')}); facts.shots[name] = {viewport: true}; }
@@ -120,6 +120,30 @@ async function sheet(b) {
   facts.rows = await p.evaluate(() => [...document.querySelectorAll('#weaponsBody tr')].map(tr => { const v = s => { const e = tr.querySelector(s); return e ? (e.value || e.placeholder || '') : ''; };
     return {name: v('.wp-name'), skill: v('.wp-skill'), roll: v('.wp-roll'), dmg: v('.wp-dmg'), size: v('.wp-size')}; }));
   const list = ['#oe175Owned .oe175-list'];
+  if (process.env.LONGPROBE) {
+    // Every weapon in the quick-add list, added, read as the table works it out, its window read, then removed.
+    const names = facts.groups.flatMap(g => g.weapons.map(w => w.replace(/ \(.*$/, '')));
+    facts.all = [];
+    for (const nm of names) {
+      const r = await p.evaluate(async nm => { const T = window.__L5R_TEST__; const before = document.querySelectorAll('#weaponsBody tr').length;
+        const s = document.getElementById('weaponQuickAdd'); const o = [...s.options].find(o => o.textContent.trim().startsWith(nm + ' (') || o.value === nm); if (!o) return {nm, missing: true};
+        s.value = o.value; s.dispatchEvent(new Event('change', {bubbles: true})); T.recalcAll(); await new Promise(r => setTimeout(r, 120));
+        const rows = [...document.querySelectorAll('#weaponsBody tr')]; if (rows.length === before) return {nm, notAdded: true};
+        const tr = rows[rows.length - 1]; tr.id = 'mockProbeRow'; const v = q => { const e = tr.querySelector(q); return e ? (e.value || e.placeholder || '') : ''; };
+        return {nm, name: v('.wp-name'), skill: v('.wp-skill'), roll: v('.wp-roll'), dmg: v('.wp-dmg'), size: v('.wp-size')}; }, nm);
+      if (!r.missing && !r.notAdded) {
+        await p.evaluate(() => { const c = document.getElementById('weaponsDetails'); c.style.display = ''; c.open = true; });
+        await p.locator('#mockProbeRow .wp-info-btn').click(); await wait(150);
+        r.window = await p.evaluate(() => document.getElementById('appConfirmMsg').textContent);
+        await p.evaluate(() => { const ok = document.getElementById('appConfirmOk'); if (ok) ok.click(); const tr = document.getElementById('mockProbeRow');
+          const rm = tr.querySelector('.wp-remove, button[title*="Remove"], .row-remove, button.del'); if (rm) rm.click(); else tr.remove(); window.__L5R_TEST__.recalcAll(); }); await wait(150);
+        await p.evaluate(() => { const ok = document.getElementById('appConfirmOk'); const ov = document.getElementById('appConfirmOverlay'); if (ok && ov && getComputedStyle(ov).display !== 'none') ok.click(); const tr = document.getElementById('mockProbeRow'); if (tr) tr.remove(); window.__L5R_TEST__.recalcAll(); });
+      }
+      facts.all.push(r);
+    }
+    facts.rowsAfter = await p.evaluate(() => document.querySelectorAll('#weaponsBody tr').length);
+    fs.writeFileSync(path.join(__dirname, 'probe-long.json'), JSON.stringify(facts, null, 1)); process.exit(0);
+  }
   // Now: round 2's card 4, an i beside each weapon.
   await p.evaluate(() => document.querySelectorAll('#oe175Owned .oe175-own').forEach(row => { const nm = row.querySelector('.oe175-nm'); const i = document.getElementById('combatAttackInfoBtn').cloneNode(true);
     i.removeAttribute('id'); i.classList.add('mockRowI'); i.style.marginLeft = '6px'; i.style.verticalAlign = 'middle'; nm.insertBefore(i, nm.childNodes[1] || null); }));
@@ -156,6 +180,61 @@ async function sheet(b) {
   await headWin('Weapons you own', Object.entries(facts.windows).map(([nm, w]) => [nm, w.split('\n').slice(1).join('\n').trim()]));
   await view(p, 'd-window'); await closeWin(p);
   delete facts.formulaWindow;
+
+  // ---- B with longer, more complex weapons (the owner's question, 18 December) ----
+  // Five weapons from the sheet's own list chosen by measurement (probe-long.json: the longest lines are Heavy and Chain
+  // Weapons; the Lance has the longest rule; the Blowgun has no damage dice; a bow carries an arrow and a range), plus a
+  // weapon of your own with a long name, and the Wakizashi equipped as well as the Katana.
+  facts.longAdded = await p.evaluate(async names => { const T = window.__L5R_TEST__; const s = document.getElementById('weaponQuickAdd'); const got = [];
+    for (const nm of names) { const o = [...s.options].find(o => o.textContent.trim().startsWith(nm + ' (')); if (!o) continue; s.value = o.value; s.dispatchEvent(new Event('change', {bubbles: true})); got.push(nm); await new Promise(r => setTimeout(r, 120)); }
+    const card = document.getElementById('weaponsDetails'); card.style.display = ''; card.open = true;
+    document.getElementById('addWeapon').click(); await new Promise(r => setTimeout(r, 200));
+    const tr = [...document.querySelectorAll('#weaponsBody tr')].pop();
+    const set = (sel, v, ev) => { const e = tr.querySelector(sel); e.value = v; e.dispatchEvent(new Event(ev || 'input', {bubbles: true})); };
+    set('.wp-name', 'Grandfather’s no-dachi of the Kakita forge', 'change'); set('.wp-skill', 'Kenjutsu', 'change'); set('.wp-roll', '6k3'); set('.wp-dmg', '5k2'); set('.wp-size', 'Large', 'change'); set('.wp-notes', 'Heirloom', 'change');
+    card.open = false; card.style.display = 'none';
+    const wak = [...document.querySelectorAll('#weaponsBody tr')].find(t => t.querySelector('.wp-name').value === 'Wakizashi'); if (wak) T.OE175.equip(wak);
+    T.recalcAll(); await new Promise(r => setTimeout(r, 300)); T.OE175.render(); return got; }, ['Yumi', 'Kusarigama', 'Masakari', 'Blowgun', 'Lance']);
+  await confirmIf(p);
+  await p.evaluate(() => window.__L5R_TEST__.OE175.render());
+  await rowsWithEdit();
+  // Each row as the sheet works it out: its window (Attack and Damage headings, range, the arrow it is loaded with, its
+  // own rule); a weapon of your own has no window figures, so its typed boxes.
+  facts.long = [];
+  const n = await p.evaluate(() => document.querySelectorAll('#weaponsBody tr').length);
+  for (let i = 0; i < n; i++) {
+    const row = await p.evaluate(i => { const tr = document.querySelectorAll('#weaponsBody tr')[i]; document.querySelectorAll('#mockInfoRow').forEach(e => e.removeAttribute('id')); tr.id = 'mockInfoRow';
+      const v = q => { const e = tr.querySelector(q); return e ? (e.value || '') : ''; }; return {name: v('.wp-name'), skill: v('.wp-skill'), roll: v('.wp-roll'), dmg: v('.wp-dmg'), size: v('.wp-size')}; }, i);
+    await p.evaluate(() => { const c = document.getElementById('weaponsDetails'); c.style.display = ''; c.open = true; });
+    await p.locator('#mockInfoRow .wp-info-btn').click(); await wait(250);
+    const w = await p.evaluate(() => document.getElementById('appConfirmMsg').textContent);
+    await p.evaluate(() => { const ok = document.getElementById('appConfirmOk'); if (ok) ok.click(); const c = document.getElementById('weaponsDetails'); c.open = false; c.style.display = 'none'; }); await wait(200);
+    const m = (re) => { const x = w.match(re); return x ? x[1].trim() : ''; };
+    const paras = w.split(/\n\s*\n/).map(x => x.trim()); const d = paras.findIndex(x => x.startsWith('DAMAGE ROLL'));
+    row.attack = m(/ATTACK ROLL — (\S+)/) || row.roll; const dm = m(/DAMAGE ROLL — (\S+)/);
+    row.damage = dm === '—' ? 'flat' : (dm || row.dmg); row.arrow = m(/Loaded with: ([^—\n]+?) —/); row.range = m(/Range: ([^\n]+)/);
+    row.rules = d >= 0 ? paras.slice(d + 1).filter(Boolean) : []; row.linked = d >= 0; facts.long.push(row);
+  }
+  // The lines B draws; a no-break space inside each fact, so a long line wraps between facts, never inside one.
+  const NB = ' ', fact = s => s.replace(/ /g, NB);
+  const one = r => [r.skill, 'Attack ' + r.attack, 'Damage ' + r.damage + (r.arrow ? ' (' + r.arrow + ')' : ''), r.range ? 'Range ' + r.range : '', r.size].filter(Boolean).map(fact).join(' · ');
+  const twoA = r => [r.skill, r.size, r.range ? 'Range ' + r.range : ''].filter(Boolean).map(fact).join(' · ');
+  const twoB = r => ['Attack ' + r.attack, 'Damage ' + r.damage + (r.arrow ? ' (' + r.arrow + ')' : '')].map(fact).join(' · ');
+  facts.longLines = facts.long.map(r => ({name: r.name, one: one(r).replace(/ /g, ' '), two: [twoA(r), twoB(r)].map(x => x.replace(/ /g, ' '))}));
+  const draw = (mode) => p.evaluate(([mode, lines]) => { document.querySelectorAll('.mockLine2').forEach(e => e.remove());
+    document.querySelectorAll('#oe175Owned .oe175-own').forEach(row => { const name = row.querySelector('.oe175-nm').firstChild.textContent.trim(); const L = lines.find(x => x.name === name);
+      const sm = [...row.querySelectorAll('small')].find(e => e.textContent.includes('·') || e.dataset.mockWas !== undefined); if (!L || !sm) return;
+      if (sm.dataset.mockWas === undefined) sm.dataset.mockWas = sm.textContent;
+      if (mode === 'one') sm.textContent = L.one; else { sm.textContent = L.twoA; const b = sm.cloneNode(false); b.className = 'mockLine2'; b.removeAttribute('data-mock-was'); b.textContent = L.twoB; b.style.display = 'block'; sm.style.display = 'block'; sm.after(b); } }); },
+    [mode, facts.long.map(r => ({name: r.name, one: one(r), twoA: twoA(r), twoB: twoB(r)}))]);
+  for (const [mode, w] of [['one', 390], ['one', 360], ['two', 390], ['two', 360]]) {
+    await draw(mode); await shotPage(p, `bl-${mode}-${w}`, ['#oe175Owned'], 6, w);
+  }
+  facts.longRows = await p.evaluate(() => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(r => r.textContent.replace(/\s+/g, ' ').trim()));
+  await headWin('Weapons you own', facts.long.filter(r => r.rules.length).map(r => [r.name, r.rules.join('\n')]));
+  await view(p, 'bl-window');
+  facts.longWindowHeight = await p.evaluate(() => { const b = document.getElementById('stanceInfoBody'); return b ? {scroll: b.scrollHeight, client: b.clientHeight} : null; });
+  await closeWin(p);
   facts.sheetErrors = p.errors; facts.dialogs = p.dialogs;
   await c.close();
 }

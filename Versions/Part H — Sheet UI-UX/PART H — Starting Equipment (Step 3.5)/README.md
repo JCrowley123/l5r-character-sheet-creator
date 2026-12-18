@@ -150,6 +150,21 @@ Board: https://claude.ai/artifact/LAJTsqLgrHyBWibJCtHk81 (artifact `9b2a1735-c73
 `mockups/step35-r3-board.html`, 1 card, 10 pictures from the 18a build (`451c53e4`) at 390 x 844; light checks pass on
 phone and laptop, light and dark (`qa/mockup-r3/board-checks.json`).
 
+**Card 2, added 18 December** (board version `1797607307-c322`; no answers had been saved, so none were lost). The owner
+liked B and asked how it looks with longer, more complex weapons, and why B is recommended. Measured first
+(`qa/mockup-r3/probe-long.json`, every one of the sheet's 48 weapons added to Kakita Aiko and read as the sheet works
+it out): the longest B line is 48 characters (Heavy and Chain Weapons); bows carry the arrow they are loaded with and a
+range; the Blowgun has no damage dice (its damage box shows only "auto"; its window says "Flat DR — no Trait is
+added"), so B must take Damage from the sheet's working, not the box, and shows "Damage flat"; the Lance has the
+longest rule (221 characters). Pictured with nine weapons (Katana main hand, Wakizashi off hand, Naginata, Yumi,
+Kusarigama, Masakari, Blowgun, Lance, a no-dachi of her own with a long name) at 390 and 360 wide, each fact kept whole
+with no-break spaces. Card 2 asks: one line, as Armour you own already shows its numbers (recommended: one pattern for
+both lists), or two lines (Skill, size and range; then Attack and Damage). Card 1 gained the reasons for B: the play
+numbers on the row with nothing to open (remind, not remember); one i per card (the owner's rule), which removes the
+clutter; it matches Armour you own; nothing lost (the roll preview shows the working; the heading's i the rules).
+Against, shown: with nine weapons the heading's window scrolls. Noticed, not proposed: Armour you own's line can break
+inside a fact on a phone ("Athletics / and Stealth TN +5").
+
 ## The options weighed (the owner's choices, with the others kept)
 
 The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options
