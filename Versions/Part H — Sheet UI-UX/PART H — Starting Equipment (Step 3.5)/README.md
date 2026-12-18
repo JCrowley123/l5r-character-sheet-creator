@@ -112,6 +112,22 @@ Units proposed (each removable on its own; 18.15 last, as it needs 18.11 and 18.
 (about 8 points), 18.12 A weapon of your own (4), 18.13 The i on each weapon (2), 18.14 Edit on each weapon (6), 18.15 One
 weapons list (5): **about 25 points (18–34)**. Nothing is built until the owner answers.
 
+### Round 2 answered (saved 17 December 2026, read 18 December)
+
+The answers are in `qa/mockup-r2/answers.json` (from the board's `answers` collection).
+
+| # | Card | Answer |
+|---|---|---|
+| 1 | One weapons list; the Weapons card leaves the screen | Approve |
+| 2 | + Add Weapon's window | Search and a Skill list (recommended). Not chosen: one grouped list with no search (fewer controls, but a long list to scroll with no way to type a name) |
+| 3 | Something else… adds a weapon of your own | Approve |
+| 4 | An i beside each weapon | **Change it.** The owner: "the "i" beside each name looks a bit cluttered when you have multiple weapons with multiple tool tips is there an alternative?" |
+| 5 | Edit on each weapon | Edit on each weapon, as armour has (recommended). Not chosen: Edit inside the i window (one control fewer per row, but changing a weapon hidden behind its information) |
+| 6 | Order | Weapons first, as 18b (recommended); the outfit's Advantages (18.8 to 18.10) become 18c. Not chosen: the Advantages first, with the weapons list as 18c |
+
+So units 18.11, 18.12, 18.14 and 18.15 stand as proposed. Unit 18.13 (the i on each weapon) waits for an alternative
+the owner chooses: a one-card board of options comes first. Nothing is built yet.
+
 ## The options weighed (the owner's choices, with the others kept)
 
 The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options

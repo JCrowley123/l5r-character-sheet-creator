@@ -1,0 +1,56 @@
+{
+ "board": "step3.5-weapons",
+ "round": 2,
+ "artifact": "3ffe325b-9c8d-43aa-b57f-5832649334bf",
+ "read_utc": "2026-12-18",
+ "answers": [
+  {
+   "card": 1,
+   "id": "one-list",
+   "title": "Weapons you own becomes the one weapons list; the Weapons card leaves the screen",
+   "answer": "Approve",
+   "note": "",
+   "saved_utc": "2026-12-17T14:24:57Z"
+  },
+  {
+   "card": 2,
+   "id": "add-window",
+   "title": "+ Add Weapon opens a window: search by name, or pick a Skill",
+   "answer": "Search and a Skill list (recommended)",
+   "note": "",
+   "saved_utc": "2026-12-17T14:25:29Z"
+  },
+  {
+   "card": 3,
+   "id": "add-own",
+   "title": "Something else… adds a weapon of your own",
+   "answer": "Approve",
+   "note": "",
+   "saved_utc": "2026-12-17T14:25:42Z"
+  },
+  {
+   "card": 4,
+   "id": "info-i",
+   "title": "An i beside each weapon in Weapons you own",
+   "answer": "Change it",
+   "note": "the \"i\" beside each name looks a bit cluttered when you have multiple weapons with multiple tool tips is there an alternative?",
+   "saved_utc": "2026-12-17T14:26:58Z"
+  },
+  {
+   "card": 5,
+   "id": "edit",
+   "title": "Edit on each weapon, for what the Weapons card changed",
+   "answer": "Edit on each weapon, as armour has (recommended)",
+   "note": "",
+   "saved_utc": "2026-12-17T14:27:10Z"
+  },
+  {
+   "card": 6,
+   "id": "order",
+   "title": "Build the weapons list before or after the outfit's Advantages",
+   "answer": "Weapons first, as 18b (recommended)",
+   "note": "",
+   "saved_utc": "2026-12-17T14:27:30Z"
+  }
+ ]
+}
