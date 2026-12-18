@@ -1,0 +1,16 @@
+dry-run exit 0
+removal trial exit 0
+removed 6 build 451c53e4 18282670 True
+PASS combat-i-end-harness.cjs [8, 8]
+PASS owned-equipped-harness.cjs [21, 21]
+PASS armour-type-harness.cjs [16, 16]
+PASS screen-hints-harness.js [13, 13]
+PASS button-names-harness.js [35, 35]
+PASS skill-trait-choice-harness.js [18, 18]
+PASS printed-weapon-columns-harness.js [17, 17]
+OLDER ON 18a: ALL PASSED
+older exit 0
+registry trial exit 0
+Ran 11 tests in 1021.037s
+
+OK

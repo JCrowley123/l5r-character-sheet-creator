@@ -1,0 +1,212 @@
+{
+  "checked_utc": "2026-12-18T22:31:05.420728+00:00",
+  "cases": [
+    {
+      "id": "18.11:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "AW1811-EACH-WEAPON-SAYS",
+        "AW1811-EVERY-WEAPON-IN-ORDER",
+        "AW1811-INSTALLED",
+        "AW1811-OPENS-WINDOW",
+        "AW1811-SKILL-LIST",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        1,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.12:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OW1812-AT-THE-FOOT",
+        "OW1812-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.13:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "WF1813-A-BOW",
+        "WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW",
+        "WF1813-EACH-FACT-KEPT-WHOLE",
+        "WF1813-FOLLOWS-THE-SHEET",
+        "WF1813-INSTALLED",
+        "WF1813-NARROW-COLUMN",
+        "WF1813-NO-DAMAGE-DICE",
+        "WF1813-OWN-RULES-AFTER-THE-SUMS",
+        "WF1813-YOUR-OWN-AS-TYPED"
+      ],
+      "counts": [
+        5,
+        14
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.14:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "EW1814-BUTTONS-UNDER-THE-NAME",
+        "EW1814-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.15:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "WL1815-I-ON-WEAPONS-YOU-OWN",
+        "WL1815-I-ON-WEAPONS-YOU-OWN-LAPTOP",
+        "WL1815-INSTALLED",
+        "WL1815-ONE-LIST-ON-SCREEN",
+        "WL1815-ONE-LIST-ON-SCREEN-LAPTOP",
+        "WL1815-REMOVE-SAYS-ONE-LIST",
+        "WL1815-WINDOW-SAYS-ONE-LIST"
+      ],
+      "counts": [
+        4,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.16:baseline",
+      "expected_failures": [],
+      "actual_failures": [
+        "BB1816-ARMOUR-FACTS-WHOLE",
+        "BB1816-ARMOUR-REDRAWN",
+        "BB1816-INSTALLED",
+        "BB1816-IPAD-BUTTONS-BESIDE",
+        "BB1816-LAPTOP-BUTTONS-BESIDE",
+        "BB1816-LAPTOP-BUTTONS-IN-COLUMNS"
+      ],
+      "counts": [
+        4,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.11:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "AW1811-EACH-WEAPON-SAYS",
+        "AW1811-EVERY-WEAPON-IN-ORDER",
+        "AW1811-INSTALLED",
+        "AW1811-OPENS-WINDOW",
+        "AW1811-SKILL-LIST",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        1,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.12:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OW1812-AT-THE-FOOT",
+        "OW1812-INSTALLED"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.13:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "WF1813-A-BOW",
+        "WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW",
+        "WF1813-EACH-FACT-KEPT-WHOLE",
+        "WF1813-FOLLOWS-THE-SHEET",
+        "WF1813-INSTALLED",
+        "WF1813-NARROW-COLUMN",
+        "WF1813-NO-DAMAGE-DICE",
+        "WF1813-OWN-RULES-AFTER-THE-SUMS",
+        "WF1813-YOUR-OWN-AS-TYPED"
+      ],
+      "counts": [
+        5,
+        14
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.14:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "EW1814-BUTTONS-UNDER-THE-NAME",
+        "EW1814-INSTALLED",
+        "EXPECTED-IDS",
+        "HARNESS-ERROR"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.15:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "WL1815-I-ON-WEAPONS-YOU-OWN",
+        "WL1815-I-ON-WEAPONS-YOU-OWN-LAPTOP",
+        "WL1815-INSTALLED",
+        "WL1815-ONE-LIST-ON-SCREEN",
+        "WL1815-ONE-LIST-ON-SCREEN-LAPTOP",
+        "WL1815-REMOVE-SAYS-ONE-LIST",
+        "WL1815-WINDOW-SAYS-ONE-LIST"
+      ],
+      "counts": [
+        4,
+        11
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.16:disabled",
+      "expected_failures": [],
+      "actual_failures": [
+        "BB1816-ARMOUR-FACTS-WHOLE",
+        "BB1816-ARMOUR-REDRAWN",
+        "BB1816-INSTALLED",
+        "BB1816-IPAD-BUTTONS-BESIDE",
+        "BB1816-LAPTOP-BUTTONS-BESIDE",
+        "BB1816-LAPTOP-BUTTONS-IN-COLUMNS"
+      ],
+      "counts": [
+        4,
+        10
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": false
+}

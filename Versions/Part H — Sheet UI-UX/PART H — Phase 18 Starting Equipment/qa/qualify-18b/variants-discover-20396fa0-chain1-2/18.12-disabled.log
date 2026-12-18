@@ -1,0 +1,11 @@
+Phase 18 (Part H) 18.12: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-93bcwseb\index.html 6e02698beb02c992569a55151e515a23f553325e7d43108c9687064cd2104573 18328031
+FAIL OW1812-INSTALLED
+FAIL OW1812-AT-THE-FOOT {"foot":{"cls":"ghost ar177-choice aw1811-choice","text":"Unarmed","sub":"Jiujutsu · Small · 0k1"},"footNone":["aw1811-none"]}
+FAIL HARNESS-ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#aw1811Win .ow1812-other')[22m
+
+    at SECTIONS.18.12 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:498:47)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:760:9)
+FAIL EXPECTED-IDS {"missing":["OW1812-FORM","OW1812-NEEDS-A-NAME","OW1812-NAME-MESSAGE-STANDS-OUT","OW1812-NOTES-GROWS","OW1812-ADDS-OWNED-NOT-EQUIPPED","OW1812-ROLLS-WHAT-YOU-GAVE","OW1812-SAVED-AND-OPENED","OW1812-NO-ERRORS"],"extra":[],"count":2,"want":10}
+0/3 checks passed

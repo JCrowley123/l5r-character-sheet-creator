@@ -1,0 +1,72 @@
+{
+  "18.11": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 11 [PART H PHASE 18.12 +10] // Hooks: AW1811.extras (unit 18.11's list), makeWeaponRow and refreshAllWeaponRows (the Weapons",
+      ">>NOT 13 [PART H PHASE 18.12 +12] // DEPENDS ON unit 18.11 (AW1811), and on unit 17.5 (OE175) through it. Its window is unit 17.7'",
+      ">>NOT 20 [PART H PHASE 18.12 +19] return OWN_WEAPON_ENABLED === true && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed",
+      ">>NOT 79 [PART H PHASE 18.12 +78] AW1811.groups().forEach(function(g){ const o = el('option', '', g.skill); o.value = g.skill; ski",
+      ">>NOT 105 [PART H PHASE 18.12 +104] AW1811.extras.push(function(list){",
+      ">>NOT 13 [PART H PHASE 18.15 +12] // DEPENDS ON units 18.11 (AW1811) and 18.14 (EW1814): without a way to add and change weapons i",
+      ">>NOT 22 [PART H PHASE 18.15 +21] !!OE175.owned && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed === true &&"
+    ],
+    "also": [
+      "ADD_WEAPON_WINDOW_ENABLED",
+      "AW1811",
+      "aw1811-on",
+      "aw1811Win"
+    ]
+  },
+  "18.12": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "OWN_WEAPON_ENABLED",
+      "OW1812",
+      "ow1812-on",
+      "ow1812Win"
+    ]
+  },
+  "18.13": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "WEAPON_FACTS_ENABLED",
+      "WF1813",
+      "wf1813-on",
+      "wf1813Rules"
+    ]
+  },
+  "18.14": {
+    "exit": 1,
+    "outside": [
+      ">>NOT 13 [PART H PHASE 18.15 +12] // DEPENDS ON units 18.11 (AW1811) and 18.14 (EW1814): without a way to add and change weapons i",
+      ">>NOT 23 [PART H PHASE 18.15 +22] typeof EW1814 === 'object' && !!EW1814 && EW1814.installed === true && !!document.getElementById"
+    ],
+    "also": [
+      "EDIT_WEAPON_ENABLED",
+      "EW1814",
+      "ew1814-on",
+      "ew1814Win"
+    ]
+  },
+  "18.15": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "ONE_WEAPON_LIST_ENABLED",
+      "WL1815",
+      "wl1815-on",
+      "wl1815-head"
+    ]
+  },
+  "18.16": {
+    "exit": 0,
+    "outside": [],
+    "also": [
+      "BUTTONS_BESIDE_ENABLED",
+      "BB1816",
+      "bb1816-on"
+    ]
+  }
+}

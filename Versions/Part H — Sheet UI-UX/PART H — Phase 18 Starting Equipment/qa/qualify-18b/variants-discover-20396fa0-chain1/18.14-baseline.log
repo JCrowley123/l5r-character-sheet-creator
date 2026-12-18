@@ -1,0 +1,12 @@
+Phase 18 (Part H) 18.14: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-u83huwiv\index.html 45ca7ead6370cd28f4ba1421b269427743d932b1de849f75529ab49a76d2af0a 18306063
+FAIL EW1814-INSTALLED
+FAIL EW1814-BUTTONS-UNDER-THE-NAME [{"cls":"oe175-own oe175-on","line":"ghost oe175-btn","btns":[],"loose":2},{"cls":"oe175-own","line":"ghost oe175-btn","btns":[],"loose":2}]
+FAIL HARNESS-ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#oe175Owned .oe175-list > .oe175-own').first().locator('.ew1814-btns button').first()[22m
+
+    at edit (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:609:131)
+    at SECTIONS.18.14 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:613:9)
+
+FAIL EXPECTED-IDS {"missing":["EW1814-FORM","EW1814-NOTES-SHOWS-ALL","EW1814-NOTHING-CHANGED-NOTHING-MOVES","EW1814-NOTES-ONE-LINE-AND-SHRINKS","EW1814-TYPED-IS-USED","EW1814-EMPTY-IS-WORKED-OUT","EW1814-RENAMED-STAYS-THE-WEAPON","EW1814-A-LIST-NAME-IS-THAT-WEAPON","EW1814-YOUR-OWN-WEAPON","EW1814-REMOVE-ASKS-FIRST","EW1814-SAVED-AND-OPENED","EW1814-NO-ERRORS"],"extra":[],"count":2,"want":14}
+0/3 checks passed

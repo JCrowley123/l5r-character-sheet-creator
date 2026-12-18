@@ -1,0 +1,12 @@
+Phase 18 (Part H) 18.16: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-y7k9qbhj\index.html 44310b7cb978e4e95ee50bccb60bf118fc55af04e7ad5287f19d70f98972ff5d 18322739
+FAIL BB1816-INSTALLED
+PASS BB1816-PHONE-BUTTONS-UNDER
+FAIL BB1816-ARMOUR-FACTS-WHOLE {"facts":{"cls":"","pieces":[],"text":"Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5"},"lines":["Light armour · +5 Armor TN · Reduction 3 · Athletics","and Stealth TN +5"]}
+FAIL BB1816-ARMOUR-REDRAWN {"badge":"Worn","n":0}
+PASS BB1816-NO-ERRORS-PHONE
+FAIL BB1816-LAPTOP-BUTTONS-BESIDE [{"list":"weapons","name":"Katana","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",1031,59],["Unequip",1098,87],["Remove",1193,81]]},{"list":"weapons","name":"Wakizashi","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",1050,59],["Equip",1116,69],["Remove",1193,81]]},{"list":"weapons","name":"Yumi","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",
+FAIL BB1816-LAPTOP-BUTTONS-IN-COLUMNS {"cols":[3,3,1],"widths":[59,87,81,69,65],"rows":[{"list":"weapons","name":"Katana","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",1031,59],["Unequip",1098,87],["Remove",1193,81]]},{"list":"weapons","name":"Wakizashi","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",1050,59],["Equip",1116,69],["Remove",1193,81]]},{"list":"weapons","name":"Yumi","h":110,"beside":
+PASS BB1816-NO-ERRORS-LAPTOP
+FAIL BB1816-IPAD-BUTTONS-BESIDE [{"list":"weapons","name":"Katana","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",469,59],["Unequip",536,87],["Remove",631,81]]},{"list":"weapons","name":"Wakizashi","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",488,59],["Equip",554,69],["Remove",631,81]]},{"list":"weapons","name":"Yumi","h":110,"beside":false,"under":true,"inside":true,"btns":[["Edit",488,59
+PASS BB1816-NO-ERRORS-IPAD
+4/10 checks passed

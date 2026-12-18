@@ -36,7 +36,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   rehearsed on the builds by `qa/build/rehearse-18b-r1.cjs` (no defect; with the armour worn, "Take off" is 89 px against
   88, so that row's buttons sit 1 px left on the laptop, too small to see). **Re-check DONE 18 December**: 31 of 38 Pass, no
   Fail, 7 Not run (the five one-device rows and the optional check 19), no comments; **Accept for 18.12, 18.13, 18.14
-  and 18.16**. Release 18b is ready to qualify, on the owner's word.
+  and 18.16**. **Qualification STARTED 18 December** on the owner's word ("Yes, qualify 18b"; `qa/qualify-18b`,
+  candidate `20396fa0`, 8,532 checks in 275 files; restored 18a 8,384 in 267).
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -336,8 +337,9 @@ Measured: 17.5's harness 21/21 and 17.7's 16/16 on `20396fa0`, on 18b without 18
    `DEVICE-CHECKS-18B.md`): Revise 18.13 and 18.14; four changes to put on a revision board. Board answered 18
    December, all four as recommended; revisions BUILT the same day (18.12, 18.13, 18.14 revised; new unit 18.16). Next,
    on the owner's word: a device re-check of 18.12, 18.13, 18.14 and 18.16, then qualification and going live. Re-check
-   DONE 18 December (`DEVICE-CHECKS-18B-REVISION-1.md`): all four accepted, 31 of 38 Pass, no Fail. Next, on the
-   owner's word: qualify release 18b, then go live.
+   DONE 18 December (`DEVICE-CHECKS-18B-REVISION-1.md`): all four accepted, 31 of 38 Pass, no Fail. Qualification
+   STARTED 18 December 2026 ("Yes, qualify 18b"; `qa/qualify-18b`): every pre-launch check passed, chain 1
+   launched. Going live is a separate word from the owner.
 
 ## Production (release 18a)
 
