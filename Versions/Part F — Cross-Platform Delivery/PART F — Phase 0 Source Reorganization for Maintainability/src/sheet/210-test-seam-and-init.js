@@ -1226,15 +1226,6 @@
   // PART H PHASE 18.13 BEGIN weapon-facts-seam
   if(typeof WF1813 === 'object' && WF1813) Object.assign(window.__L5R_TEST__, {WF1813, WEAPON_FACTS_ENABLED});
   // END WF1813 weapon-facts-seam
-  // PART H PHASE 18.14 BEGIN edit-weapon-seam
-  if(typeof EW1814 === 'object' && EW1814) Object.assign(window.__L5R_TEST__, {EW1814, EDIT_WEAPON_ENABLED});
-  // END EW1814 edit-weapon-seam
-  // PART H PHASE 18.15 BEGIN one-weapon-list-seam
-  if(typeof WL1815 === 'object' && WL1815) Object.assign(window.__L5R_TEST__, {WL1815, ONE_WEAPON_LIST_ENABLED});
-  // END WL1815 one-weapon-list-seam
-  // PART H PHASE 18.16 BEGIN buttons-beside-seam
-  if(typeof BB1816 === 'object' && BB1816) Object.assign(window.__L5R_TEST__, {BB1816, BUTTONS_BESIDE_ENABLED});
-  // END BB1816 buttons-beside-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();
