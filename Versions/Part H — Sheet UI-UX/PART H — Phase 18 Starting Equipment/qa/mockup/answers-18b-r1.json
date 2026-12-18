@@ -1,0 +1,36 @@
+{
+ "read_utc": "2026-12-18",
+ "artifact": "2a744718-6264-4157-9777-fed4b1f11dd7",
+ "collection": "answers",
+ "note": null,
+ "answers": [
+  {
+   "id": "need",
+   "choice": "approve",
+   "word": "Approve, as drawn",
+   "note": "",
+   "updated": "2026-12-18T19:31:16.530Z"
+  },
+  {
+   "id": "whole",
+   "choice": "both",
+   "word": "Both lists",
+   "note": "",
+   "updated": "2026-12-18T19:32:08.867Z"
+  },
+  {
+   "id": "notes",
+   "choice": "approve",
+   "word": "Approve",
+   "note": "",
+   "updated": "2026-12-18T19:32:19.144Z"
+  },
+  {
+   "id": "beside",
+   "choice": "both",
+   "word": "Wider screens, both lists",
+   "note": "",
+   "updated": "2026-12-18T19:32:39.229Z"
+  }
+ ]
+}

@@ -23,7 +23,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   (the Yumi's ")" broke off its fact in 18.13's narrow column beside the buttons), check 14 left blank with a question;
   Accept 18.11, 18.12, 18.15; Revise 18.13, 18.14; comments on checks 7 and 16, and in the chat (Edit, Equip and Remove
   beside the name on wide screens, weapons and armour). Revision board made 18 December on the owner's word ("Yes,
-  make the board"): https://claude.ai/artifact/6F4XPA3H53SuB5vAqbyCS2, four cards; waiting for the answers.
+  make the board"): https://claude.ai/artifact/6F4XPA3H53SuB5vAqbyCS2, four cards; ANSWERED 18 December, all four as
+  recommended (below). Next, on the owner's word: build the revisions, then a device re-check of the changed units.
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -182,6 +183,20 @@ rows 110 → 55 px, Weapons you own 437 → 273 px, Armour you own 205 → 150 p
 the facts keep 366 px beside the buttons at 768. Size: cards 1 to 3 about 1 point each, card 4 about 3; about 6 in all.
 Noticed, not proposed: check 14's pictures are what it expected (a pass); the Weapons card's own Notes box also cuts
 its note, but from 18.15 that card is not on screen; Edit with Name emptied keeps the old name, with no message.
+
+**Answers, 18 December 2026** (saved 19:31 to 19:32 UTC; read from the board's `answers` collection, kept in
+`qa/mockup/answers-18b-r1.json`; no notes, no general note): all four as recommended.
+
+| Card | Answer | Not chosen, and its case as the board put it |
+|---|---|---|
+| 1 "Give it a name." easier to see | **Approve, as drawn**: centred above Save, 15 px, semibold, the wizard's error maroon | Also outline the Name box (points at the box; one more red thing in a small window) |
+| 2 A fact never splits across two lines | **Both lists**: weapons in 18.13, Armour you own's line in the new unit 18.16 | Weapons only (armour's line keeps splitting "Athletics" / "and Stealth TN +5" on the iPhone) |
+| 3 Notes shows the whole note | **Approve**: a box that wraps and grows, in Edit and in Something else…'s form | — |
+| 4 Edit, Equip and Remove beside the name | **Wider screens, both lists**: from 768 px, one button width (88 px); the iPhone keeps them under | Weapons only (the two lists stop matching) |
+
+So the revisions are: 18.12 (the message), 18.13 (facts whole in a narrow column), 18.14 (Notes, and 18.12's form's
+Notes), and a new unit **18.16** (Armour you own's facts whole; the buttons beside the name from 768 px, both lists),
+about 6 points. Building waits for the owner's word.
 
 Files: `qa/mockup/cards-18b-r1.cjs` (pictures and measurements), `qa/mockup/build_board_18b_r1.py` (asserts every claim
 before drawing; step 3.5 round 3's builder), `qa/mockup/board-template.html`, `check-board.cjs`, `run.sh` (copied from
