@@ -19,7 +19,10 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   (`451c53e4`) to 17b's (`bc6fff00`). Older checks 8,457/8,457 on the final build, after ten checks in six older
   harnesses were made conditional on 18.13 to 18.15 ("Older checks" below). Device round STARTED 18 December on the
   owner's word ("Yes, start the round"): five previews, checklist Doc https://claude.ai/artifact/BpQsagBCR8GDsigwTaHcnF
-  (24 checks, mirrored in `DEVICE-CHECKS-18B.md`).
+  (24 checks, mirrored in `DEVICE-CHECKS-18B.md`). Round DONE 18 December: 44 of 48 Pass, check 13 Fail on the iPhone
+  (the Yumi's ")" broke off its fact in 18.13's narrow column beside the buttons), check 14 left blank with a question;
+  Accept 18.11, 18.12, 18.15; Revise 18.13, 18.14; comments on checks 7 and 16, and in the chat (Edit, Equip and Remove
+  beside the name on wide screens, weapons and armour). Next: the revision board, on the owner's word.
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -215,7 +218,8 @@ before. None is relaxed. Measured: each of the six harnesses passes in full on t
    defect found); the five preview branches `claude/p18-11` to `claude/p18-15` were made from `333539ac` (each build
    checked against `stages.json`) and pushed (`previews.py --only 18.11,…,18.15`, then `--push`); checklist Doc
    https://claude.ai/artifact/BpQsagBCR8GDsigwTaHcnF, 24 checks, mirrored in `DEVICE-CHECKS-18B.md`; test character
-   `qa/device/P18b Kakita Aiko (made on release 18a).json`.
+   `qa/device/P18b Kakita Aiko (made on release 18a).json`. Round DONE 18 December 2026 (result in
+   `DEVICE-CHECKS-18B.md`): Revise 18.13 and 18.14; four changes to put on a revision board.
 
 ## Production (release 18a)
 
