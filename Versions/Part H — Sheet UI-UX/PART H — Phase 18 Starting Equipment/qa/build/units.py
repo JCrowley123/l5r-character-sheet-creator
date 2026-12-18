@@ -70,6 +70,21 @@ unit(id='18.6', folder='18.6 — Sort My Outfit', tag='SO186', switch='SORT_OUTF
 unit(id='18.7', folder='18.7 — Ruined City Survivor Follows the Outfit', tag='RS187', switch='SURVIVOR_OUTFIT_ENABLED', short='survivor-outfit',
      js=J + '07-feat-survivor-outfit.js', css=None,
      note='Ruined City Survivor marks outfit lines missing wherever they went', release='18a')
+unit(id='18.11', folder='18.11 — The Add Weapon Window', tag='AW1811', switch='ADD_WEAPON_WINDOW_ENABLED', short='add-weapon-window',
+     js=J + '11-feat-add-weapon-window.js', css='src/css/1217-add-weapon-window.css',
+     note='+ Add Weapon opens a window: Search, a Skill list, then the weapons', release='18b')
+unit(id='18.12', folder='18.12 — A Weapon of Your Own', tag='OW1812', switch='OWN_WEAPON_ENABLED', short='own-weapon',
+     js=J + '12-feat-own-weapon.js', css=None,
+     note="Something else... at the foot of the Add weapon window: a weapon of your own", release='18b')
+unit(id='18.13', folder="18.13 — Each Weapon's Facts on Its Row", tag='WF1813', switch='WEAPON_FACTS_ENABLED', short='weapon-facts',
+     js=J + '13-feat-weapon-facts.js', css='src/css/1218-weapon-facts.css',
+     note="each weapon's Attack, Damage, range and size on its row; its own rule in the Attack and Damage window", release='18b')
+unit(id='18.14', folder='18.14 — Edit on Each Weapon', tag='EW1814', switch='EDIT_WEAPON_ENABLED', short='edit-weapon',
+     js=J + '14-feat-edit-weapon.js', css=None,
+     note='Edit on each weapon, as armour has', release='18b')
+unit(id='18.15', folder='18.15 — One Weapons List', tag='WL1815', switch='ONE_WEAPON_LIST_ENABLED', short='one-weapon-list',
+     js=J + '15-feat-one-weapon-list.js', css='src/css/1219-one-weapon-list.css',
+     note='one weapons list on screen: the Weapons card is not drawn, its i moves to Weapons you own', release='18b')
 
 
 def by_id(uid):

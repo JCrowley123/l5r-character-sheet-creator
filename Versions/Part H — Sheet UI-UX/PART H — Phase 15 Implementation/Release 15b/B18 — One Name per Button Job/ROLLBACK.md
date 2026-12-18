@@ -91,3 +91,11 @@ Found by a discovery run of all 213 harnesses of the live suite on B18's build, 
 ## Later units' harnesses with this unit removed (29 November 2026)
 
 B18.1's, B18.2's and B18.3's harnesses found some controls by B18's words or spoken names; the group's qualification pre-run found it (`qa/qualify/pre-run-group-removal.log`, 38/41). They now find them either way, with the same ids and counts, and pass with B18 removed. No later unit depends on B18 itself.
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Unit 18.15 (One Weapons List) does not draw the Weapons card on screen, so its rows' i's (`#weaponsBody .wp-info-btn`)
+are not shown. While it is installed (`WL1815.installed`), `BN-COMBAT-I-PHONE` and `BN-COMBAT-I-DESKTOP` expect each of
+those i's still to be named "<weapon> information" and none to be shown, and count them apart; the Attack & Damage i
+(moved to the Weapons you own heading), the TN i and the Stance i's are checked as before. Without 18.15 both run
+exactly as before. Declared in 18.15's `ROLLBACK.md`.

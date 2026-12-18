@@ -361,7 +361,11 @@ async function phoneSessions(browser, F) {
         stances: Array.from(document.querySelectorAll('#stanceTiles .stance-tile')).map(t => [t.querySelector('.stance-name').textContent, one(t.querySelector('.stance-info-btn'))]),
         // Phase 16 (Part H) unit 16.6 ("One Stance i"), declared in its ROLLBACK.md: while it is installed the five tile
         // i's are not drawn and the Stance heading carries one i, whose window lists every stance.
-        oneStance: !!(window.__L5R_TEST__.SI166 && window.__L5R_TEST__.SI166.installed), heading: one(document.getElementById('si166StanceInfo'))}; });
+        oneStance: !!(window.__L5R_TEST__.SI166 && window.__L5R_TEST__.SI166.installed), heading: one(document.getElementById('si166StanceInfo')),
+        // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: while it is installed the Weapons card is not drawn on
+        // screen, so its rows' i's are not shown (each weapon's facts are on its Weapons you own row, unit 18.13, and its
+        // own rules in the Attack & Damage window); the Attack & Damage i, moved to the Weapons you own heading, still is.
+        oneList: !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed)}; });
     const ring = x => x.shown && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.font === '0px' && x.look.glyph === '"i"' && x.look.border === 'solid';
     // Pressing a stance's i still opens its rules, and the stance stays as it was.
     const stance = got.stances[0];
@@ -373,7 +377,7 @@ async function phoneSessions(browser, F) {
       ? got.stances.every(([n, x]) => x.spoken === n + ' stance information' && !x.shown) && got.heading.spoken === 'Stance information' && ring(got.heading) && opened.title === 'Stances'
       : got.stances.every(([n, x]) => x.spoken === n + ' stance information' && ring(x));
     return [got.tn.spoken === 'TN & Initiative information' && ring(got.tn) && got.attack.spoken === 'Attack & Damage information' && ring(got.attack) &&
-      got.weapons.length > 0 && got.weapons.every(([n, x]) => x.spoken === n + ' information' && ring(x)) && got.stances.length === 5 &&
+      got.weapons.length > 0 && got.weapons.every(([n, x]) => x.spoken === n + ' information' && (got.oneList ? !x.shown : ring(x))) && got.stances.length === 5 &&
       stancesOk && opened.open && opened.stance === before, {got, opened, before}];
   });
   // ---- G14 − and + ----
@@ -615,10 +619,15 @@ async function desktop(browser, F) {
     // one i stands for the five tile i's, which are not drawn: four ring i's, not eight.
     const oneStance = await page.evaluate(() => !!(window.__L5R_TEST__.SI166 && window.__L5R_TEST__.SI166.installed));
     const tilesHidden = await page.evaluate(() => Array.from(document.querySelectorAll('#stanceTiles .stance-info-btn')).every(b => !window.BNH.shown(b)));
+    // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: while it is installed the Weapons card is not drawn on
+    // screen, so its rows' i's are not shown and are counted apart: each is still named, none is drawn.
+    const oneList = await page.evaluate(() => !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed));
+    const rowIs = oneList ? await page.evaluate(() => Array.from(document.querySelectorAll('#weaponsBody .wp-info-btn')).map(b => ({spoken: window.BNH.spoken(b), shown: window.BNH.shown(b)}))) : [];
     const got = await page.evaluate(sel => Array.from(document.querySelectorAll(sel))
       .map(b => ({spoken: window.BNH.spoken(b), look: window.BNH.ringLook(b)})),
-      '#combatTnInfoBtn, #combatAttackInfoBtn, #weaponsBody .wp-info-btn, ' + (oneStance ? '#si166StanceInfo' : '#stanceTiles .stance-info-btn'));
-    return [got.length === (oneStance ? 4 : 8) && (!oneStance || tilesHidden) && got.every(x => / information$/.test(x.spoken) && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.glyph === '"i"'), got];
+      '#combatTnInfoBtn, #combatAttackInfoBtn, ' + (oneList ? '' : '#weaponsBody .wp-info-btn, ') + (oneStance ? '#si166StanceInfo' : '#stanceTiles .stance-info-btn'));
+    return [got.length + rowIs.length === (oneStance ? 4 : 8) && (!oneStance || tilesHidden) && rowIs.every(x => / information$/.test(x.spoken) && !x.shown) &&
+      got.every(x => / information$/.test(x.spoken) && x.look.w === 28 && x.look.h === 28 && x.look.radius === '50%' && x.look.glyph === '"i"'), {got, rowIs}];
   });
   await check('BN-WINDOWS-DESKTOP', async () => {
     await goTo(page, 'Skills');

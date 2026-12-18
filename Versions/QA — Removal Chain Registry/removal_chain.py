@@ -498,6 +498,18 @@ CHAIN: tuple[Release, ...] = (
             fragment="src/sheet/209.9999999999999999999999306-feat-sort-outfit.js"),
     Release("PART H — Phase 18 Starting Equipment/18.7 — Ruined City Survivor Follows the Outfit",
             fragment="src/sheet/209.9999999999999999999999307-feat-survivor-outfit.js"),
+    # Phase 18 (Part H), release 18b (one weapons list): 18.11, 18.13 and 18.14 depend on 17.5 (and 18.11 and 18.14 on
+    # 17.7 for their look); 18.12 on 18.11; 18.15 on 18.11 and 18.14.
+    Release("PART H — Phase 18 Starting Equipment/18.11 — The Add Weapon Window",
+            fragment="src/sheet/209.9999999999999999999999311-feat-add-weapon-window.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.12 — A Weapon of Your Own",
+            fragment="src/sheet/209.9999999999999999999999312-feat-own-weapon.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.13 — Each Weapon's Facts on Its Row",
+            fragment="src/sheet/209.9999999999999999999999313-feat-weapon-facts.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.14 — Edit on Each Weapon",
+            fragment="src/sheet/209.9999999999999999999999314-feat-edit-weapon.js"),
+    Release("PART H — Phase 18 Starting Equipment/18.15 — One Weapons List",
+            fragment="src/sheet/209.9999999999999999999999315-feat-one-weapon-list.js"),
 )
 
 

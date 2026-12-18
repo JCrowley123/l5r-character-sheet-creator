@@ -45,3 +45,10 @@ stylesheet or its BEGIN/END seam block, which the remover deletes. See `qa/owner
 their saved `equipped` flag just after this harness adds its two rows. While 17.6 is installed (`HS176.installed`),
 `PWC-DATA-UNCHANGED`'s data snapshot is taken once that is done, before any print; the print must still change nothing.
 Without 17.6 it runs exactly as before. Declared in 17.6's `ROLLBACK.md`.
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Unit 18.15 (One Weapons List) does not draw the Weapons card on screen (`@media screen` only; the print is unchanged).
+While it is installed (`WL1815.installed`), `PWC-SCREEN-UNCHANGED` expects the table to have no boxes on screen before,
+during and after a print, and still the same across it. Every check on paper runs as before. Without 18.15 it runs
+exactly as before. Declared in 18.15's `ROLLBACK.md`.

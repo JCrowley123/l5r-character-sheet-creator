@@ -44,3 +44,8 @@ It adds the save field noted below and no storage key. Its names: `ARMOUR_TYPE_E
   wraps `typeOf`, `modifiers` and `edit` by property; units 18.3, 18.6 and 18.7 put, take off and remove armour through
   `put`, `takeOff` and `remove`. Each installs nothing without this unit; remove them first (the removal chain registry
   does, newest first).
+- Phase 18 (Part H), release 18b, for their look only: units 18.11 (`AW1811`), 18.12 and 18.14 (`EW1814`) draw their
+  windows with this unit's classes (`ar177-win`, `ar177-field`, `ar177-choice`, `ar177-acts`, `ar177-save`,
+  `ar177-remove`), and 18.14 gives each weapon row `ar177-own` and an `ar177-btns` line. These styles wait for
+  `body.ar177-on`, so without this unit those windows and rows still work, unstyled. Remove them first all the same
+  (the removal chain registry does, newest first).

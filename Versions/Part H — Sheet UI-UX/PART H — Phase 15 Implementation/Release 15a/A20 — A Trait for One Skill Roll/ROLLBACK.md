@@ -36,3 +36,10 @@ With nothing later present, the rebuild is exactly A19: 17,701,397 bytes, SHA-25
 - **The roll pipeline (`rollWithModifiers`) — hard, through its hook block.**
 - **Trait values (`getTraitValueByName`, which Weakness wraps) and the Void Ring (`getRingValueByName`) — read only.**
 - **A19 and every other 15a unit — none.** A19 does not touch the roll preview's pool; nothing depends on this unit.
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Unit 18.15 (One Weapons List) does not draw the Weapons card on screen, so its row's d10 cannot be pressed. While it is
+installed (`WL1815.installed`), `TC-NOT-ON-ATTACK-DESKTOP` attacks with the katana where a player now does, its Attack
+button in the Combat tab's actions (Phase 17 (Part H), unit 17.1); the roll must still offer no Trait choice. Without
+18.15 it runs exactly as before. Declared in 18.15's `ROLLBACK.md`.

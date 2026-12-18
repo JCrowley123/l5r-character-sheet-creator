@@ -10363,6 +10363,57 @@ html body.so186-on .so186-dialog .so186-have{margin:4px 0}
 html body.so186-on .so186-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:1rem}
 /* ============ END PART H PHASE 18.6 SO186 ============ */
 
+/* PART H PHASE 18.11 — Phase 18, unit 18.11: the Add weapon window. The window, its fields and its choices are unit
+   17.7's (ar177-win, ar177-field, ar177-choice); this spaces the list of weapons under the Search and Skill fields and
+   the note when nothing matches. Every rule waits for body.aw1811-on. */
+html body.aw1811-on .aw1811-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+html body.aw1811-on .aw1811-none {
+  margin: 4px 0;
+}
+
+/* PART H PHASE 18.13 — Phase 18, unit 18.13: each weapon's facts on its row. The grey line is unit 17.5's own; this
+   styles the weapons' own rules added to the Attack & Damage window: a small-capitals heading, each weapon's name in
+   bold, its rule as plain text. Every rule waits for body.wf1813-on. */
+html body.wf1813-on .wf1813-rules {
+  margin-top: 14px;
+  white-space: normal;
+}
+html body.wf1813-on .wf1813-head {
+  margin: 0 0 4px;
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+html body.wf1813-on .wf1813-name {
+  margin: 10px 0 2px;
+  font-weight: 600;
+}
+html body.wf1813-on .wf1813-text {
+  margin: 0;
+}
+
+/* PART H PHASE 18.15 — Phase 18, unit 18.15: one weapons list. On screen the Weapons card is not drawn (print keeps
+   it as before), and the Weapons you own heading holds the Attack & Damage i at its right-hand end, as every other
+   card's i sits. Every rule waits for body.wl1815-on. */
+@media screen {
+  html body.wl1815-on #weaponsDetails {
+    display: none;
+  }
+}
+html body.wl1815-on #oe175Owned > .wl1815-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+html body.wl1815-on #oe175Owned > .wl1815-head > #combatAttackInfoBtn {
+  margin-left: auto;
+}
+
 </style>
 <noscript><style>
   body.car-active{ overflow:visible; height:auto; padding:28px 16px 80px; }
@@ -69117,6 +69168,598 @@ return fontkitCache=module.exports;}
   if(SURVIVOR_OUTFIT_ENABLED) RS187.install();
   // ============ END PART H PHASE 18.7 RS187 ============
 
+  // ============ PART H PHASE 18.11 — THE ADD WEAPON WINDOW ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), release 18b, unit 18.11, from the owner's answers to the
+  // round 2 board (17 December 2026, card 2: Search and a Skill list): Weapons you own's + Add Weapon opens a window,
+  // as Armour you own's + Add Armour does: a Search box (any part of the name), a Skill list (All Skills, then each
+  // weapon Skill in the quick add's own order), then the weapons as buttons with their Skill, size and dice. Choosing
+  // one adds it through the Weapons card's own quick add, so it arrives exactly as a weapon added there always has:
+  // owned, not equipped.
+  // Hooks: a capture-phase click on Weapons you own's + Add Weapon (unit 17.5 bound that button to its own function
+  // directly), and OE175.addWeapon by property, for anything else that asks to add a weapon. The window is unit 17.7's
+  // (ar177-win, ar177-field, ar177-choice, styled while 17.7 is installed); this unit's stylesheet only spaces the list.
+  // DEPENDS ON unit 17.5 (OE175) and, for its look, unit 17.7 (Phase 17 (Part H)). Unit 18.12 adds Something else… to
+  // the foot of the list through AW1811.extras.
+  const ADD_WEAPON_WINDOW_ENABLED = true;
+
+  const AW1811 = (function(){
+    const api = {installed: false, extras: [], opened: 0};
+    api.ALL = 'All Skills';
+    api.enabled = function(){
+      return ADD_WEAPON_WINDOW_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed === true &&
+        !!OE175.owned && typeof populateInfoOverlay === 'function' && !!document.getElementById('weaponQuickAdd') &&
+        typeof WEAPON_LIBRARY !== 'undefined' && Array.isArray(WEAPON_LIBRARY) && typeof findWeapon === 'function';
+    };
+    const $ = function(id){ return document.getElementById(id); };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+    // The weapons by Skill, in the quick add's own order (buildWeaponQuickAdd's).
+    api.groups = function(){
+      const order = (typeof WEAPON_SKILL_ORDER !== 'undefined' && Array.isArray(WEAPON_SKILL_ORDER) ? WEAPON_SKILL_ORDER : [])
+        .concat(WEAPON_LIBRARY.map(function(w){ return w.skill; }));
+      const seen = new Set();
+      const out = [];
+      order.forEach(function(skill){
+        if(seen.has(skill)) return;
+        seen.add(skill);
+        const weapons = WEAPON_LIBRARY.filter(function(w){ return w.skill === skill; });
+        if(weapons.length) out.push({skill: skill, weapons: weapons});
+      });
+      return out;
+    };
+    // The dice as the quick add shows them: a bow's Strength and its arrows, else the weapon's own DR.
+    api.dice = function(w){
+      if(w.ammo) return 'Str ' + w.bowStrength + ', ' + w.ammo;
+      return w.damage ? w.damage.roll + 'k' + w.damage.keep : '';
+    };
+    api.sub = function(w){ return [w.skill, w.size, api.dice(w)].filter(Boolean).join(' · '); };
+    // The weapons a Skill and a search leave: any part of the name, case and spacing ignored.
+    api.find = function(skill, search){
+      const q = String(search || '').trim().toLowerCase().replace(/\s+/g, ' ');
+      const out = [];
+      api.groups().forEach(function(g){
+        if(skill && skill !== api.ALL && g.skill !== skill) return;
+        g.weapons.forEach(function(w){ if(!q || w.name.toLowerCase().indexOf(q) >= 0) out.push(w); });
+      });
+      return out;
+    };
+    // Through the Weapons card's own quick add: the row it makes, its status line and its Hand selector, as always.
+    api.add = function(name){
+      const sel = $('weaponQuickAdd');
+      if(!sel || !findWeapon(name)) return false;
+      sel.value = name;
+      sel.dispatchEvent(new Event('change', {bubbles: true}));
+      OE175.render();
+      return true;
+    };
+    api.open = function(skill, search){
+      populateInfoOverlay('Add weapon', 'Weapons you own', 'Choose a weapon to add it to Weapons you own. It starts owned, not equipped.');
+      const body = $('stanceInfoBody');
+      if(!body) return false;
+      const box = el('div', 'ar177-win aw1811-win');
+      box.id = 'aw1811Win';
+      const field = function(label, input){
+        const r = el('label', 'ar177-field');
+        r.appendChild(el('span', '', label));
+        r.appendChild(input);
+        box.appendChild(r);
+        return input;
+      };
+      const q = field('Search', el('input', 'aw1811-search'));
+      q.type = 'search';
+      q.placeholder = 'Weapon name';
+      q.autocomplete = 'off';
+      q.value = search || '';
+      const s = field('Skill', el('select', 'aw1811-skill'));
+      [api.ALL].concat(api.groups().map(function(g){ return g.skill; })).forEach(function(t){
+        const o = el('option', '', t);
+        o.value = t;
+        s.appendChild(o);
+      });
+      s.value = skill || api.ALL;
+      const list = el('div', 'aw1811-list');
+      const draw = function(){
+        list.textContent = '';
+        const found = api.find(s.value, q.value);
+        found.forEach(function(w){
+          const b = el('button', 'ghost ar177-choice aw1811-choice', w.name);
+          b.type = 'button';
+          b.dataset.weapon = w.name;
+          b.appendChild(el('small', '', api.sub(w)));
+          b.addEventListener('click', function(){ close(); api.add(w.name); });
+          list.appendChild(b);
+        });
+        if(!found.length) list.appendChild(el('p', 'oe175-note aw1811-none', 'No weapon in the list matches.'));
+        api.extras.forEach(function(fn){ try { fn(list, {skill: s.value, search: q.value}); } catch(e){ /* another unit's line never breaks the window */ } });
+      };
+      q.addEventListener('input', draw);
+      s.addEventListener('change', draw);
+      draw();
+      box.appendChild(list);
+      body.prepend(box);
+      api.opened++;
+      return true;
+    };
+
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      // Unit 17.5's + Add Weapon calls the function it was built with, so the click is taken before it reaches it.
+      OE175.owned.addEventListener('click', function(e){
+        const b = e.target && e.target.closest ? e.target.closest('.oe175-add') : null;
+        if(!b || !api.installed) return;
+        e.preventDefault();
+        e.stopPropagation();
+        api.open();
+      }, true);
+      api.previousAddWeapon = OE175.addWeapon;
+      OE175.addWeapon = function(){ return api.open(); };
+      document.body.classList.add('aw1811-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(ADD_WEAPON_WINDOW_ENABLED) AW1811.install();
+  // ============ END PART H PHASE 18.11 AW1811 ============
+
+  // ============ PART H PHASE 18.12 — A WEAPON OF YOUR OWN ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), release 18b, unit 18.12, from the owner's answer to the
+  // round 2 board (17 December 2026, card 3): at the foot of the Add weapon window's list, Something else… asks for a
+  // weapon the list does not have: Name, Skill, Attack, Damage, Size and Notes, then Save, as Add armour asks for its
+  // Other armour's own numbers. It is the Weapons card's own kind of row for such a weapon (a row with no library key),
+  // so it rolls what you give it, exactly as a blank row typed in always has, and it starts owned, not equipped.
+  // Hooks: AW1811.extras (unit 18.11's list), makeWeaponRow and refreshAllWeaponRows (the Weapons card's own row
+  // factory, as its + Add Weapon uses it).
+  // DEPENDS ON unit 18.11 (AW1811), and on unit 17.5 (OE175) through it. Its window is unit 17.7's (Phase 17 (Part H)).
+  const OWN_WEAPON_ENABLED = true;
+
+  const OW1812 = (function(){
+    const api = {installed: false};
+    api.SIZES = ['Small', 'Medium', 'Large'];
+    api.enabled = function(){
+      return OWN_WEAPON_ENABLED === true && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed === true &&
+        typeof makeWeaponRow === 'function' && !!document.getElementById('weaponsBody');
+    };
+    const $ = function(id){ return document.getElementById(id); };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+    const clean = function(s){ return String(s == null ? '' : s).trim().replace(/\s+/g, ' '); };
+    // The weapon as a row of the Weapons card with no library key: what is typed is what is rolled.
+    api.put = function(v){
+      const name = clean(v.name);
+      if(!name) return null;
+      const roll = clean(v.attack), dmg = clean(v.damage);
+      const tr = makeWeaponRow({key: '', name: name, skill: clean(v.skill), size: clean(v.size), notes: clean(v.notes),
+        roll: roll, dmg: dmg, manualAttack: !!roll, manualDamage: !!dmg});
+      $('weaponsBody').appendChild(tr);
+      if(typeof refreshAllWeaponRows === 'function') refreshAllWeaponRows();
+      if(typeof recalcAll === 'function') recalcAll();
+      if(typeof OE175 === 'object' && OE175 && OE175.installed) OE175.render();
+      if(typeof setStatus === 'function') setStatus('Added ' + name + '.');
+      return tr;
+    };
+    api.form = function(){
+      if(typeof populateInfoOverlay !== 'function') return false;
+      populateInfoOverlay('Add weapon', 'A weapon of your own', 'A weapon of your own rolls the Attack and Damage you give it, as today.');
+      const body = $('stanceInfoBody');
+      if(!body) return false;
+      const box = el('div', 'ar177-win ow1812-win');
+      box.id = 'ow1812Win';
+      const field = function(label, input){
+        const r = el('label', 'ar177-field');
+        r.appendChild(el('span', '', label));
+        r.appendChild(input);
+        box.appendChild(r);
+        return input;
+      };
+      const text = function(label, cls, ph){ const i = field(label, el('input', cls)); i.type = 'text'; if(ph) i.placeholder = ph; return i; };
+      const name = text('Name', 'ow1812-name', 'Weapon name');
+      const skill = field('Skill', el('select', 'ow1812-skill'));
+      AW1811.groups().forEach(function(g){ const o = el('option', '', g.skill); o.value = g.skill; skill.appendChild(o); });
+      const attack = text('Attack', 'ow1812-attack', 'e.g. 4k3');
+      const damage = text('Damage', 'ow1812-damage', 'e.g. 3k2');
+      const size = field('Size', el('select', 'ow1812-size'));
+      api.SIZES.forEach(function(t){ const o = el('option', '', t); o.value = t; size.appendChild(o); });
+      size.value = 'Medium';
+      const notes = text('Notes', 'ow1812-notes', '');
+      const need = el('p', 'oe175-note ow1812-need', 'Give it a name.');
+      need.hidden = true;
+      box.appendChild(need);
+      const acts = el('div', 'ar177-acts');
+      const ok = el('button', 'ghost ar177-save', 'Save');
+      ok.type = 'button';
+      ok.addEventListener('click', function(){
+        if(!clean(name.value)){ need.hidden = false; name.focus(); return; }
+        close();
+        api.put({name: name.value, skill: skill.value, attack: attack.value, damage: damage.value, size: size.value, notes: notes.value});
+      });
+      acts.appendChild(ok);
+      box.appendChild(acts);
+      body.prepend(box);
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      AW1811.extras.push(function(list){
+        const b = el('button', 'ghost ar177-choice ow1812-other', 'Something else…');
+        b.type = 'button';
+        b.appendChild(el('small', '', 'A weapon of your own: you give its Skill, dice and size'));
+        b.addEventListener('click', function(){ api.form(); });
+        list.appendChild(b);
+      });
+      document.body.classList.add('ow1812-on');
+      api.installed = true;
+      return true;
+    };
+    return api;
+  })();
+
+  if(OWN_WEAPON_ENABLED) OW1812.install();
+  // ============ END PART H PHASE 18.12 OW1812 ============
+
+  // ============ PART H PHASE 18.13 — EACH WEAPON'S FACTS ON ITS ROW ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), release 18b, unit 18.13, from the owner's answers to the
+  // round 3 board (18 December 2026: B, Attack and Damage on the row; one line, as Armour you own shows its numbers).
+  // In place of an i beside each weapon, the grey line under each name in Weapons you own reads
+  //   Skill · Attack 4k3 · Damage 5k2 · Medium
+  // with, for a bow, the arrow it is loaded with ("Damage 4k2 (Willow Leaf)"), for a ranged weapon its range
+  // ("Range 250 ft"), and for a weapon with no damage dice (the Blowgun) "Damage flat". The figures are the ones the
+  // Weapons card's own Attack and Damage boxes hold, which are what its dice roll; a weapon of your own shows what you
+  // typed. Each fact is kept whole (no-break spaces), so a long line wraps between facts, never inside one.
+  // The Attack & Damage window (the i with the sums) also gives each weapon's own rule after them (the Katana's Void,
+  // the Wakizashi's throw), as each weapon's window gives it today.
+  // Hooks, by property: OE175.ownLine (unit 17.5's grey line, also the Hands window's "Also yours"), and
+  // showCombatFormulaInfo (as Phase 16's Armor TN breakdown already rebinds it).
+  // DEPENDS ON unit 17.5 (OE175), Phase 17 (Part H).
+  const WEAPON_FACTS_ENABLED = true;
+
+  const WF1813 = (function(){
+    const api = {installed: false};
+    api.NB = ' ';
+    api.enabled = function(){
+      return WEAPON_FACTS_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed === true &&
+        typeof findWeapon === 'function' && typeof showCombatFormulaInfo === 'function';
+    };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    const val = function(tr, sel){ const e = tr.querySelector(sel); return e ? String(e.value || '').trim() : ''; };
+    api.whole = function(s){ return String(s).replace(/ /g, api.NB); };
+    // The library weapon a row is linked to, if any (a weapon of your own has none).
+    api.entry = function(tr){
+      const k = tr.querySelector('.wp-key');
+      return k && k.value ? findWeapon(k.value) : null;
+    };
+    // The arrow a bow is loaded with, by name, as its window reads it (the row's, else the default arrow).
+    api.arrow = function(tr, entry){
+      if(!entry || typeof weaponUsesAmmo !== 'function' || !weaponUsesAmmo(entry)) return '';
+      const t = (typeof getRowArrowType === 'function' ? getRowArrowType(tr) : '') || (typeof DEFAULT_ARROW !== 'undefined' ? DEFAULT_ARROW : '');
+      const a = t && typeof findArrow === 'function' ? findArrow(t) : null;
+      return a ? a.name : (t || '');
+    };
+    api.facts = function(tr){
+      const entry = api.entry(tr);
+      const atk = val(tr, '.wp-roll'), dmg = val(tr, '.wp-dmg');
+      const arrow = api.arrow(tr, entry);
+      const out = [val(tr, '.wp-skill') || (entry ? entry.skill : '')];
+      if(atk) out.push('Attack ' + atk);
+      if(dmg) out.push('Damage ' + dmg + (arrow ? ' (' + arrow + ')' : ''));
+      else if(entry) out.push('Damage flat');
+      if(entry && entry.range) out.push('Range ' + entry.range + ' ft');
+      out.push(val(tr, '.wp-size'));
+      return out.filter(Boolean);
+    };
+    api.line = function(tr){ return api.facts(tr).map(api.whole).join(' · '); };
+    // Each owned weapon's own rule, once per weapon and text.
+    api.rules = function(){
+      const seen = new Set();
+      const out = [];
+      OE175.rows().forEach(function(tr){
+        const e = api.entry(tr);
+        if(!e || !e.notes) return;
+        const name = OE175.name(tr), key = name + '|' + e.notes;
+        if(seen.has(key)) return;
+        seen.add(key);
+        out.push({name: name, text: e.notes});
+      });
+      return out;
+    };
+    api.addRules = function(){
+      const body = document.getElementById('stanceInfoBody');
+      const rules = api.rules();
+      if(!body || !rules.length) return false;
+      const box = el('div', 'wf1813-rules');
+      box.id = 'wf1813Rules';
+      box.appendChild(el('p', 'wf1813-head', 'Your weapons’ own rules'));
+      rules.forEach(function(r){
+        box.appendChild(el('p', 'wf1813-name', r.name));
+        box.appendChild(el('p', 'wf1813-text', r.text));
+      });
+      body.appendChild(box);
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      api.previousOwnLine = OE175.ownLine;
+      OE175.ownLine = function(tr){ return api.line(tr); };
+      const previousFormula = showCombatFormulaInfo;
+      showCombatFormulaInfo = function(which){
+        const result = previousFormula.apply(this, arguments);
+        if(which === 'attack') api.addRules();
+        return result;
+      };
+      document.body.classList.add('wf1813-on');
+      api.installed = true;
+      OE175.signature = '';
+      OE175.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(WEAPON_FACTS_ENABLED) WF1813.install();
+  // ============ END PART H PHASE 18.13 WF1813 ============
+
+  // ============ PART H PHASE 18.14 — EDIT ON EACH WEAPON ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), release 18b, unit 18.14, from the owner's answer to the
+  // round 2 board (17 December 2026, card 5: Edit on each weapon, as armour has): each row of Weapons you own gets its
+  // buttons on a line under the name, as Armour you own's rows have them (Edit, Equip or Unequip, Remove). Edit opens a
+  // window with the weapon's Name, Skill, Attack, Damage, Size and Notes, then Save and Remove. Attack and Damage left
+  // empty are worked out by the sheet, as today (the box shows what it works out); a number typed there is used instead.
+  // Save writes only the boxes you changed, each with the event the Weapons card's own box answers to. A new Name that
+  // is a weapon in the list makes it that weapon, as typing it in the card does; any other name only renames it, so a
+  // katana you name stays a katana and its dice are still worked out (the card would have made it a weapon of your
+  // own, rolling whatever its boxes last held).
+  // Hooks, by property: OE175.ownedRow (unit 17.5's row), OE175.askRemove for Remove.
+  // DEPENDS ON unit 17.5 (OE175) and, for its look, unit 17.7 (ar177-own, ar177-btns and the window's classes),
+  // Phase 17 (Part H). No stylesheet of its own: the row and the window are 17.7's.
+  const EDIT_WEAPON_ENABLED = true;
+
+  const EW1814 = (function(){
+    const api = {installed: false};
+    api.SIZES = ['Small', 'Medium', 'Large'];
+    api.enabled = function(){
+      return EDIT_WEAPON_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed === true &&
+        typeof OE175.ownedRow === 'function' && typeof populateInfoOverlay === 'function';
+    };
+    const $ = function(id){ return document.getElementById(id); };
+    const el = function(tag, cls, text){
+      const e = document.createElement(tag);
+      if(cls) e.className = cls;
+      if(text !== undefined) e.textContent = text;
+      return e;
+    };
+    const close = function(){ if(typeof closeStanceInfo === 'function') closeStanceInfo(); };
+    const val = function(tr, sel){ const e = tr.querySelector(sel); return e ? String(e.value || '') : ''; };
+    // The weapon Skills, in the quick add's order, with the row's own Skill first if it is not one of them.
+    api.skills = function(current){
+      const order = (typeof WEAPON_SKILL_ORDER !== 'undefined' && Array.isArray(WEAPON_SKILL_ORDER) ? WEAPON_SKILL_ORDER : [])
+        .concat(typeof WEAPON_LIBRARY !== 'undefined' && Array.isArray(WEAPON_LIBRARY) ? WEAPON_LIBRARY.map(function(w){ return w.skill; }) : []);
+      const out = [];
+      order.forEach(function(s){ if(s && out.indexOf(s) < 0) out.push(s); });
+      if(current && out.indexOf(current) < 0) out.unshift(current);
+      return out;
+    };
+    // What the sheet works out for a row's Attack and Damage: its box while the box is not typed over, else the
+    // same working the box would show.
+    api.worked = function(tr){
+      const out = {attack: '', damage: ''};
+      const manA = tr.dataset.manualAttack === '1', manD = tr.dataset.manualDamage === '1';
+      if(!manA) out.attack = val(tr, '.wp-roll').trim();
+      if(!manD) out.damage = val(tr, '.wp-dmg').trim();
+      if(manA || manD){
+        try {
+          const key = val(tr, '.wp-key');
+          const entry = key && typeof findWeapon === 'function' ? findWeapon(key) : null;
+          if(entry){
+            const skill = val(tr, '.wp-skill').trim() || entry.skill;
+            const atk = getWeaponAttackDice(skill);
+            const dmg = getWeaponDamageDice(entry, getCharacterSkillRank(skill), {arrow: getRowArrowType(tr)});
+            if(manA && atk.numDice > 0) out.attack = atk.notation;
+            if(manD && dmg.numDice > 0) out.damage = dmg.notation;
+          }
+        } catch(e){ /* a box the sheet cannot work out is left without a hint */ }
+      }
+      return out;
+    };
+    // Writes one box of the row with the events it answers to.
+    const write = function(tr, sel, value, events){
+      const e = tr.querySelector(sel);
+      if(!e || e.value === value) return false;
+      e.value = value;
+      events.forEach(function(t){ e.dispatchEvent(new Event(t, {bubbles: true})); });
+      return true;
+    };
+    // The form's values when it opened, to tell what the player changed.
+    api.form = function(tr){
+      return {name: val(tr, '.wp-name').trim(), skill: val(tr, '.wp-skill').trim(),
+        attack: tr.dataset.manualAttack === '1' ? val(tr, '.wp-roll').trim() : '',
+        damage: tr.dataset.manualDamage === '1' ? val(tr, '.wp-dmg').trim() : '',
+        size: val(tr, '.wp-size').trim(), notes: val(tr, '.wp-notes')};
+    };
+    api.save = function(tr, v, was){
+      if(!tr || !tr.isConnected) return false;
+      was = was || api.form(tr);
+      const s = function(k){ return k === 'notes' ? String(v[k] == null ? '' : v[k]) : String(v[k] == null ? '' : v[k]).trim(); };
+      const changed = function(k){ return s(k) !== was[k]; };
+      if(changed('name') && s('name')){
+        const linked = !!val(tr, '.wp-key');
+        const lib = typeof findWeapon === 'function' ? findWeapon(s('name')) : null;
+        write(tr, '.wp-name', s('name'), lib || !linked ? ['input', 'change'] : ['input']);
+      }
+      if(changed('skill')) write(tr, '.wp-skill', s('skill'), ['input', 'change']);
+      if(changed('attack')) write(tr, '.wp-roll', s('attack'), ['input', 'change']);
+      if(changed('damage')) write(tr, '.wp-dmg', s('damage'), ['input', 'change']);
+      if(changed('size')) write(tr, '.wp-size', s('size'), ['input', 'change']);
+      if(changed('notes')) write(tr, '.wp-notes', s('notes'), ['input', 'change']);
+      if(typeof refreshWeaponRow === 'function') refreshWeaponRow(tr);
+      if(typeof recalcAll === 'function') recalcAll();
+      OE175.render();
+      if(typeof setStatus === 'function') setStatus('Saved ' + OE175.name(tr) + '.');
+      return true;
+    };
+    api.edit = function(tr){
+      if(!tr || !tr.isConnected) return false;
+      const linked = !!val(tr, '.wp-key');
+      populateInfoOverlay('Edit weapon', OE175.name(tr), linked
+        ? 'Attack and Damage left empty are worked out by the sheet, as today; a number you type is used instead.'
+        : 'A weapon of your own rolls the Attack and Damage you give it, as today.');
+      const body = $('stanceInfoBody');
+      if(!body) return false;
+      const w = api.worked(tr);
+      const was = api.form(tr);
+      const box = el('div', 'ar177-win ew1814-win');
+      box.id = 'ew1814Win';
+      const field = function(label, input){
+        const r = el('label', 'ar177-field');
+        r.appendChild(el('span', '', label));
+        r.appendChild(input);
+        box.appendChild(r);
+        return input;
+      };
+      const text = function(label, cls, value, ph){ const i = field(label, el('input', cls)); i.type = 'text'; i.value = value; if(ph) i.placeholder = ph; return i; };
+      const name = text('Name', 'ew1814-name', val(tr, '.wp-name'), 'Weapon name');
+      const current = val(tr, '.wp-skill').trim();
+      const skill = field('Skill', el('select', 'ew1814-skill'));
+      api.skills(current).forEach(function(s){ const o = el('option', '', s); o.value = s; skill.appendChild(o); });
+      skill.value = current || (skill.options[0] ? skill.options[0].value : '');
+      const attack = text('Attack', 'ew1814-attack', tr.dataset.manualAttack === '1' ? val(tr, '.wp-roll') : '', w.attack);
+      const damage = text('Damage', 'ew1814-damage', tr.dataset.manualDamage === '1' ? val(tr, '.wp-dmg') : '', w.damage);
+      const curSize = val(tr, '.wp-size').trim();
+      const size = field('Size', el('select', 'ew1814-size'));
+      (api.SIZES.indexOf(curSize) < 0 && curSize ? [curSize] : []).concat(api.SIZES).forEach(function(t){ const o = el('option', '', t); o.value = t; size.appendChild(o); });
+      size.value = curSize || 'Medium';
+      const notes = text('Notes', 'ew1814-notes', val(tr, '.wp-notes'), '');
+      const acts = el('div', 'ar177-acts');
+      const ok = el('button', 'ghost ar177-save', 'Save');
+      ok.type = 'button';
+      ok.addEventListener('click', function(){
+        close();
+        api.save(tr, {name: name.value, skill: skill.value, attack: attack.value, damage: damage.value, size: size.value, notes: notes.value}, was);
+      });
+      acts.appendChild(ok);
+      const rm = el('button', 'ghost ar177-remove', 'Remove');
+      rm.type = 'button';
+      rm.addEventListener('click', function(){ close(); OE175.askRemove(tr); });
+      acts.appendChild(rm);
+      box.appendChild(acts);
+      body.prepend(box);
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      const previousRow = OE175.ownedRow;
+      OE175.ownedRow = function(tr, i){
+        const row = previousRow.apply(this, arguments);
+        if(!row) return row;
+        const btns = Array.from(row.children).filter(function(c){ return c.tagName === 'BUTTON'; });
+        const line = el('div', 'ar177-btns ew1814-btns');
+        line.appendChild(OE175.button('Edit', function(){ api.edit(tr); }, 'Edit ' + OE175.name(tr)));
+        btns.forEach(function(b){ line.appendChild(b); });
+        row.appendChild(line);
+        row.classList.add('ar177-own', 'ew1814-own');
+        return row;
+      };
+      document.body.classList.add('ew1814-on');
+      api.installed = true;
+      OE175.signature = '';
+      OE175.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(EDIT_WEAPON_ENABLED) EW1814.install();
+  // ============ END PART H PHASE 18.14 EW1814 ============
+
+  // ============ PART H PHASE 18.15 — ONE WEAPONS LIST ============
+  // Phase 18 (step 3.5 after Phase 15, starting equipment), release 18b, unit 18.15, from the owner's answer to the
+  // round 2 board (17 December 2026, card 1: one weapons list): on screen the Equipment page keeps one list of weapons,
+  // Weapons you own. The Weapons card that unit 17.5 moved under it (its quick add, its table and its own + Add Weapon)
+  // is no longer drawn on screen: adding is unit 18.11's window, a weapon of your own unit 18.12's, and changing one
+  // unit 18.14's Edit. The card stays in the page, so saves, Export, the PDF and the printed sheet are as before.
+  // The Attack & Damage i, which sat on the Weapons card's heading, moves to the end of the Weapons you own heading,
+  // where it does exactly what it did. Its window's last sentence told the player to pick from the card's dropdown and
+  // type over its boxes, neither now on screen; it says instead where those are now (+ Add Weapon, and Edit's boxes).
+  // Remove now says the weapon leaves Weapons you own (no second card to name).
+  // Hooks: the i moved by element (its own click listener goes with it), OE175.askRemove by property, and
+  // showCombatFormulaInfo (as Phase 16's Armor TN breakdown and unit 18.13 already rebind it).
+  // DEPENDS ON units 18.11 (AW1811) and 18.14 (EW1814): without a way to add and change weapons it installs nothing,
+  // and on unit 17.5 (OE175), Phase 17 (Part H).
+  const ONE_WEAPON_LIST_ENABLED = true;
+
+  const WL1815 = (function(){
+    const api = {installed: false};
+    api.enabled = function(){
+      return ONE_WEAPON_LIST_ENABLED === true && typeof OE175 === 'object' && !!OE175 && OE175.installed === true &&
+        typeof showCombatFormulaInfo === 'function' &&
+        !!OE175.owned && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed === true &&
+        typeof EW1814 === 'object' && !!EW1814 && EW1814.installed === true && !!document.getElementById('weaponsDetails');
+    };
+    // The sentence the card's Attack & Damage window ends with, and what it says with one list.
+    api.CARD_SENTENCE = 'Pick a weapon from the dropdown to fill its DR, Size and Skill automatically; typing over the Attack or Damage box switches that row to manual and rolls exactly what you typed.';
+    api.LIST_SENTENCE = 'A weapon added with + Add Weapon fills its DR, Size and Skill automatically; a number typed in Edit\'s Attack or Damage box is rolled exactly as typed.';
+    api.reword = function(){
+      const body = document.getElementById('stanceInfoBody');
+      const node = body && body.firstChild;
+      if(!node || node.nodeType !== 3 || node.nodeValue.indexOf(api.CARD_SENTENCE) < 0) return false;
+      node.nodeValue = node.nodeValue.replace(api.CARD_SENTENCE, api.LIST_SENTENCE);
+      return true;
+    };
+    api.askRemove = async function(tr){
+      if(!tr) return false;
+      const name = OE175.name(tr);
+      const ok = (typeof appConfirm === 'function')
+        ? await appConfirm('Remove ' + name + '? It leaves Weapons you own.', 'Remove', 'danger') : true;
+      if(!ok || !tr.isConnected) return false;
+      const x = tr.querySelector('.rm-btn');
+      if(x) x.click();
+      else { tr.remove(); if(typeof recalcAll === 'function') recalcAll(); }
+      OE175.render();
+      return true;
+    };
+    api.install = function(){
+      if(api.installed || !api.enabled()) return false;
+      const head = OE175.owned.querySelector('.oe175-head');
+      const i = document.getElementById('combatAttackInfoBtn');
+      if(head && i){
+        head.classList.add('wl1815-head');
+        head.appendChild(i);
+      }
+      api.previousAskRemove = OE175.askRemove;
+      OE175.askRemove = api.askRemove;
+      const previousFormula = showCombatFormulaInfo;
+      showCombatFormulaInfo = function(which){
+        const result = previousFormula.apply(this, arguments);
+        if(which === 'attack') api.reword();
+        return result;
+      };
+      document.body.classList.add('wl1815-on');
+      api.installed = true;
+      OE175.signature = '';
+      OE175.render();
+      return true;
+    };
+    return api;
+  })();
+
+  if(ONE_WEAPON_LIST_ENABLED) WL1815.install();
+  // ============ END PART H PHASE 18.15 WL1815 ============
+
   // ---------- PART B: QA test seam ----------
   // The whole sheet lives inside one IIFE, so nothing above is reachable from the console.
   // This single export exists so the Part B / Part C automated test harnesses can call the
@@ -70336,6 +70979,21 @@ return fontkitCache=module.exports;}
   // PART H PHASE 18.7 BEGIN survivor-outfit-seam
   if(typeof RS187 === 'object' && RS187) Object.assign(window.__L5R_TEST__, {RS187, SURVIVOR_OUTFIT_ENABLED});
   // END RS187 survivor-outfit-seam
+  // PART H PHASE 18.11 BEGIN add-weapon-window-seam
+  if(typeof AW1811 === 'object' && AW1811) Object.assign(window.__L5R_TEST__, {AW1811, ADD_WEAPON_WINDOW_ENABLED});
+  // END AW1811 add-weapon-window-seam
+  // PART H PHASE 18.12 BEGIN own-weapon-seam
+  if(typeof OW1812 === 'object' && OW1812) Object.assign(window.__L5R_TEST__, {OW1812, OWN_WEAPON_ENABLED});
+  // END OW1812 own-weapon-seam
+  // PART H PHASE 18.13 BEGIN weapon-facts-seam
+  if(typeof WF1813 === 'object' && WF1813) Object.assign(window.__L5R_TEST__, {WF1813, WEAPON_FACTS_ENABLED});
+  // END WF1813 weapon-facts-seam
+  // PART H PHASE 18.14 BEGIN edit-weapon-seam
+  if(typeof EW1814 === 'object' && EW1814) Object.assign(window.__L5R_TEST__, {EW1814, EDIT_WEAPON_ENABLED});
+  // END EW1814 edit-weapon-seam
+  // PART H PHASE 18.15 BEGIN one-weapon-list-seam
+  if(typeof WL1815 === 'object' && WL1815) Object.assign(window.__L5R_TEST__, {WL1815, ONE_WEAPON_LIST_ENABLED});
+  // END WL1815 one-weapon-list-seam
   // ---------- Init ----------
   (async function init(){
     resetToBaseline();

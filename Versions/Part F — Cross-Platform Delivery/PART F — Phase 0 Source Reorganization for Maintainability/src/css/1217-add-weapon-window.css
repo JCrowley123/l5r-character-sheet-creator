@@ -1,0 +1,11 @@
+/* PART H PHASE 18.11 — Phase 18, unit 18.11: the Add weapon window. The window, its fields and its choices are unit
+   17.7's (ar177-win, ar177-field, ar177-choice); this spaces the list of weapons under the Search and Skill fields and
+   the note when nothing matches. Every rule waits for body.aw1811-on. */
+html body.aw1811-on .aw1811-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+html body.aw1811-on .aw1811-none {
+  margin: 4px 0;
+}

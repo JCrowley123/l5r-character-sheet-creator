@@ -34,3 +34,11 @@ It adds no save field and no storage key. Its names: `COMBAT_I_AT_END_ENABLED`, 
 **Who depends on this unit:**
 
 - None.
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Unit 18.15 (One Weapons List) moves `#combatAttackInfoBtn` into the Weapons you own heading, as the Weapons card is no
+longer drawn on screen. While it is installed (`WL1815.installed`), this unit's harness (`qa/build/harness-core.cjs`,
+section 16.5) measures `CE165-PHONE-ATTACK-I-AT-END` and `CE165-LAPTOP-ATTACK-I-AT-END` against that heading, and asks
+that the i is in it; the TN i is measured as before. Without 18.15 both run exactly as before. Declared in 18.15's
+`ROLLBACK.md`. This unit's own rule does not reach the moved i (18.15's stylesheet puts it at the heading's end).

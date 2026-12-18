@@ -217,12 +217,21 @@ SECTIONS['17.5'] = async (b, sheet, check) => {
     check(`OE175-${D}-FITS`, fit);
     if (dev === 'phone') {
       const hs = await has(p, 'HS176');
-      const own = await T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(r => [r.querySelector('.oe175-nm').firstChild.textContent, (r.querySelector('.oe175-badge') || {}).textContent || '',
-        (r.querySelector('.oe175-nm small') || {}).textContent || '', r.querySelector('button').textContent].join('|')));
-      check('OE175-OWNED-LIST', own.length === 3 && own[0] === 'Katana|Main hand|Kenjutsu · Medium|Unequip' && own[1].startsWith('Wakizashi|Off hand|') && own[1].endsWith('|Unequip') &&
-        (hs ? own[2] === 'Yumi||Kyujutsu · Large|Equip' : own[2].endsWith('|Unequip')), own);
-      check('OE175-REMOVE-ON-EACH-ROW', await T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-own')].every(r => { const b = [...r.querySelectorAll('button')];
-        return b.length === 2 && b[1].textContent === 'Remove' && b[1].getBoundingClientRect().right <= r.getBoundingClientRect().right + 1; })));
+      // Phase 18 (Part H), units 18.13 and 18.14, declared in their ROLLBACK.md: with 18.13 installed the grey line under
+      // each weapon gives its Attack and Damage between the Skill and the size ("Kenjutsu · Attack 6k3 · Damage 6k2 ·
+      // Medium"); with 18.14 installed each row's buttons are Edit, then Equip or Unequip, then Remove. Without them the
+      // original expectations apply unchanged.
+      const wf = await has(p, 'WF1813'), ew = await has(p, 'EW1814');
+      const own = await T(p, ew => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(r => { const b = [...r.querySelectorAll('button')];
+        return [r.querySelector('.oe175-nm').firstChild.textContent, (r.querySelector('.oe175-badge') || {}).textContent || '',
+        (r.querySelector('.oe175-nm small') || {}).textContent || '', ew ? (b[0].textContent === 'Edit' ? b[1].textContent : 'NO-EDIT') : b[0].textContent].join('|'); }), ew);
+      const line = (row, skill, size) => { const s = row.split('|')[2]; return wf ? s.startsWith(skill + ' · Attack') && s.endsWith(' · ' + size) : s === skill + ' · ' + size; };
+      const at = (row, name, badge, eq) => row.split('|')[0] === name && row.split('|')[1] === badge && row.split('|')[3] === eq;
+      check('OE175-OWNED-LIST', own.length === 3 && at(own[0], 'Katana', 'Main hand', 'Unequip') && line(own[0], 'Kenjutsu', 'Medium') && own[1].startsWith('Wakizashi|Off hand|') && own[1].endsWith('|Unequip') &&
+        (hs ? at(own[2], 'Yumi', '', 'Equip') && line(own[2], 'Kyujutsu', 'Large') : own[2].endsWith('|Unequip')), own);
+      check('OE175-REMOVE-ON-EACH-ROW', await T(p, ew => [...document.querySelectorAll('#oe175Owned .oe175-own')].every(r => { const b = [...r.querySelectorAll('button')];
+        const rm = b[ew ? 2 : 1];
+        return b.length === (ew ? 3 : 2) && (!ew || b[0].textContent === 'Edit') && !!rm && rm.textContent === 'Remove' && rm.getBoundingClientRect().right <= r.getBoundingClientRect().right + 1; }), ew));
       await p.locator('#oe175Owned .oe175-own').filter({hasText: 'Wakizashi'}).locator('button', {hasText: /equip/i}).click(); await wait(300);
       const after = await T(p, () => { const S = window.__L5R_TEST__; return {eq: S.OE175.equipped().map(t => S.OE175.name(t)), dual: S.isDualWieldActive(), saved: S.collectData().weapons.map(w => w.name + ':' + w.equipped)}; });
       check('OE175-UNEQUIP', !after.eq.includes('Wakizashi') && after.dual === false && after.saved.includes('Wakizashi:false'), after);

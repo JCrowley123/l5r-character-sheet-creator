@@ -210,9 +210,16 @@ async function tidy(page, phone) {
       });
       await check('TC-NOT-ON-ATTACK-DESKTOP', async () => {
         await goTab(page, 'Combat');
+        // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: with 18.15 installed the Weapons card (and its row's
+        // d10) is not drawn on screen, so the katana is attacked with where a player now does, its Attack button in the
+        // Combat tab's actions. Without 18.15 the original steps apply unchanged.
+        if (await page.evaluate(() => !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed))) {
+          await press(page, P, '#ac171Actions .ac171-row:has(.ac171-nm) button:has(span:text-is("Attack"))');
+        } else {
         // The Weapons section starts closed: open it as a player would, by its heading.
         if (!(await page.evaluate(() => document.getElementById('weaponsDetails').open))) await press(page, P, '#weaponsDetails > summary');
         await press(page, P, '#weaponsBody .wp-roll-btn');
+        }
         await page.waitForFunction(() => window.TCH.preview().open);
         const a = await preview(page);
         await tidy(page, P);

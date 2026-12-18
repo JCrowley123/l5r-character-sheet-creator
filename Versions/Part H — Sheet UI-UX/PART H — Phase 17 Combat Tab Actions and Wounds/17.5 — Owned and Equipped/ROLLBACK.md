@@ -44,6 +44,11 @@ It adds the save field noted below and no storage key. Its names: `OWNED_EQUIPPE
 - Phase 18 (Part H), starting equipment, units 18.3 (`OP183`), 18.6 and 18.7: they add the outfit's weapons as
   owned only (`data-oe175="0"`) and redraw the cards (`OE175.signature`, `OE175.render()`). Each installs nothing without
   this unit; remove them first (the removal chain registry does, newest first).
+- Phase 18 (Part H), release 18b (one weapons list): unit 18.11 (`AW1811`) takes + Add Weapon's click on the Weapons
+  you own card and replaces `OE175.addWeapon`; 18.13 (`WF1813`) replaces `OE175.ownLine`; 18.14 (`EW1814`) wraps
+  `OE175.ownedRow` and calls `OE175.askRemove`; 18.15 (`WL1815`) replaces `OE175.askRemove` and moves the Attack &
+  Damage i into the Weapons you own heading (`OE175.owned`); 18.12 and 18.15 install nothing without 18.11. Each
+  installs nothing without this unit; remove them first (the removal chain registry does, newest first).
 
 ## Checks in other phases' harnesses made conditional on this unit (declared)
 
@@ -53,3 +58,12 @@ before. None is relaxed.
 | Harness | Check | With this unit installed, the check requires |
 |---|---|---|
 | Phase 16 (Part H), unit 16.8, `qa/build/harness-core.cjs` (run by `initiative-bonuses-harness.cjs`) | `IB168-POLEARMS-ROUND-1` | the added Nagamaki gives no bonus while only owned; equipped as a player does (Equip, the main hand if asked), it gives Polearms 3's +5 in Round 1, as before |
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Two checks in this unit's own harness (`qa/build/harness-core.cjs`, section 17.5) follow release 18b's units 18.13 and
+18.14. With 18.13 installed (`WF1813.installed`), `OE175-OWNED-LIST` expects each weapon's grey line to give its Skill,
+then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"). With 18.14 installed
+(`EW1814.installed`), `OE175-OWNED-LIST` reads Equip or Unequip from the second button, after Edit, and
+`OE175-REMOVE-ON-EACH-ROW` expects three buttons, Edit first and Remove last, still inside the row. Without them each
+check runs exactly as before. Declared in 18.13's and 18.14's `ROLLBACK.md`.

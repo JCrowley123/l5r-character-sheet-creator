@@ -231,11 +231,16 @@ SECTIONS['16.5'] = async (b, sheet, check) => {
   for (const dev of ['phone', 'laptop']) {
     const D = dev.toUpperCase();
     const {c, p} = await open(b, dev === 'phone', sheet, 'dense'); await mode(p, 'play'); await tab(p, 'Combat');
+    // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: with 18.15 installed the Weapons card is not drawn on
+    // screen and its i sits at the end of the Weapons you own heading instead, so the Attack i is measured there.
+    // Without 18.15 the original expectation applies unchanged.
+    const wl = await p.evaluate(() => !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed));
     for (const [id, btn, det] of [['TN', 'combatTnInfoBtn', 'armorTnDetails'], ['ATTACK', 'combatAttackInfoBtn', 'weaponsDetails']]) {
-      const r = await p.evaluate(([btn, det]) => { const i = document.getElementById(btn), s = document.querySelector('#' + det + ' > summary');
+      const r = await p.evaluate(([btn, det, wl]) => { const i = document.getElementById(btn);
+        const s = wl && btn === 'combatAttackInfoBtn' ? document.querySelector('#oe175Owned > .oe175-head') : document.querySelector('#' + det + ' > summary');
         const a = i.getBoundingClientRect(), z = s.getBoundingClientRect(), pad = parseFloat(getComputedStyle(s).paddingRight) || 0;
-        return {gap: Math.round(z.right - pad - a.right), shown: a.width > 0}; }, [btn, det]);
-      check(`CE165-${D}-${id}-I-AT-END`, r.shown && Math.abs(r.gap) <= 2, r);
+        return {gap: Math.round(z.right - pad - a.right), shown: a.width > 0, inHead: !wl || btn !== 'combatAttackInfoBtn' || i.parentElement === s}; }, [btn, det, wl]);
+      check(`CE165-${D}-${id}-I-AT-END`, r.shown && r.inHead && Math.abs(r.gap) <= 2, r);
     }
     const before = await p.evaluate(() => document.getElementById('armorTnDetails').open);
     await p.evaluate(() => document.getElementById('combatTnInfoBtn').scrollIntoView({block: 'center'}));

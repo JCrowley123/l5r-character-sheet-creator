@@ -168,7 +168,11 @@ async function main() {
     for (const w of [390, 1280]) { await page.setViewportSize({width:w, height:900}); await page.waitForTimeout(400); during[w] = await stableShape(page); }
     await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
     for (const w of [390, 1280]) { await page.setViewportSize({width:w, height:900}); await page.waitForTimeout(400); after[w] = await stableShape(page); }
-    check('PWC-SCREEN-UNCHANGED', [390, 1280].map(w => [before[w] === during[w], before[w] === after[w], before[w].length > 200]),
+    // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: while it is installed the Weapons card, this table's
+    // card, is not drawn on screen (it stays in the page for the print), so on screen the table has no boxes at all,
+    // before, during and after a print. Without 18.15 the original expectation applies unchanged.
+    const oneList = await page.evaluate(() => !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed));
+    check('PWC-SCREEN-UNCHANGED', [390, 1280].map(w => [before[w] === during[w], before[w] === after[w], oneList ? before[w] === '0;0' : before[w].length > 200]),
       [[true, true, true], [true, true, true]]);
 
     // Paper.

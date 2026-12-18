@@ -1,5 +1,5 @@
 'use strict';
-// Phase 18 (Part H), starting equipment, release 18a: the checks of units 18.1-18.7, one section per unit. Each unit's
+// Phase 18 (Part H), starting equipment, releases 18a and 18b: the checks of units 18.1-18.7 and 18.11-18.15, one section per unit. Each unit's
 // own harness (<unit>/qa/*-harness.cjs) runs its section and pins its check ids (<unit>/qa/expected-checks.json).
 //   node <unit harness> [sheet.html]     default: the Phase 0 build
 // Opens the sheet from disk and makes a character the player's way: the Clan & School pickers with Apply Family and
@@ -395,6 +395,271 @@ SECTIONS['18.7'] = async (b, sheet, check) => {
   check('RS187-LOST-NOT-TAKEN-TWICE', back.koku === '7' && same(back.w, []), back);
   noErrors(check, 'RS187-NO-ERRORS', p);
   await c.close();
+};
+
+// ================ Release 18b: one weapons list (units 18.11-18.15) ================
+// A Kakita Bushi made the player's way (Apply Family, Apply School): Katana and Wakizashi owned, not equipped.
+async function kakita(b, sheet, phone) {
+  const {c, p} = await open(b, phone !== false, sheet);
+  await F.closeList(p);
+  await F.apply(p, 'Crane', 'Kakita', 'Kakita Bushi');
+  await tab(p, 'Equipment');
+  return {c, p};
+}
+const NB = ' ';
+const ownRows = p => T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-list > .oe175-own')].map(r => ({
+  name: r.querySelector('.oe175-nm').firstChild.textContent, sub: (r.querySelector('.oe175-nm > small') || {}).textContent || '',
+  buttons: [...r.querySelectorAll('button')].map(x => x.textContent), cls: r.className})));
+const winOpen = p => T(p, () => { const o = document.getElementById('stanceInfoOverlay');
+  return {shown: !!o && getComputedStyle(o).display !== 'none', title: document.getElementById('stanceInfoTitle').textContent, sub: document.getElementById('stanceInfoRing').textContent}; });
+const closeWin = async p => { await T(p, () => { if (typeof window.__L5R_TEST__.closeStanceInfo === 'function') window.__L5R_TEST__.closeStanceInfo(); else document.getElementById('stanceInfoOverlay').style.display = 'none'; }); await wait(150); };
+const weaponData = p => T(p, () => JSON.parse(JSON.stringify(window.__L5R_TEST__.collectData().weapons)));
+const rowOf = (p, name) => T(p, n => { const tr = [...document.querySelectorAll('#weaponsBody tr')].find(t => t.querySelector('.wp-name').value === n); if (!tr) return null;
+  const v = s => (tr.querySelector(s) || {}).value; return {name: v('.wp-name'), key: v('.wp-key'), skill: v('.wp-skill'), roll: v('.wp-roll'), dmg: v('.wp-dmg'), size: v('.wp-size'), notes: v('.wp-notes'),
+    manualAttack: tr.dataset.manualAttack, manualDamage: tr.dataset.manualDamage, on: tr.dataset.oe175}; }, name);
+const setAgility = (p, n) => T(p, n => { const e = document.getElementById('trait_agility'); e.value = String(n); e.dispatchEvent(new Event('input', {bubbles: true})); e.dispatchEvent(new Event('change', {bubbles: true})); window.__L5R_TEST__.recalcAll(); }, n);
+const openAdd = async p => { await p.evaluate(() => document.getElementById('oe175Owned').scrollIntoView({block: 'center'})); await p.locator('#oe175Owned .oe175-add').click(); await wait(300); };
+const fits = p => T(p, () => { const body = document.getElementById('stanceInfoBody'), box = body.getBoundingClientRect();
+  const out = [...body.querySelectorAll('button, input, select')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > box.right + 1 || r.left < box.left - 1); }).length;
+  return {out, scroll: body.scrollWidth <= body.clientWidth + 1, page: document.documentElement.scrollWidth <= window.innerWidth}; });
+
+// ---------------- 18.11 — The Add weapon window ----------------
+SECTIONS['18.11'] = async (b, sheet, check) => {
+  for (const phone of [true, false]) {
+    const {c, p} = await kakita(b, sheet, phone);
+    const tag = phone ? '' : '-LAPTOP';
+    if (phone) check('AW1811-INSTALLED', await has(p, 'AW1811'));
+    await openAdd(p);
+    const w = await winOpen(p);
+    const card = await T(p, () => ({open: document.getElementById('weaponsDetails').open, win: !!document.getElementById('aw1811Win')}));
+    check('AW1811-OPENS-WINDOW' + tag, w.shown && w.title === 'Add weapon' && w.sub === 'Weapons you own' && card.win && card.open === false, {w, card});
+    const f = await fits(p);
+    check('AW1811-FITS' + tag, f.out === 0 && f.scroll && f.page, f);
+    if (phone) {
+      const all = await T(p, () => { const q = document.getElementById('weaponQuickAdd');
+        return {list: [...document.querySelectorAll('#aw1811Win .aw1811-choice')].map(x => x.dataset.weapon),
+          quick: [...q.querySelectorAll('option')].map(o => o.value).filter(Boolean),
+          skills: [...document.querySelectorAll('#aw1811Win .aw1811-skill option')].map(o => o.value),
+          groups: [...q.querySelectorAll('optgroup')].map(g => g.label),
+          subs: Object.fromEntries([...document.querySelectorAll('#aw1811Win .aw1811-choice')].filter(x => ['Katana', 'Yumi', 'Blowgun'].includes(x.dataset.weapon)).map(x => [x.dataset.weapon, x.querySelector('small').textContent])),
+          lib: window.__L5R_TEST__.WEAPON_LIBRARY ? window.__L5R_TEST__.WEAPON_LIBRARY.length : null}; });
+      check('AW1811-EVERY-WEAPON-IN-ORDER', all.list.length > 40 && same(all.list, all.quick), {n: all.list.length, q: all.quick.length});
+      check('AW1811-SKILL-LIST', same(all.skills, ['All Skills'].concat(all.groups)) && all.groups.length === 13, all.skills);
+      check('AW1811-EACH-WEAPON-SAYS', same(all.subs, {Katana: 'Kenjutsu · Medium · 3k2', Yumi: 'Kyujutsu · Large · Str 3, Arrow', Blowgun: 'Ninjutsu · Medium · 0k0'}), all.subs);
+      await p.selectOption('#aw1811Win .aw1811-skill', 'Kenjutsu'); await wait(150);
+      const ken = await T(p, () => [...document.querySelectorAll('#aw1811Win .aw1811-choice')].map(x => x.dataset.weapon));
+      await p.fill('#aw1811Win .aw1811-search', 'DACHI'); await wait(150);
+      const both = await T(p, () => [...document.querySelectorAll('#aw1811Win .aw1811-choice')].map(x => x.dataset.weapon));
+      await p.selectOption('#aw1811Win .aw1811-skill', 'All Skills'); await p.fill('#aw1811Win .aw1811-search', '  yari '); await wait(150);
+      const yari = await T(p, () => [...document.querySelectorAll('#aw1811Win .aw1811-choice')].map(x => x.dataset.weapon));
+      await p.fill('#aw1811Win .aw1811-search', 'zzz'); await wait(150);
+      const none = await T(p, () => ({n: document.querySelectorAll('#aw1811Win .aw1811-choice').length, note: (document.querySelector('#aw1811Win .aw1811-none') || {}).textContent}));
+      check('AW1811-SKILL-NARROWS', same(ken, ['Katana', 'Ninja-to', 'No-dachi', 'Parangu', 'Scimitar', 'Wakizashi']), ken);
+      check('AW1811-SEARCH-ANY-PART', same(both, ['No-dachi']) && same(yari, ['Nage-yari', 'Yari']), {both, yari});
+      check('AW1811-NOTHING-MATCHES', none.n === 0 && none.note === 'No weapon in the list matches.', none);
+      await p.fill('#aw1811Win .aw1811-search', 'yari'); await wait(150);
+      await p.locator('#aw1811Win .aw1811-choice[data-weapon="Yari"]').click(); await wait(400);
+      const after = {w: await winOpen(p), row: await rowOf(p, 'Yari'), status: await T(p, () => document.getElementById('statusMsg').textContent), own: await ownRows(p)};
+      check('AW1811-ADDS-OWNED-NOT-EQUIPPED', !after.w.shown && !!after.row && after.row.key === 'Yari' && after.row.skill === 'Spears' && after.row.size === 'Large' && after.row.on === '0' &&
+        after.own.map(r => r.name).join() === 'Katana,Wakizashi,Yari' && /Added Yari\.$/.test(after.status), after);
+      // The same row the Weapons card's own quick add makes.
+      await T(p, () => { const q = document.getElementById('weaponQuickAdd'); q.value = 'Yari'; q.dispatchEvent(new Event('change', {bubbles: true})); }); await wait(300);
+      const d = await weaponData(p);
+      check('AW1811-SAME-AS-QUICK-ADD', d.length === 4 && same(d[2], d[3]), d.slice(2));
+      await T(p, () => window.__L5R_TEST__.OE175.addWeapon()); await wait(200);
+      const viaApi = await winOpen(p);
+      check('AW1811-ADD-WEAPON-OPENS-IT', viaApi.shown && viaApi.title === 'Add weapon' && !!(await T(p, () => document.getElementById('aw1811Win'))), viaApi);
+      await closeWin(p);
+    }
+    noErrors(check, 'AW1811-NO-ERRORS' + tag, p);
+    await c.close();
+  }
+};
+
+// ---------------- 18.12 — A weapon of your own ----------------
+SECTIONS['18.12'] = async (b, sheet, check) => {
+  const {c, p} = await kakita(b, sheet);
+  check('OW1812-INSTALLED', await has(p, 'OW1812'));
+  await openAdd(p);
+  const foot = await T(p, () => { const last = document.querySelector('#aw1811Win .aw1811-list > :last-child');
+    return {cls: last.className, text: last.firstChild.textContent, sub: last.querySelector('small').textContent}; });
+  await p.fill('#aw1811Win .aw1811-search', 'zzz'); await wait(150);
+  const footNone = await T(p, () => [...document.querySelectorAll('#aw1811Win .aw1811-list > *')].map(x => x.className.split(' ').pop()));
+  check('OW1812-AT-THE-FOOT', /ow1812-other/.test(foot.cls) && foot.text === 'Something else…' && foot.sub === 'A weapon of your own: you give its Skill, dice and size' &&
+    same(footNone, ['aw1811-none', 'ow1812-other']), {foot, footNone});
+  await p.locator('#aw1811Win .ow1812-other').click(); await wait(250);
+  const form = await T(p, () => ({title: document.getElementById('stanceInfoTitle').textContent, sub: document.getElementById('stanceInfoRing').textContent,
+    labels: [...document.querySelectorAll('#ow1812Win .ar177-field > span')].map(x => x.textContent),
+    skills: [...document.querySelectorAll('#ow1812Win .ow1812-skill option')].map(o => o.value),
+    groups: [...document.querySelectorAll('#weaponQuickAdd optgroup')].map(g => g.label),
+    sizes: [...document.querySelectorAll('#ow1812Win .ow1812-size option')].map(o => o.value), size: document.querySelector('#ow1812Win .ow1812-size').value,
+    buttons: [...document.querySelectorAll('#ow1812Win button')].map(x => x.textContent)}));
+  check('OW1812-FORM', form.title === 'Add weapon' && form.sub === 'A weapon of your own' && same(form.labels, ['Name', 'Skill', 'Attack', 'Damage', 'Size', 'Notes']) &&
+    same(form.skills, form.groups) && same(form.sizes, ['Small', 'Medium', 'Large']) && form.size === 'Medium' && same(form.buttons, ['Save']), form);
+  const before = (await weaponData(p)).length;
+  await p.locator('#ow1812Win .ar177-save').click(); await wait(200);
+  const need = await T(p, () => ({win: !!document.getElementById('ow1812Win'), need: !document.querySelector('#ow1812Win .ow1812-need').hidden}));
+  check('OW1812-NEEDS-A-NAME', need.win && need.need && (await weaponData(p)).length === before, need);
+  await p.fill('#ow1812Win .ow1812-name', "Grandfather's no-dachi"); await p.selectOption('#ow1812Win .ow1812-skill', 'Kenjutsu');
+  await p.fill('#ow1812Win .ow1812-attack', '6k3'); await p.fill('#ow1812Win .ow1812-damage', '5k2'); await p.selectOption('#ow1812Win .ow1812-size', 'Large');
+  await p.fill('#ow1812Win .ow1812-notes', 'Forged by the Kakita'); await p.locator('#ow1812Win .ar177-save').click(); await wait(400);
+  const row = await rowOf(p, "Grandfather's no-dachi");
+  const st = await T(p, () => document.getElementById('statusMsg').textContent);
+  check('OW1812-ADDS-OWNED-NOT-EQUIPPED', !!row && same(row, {name: "Grandfather's no-dachi", key: '', skill: 'Kenjutsu', roll: '6k3', dmg: '5k2', size: 'Large', notes: 'Forged by the Kakita',
+    manualAttack: '1', manualDamage: '1', on: '0'}) && !(await winOpen(p)).shown && /Added Grandfather's no-dachi\.$/.test(st), {row, st});
+  await setAgility(p, 5); await wait(200);
+  const kept = await rowOf(p, "Grandfather's no-dachi"), kat = await rowOf(p, 'Katana');
+  check('OW1812-ROLLS-WHAT-YOU-GAVE', kept.roll === '6k3' && kept.dmg === '5k2' && kat.roll === '6k5', {kept, kat});
+  const re = await T(p, () => { const S = window.__L5R_TEST__; const d = JSON.parse(JSON.stringify(S.collectData())); S.applyData(d);
+    const tr = [...document.querySelectorAll('#weaponsBody tr')].find(t => t.querySelector('.wp-name').value === "Grandfather's no-dachi");
+    return tr ? [tr.querySelector('.wp-key').value, tr.querySelector('.wp-roll').value, tr.querySelector('.wp-dmg').value, tr.dataset.manualAttack, tr.dataset.manualDamage, tr.dataset.oe175] : null; });
+  check('OW1812-SAVED-AND-OPENED', same(re, ['', '6k3', '5k2', '1', '1', '0']), re);
+  noErrors(check, 'OW1812-NO-ERRORS', p);
+  await c.close();
+};
+
+// ---------------- 18.13 — Each weapon's facts on its row ----------------
+SECTIONS['18.13'] = async (b, sheet, check) => {
+  const {c, p} = await kakita(b, sheet);
+  check('WF1813-INSTALLED', await has(p, 'WF1813'));
+  const r1 = await ownRows(p);
+  const plain = s => s.split(NB).join(' ');
+  check('WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW', same(r1.map(r => plain(r.sub)), ['Kenjutsu · Attack 4k3 · Damage 5k2 · Medium', 'Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium']), r1);
+  check('WF1813-EACH-FACT-KEPT-WHOLE', r1[1].sub.split(' · ').every(f => !f.includes(' ')) && r1[1].sub.includes('Range' + NB + '20' + NB + 'ft'), r1[1].sub);
+  check('WF1813-NO-I-ON-THE-ROWS', !(await T(p, () => document.querySelector('#oe175Owned .oe175-list .sk-info-btn, #oe175Owned .oe175-list .wp-info-btn'))), null);
+  await setAgility(p, 4); await wait(250);
+  const r2 = await ownRows(p), kat = await rowOf(p, 'Katana');
+  check('WF1813-FOLLOWS-THE-SHEET', plain(r2[0].sub) === 'Kenjutsu · Attack ' + kat.roll + ' · Damage ' + kat.dmg + ' · Medium' && kat.roll === '5k4', {r2: r2[0].sub, kat});
+  // A bow (its arrow and range), a weapon with no damage dice, and a weapon of your own.
+  await T(p, () => { const q = document.getElementById('weaponQuickAdd'); for (const n of ['Yumi', 'Blowgun', 'Naginata']) { q.value = n; q.dispatchEvent(new Event('change', {bubbles: true})); }
+    const S = window.__L5R_TEST__; document.getElementById('weaponsBody').appendChild(S.makeWeaponRow({key: '', name: 'Heirloom blade', skill: 'Kenjutsu', size: 'Medium', roll: '', dmg: '4k2', manualAttack: false, manualDamage: true}));
+    S.refreshAllWeaponRows(); S.recalcAll(); }); await wait(300);
+  const r3 = await ownRows(p), yumi = await rowOf(p, 'Yumi'), blow = await rowOf(p, 'Blowgun'), nag = await rowOf(p, 'Naginata');
+  const sub = n => plain((r3.find(r => r.name === n) || {}).sub || '');
+  check('WF1813-A-BOW', sub('Yumi') === 'Kyujutsu · Attack ' + yumi.roll + ' · Damage ' + yumi.dmg + ' (Willow Leaf) · Range 250 ft · Large', {s: sub('Yumi'), yumi});
+  check('WF1813-NO-DAMAGE-DICE', blow.dmg === '' && sub('Blowgun') === 'Ninjutsu · Attack ' + blow.roll + ' · Damage flat · Medium' &&
+    sub('Naginata') === 'Polearms · Attack ' + nag.roll + ' · Damage ' + nag.dmg + ' · Large' && !!blow.roll && !!nag.dmg, [sub('Blowgun'), sub('Naginata'), blow, nag]);
+  check('WF1813-YOUR-OWN-AS-TYPED', sub('Heirloom blade') === 'Kenjutsu · Damage 4k2 · Medium', sub('Heirloom blade'));
+  await T(p, () => window.__L5R_TEST__.OE175.handsWindow()); await wait(200);
+  const hw = await T(p, () => [...document.querySelectorAll('#stanceInfoBody .oe175-hw .oe175-own .oe175-nm > small:not(.oe175-why)')].map(x => x.textContent));
+  check('WF1813-HANDS-WINDOW-SAME-LINE', same(hw.slice(0, 2).map(plain), [plain(r3[0].sub), plain(r3[1].sub)]), hw);
+  await closeWin(p);
+  await T(p, () => document.getElementById('combatAttackInfoBtn').click()); await wait(250);
+  const fw = await T(p, () => { const body = document.getElementById('stanceInfoBody'), box = document.getElementById('wf1813Rules');
+    return {title: document.getElementById('stanceInfoTitle').textContent, first: body.firstChild && body.firstChild.nodeType === 3 ? body.firstChild.textContent.slice(0, 30) : '',
+      last: body.lastElementChild === box, head: box && box.querySelector('.wf1813-head').textContent,
+      names: box ? [...box.querySelectorAll('.wf1813-name')].map(x => x.textContent) : [], texts: box ? [...box.querySelectorAll('.wf1813-text')].map(x => x.textContent.length) : []}; });
+  check('WF1813-OWN-RULES-AFTER-THE-SUMS', fw.title === 'Attack & Damage' && fw.first === 'Attack = Weapon Skill Rank + T' && fw.last && fw.head === 'Your weapons’ own rules' &&
+    same(fw.names, ['Katana', 'Wakizashi', 'Yumi', 'Blowgun']) && fw.texts.every(n => n > 10), fw);
+  await closeWin(p);
+  await T(p, () => window.__L5R_TEST__.showCombatFormulaInfo('tn')); await wait(150);
+  check('WF1813-TN-WINDOW-UNCHANGED', !(await T(p, () => document.getElementById('wf1813Rules'))), null);
+  await closeWin(p);
+  await T(p, () => { for (const tr of [...document.querySelectorAll('#weaponsBody tr')]) if (tr.querySelector('.wp-name').value !== 'Naginata') tr.remove(); window.__L5R_TEST__.recalcAll(); });
+  await T(p, () => document.getElementById('combatAttackInfoBtn').click()); await wait(200);
+  check('WF1813-NO-RULES-NO-LIST', !(await T(p, () => document.getElementById('wf1813Rules'))) && (await winOpen(p)).title === 'Attack & Damage', null);
+  await closeWin(p);
+  noErrors(check, 'WF1813-NO-ERRORS', p);
+  await c.close();
+};
+
+// ---------------- 18.14 — Edit on each weapon ----------------
+SECTIONS['18.14'] = async (b, sheet, check) => {
+  const {c, p} = await kakita(b, sheet);
+  check('EW1814-INSTALLED', await has(p, 'EW1814'));
+  await T(p, () => { const S = window.__L5R_TEST__, tr = document.querySelector('#weaponsBody tr'); S.OE175.equip(tr); }); await wait(250);
+  const rows = await T(p, () => [...document.querySelectorAll('#oe175Owned .oe175-list > .oe175-own')].map(r => ({cls: r.className,
+    line: r.lastElementChild.className, btns: [...r.lastElementChild.querySelectorAll('button')].map(x => x.textContent), loose: [...r.children].filter(x => x.tagName === 'BUTTON').length})));
+  check('EW1814-BUTTONS-UNDER-THE-NAME', rows.length === 2 && rows.every(r => /ar177-own/.test(r.cls) && /ar177-btns/.test(r.line) && r.loose === 0) &&
+    same(rows[0].btns, ['Edit', 'Unequip', 'Remove']) && same(rows[1].btns, ['Edit', 'Equip', 'Remove']), rows);
+  const edit = async i => { await p.locator('#oe175Owned .oe175-list > .oe175-own').nth(i).locator('.ew1814-btns button').first().click(); await wait(250); };
+  const form = () => T(p, () => Object.fromEntries([...document.querySelectorAll('#ew1814Win .ar177-field')].map(f => { const x = f.querySelector('input, select'); return [f.querySelector('span').textContent, x.value + (x.placeholder ? '|' + x.placeholder : '')]; })));
+  const fill = (cls, v) => p.fill('#ew1814Win .' + cls, v);
+  const save = async () => { await p.locator('#ew1814Win .ar177-save').click(); await wait(350); };
+  await edit(0);
+  const f0 = await form(), w0 = await winOpen(p);
+  check('EW1814-FORM', w0.title === 'Edit weapon' && w0.sub === 'Katana' && same(Object.keys(f0), ['Name', 'Skill', 'Attack', 'Damage', 'Size', 'Notes']) &&
+    f0.Name === 'Katana|Weapon name' && f0.Skill === 'Kenjutsu' && f0.Attack === '|4k3' && f0.Damage === '|5k2' && f0.Size === 'Medium' &&
+    same(await T(p, () => [...document.querySelectorAll('#ew1814Win .ar177-acts button')].map(x => x.textContent)), ['Save', 'Remove']), {f0, w0});
+  const d0 = await weaponData(p);
+  await save();
+  check('EW1814-NOTHING-CHANGED-NOTHING-MOVES', same(await weaponData(p), d0), null);
+  await edit(0); await fill('ew1814-attack', '6k3'); await save();
+  const typed = await rowOf(p, 'Katana');
+  await setAgility(p, 4); await wait(200);
+  const typed2 = await rowOf(p, 'Katana'), sub1 = (await ownRows(p))[0].sub.split(NB).join(' ');
+  check('EW1814-TYPED-IS-USED', typed.roll === '6k3' && typed.manualAttack === '1' && typed2.roll === '6k3' && /Attack 6k3/.test(sub1), {typed, typed2, sub1});
+  await edit(0);
+  const f1 = await form();
+  await fill('ew1814-attack', ''); await save();
+  const back = await rowOf(p, 'Katana');
+  check('EW1814-EMPTY-IS-WORKED-OUT', f1.Attack === '6k3|5k4' && back.roll === '5k4' && back.manualAttack === '0', {f1, back});
+  await edit(0); await fill('ew1814-name', "Grandfather's Katana"); await save();
+  const named = await rowOf(p, "Grandfather's Katana");
+  await setAgility(p, 3); await wait(200);
+  const named2 = await rowOf(p, "Grandfather's Katana");
+  check('EW1814-RENAMED-STAYS-THE-WEAPON', !!named && named.key === 'Katana' && named.skill === 'Kenjutsu' && named.roll === '5k4' && named2.roll === '4k3' && named2.dmg === '5k2' &&
+    (await ownRows(p))[0].name === "Grandfather's Katana", {named, named2});
+  await edit(1); await fill('ew1814-name', 'Tanto'); await save();
+  const tanto = await rowOf(p, 'Tanto');
+  check('EW1814-A-LIST-NAME-IS-THAT-WEAPON', !!tanto && tanto.key === 'Tanto' && tanto.skill === 'Knives' && tanto.size === 'Small', tanto);
+  await T(p, () => { const S = window.__L5R_TEST__; document.getElementById('weaponsBody').appendChild(S.makeWeaponRow({key: '', name: 'Heirloom blade', skill: 'Kenjutsu', size: 'Medium', roll: '3k2', dmg: '4k2', manualAttack: true, manualDamage: true}));
+    S.refreshAllWeaponRows(); S.recalcAll(); }); await wait(300);
+  await edit(2);
+  const f2 = await form(), t2 = await T(p, () => document.getElementById('stanceInfoBody').textContent);
+  await fill('ew1814-damage', '5k3'); await save();
+  const own = await rowOf(p, 'Heirloom blade');
+  check('EW1814-YOUR-OWN-WEAPON', f2.Attack === '3k2' && f2.Damage === '4k2' && /A weapon of your own rolls the Attack and Damage you give it, as today\./.test(t2) &&
+    own.dmg === '5k3' && own.manualDamage === '1' && own.key === '', {f2, own});
+  await edit(2); await p.locator('#ew1814Win .ar177-remove').click(); await wait(250);
+  const ask = await T(p, () => document.getElementById('appConfirmMsg').textContent);
+  await p.locator('#appConfirmCancel').click(); await wait(250);
+  const stays = !!(await rowOf(p, 'Heirloom blade'));
+  await edit(2); await p.locator('#ew1814Win .ar177-remove').click(); await wait(250); await p.locator('#appConfirmOk').click(); await wait(350);
+  check('EW1814-REMOVE-ASKS-FIRST', /^Remove Heirloom blade\?/.test(ask) && stays && !(await rowOf(p, 'Heirloom blade')) && (await ownRows(p)).length === 2, {ask, stays});
+  const re = await T(p, () => { const S = window.__L5R_TEST__; const d = JSON.parse(JSON.stringify(S.collectData())); S.applyData(d);
+    return [...document.querySelectorAll('#weaponsBody tr')].map(t => [t.querySelector('.wp-name').value, t.querySelector('.wp-key').value, t.querySelector('.wp-roll').value]); });
+  check('EW1814-SAVED-AND-OPENED', same(re, [["Grandfather's Katana", 'Katana', '4k3'], ['Tanto', 'Tanto', re[1] && re[1][2]]]) && /k/.test(re[1][2]), re);
+  noErrors(check, 'EW1814-NO-ERRORS', p);
+  await c.close();
+};
+
+// ---------------- 18.15 — One weapons list ----------------
+SECTIONS['18.15'] = async (b, sheet, check) => {
+  for (const phone of [true, false]) {
+    const {c, p} = await kakita(b, sheet, phone);
+    const tag = phone ? '' : '-LAPTOP';
+    if (phone) check('WL1815-INSTALLED', await has(p, 'WL1815'));
+    const card = await T(p, () => { const d = document.getElementById('weaponsDetails');
+      return {display: getComputedStyle(d).display, inPage: document.body.contains(d), rows: document.querySelectorAll('#weaponsBody tr').length,
+        own: document.querySelectorAll('#oe175Owned .oe175-list > .oe175-own').length, scroll: document.documentElement.scrollWidth <= window.innerWidth}; });
+    check('WL1815-ONE-LIST-ON-SCREEN' + tag, card.display === 'none' && card.inPage && card.rows === 2 && card.own === 2 && card.scroll, card);
+    const i = await T(p, () => { const b = document.getElementById('combatAttackInfoBtn'), head = document.querySelector('#oe175Owned > .oe175-head');
+      const r = b.getBoundingClientRect(), h = head.getBoundingClientRect();
+      return {inHead: b.parentElement === head, end: Math.abs(r.right - h.right) <= 1, mid: r.top >= h.top - 1 && r.bottom <= h.bottom + 1, text: head.firstChild.textContent,
+        label: b.getAttribute('aria-label'), title: b.getAttribute('title')}; });
+    check('WL1815-I-ON-WEAPONS-YOU-OWN' + tag, i.inHead && i.end && i.mid && i.text === 'Weapons you own' && i.label === 'Attack & Damage information', i);
+    if (phone) {
+      await p.evaluate(() => document.getElementById('oe175Owned').scrollIntoView({block: 'center'}));
+      await p.locator('#combatAttackInfoBtn').click(); await wait(250);
+      const w = await winOpen(p);
+      check('WL1815-I-OPENS-THE-SAME-WINDOW', w.shown && w.title === 'Attack & Damage' && w.sub === 'Weapons' && !!(await T(p, () => document.getElementById('wf1813Rules'))), w);
+      const said = await T(p, () => document.getElementById('stanceInfoBody').firstChild.nodeValue);
+      check('WL1815-WINDOW-SAYS-ONE-LIST', !/dropdown|typing over/.test(said) && said.startsWith('Attack = Weapon Skill Rank + Trait, keep Trait.') &&
+        said.endsWith("A weapon added with + Add Weapon fills its DR, Size and Skill automatically; a number typed in Edit's Attack or Damage box is rolled exactly as typed."), said);
+      await closeWin(p);
+      await p.locator('#oe175Owned .oe175-list > .oe175-own').first().locator('button', {hasText: 'Remove'}).click(); await wait(250);
+      const ask = await T(p, () => document.getElementById('appConfirmMsg').textContent);
+      await p.locator('#appConfirmCancel').click(); await wait(200);
+      check('WL1815-REMOVE-SAYS-ONE-LIST', ask === 'Remove Katana? It leaves Weapons you own.' && !!(await rowOf(p, 'Katana')), ask);
+      await p.emulateMedia({media: 'print'});
+      const pr = await T(p, () => getComputedStyle(document.getElementById('weaponsDetails')).display);
+      await p.emulateMedia({media: 'screen'});
+      check('WL1815-PRINT-KEEPS-THE-CARD', pr !== 'none', pr);
+    }
+    noErrors(check, 'WL1815-NO-ERRORS' + tag, p);
+    await c.close();
+  }
 };
 
 async function run(unitId, expectedFile, sheet) {

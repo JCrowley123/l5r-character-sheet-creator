@@ -13,7 +13,14 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   is done (17 December, 70/70). **Qualified 18 December 2026** (chain 2, every stage the first time, after chain 1
   failed on a set-up fault; `qa/qualify-18a/README.md`). **Live, 18 December 2026** on the owner's word ("Yes, go
   live"): `main` fast-forwarded to `49cfd311`; production 7,983/7,983, smoke 22/22 ("Production (release 18a)" below).
-- **Release 18b (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built.
+- **Release 18b (units 18.11 to 18.15, one weapons list): built 18 December 2026** on the owner's word ("Yes, build
+  18b"), from the round 2 and round 3 boards (`../PART H — Starting Equipment (Step 3.5)/README.md`). Own checks 60/60
+  on the full build (`5acd0dd4`) and on each unit's own stage; removal chain byte-identical through the live 18a build
+  (`451c53e4`) to 17b's (`bc6fff00`). Older checks 8,457/8,457 on the final build, after ten checks in six older
+  harnesses were made conditional on 18.13 to 18.15 ("Older checks" below). Next, on the owner's word: the device
+  round.
+- **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
+  (round 2, card 6: the weapons list first).
 
 ## Units (release 18a)
 
@@ -26,6 +33,16 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
 | 18.5 | `18.5 — Outfit Choices in the Check` | `OC185` · `OUTFIT_CHOICES_ENABLED` | A choice left for later in the character check, with Choose outfit in Manage | 8 |
 | 18.6 | `18.6 — Sort My Outfit` | `SO186` · `SORT_OUTFIT_ENABLED` | An older character: "Your starting outfit is in Belongings as plain lines", with Sort my outfit | 11 |
 | 18.7 | `18.7 — Ruined City Survivor Follows the Outfit` | `RS187` · `SURVIVOR_OUTFIT_ENABLED` | Ruined City Survivor's two lost lines taken wherever they went, and put back | 7 |
+
+## Units (release 18b)
+
+| Unit | Folder | Tag · switch | What the player sees | Checks |
+|---|---|---|---|---|
+| 18.11 | `18.11 — The Add Weapon Window` | `AW1811` · `ADD_WEAPON_WINDOW_ENABLED` | + Add Weapon opens a window, as + Add Armour does: Search, a Skill list, then every weapon with its Skill, size and dice; choosing one adds it owned, not equipped | 16 |
+| 18.12 | `18.12 — A Weapon of Your Own` | `OW1812` · `OWN_WEAPON_ENABLED` | Something else… at the foot of that list: Name, Skill, Attack, Damage, Size, Notes | 8 |
+| 18.13 | `18.13 — Each Weapon's Facts on Its Row` | `WF1813` · `WEAPON_FACTS_ENABLED` | No i on the rows: "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium" under each weapon (a bow's arrow, a range, "Damage flat"); each weapon's own rule in the Attack & Damage window | 13 |
+| 18.14 | `18.14 — Edit on Each Weapon` | `EW1814` · `EDIT_WEAPON_ENABLED` | Edit, Equip and Remove on a line under each weapon, as armour has; Edit's window changes name, Skill, dice, size and notes | 12 |
+| 18.15 | `18.15 — One Weapons List` | `WL1815` · `ONE_WEAPON_LIST_ENABLED` | One list on screen: the Weapons card is not drawn (print keeps it), its i at the end of the Weapons you own heading, its window's last sentence saying where adding and typing dice are now | 11 |
 
 Each unit's folder has its README (what the player sees, how it is built) and ROLLBACK.md (what it owns, how to
 remove it, its declared dependencies both ways).
@@ -47,6 +64,19 @@ rows); counts in Notes, pairs as two; a magari-yari as a Yari; "any 1 weapon" ev
 Something else…; two new armour types; older characters offered Sort from the check; Ruined City Survivor every
 outfit line.
 
+**Release 18b** adds fragments `…9311` to `…9315` and three stylesheets (`1217-add-weapon-window.css`,
+`1218-weapon-facts.css`, `1219-one-weapon-list.css`), again one guarded seam block each and no trunk line edited. It
+builds on 17.5's Weapons you own card by property (`OE175.addWeapon`, `ownLine`, `ownedRow`, `askRemove`; a
+capture-phase click for + Add Weapon, whose button holds 17.5's own function) and draws its windows with 17.7's window
+and classes. Adding goes through the Weapons card's own quick add and row factory, so a weapon is exactly the row the
+card would have made; the card stays in the page, so saves, Export, the PDF and print are unchanged. One choice the
+boards left open, made here and recorded in 18.14's README: in Edit, a new name that is not a weapon in the list only
+renames the weapon (a named katana stays a katana and its dice are still worked out), where typing it in the Weapons
+card made it a weapon of your own. A second, found by reading the build's pictures and recorded in 18.15's README: the
+Attack & Damage window ended "Pick a weapon from the dropdown… typing over the Attack or Damage box…", neither of which
+is on screen with one list, so with 18.15 it ends "A weapon added with + Add Weapon fills its DR, Size and Skill
+automatically; a number typed in Edit's Attack or Damage box is rolled exactly as typed." (`WL1815-WINDOW-SAYS-ONE-LIST`).
+
 ## Tooling (`qa/build/`)
 
 | File | What it does |
@@ -58,6 +88,7 @@ outfit line.
 | `make_removers.py`, `make_unitdocs.py` | Write each unit's `qa/remove-phase.py` (from Release 15b B13's) and its README/ROLLBACK. |
 | `harness-core.cjs`, `lib.cjs`, `flow.cjs` | The checks (one section per unit), opening the sheet, and the player's own flows (Clan & School pickers, the wizard). |
 | `kakita-old.json`, `make-fixture.cjs` | The older-save fixture: a Kakita Bushi made by hand on the live sheet (bc6fff00) before Phase 18. |
+| `probe-18b.cjs` | Release 18b's first look: each unit installed, the rows, the windows, with pictures to a folder given. |
 | `probe-reader.cjs` → `reader.json` | Every School's outfit as the reader reads it. `probe-wizard.cjs`, `probe-check.cjs`, `probe-sort.cjs` take look screenshots. |
 
 ## Measured at build (17 December 2026)
@@ -86,6 +117,30 @@ outfit line.
   Phase 11.2, 11.2.1 (look only), 11.2.2 and 12 (Part K), Feature 4.5.40 (Part I).
 - **Removal Chain Registry:** the seven units added after 17.14 (212 releases).
 
+## Measured at build, release 18b (18 December 2026)
+
+- **Own checks:** 60/60 on the full build `5acd0dd4` (18,316,591 bytes): 18.11 16, 18.12 8, 18.13 13, 18.14 12,
+  18.15 11. **Stages:** each of the twelve units' checks passes on its own stage, without the units after it
+  (`stages-check.py` on the final tree: STAGES PASSED, 18 December 2026; release 18a's units again on stages 1 to 7).
+- **Removal chain** (`chain.py`), newest first, every rebuild verified byte-identical to its sources:
+
+  | Stage | After | SHA-256 | Bytes |
+  |---|---|---|---|
+  | 7 | 18.7 (release 18a, as live) | `451c53e4…` | 18,282,670 |
+  | 8 | 18.11 | `e7c2be39…` | 18,290,174 |
+  | 9 | 18.12 | `22322efc…` | 18,295,667 |
+  | 10 | 18.13 | `fec55ff7…` | 18,301,716 |
+  | 11 | 18.14 | `dc99b3ec…` | 18,311,554 |
+  | 12 | 18.15 | `5acd0dd4…` | 18,316,591 |
+
+  Removing the five gives `451c53e4`, byte-identical to the live build; removing all twelve gives `bc6fff00` (17b).
+- **Dependencies** (`dependencies.py`): 18.12, 18.13 and 18.15 exit 0. 18.11 exits 1 with 7 lines, all in 18.12 and
+  18.15 (each needs `AW1811`); 18.14 exits 1 with 2 lines, both in 18.15 (it needs `EW1814`); as declared.
+- **The older phases' ROLLBACK.md files** name release 18b where it builds on them or follows it: 17.5 (what 18b uses,
+  and two of its checks that follow 18.13 and 18.14), 17.7 (look only), 16.5, Release 15b B12.3 and B18, Release 15a
+  A20, and BUGFIX — Printed Weapon Columns (one or two checks each that follow 18.15).
+- **Removal Chain Registry:** the five units added after 18.7 (217 releases).
+
 ## Found by rehearsing the device round (17 December 2026)
 
 `qa/build/rehearse.cjs` walks the checklist's steps on each preview's build and prints what the screen shows, so each
@@ -110,6 +165,19 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
 
 **Again on the final build `451c53e4` (17 December 2026): 8,371 of 8,371**, 262 harnesses, none failing
 (`qa/build/older-suite-451c53e4.log`).
+
+**Release 18b (18 December 2026).** The first run of every older check (release 18a's qualification runner, 17b's
+8,371 and 18a's 86) on the first full build: 8,447 of 8,457. Ten failures in six harnesses, every one a check of
+something 18b changes on purpose: the line and buttons on each weapon (17.5's `OE175-OWNED-LIST` and
+`OE175-REMOVE-ON-EACH-ROW`, following 18.13 and 18.14) and the Weapons card leaving the screen (16.5's two
+`ATTACK-I-AT-END`, B12.3's two `SI-SCREEN-UNCHANGED`, B18's two `BN-COMBAT-I`, A20's `TC-NOT-ON-ATTACK-DESKTOP` and
+Printed Weapon Columns' `PWC-SCREEN-UNCHANGED`, following 18.15). Each is now conditional on its unit, declared in that
+unit's ROLLBACK.md and in the owning phase's: with the unit installed it expects the new screen; without it, exactly as
+before. None is relaxed. Measured: each of the six harnesses passes in full on the full build, on 18b without 18.15
+(`dc99b3ec`) and on 18a's build (`451c53e4`): 21/21, 8/8, 13/13, 35/35, 18/18, 17/17 on each.
+
+**Again on the final build `5acd0dd4` (18 December 2026): 8,457 of 8,457**, 269 harnesses, none failing
+(`qa/build/older-suite-5acd0dd4.log`).
 
 ## Still to do
 
@@ -137,8 +205,10 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
    weapon) to change. Round 3, one card of alternatives (https://claude.ai/artifact/LAJTsqLgrHyBWibJCtHk81), made
    18 December, with a second card on the owner's question about longer weapons; answered the same day, both as
    recommended (design folder, "Round 3 answered"): B, each weapon's Attack and Damage on its row, on one line as
-   Armour you own has. Release 18b = 18.11 to 18.15, about 26 points; to build on the owner's word.
+   Armour you own has. Release 18b = 18.11 to 18.15, about 26 points; to build on the owner's word. BUILT 18 December
+   2026 on the owner's word ("Yes, build 18b"; "Measured at build, release 18b" above).
 4. The outfit's Advantages (18.8 to 18.10), now release 18c (round 2, card 6: the weapons list goes first, as 18b).
+5. Release 18b's device round, then its qualification and going live, each on the owner's word.
 
 ## Production (release 18a)
 

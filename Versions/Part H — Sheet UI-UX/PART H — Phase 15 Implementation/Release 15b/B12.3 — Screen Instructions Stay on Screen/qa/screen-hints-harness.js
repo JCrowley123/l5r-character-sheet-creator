@@ -28,7 +28,12 @@ L.run(require('./expected-checks.json'), async T => {
     }, SIX.map(r => r.source));
     const s = await read();
     const sOff = await T.withoutClass(p, CLS, read);
-    await T.check('SI-SCREEN-UNCHANGED-' + dev, async () => [JSON.stringify(s) === JSON.stringify(sOff) && s.found.slice(0, 4).every(n => n === 1) && s.rings === 4, {s, sOff}]);
+    // Phase 18 (Part H), unit 18.15, declared in its ROLLBACK.md: while it is installed the Weapons card is not drawn on
+    // screen, so its custom weapon's line (the fourth sentence) is not on screen with or without this unit; a weapon of
+    // your own says the same in its own window (units 18.12 and 18.14). Without 18.15 all four show, as before.
+    const oneList = await p.evaluate(() => !!(window.__L5R_TEST__.WL1815 && window.__L5R_TEST__.WL1815.installed));
+    await T.check('SI-SCREEN-UNCHANGED-' + dev, async () => [JSON.stringify(s) === JSON.stringify(sOff) &&
+      s.found.slice(0, 4).every((n, i) => n === (oneList && i === 3 ? 0 : 1)) && s.rings === 4, {s, sOff, oneList}]);
     await T.paper(p);
     const m = await read();
     await T.check('SI-SIX-OFF-PAPER-' + dev, async () => [m.found.every(n => n === 0), m.found]);

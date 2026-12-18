@@ -78,6 +78,72 @@ D = {
   by=['None.'],
   save='A save made with it keeps, in the Disadvantage\'s own configuration, what was taken; without the unit, 4.5.40 restores what it can find by name (Belongings lines) and ignores the rest.',
   switch_off='Nothing installs: Ruined City Survivor marks only Belongings lines, as before (since 18.3, the outfit\'s koku is in Koku and is not taken).'),
+ '18.11': dict(
+  approved='approved by the owner on 17 December 2026 (the step 3.5 round 2 board, card 2: Search and a Skill list; card 6: the weapons list first, as release 18b)',
+  what='Weapons you own\'s + Add Weapon opens a window: a Search box, a Skill list, then the weapons',
+  sees='+ Add Weapon under Weapons you own opens the Add weapon window, in Armour you own\'s window and look: a Search box (any part of the name; capitals and spaces do not matter), a Skill list (All Skills, then the 13 weapon Skills in the order of the Weapons card\'s quick add), then every weapon as a button with its Skill, size and dice ("Kenjutsu · Medium · 3k2"; a bow shows its Strength and arrows, "Str 3, Arrow"). Choosing one closes the window and adds the weapon to Weapons you own, owned and not equipped ("Added Yari."). When nothing matches, the window says "No weapon in the list matches."',
+  built='Unit 17.5\'s + Add Weapon button holds its own function directly, so a capture-phase click listener on the Weapons you own card takes the click first; `OE175.addWeapon` is also replaced by property, for anything else that asks to add a weapon. The window is unit 17.7\'s: `populateInfoOverlay`, then a `div.ar177-win` holding `ar177-field` rows and `ar177-choice` buttons (styled while 17.7 is installed); this unit\'s stylesheet only spaces the list. Choosing a weapon sets the Weapons card\'s quick add (`#weaponQuickAdd`) and fires its change event, so the row is the one the sheet\'s own quick add makes (`AW1811-SAME-AS-QUICK-ADD`). `AW1811.extras` lets a later unit add a line at the foot of the list (18.12 does).',
+  file_extra='', names='`ADD_WEAPON_WINDOW_ENABLED`, `AW1811`, `aw1811-on`, `#aw1811Win` and the `aw1811-*` classes',
+  trunk='`WEAPON_LIBRARY`, `WEAPON_SKILL_ORDER`, `findWeapon()`, `populateInfoOverlay()`, `closeStanceInfo()`, `#weaponQuickAdd`.',
+  needs=['17.5 (`OE175`: `installed`, `owned`, `addWeapon`, `render`): without it this unit installs nothing.', '17.7, for its look only (the `ar177-win`, `ar177-field` and `ar177-choice` styles wait for `body.ar177-on`): without it the window works, unstyled.'],
+  by=['18.12 (`OW1812`) adds Something else… through `AW1811.extras`, and 18.15 (`WL1815`) needs a way to add a weapon on screen: each installs nothing without this unit; remove them first (the removal chain registry does, newest first).'],
+  save='', switch_off='Nothing installs: + Add Weapon opens the Weapons card at its quick add, as in release 18a (and 18.12 and 18.15 install nothing).'),
+ '18.12': dict(
+  approved='approved by the owner on 17 December 2026 (the step 3.5 round 2 board, card 3: Something else… adds a weapon of your own)',
+  what='Something else… at the foot of the Add weapon window adds a weapon of your own',
+  sees='The last line of the Add weapon window, whatever the search, is "Something else…" ("A weapon of your own: you give its Skill, dice and size"). It opens a form: Name, Skill (the 13 weapon Skills), Attack, Damage, Size (Small, Medium or Large; Medium to start) and Notes, then Save. Save without a name says "Give it a name." and adds nothing. The weapon joins Weapons you own, owned and not equipped, and rolls exactly the Attack and Damage given, as a weapon typed into the Weapons card always has.',
+  built='One line pushed onto `AW1811.extras`. Save makes the Weapons card\'s own kind of row for such a weapon (`makeWeaponRow` with no library key, the typed Attack and Damage marked as typed), then `refreshAllWeaponRows()` and `recalcAll()`, as the card\'s own + Add Weapon does. No stylesheet: the form is unit 17.7\'s window and classes.',
+  file_extra='', names='`OWN_WEAPON_ENABLED`, `OW1812`, `ow1812-on`, `#ow1812Win` and the `ow1812-*` classes',
+  trunk='`makeWeaponRow()`, `refreshAllWeaponRows()`, `recalcAll()`, `setStatus()`, `#weaponsBody`.',
+  needs=['18.11 (`AW1811`: `installed`, `extras`, `groups`): without it this unit installs nothing.', '17.5 (`OE175.render`), through 18.11, and 17.7 for its look.'],
+  by=['None.'],
+  save='', switch_off='Nothing installs: the Add weapon window lists only the weapons in the list.'),
+ '18.13': dict(
+  approved='approved by the owner on 18 December 2026 (the step 3.5 round 3 board, card 1: B, Attack and Damage on the row; card 2: one line, as armour), in place of round 2\'s i on each weapon (card 4: Change it)',
+  what='each weapon\'s Attack, Damage, range and size on its row in Weapons you own, and its own rule in the Attack & Damage window',
+  sees='No i on any weapon. The grey line under each name in Weapons you own reads "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium", the figures the sheet works out and rolls (they change with the character). A bow adds the arrow it is loaded with ("Damage 4k2 (Willow Leaf)"), a ranged or thrown weapon its range ("Range 250 ft"), and a weapon with no damage dice says "Damage flat" (the Blowgun). A weapon of your own shows what you gave it. Each fact stays whole: a long line wraps between facts, never inside one. The Hands window\'s "Also yours" lines read the same. The Attack & Damage window (the i with the sums) ends with "Your weapons\' own rules": each weapon you own that has one, by name (the Katana\'s Void, the Wakizashi\'s throw).',
+  built='Replaces `OE175.ownLine` by property (unit 17.5 reads it for each row and for the Hands window, and its redraw signature includes it). The line is built from the Weapons card\'s own row: its Skill box, its Attack and Damage boxes (which hold what the sheet works out, or what was typed), its library weapon\'s range, and for a bow `getRowArrowType()` (else `DEFAULT_ARROW`). Facts are joined with " · " and use no-break spaces inside. `showCombatFormulaInfo` is rebound (as Phase 16\'s Armor TN breakdown already rebinds it) to append the rules for \'attack\' only; each rule is the library weapon\'s own text, once per weapon.',
+  file_extra='', names='`WEAPON_FACTS_ENABLED`, `WF1813`, `wf1813-on`, `#wf1813Rules` and the `wf1813-*` classes',
+  trunk='`findWeapon()`, `findArrow()`, `weaponUsesAmmo()`, `getRowArrowType()`, `DEFAULT_ARROW`, `showCombatFormulaInfo()`.',
+  needs=['17.5 (`OE175`: `installed`, `ownLine`, `rows`, `name`, `signature`, `render`): without it this unit installs nothing.'],
+  by=['None.'],
+  conditional_note=['Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WF1813.installed`); if not, it runs exactly as', 'before. None is relaxed. Measured on 18 December 2026: each harness passes in full on the build with all of release', '18b, on 18b without 18.15, and on release 18a\'s build (no 18b unit).'],
+  conditional=[
+   ('Phase 17 (Part H), unit 17.5, `qa/build/harness-core.cjs` (run by `owned-equipped-harness.cjs`)', '`OE175-OWNED-LIST`', 'the grey line under each weapon gives its Skill, then Attack and Damage, then its size ("Kenjutsu · Attack 6k3 · Damage 6k2 · Medium"); the names, badges and Equip/Unequip are as before'),
+  ],
+  save='', switch_off='Nothing installs: the line under each weapon reads its Skill and size, as in release 18a, and the Attack & Damage window ends with its sums.'),
+ '18.14': dict(
+  approved='approved by the owner on 17 December 2026 (the step 3.5 round 2 board, card 5: Edit on each weapon, as armour has)',
+  what='Edit on each weapon in Weapons you own, as armour has',
+  sees='Each weapon in Weapons you own has its buttons on a line under the name, as Armour you own\'s rows do: Edit, Equip (or Unequip) and Remove. Edit opens the Edit weapon window: Name, Skill, Attack, Damage, Size and Notes, then Save and Remove. Attack and Damage left empty are worked out by the sheet, as today, and the empty box shows what it works out; a number typed there is used instead, and clearing it hands it back to the sheet. A new name that is a weapon in the list makes it that weapon; any other name only renames it, so a katana you name "Grandfather\'s Katana" is still a katana and its dice are still worked out. Save changes only what you changed. Remove asks first. A weapon of your own says it rolls the Attack and Damage you give it.',
+  built='Wraps `OE175.ownedRow` by property: the row gets 17.7\'s `ar177-own` class and a `div.ar177-btns` line holding Edit and 17.5\'s own Equip/Unequip and Remove buttons. Save writes each changed box of the Weapons card\'s own row with the events that box answers to; a new name fires the name box\'s change event (which relinks the weapon) only when the name is a weapon in the list or the weapon is already one of your own, so a renamed list weapon keeps its library key. Remove is `OE175.askRemove`. No stylesheet: the row and the window are 17.7\'s.',
+  file_extra='', names='`EDIT_WEAPON_ENABLED`, `EW1814`, `ew1814-on`, `#ew1814Win` and the `ew1814-*` classes',
+  trunk='`findWeapon()`, `getWeaponAttackDice()`, `getWeaponDamageDice()`, `getCharacterSkillRank()`, `getRowArrowType()`, `refreshWeaponRow()`, `recalcAll()`, `setStatus()`, `WEAPON_SKILL_ORDER`, `WEAPON_LIBRARY`.',
+  needs=['17.5 (`OE175`: `installed`, `ownedRow`, `button`, `name`, `askRemove`, `signature`, `render`): without it this unit installs nothing.', '17.7, for its look only (`ar177-own`, `ar177-btns` and the window\'s classes): without it the buttons stay beside the name and the window is unstyled.'],
+  by=['18.15 (`WL1815`) needs Edit to change a weapon on screen: it installs nothing without this unit; remove it first (the removal chain registry does).'],
+  conditional_note=['Each asks the seam whether this unit is installed (`window.__L5R_TEST__.EW1814.installed`); if not, it runs exactly as', 'before. None is relaxed. Measured on 18 December 2026: each harness passes in full on the build with all of release', '18b, on 18b without 18.15, and on release 18a\'s build (no 18b unit).'],
+  conditional=[
+   ('Phase 17 (Part H), unit 17.5, `qa/build/harness-core.cjs` (run by `owned-equipped-harness.cjs`)', '`OE175-OWNED-LIST`, `OE175-REMOVE-ON-EACH-ROW`', 'each weapon\'s buttons are Edit, then Equip or Unequip, then Remove; Remove is still the last and inside the row'),
+  ],
+  save='', switch_off='Nothing installs: each weapon has Equip and Remove beside its name, as in release 18a.'),
+ '18.15': dict(
+  approved='approved by the owner on 17 December 2026 (the step 3.5 round 2 board, card 1: Weapons you own becomes the one weapons list; the Weapons card leaves the screen)',
+  what='one weapons list on screen: the Weapons card is not drawn, and its i moves to Weapons you own',
+  sees='The Equipment page shows one list of weapons, Weapons you own. The Weapons card (its quick add, table and own + Add Weapon) is not drawn on screen: weapons are added with 18.11\'s window, made with 18.12\'s form and changed with 18.14\'s Edit. The Attack & Damage i sits at the right-hand end of the Weapons you own heading and opens the same window, whose last sentence now says where things are with one list ("A weapon added with + Add Weapon fills its DR, Size and Skill automatically; a number typed in Edit\'s Attack or Damage box is rolled exactly as typed.") in place of the card\'s dropdown and boxes. Remove asks "Remove Katana? It leaves Weapons you own." Saves, Export, the PDF and the printed sheet are unchanged: the card is still in the page, and printing still shows it.',
+  built='Its stylesheet hides `#weaponsDetails` under `@media screen` only. The i (`#combatAttackInfoBtn`) is moved by element into unit 17.5\'s Weapons you own heading, so its own click listener and Phase 16\'s name for it go with it; the heading becomes a flex row with the i at its end. `OE175.askRemove` is replaced by property with the same steps and the one-list wording. `showCombatFormulaInfo` is rebound (as Phase 16\'s Armor TN breakdown and 18.13 rebind it) to swap the window\'s last sentence for \'attack\' only, and only when it finds the sentence exactly as the sheet writes it.',
+  file_extra='', names='`ONE_WEAPON_LIST_ENABLED`, `WL1815`, `wl1815-on`, `wl1815-head`',
+  trunk='`#weaponsDetails`, `#combatAttackInfoBtn`, `showCombatFormulaInfo()`, `appConfirm()`, `recalcAll()`.',
+  needs=['18.11 (`AW1811`) and 18.14 (`EW1814`): without them this unit installs nothing.', '17.5 (`OE175`: `installed`, `owned`, `name`, `askRemove`, `signature`, `render`): without it this unit installs nothing.'],
+  by=['None.'],
+  conditional_note=['Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WL1815.installed`); if not, it runs exactly as', 'before. None is relaxed. Measured on 18 December 2026: each harness passes in full on the build with all of release', '18b, on 18b without 18.15, and on release 18a\'s build (no 18b unit).'],
+  conditional=[
+   ('Phase 16 (Part H), unit 16.5, `qa/build/harness-core.cjs` (run by `combat-i-end-harness.cjs`)', '`CE165-PHONE-ATTACK-I-AT-END`, `CE165-LAPTOP-ATTACK-I-AT-END`', 'the Attack & Damage i is in the Weapons you own heading, at its right-hand end (measured against that heading, not the Weapons card\'s)'),
+   ('Release 15b B12.3 (Part H), `qa/screen-hints-harness.js`', '`SI-SCREEN-UNCHANGED-LAPTOP`, `SI-SCREEN-UNCHANGED-PHONE`', 'the fourth sentence, a custom weapon\'s "Custom weapon — rolls whatever you type…", is not on screen with or without B12.3, as its card is not drawn; the other three show as before'),
+   ('Release 15b B18 (Part H), `qa/button-names-harness.js`', '`BN-COMBAT-I-PHONE`, `BN-COMBAT-I-DESKTOP`', 'the Weapons card\'s row i\'s are each still named "<weapon> information" and none is shown; the Attack & Damage i is still a 28 px ring i'),
+   ('Release 15a A20 (Part H), `qa/skill-trait-choice-harness.js`', '`TC-NOT-ON-ATTACK-DESKTOP`', 'the katana\'s attack is made from its Attack button in the Combat tab\'s actions (Phase 17\'s), not the Weapons card\'s d10; the roll still offers no Trait choice'),
+   ('BUGFIX — Printed Weapon Columns, `qa/printed-weapon-columns-harness.js`', '`PWC-SCREEN-UNCHANGED`', 'on screen the Weapons table has no boxes before, during and after a print (its card is not drawn); it is still the same across the print'),
+  ],
+  save='', switch_off='Nothing installs: the Weapons card stays under Weapons you own, closed, with the i on its heading, as in release 18a.'),
 }
 
 for u in U:
@@ -103,10 +169,10 @@ for u in U:
     rb += ['', '## Dependencies (declared)', '', '- **Trunk:** ' + d['trunk'], '', '**What it needs from other removable work:**', ''] + ['- ' + x for x in d['needs']] + \
           ['', '**Who depends on this unit:**', ''] + ['- ' + x for x in d['by']] + ['']
     if d.get('conditional'):
-        rb += ['## Checks in other phases\' harnesses made conditional on this unit (declared)', '',
+        rb += ['## Checks in other phases\' harnesses made conditional on this unit (declared)', ''] + d.get('conditional_note', [
                'Each asks the seam whether this unit is installed (`window.__L5R_TEST__.WO184.installed`, or the Outfit step being',
                'there); if not, it runs exactly as before. None is relaxed. Measured on 17 December 2026: each harness passes in',
-               'full both on the build with this unit and on stage 3 (units 18.1 to 18.3, no Outfit step).', '',
+               'full both on the build with this unit and on stage 3 (units 18.1 to 18.3, no Outfit step).']) + ['',
                '| Harness | Check | With this unit installed, the check requires |', '|---|---|---|'] + \
               ['| ' + h + ' | ' + c + ' | ' + w + ' |' for h, c, w in d['conditional']] + ['']
     rb = [l for i, l in enumerate(rb) if not (l == '' and i and rb[i - 1] == '')]
@@ -114,8 +180,8 @@ for u in U:
     pins = json.loads((folder / 'qa' / 'expected-checks.json').read_text(encoding='utf-8'))['checks']
     harness = next((folder / 'qa').glob('*-harness.cjs')).name
     rd = ['# ' + title, '',
-          'Phase 18 (Part H), starting equipment (step 3.5 after Phase 15), unit ' + u['id'] + ': approved by the owner on 17 December 2026 (the step 3.5 board, ' + d['board'] + ').',
-          'Release: 18a. Marker `PART H PHASE ' + u['id'] + '`, switch `' + u['switch'] + '`.', '',
+          'Phase 18 (Part H), starting equipment (step 3.5 after Phase 15), unit ' + u['id'] + ': ' + d.get('approved', 'approved by the owner on 17 December 2026 (the step 3.5 board, ' + d.get('board', '') + ')') + '.',
+          'Release: ' + u['release'] + '. Marker `PART H PHASE ' + u['id'] + '`, switch `' + u['switch'] + '`.', '',
           '## What the player sees', '', d['sees'], '', '## How it is built', '', d['built'], '',
           '## Checks', '', '`qa/' + harness + '` (' + str(len(pins)) + ' checks, pinned in `qa/expected-checks.json`). Run with the QA',
           'environment (Versions/CLAUDE.md): `node "qa/' + harness + '" [sheet.html]`. The checks pass on this unit\'s own stage of the',

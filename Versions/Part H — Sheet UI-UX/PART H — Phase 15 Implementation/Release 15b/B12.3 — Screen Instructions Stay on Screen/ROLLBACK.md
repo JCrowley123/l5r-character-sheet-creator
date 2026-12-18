@@ -39,3 +39,11 @@ With the later units off, the rebuild is exactly B12.2's build: 17,895,309 bytes
 ## Harnesses that follow this unit (declared, test-only)
 
 None changed.
+
+## Phase 18 (Part H), release 18b (18 December 2026)
+
+Unit 18.15 (One Weapons List) does not draw the Weapons card on screen, so a custom weapon's "Custom weapon — rolls
+whatever you type…" (`.wp-note-custom`) is not on screen with or without this unit; on paper this unit still
+hides it, as before. While 18.15 is installed (`WL1815.installed`), `SI-SCREEN-UNCHANGED-LAPTOP` and
+`SI-SCREEN-UNCHANGED-PHONE` expect that fourth sentence not to be on screen and the other three to show, as before.
+Without 18.15 both run exactly as before. Declared in 18.15's `ROLLBACK.md`.

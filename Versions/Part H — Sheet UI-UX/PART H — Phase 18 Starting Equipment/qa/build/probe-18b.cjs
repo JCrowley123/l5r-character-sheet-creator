@@ -1,0 +1,48 @@
+'use strict';
+// Phase 18 (Part H), release 18b: a first look at units 18.11-18.15 on the build (installed, rows, windows, errors),
+// with pictures to the folder given (default: none). Read only.
+const L = require('./lib.cjs'); const F = require('./flow.cjs');
+const out = process.argv[2] || '';
+(async () => {
+  const b = await L.chromium.launch();
+  const {c, p} = await L.open(b, true);
+  await F.closeList(p);
+  await F.apply(p, 'Crane', 'Kakita', 'Kakita Bushi');
+  await L.tab(p, 'Equipment');
+  const shot = async n => { if (out) await p.screenshot({path: L.path.join(out, n + '.png')}); };
+  const r = {};
+  r.installed = await p.evaluate(() => ['AW1811', 'OW1812', 'WF1813', 'EW1814', 'WL1815'].map(t => t + ':' + !!(window.__L5R_TEST__[t] && window.__L5R_TEST__[t].installed)));
+  r.rows = await p.evaluate(() => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(x => x.innerText.replace(/\s+/g, ' ')));
+  r.weaponsShown = await p.evaluate(() => getComputedStyle(document.getElementById('weaponsDetails')).display);
+  r.iParent = await p.evaluate(() => document.getElementById('combatAttackInfoBtn').parentElement.className);
+  await p.evaluate(() => document.getElementById('oe175Owned').scrollIntoView({block: 'start'})); await L.wait(200);
+  await shot('1-owned');
+  await p.click('#oe175Owned .oe175-add'); await L.wait(400);
+  r.win = await p.evaluate(() => ({title: document.getElementById('stanceInfoTitle') ? document.getElementById('stanceInfoTitle').textContent : '', n: document.querySelectorAll('#aw1811Win .aw1811-choice').length, last: (document.querySelector('#aw1811Win .aw1811-list > :last-child') || {}).textContent}));
+  await shot('2-add');
+  await p.fill('#aw1811Win .aw1811-search', 'yari'); await L.wait(200);
+  r.yari = await p.evaluate(() => [...document.querySelectorAll('#aw1811Win .aw1811-choice')].map(x => x.dataset.weapon));
+  await shot('3-search');
+  await p.click('#aw1811Win .aw1811-choice[data-weapon="Yari"]'); await L.wait(500);
+  r.after = await p.evaluate(() => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(x => x.innerText.replace(/\s+/g, ' ')));
+  await p.click('#oe175Owned .oe175-add'); await L.wait(300);
+  await p.click('#aw1811Win .ow1812-other'); await L.wait(300);
+  await shot('4-own-form');
+  await p.fill('#ow1812Win .ow1812-name', "Grandfather's no-dachi"); await p.fill('#ow1812Win .ow1812-attack', '6k3'); await p.fill('#ow1812Win .ow1812-damage', '5k2');
+  await p.selectOption('#ow1812Win .ow1812-size', 'Large');
+  await p.click('#ow1812Win .ar177-save'); await L.wait(500);
+  r.own = await p.evaluate(() => [...document.querySelectorAll('#oe175Owned .oe175-own')].map(x => x.innerText.replace(/\s+/g, ' ')));
+  await p.evaluate(() => document.getElementById('oe175Owned').scrollIntoView({block: 'start'})); await L.wait(200);
+  await shot('5-owned-after');
+  await p.click('#oe175Owned .oe175-own:first-child .ew1814-btns button:first-child'); await L.wait(300);
+  r.edit = await p.evaluate(() => [...document.querySelectorAll('#ew1814Win input, #ew1814Win select')].map(x => x.className + '=' + x.value + (x.placeholder ? ' [' + x.placeholder + ']' : '')));
+  await shot('6-edit');
+  await p.evaluate(() => window.closeStanceInfo ? window.closeStanceInfo() : window.__L5R_TEST__.closeStanceInfo && window.__L5R_TEST__.closeStanceInfo());
+  await p.keyboard.press('Escape'); await L.wait(200);
+  await p.click('#combatAttackInfoBtn'); await L.wait(400);
+  r.formula = await p.evaluate(() => (document.getElementById('wf1813Rules') || {}).innerText);
+  await shot('7-formula');
+  r.errors = p.errors; r.dialogs = p.dialogs;
+  console.log(JSON.stringify(r, null, 1));
+  await c.close(); await b.close();
+})().catch(e => { console.log('PROBE-ERROR', e); process.exitCode = 1; });
