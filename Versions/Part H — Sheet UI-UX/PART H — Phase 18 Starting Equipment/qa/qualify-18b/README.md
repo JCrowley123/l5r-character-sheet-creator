@@ -42,10 +42,47 @@ outside their own blocks, every one a later unit's use declared in both ROLLBACK
 `stages.json` unchanged), and the trial registry test passed all 11 tests (`pre-run-registry-trial.log`). Every script
 passes a syntax check.
 
-## Chain 1
+## Chain 1 on 18 December 2026: stopped at the fourfold slowdown, before any file ran
 
-Launched on 18 December 2026 after the set-up commit: `qualify-before-full.py` (removal, registry, negative tests,
-dependencies, fourfold CPU slowdown; record `qualification-20396fa0-chain1.json`, log
-`qualify-launch-20396fa0-chain1.log`), then, only if every stage passed, `run-final-twice.py 1` (full passes 1 and 2,
-lock `full-launched-20396fa0-chain1.txt`, log `full-launch-20396fa0-chain1.log`). Every stage must pass the first
-time; a failed stage is kept and investigated, and any correction needs the owner's word.
+Launched at 23:09Z after the set-up commit (`bc5a5621`). The [stage record](qualification-20396fa0-chain1.json) is
+final (`"passed": false`). The launch log is `qualify-launch-20396fa0-chain1.log`. The build is the frozen `20396fa0`.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 23:09–23:10 | Remove the thirteen units in reverse order | Passed. Every stage's build matched its pin; removing 18.11 gave 18a as live exactly (`451c53e4`, 18,282,670 bytes) and removing 18.1 gave 17b as live exactly (`bc6fff00`). `stages.json` unchanged |
+| 23:10–23:28 | Removal registry | Passed 11 of 11 |
+| 23:28–23:35 | Missing-feature checks | Matched all twelve pinned cases |
+| 23:35 | Dependencies | Matched all six units |
+| 23:35 | Fourfold CPU slowdown | Failed in 0.6 s, before its folder was made or any file ran (`under-load-final-20396fa0-chain1.log`) |
+| — | Full passes 1 and 2 | Not run. No lock was made (`full-launched-20396fa0-chain1.txt` does not exist) and no `final-run` folder exists |
+
+## Why the slowdown stage failed
+
+`run-under-load.py` picks the files to run, then checks itself before starting: the count must be 248, each of the six
+new files must be picked once, and the number of picked files carrying a name in its `EARLIER` list must equal the
+length of that list. The count was 248 and the six new files were each picked once. The last comparison failed: 38
+against 40.
+
+The set-up added seven older harnesses that 18b made conditional to `EARLIER`, but two of them, 17.5's
+`owned-equipped-harness.cjs` and 17.7's `armour-type-harness.cjs`, were already there among Phase 17's unit harnesses
+(they are named in 18a's list too). So the list holds those two names twice: 40 entries, 38 distinct names. Every one
+of the 38 names is picked exactly once, so the 248 files are the right ones; only the self-check's arithmetic counts
+two names twice. Before launch the count was checked with `--count`, which prints the number picked but stops before
+this comparison, so it was not caught. The fault is in this folder's set-up, not in 18b or 18a.
+
+Checked from the saved list without running anything: with the two repeated names taken out, `EARLIER` has 38 entries,
+38 picked files carry one of those names, the count is 248, and the six new files are each picked once, so the check
+would pass as written.
+
+## Proposed correction (needs the owner's word)
+
+Nothing here has been changed. Chain 1's records above stay as they are.
+
+1. `run-under-load.py`: take the second copy of `owned-equipped-harness.cjs` and `armour-type-harness.cjs` out of
+   `EARLIER`. The check itself is unchanged: 248 files, each new file once, each named file once.
+2. `qualified-chain.txt` becomes 2. `qualify-before-full.py` and `run-final-twice.py` use chain 2's own lock
+   (`full-launched-20396fa0-chain2.txt`); `run-final-twice.py` accepts only chain 2, with runs 1 and 2 (no full pass
+   has run, so neither folder exists).
+3. Before launch, the slowdown script's own check is run in full on the saved list, without launching any file, as
+   well as `--count`.
+4. Chain 2 runs every stage again from the start, as 18a's chain 2 did. The frozen build stays `20396fa0`.

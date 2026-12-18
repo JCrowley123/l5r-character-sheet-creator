@@ -37,7 +37,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   88, so that row's buttons sit 1 px left on the laptop, too small to see). **Re-check DONE 18 December**: 31 of 38 Pass, no
   Fail, 7 Not run (the five one-device rows and the optional check 19), no comments; **Accept for 18.12, 18.13, 18.14
   and 18.16**. **Qualification STARTED 18 December** on the owner's word ("Yes, qualify 18b"; `qa/qualify-18b`,
-  candidate `20396fa0`, 8,532 checks in 275 files; restored 18a 8,384 in 267).
+  candidate `20396fa0`, 8,532 checks in 275 files; restored 18a 8,384 in 267). **Chain 1 FAILED** at the slowdown
+  stage on a set-up fault, before any file ran; correction awaiting the owner's word.
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -339,7 +340,9 @@ Measured: 17.5's harness 21/21 and 17.7's 16/16 on `20396fa0`, on 18b without 18
    on the owner's word: a device re-check of 18.12, 18.13, 18.14 and 18.16, then qualification and going live. Re-check
    DONE 18 December (`DEVICE-CHECKS-18B-REVISION-1.md`): all four accepted, 31 of 38 Pass, no Fail. Qualification
    STARTED 18 December 2026 ("Yes, qualify 18b"; `qa/qualify-18b`): every pre-launch check passed, chain 1
-   launched. Going live is a separate word from the owner.
+   launched 23:09Z. Chain 1 FAILED at the fourfold slowdown before any file ran: a set-up fault (two harness names
+   written twice in the screen's named list, so its self-check counted 38 against 40); removal, registry, negative
+   tests and dependencies had passed. Correction proposed in `qa/qualify-18b/README.md`, awaiting the owner's word.
 
 ## Production (release 18a)
 

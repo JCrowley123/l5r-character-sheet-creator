@@ -1,0 +1,20 @@
+6 mutations unique.
+18.11 baseline: 6 removed, 451c53e4 exactly
+18.12 baseline: 5 removed, e7c2be39 exactly
+18.13 baseline: 4 removed, 5186b15e exactly
+18.14 baseline: 3 removed, 45ca7ead exactly
+18.15 baseline: 2 removed, 8777f0e4 exactly
+18.16 baseline: 1 removed, 44310b7c exactly
+18.11:baseline: failed exactly its 7 pinned checks
+18.12:baseline: failed exactly its 4 pinned checks
+18.13:baseline: failed exactly its 9 pinned checks
+18.14:baseline: failed exactly its 4 pinned checks
+18.15:baseline: failed exactly its 7 pinned checks
+18.16:baseline: failed exactly its 6 pinned checks
+18.11:disabled: failed exactly its 7 pinned checks
+18.12:disabled: failed exactly its 4 pinned checks
+18.13:disabled: failed exactly its 9 pinned checks
+18.14:disabled: failed exactly its 4 pinned checks
+18.15:disabled: failed exactly its 7 pinned checks
+18.16:disabled: failed exactly its 6 pinned checks
+All 12 negative variants matched their pinned failures.

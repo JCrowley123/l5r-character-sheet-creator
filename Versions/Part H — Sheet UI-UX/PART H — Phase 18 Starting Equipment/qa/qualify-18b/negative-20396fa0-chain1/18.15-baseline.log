@@ -1,0 +1,13 @@
+Phase 18 (Part H) 18.15: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-liatqifb\index.html 8777f0e4958ebbea76c65cd11ed694e4e0d9d86228c461cf3fba4f3abb6d18f9 18317702
+FAIL WL1815-INSTALLED
+FAIL WL1815-ONE-LIST-ON-SCREEN {"display":"block","inPage":true,"rows":2,"own":2,"scroll":true}
+FAIL WL1815-I-ON-WEAPONS-YOU-OWN {"inHead":false,"end":false,"mid":false,"text":"Weapons you own","label":"Attack & Damage information","title":"Attack & Damage formula"}
+PASS WL1815-I-OPENS-THE-SAME-WINDOW
+FAIL WL1815-WINDOW-SAYS-ONE-LIST "Attack = Weapon Skill Rank + Trait, keep Trait. Damage = weapon DR + Strength (Perception for gunpowder weapons; a bow's own Strength rating for bows), plus any Mastery bonus your Skill Rank has unlocked. Pick a weapon from the dropdown to fill its DR, Size and Skill automatically; typing over the Attack or Damage box switches that row to manual and rolls exactly what you typed."
+FAIL WL1815-REMOVE-SAYS-ONE-LIST "Remove Katana? It leaves Weapons you own and the Weapons card."
+PASS WL1815-PRINT-KEEPS-THE-CARD
+PASS WL1815-NO-ERRORS
+FAIL WL1815-ONE-LIST-ON-SCREEN-LAPTOP {"display":"block","inPage":true,"rows":2,"own":2,"scroll":true}
+FAIL WL1815-I-ON-WEAPONS-YOU-OWN-LAPTOP {"inHead":false,"end":false,"mid":false,"text":"Weapons you own","label":"Attack & Damage information","title":"Attack & Damage formula"}
+PASS WL1815-NO-ERRORS-LAPTOP
+4/11 checks passed

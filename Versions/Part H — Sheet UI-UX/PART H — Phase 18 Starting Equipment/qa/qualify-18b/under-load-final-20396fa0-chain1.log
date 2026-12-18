@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\qualify-18b\run-under-load.py", line 49, in <module>
+    assert len(picked) == EXPECTED and sum(Path(l['file']).name in OWN for l in picked) == len(OWN) and sum(Path(l['file']).name in EARLIER for l in picked) == len(EARLIER), len(picked)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 248
