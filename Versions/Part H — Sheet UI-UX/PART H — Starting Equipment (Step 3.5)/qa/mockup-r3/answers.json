@@ -1,0 +1,25 @@
+{
+ "board": "step3.5-weapons",
+ "round": 3,
+ "artifact": "9b2a1735-c73d-424a-b123-044247bd7372",
+ "board_version": "1797607307-c322",
+ "read_utc": "2026-12-18",
+ "answers": [
+  {
+   "card": 1,
+   "id": "row-info",
+   "title": "Each weapon’s information, without an i on every row",
+   "answer": "B · Attack and Damage on the row (recommended)",
+   "note": "",
+   "saved_utc": "2026-12-18T15:25:53Z"
+  },
+  {
+   "card": 2,
+   "id": "row-layout",
+   "title": "If B: Attack and Damage on one line, as Armour you own has, or on two lines",
+   "answer": "One line, as armour (recommended)",
+   "note": "",
+   "saved_utc": "2026-12-18T15:26:27Z"
+  }
+ ]
+}

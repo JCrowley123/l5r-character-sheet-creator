@@ -165,6 +165,21 @@ clutter; it matches Armour you own; nothing lost (the roll preview shows the wor
 Against, shown: with nine weapons the heading's window scrolls. Noticed, not proposed: Armour you own's line can break
 inside a fact on a phone ("Athletics / and Stealth TN +5").
 
+### Round 3 answered (saved 18 December 2026, 15:25 to 15:26 UTC)
+
+The answers are in `qa/mockup-r3/answers.json` (from the board's `answers` collection). Both as recommended:
+
+| # | Card | Answer | Not chosen, and its case as the board put it |
+|---|---|---|---|
+| 1 | Each weapon's information, without an i on every row | **B · Attack and Damage on the row** | A, tap the name (nothing added to the row, but a tappable name is less plain than an i); C, inside Edit (no new control, but reading means opening the edit form); D, all in the heading's i (one control, nothing lost, but one long window for one weapon and nothing on the row) |
+| 2 | If B: one line or two | **One line, as Armour you own** | Two lines (Attack and Damage in the same place on every weapon, but a line more per weapon and no longer matching the armour list) |
+
+So unit 18.13 becomes **Each weapon's facts on its row** (about 3 points): the line under each weapon's name in
+Weapons you own reads Skill · Attack · Damage (a bow adds the arrow it is loaded with) · Range (ranged weapons) · Size,
+taken from the sheet's own working (so the Blowgun reads "Damage flat"), each fact kept whole so a line wraps only
+between facts; no i on any row; the heading's one i (round 2, card 1) gives the Attack & Damage sums and then each
+weapon's own rule. Release 18b is 18.11 to 18.15, about 26 points (18–35). Nothing is built until the owner says so.
+
 ## The options weighed (the owner's choices, with the others kept)
 
 The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options

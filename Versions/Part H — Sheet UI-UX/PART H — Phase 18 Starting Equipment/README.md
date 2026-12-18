@@ -135,7 +135,9 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
    https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC): units 18.11 to 18.15, about 25 points, proposed as the next
    release. Answered 18 December (design folder, "Round 2 answered"): weapons first, as 18b; card 4 (an i on each
    weapon) to change. Round 3, one card of alternatives (https://claude.ai/artifact/LAJTsqLgrHyBWibJCtHk81), made
-   18 December; waiting for the owner's answer.
+   18 December, with a second card on the owner's question about longer weapons; answered the same day, both as
+   recommended (design folder, "Round 3 answered"): B, each weapon's Attack and Damage on its row, on one line as
+   Armour you own has. Release 18b = 18.11 to 18.15, about 26 points; to build on the owner's word.
 4. The outfit's Advantages (18.8 to 18.10), now release 18c (round 2, card 6: the weapons list goes first, as 18b).
 
 ## Production (release 18a)
