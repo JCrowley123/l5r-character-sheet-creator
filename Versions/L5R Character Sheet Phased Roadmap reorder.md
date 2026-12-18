@@ -1,5 +1,27 @@
 # L5R 4E Character Sheet — Phased Implementation Roadmap
 
+<!-- step3-5-18a-after-p15-roadmap -->
+## Step 3.5 after Phase 15 started: release 18a of Phase 18, starting equipment — 18 December 2026
+
+**18 December 2026 · release 18a live (Claude).** On the owner's word, `main` was fast-forwarded from `55ba6bab` to
+`49cfd311` at 12:03:18 UTC without force. Phase 18 (Part H), Starting Equipment, release 18a, seven removable units
+(markers `PART H PHASE 18.1` to `18.7`): the outfit read; Ashigaru and Riding armour; Apply School puts the School's
+outfit in Weapons you own, Armour you own, Koku and Zeni, equipping and wearing nothing; the wizard's Outfit step; a
+choice left open in the character check; Sort my outfit for older characters; Ruined City Survivor follows the outfit.
+Application `451c53e4…ba06ee`; on the live files 245 application harnesses passed 7,983/7,983 and the browser and
+offline test 22/22.
+
+**17–18 December 2026 · Phase 18 so far (Claude and the owner).** The design round's 19 cards were answered on
+17 December (the outfit equips and wears nothing; "number this as Phase 18 in Part H"). The device round passed 70/70,
+Accept for all seven. Qualification: chain 1 stopped in its first full pass on a fault in the qualification folder's
+own set-up (the restored-17b pass was given the two live-site checks); on the owner's word chain 2 ran every stage
+again, and every stage passed the first time.
+
+**18 December 2026 · after release 18a (Claude).** The rest of step 3.5: the one weapons list (the round 2 board,
+units 18.11 to 18.15, about 25 points, waiting for the owner's answers) and release 18b (18.8 to 18.10, about 8);
+then step 4. Step 3.5 has used at most about 28 weekly points so far, against 40 (25–60).
+<!-- end-step3-5-18a-after-p15-roadmap -->
+
 <!-- step3-4-done-after-p15-roadmap -->
 ## Step 3.4 after Phase 15 done: the Android app's export (Phase 0.7.1) — 17 December 2026
 

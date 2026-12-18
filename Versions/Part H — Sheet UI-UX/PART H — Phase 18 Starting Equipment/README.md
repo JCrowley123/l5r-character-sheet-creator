@@ -160,4 +160,4 @@ live check's seven 18a units (`qa/verify-live.py`) to the qualified records; the
 harnesses passed on `451c53e4` as it runs them, and `--local --files-only` matched all seven files and counted 245
 harnesses and 7,983 checks) and the Older School Choices browser smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
 
-The ledger, the roadmap and `Versions/CLAUDE.md` do not have these records yet.
+The ledger, the roadmap and `Versions/CLAUDE.md` took these records on 18 December 2026, on the owner's word.

@@ -2,7 +2,7 @@
 
 The record of the L5R 4th Edition character sheet's build: what is live, what is next, what it has cost, and every dated update. **Start with part 1**, which says where things stand now. Parts 1 to 4 are rewritten at each update, so they always read as current. Part 6 keeps every dated update, newest first, as it was written.
 
-Updated **17 December 2026** (Claude). Reorganised on 23 November 2026, and again on 16 December 2026, at the owner's request. Nothing was removed: the dated paragraphs and older summaries taken out of parts 1 to 4 are in part 6's entries and in part 8.
+Updated **18 December 2026** (Claude). Reorganised on 23 November 2026, and again on 16 December 2026, at the owner's request. Nothing was removed: the dated paragraphs and older summaries taken out of parts 1 to 4 are in part 6's entries and in part 8.
 
 **Contents**
 
@@ -22,10 +22,10 @@ Updated **17 December 2026** (Claude). Reorganised on 23 November 2026, and agai
 
 ## 1. Now
 
-- **Live:** the Android app's export, step 3.4 of the order after Phase 15, since 17 December 2026 (Phase 0.7.1, Part F; `main` `0a9ce0da`). In the Android app, Export JSON and Save PDF open Android's Save screen, and Open PDF to print opens Android's print screen; a phone that cannot print says so. The website is unchanged: Phase 17, the Combat tab, in full (release 17b of 16 December on top of 17a; application `bc6fff00…168ebdf`). On the live files, 238 harnesses passed 7,897/7,897 checks, and the browser and offline test passed 22/22. The APK from `main` is 1.0.1016 or later.
-- **Waiting on you:** nothing. Step 3.5 starts on your word.
-- **Next:** step 3.5, starting equipment, its design round first; then step 4 (part 2).
-- **Cost:** at most about 185 weekly points since Phase 15 (part 3). Phase 15 used at most about 473, and the work before it about 830.
+- **Live:** release 18a of Phase 18, starting equipment, since 18 December 2026 (step 3.5 of the order after Phase 15, started; `main` `49cfd311`, application `451c53e4…ba06ee`). Apply School puts the School's outfit where it belongs (weapons, armour, koku and zeni) and equips and wears nothing; the wizard has an Outfit step; a choice left open shows in the character check; an older character's outfit lines are sorted with one button; Ashigaru and Riding armour are new armour types; Ruined City Survivor follows the outfit. Underneath: Phase 17 in full and the Android app's export (Phase 0.7.1). On the live files, 245 harnesses passed 7,983/7,983 checks, and the browser and offline test passed 22/22.
+- **Waiting on you:** your answers on the one weapons list board ([round 2](https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC): units 18.11 to 18.15, about 25 points).
+- **Next:** the rest of step 3.5: the one weapons list once you answer its board, and release 18b (Stolen Identity sorted the same way, Ascetic, Daikoku); then step 4 (part 2).
+- **Cost:** at most about 213 weekly points since Phase 15 (part 3). Phase 15 used at most about 473, and the work before it about 830.
 
 ### Done since Phase 15
 
@@ -36,8 +36,9 @@ Updated **17 December 2026** (Claude). Reorganised on 23 November 2026, and agai
 | [3 · The Combat tab, 17a](<Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/README.md>) | Phase 17's first ten units: the Actions card with spells, Kata, Kiho and Move; weapons owned and equipped, hand slots and armour with a type; Raises before the roll; hit or miss; a bow's arrows | 13 Dec | 8,278 / 8,065 ×2 | 7,804 + 22 | at most about 47 |
 | [3 · The Combat tab, 17b](<Part H — Sheet UI-UX/PART H — Phase 17 Combat Tab Actions and Wounds/README.md>) | Its last four: the Wounds window, the wound log in its Log tab, Rest, and your fight kept | 16 Dec | 8,371 / 8,205 ×2 | 7,897 + 22 | at most about 30 |
 | [3.4 · The Android app's export](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>) | Phase 0.7.1: Export JSON, Save PDF and Open PDF to print work in the Android app, through Android's Save screen and print screen | 17 Dec | five Android stages | 7,897 + 22 | at most about 21 |
+| [3.5 · Starting equipment, 18a](<Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/README.md>) | Phase 18's first seven units: the outfit read, Ashigaru and Riding armour, the outfit where it belongs, the wizard's Outfit step, outfit choices in the check, Sort my outfit, and Ruined City Survivor | 18 Dec | 8,457 / 8,298 ×2 | 7,983 + 22 | at most about 28 |
 
-*Full pass:* the checks with the release in place, then with it removed; ×2 means two full passes. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. Each qualification passed every stage the first time, except Phase 16's (its chain stopped three times at the 4× CPU screen, each kept and followed on your word) and release 17b's (it stopped once, on an older Unlucky check's timing, corrected on your word; part 6). Step 3.4 changed only the Android app, so its qualification was five Android stages, written down before they ran, in place of the website's full passes: the website's bytes did not change.
+*Full pass:* the checks with the release in place, then with it removed; ×2 means two full passes. *Live checks:* the application checks on the downloaded live files, plus the browser and offline test. Each qualification passed every stage the first time, except Phase 16's (its chain stopped three times at the 4× CPU screen, each kept and followed on your word), release 17b's (it stopped once, on an older Unlucky check's timing, corrected on your word) and release 18a's (its first chain stopped in its first full pass on a fault in its own set-up, corrected on your word; part 6). Step 3.4 changed only the Android app, so its qualification was five Android stages, written down before they ran, in place of the website's full passes: the website's bytes did not change.
 
 ### Earlier
 
@@ -51,7 +52,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | Step | What | Points |
 |---|---|---:|
 | 1 to 3.4 | **Done** (part 1): combat groundwork, the stats header, the Combat tab, the Android app's export | used at most about 180 |
-| 3.5 | **Next.** Starting equipment, its own phase: the wizard offers the outfit's choices; outfit lines go where they belong (armour, koku, weapons); a Daisho gives a Katana and a Wakizashi; older characters put right. Its own design round first | about 40 (25–60) |
+| 3.5 | **Started.** Starting equipment, Phase 18. Release 18a is live (part 1). To come: the one weapons list (the round 2 board, units 18.11 to 18.15, waiting for your answers) and release 18b (18.8 Stolen Identity sorted the same way, 18.9 Ascetic, 18.10 Daikoku) | 40 (25–60) planned; 18a used at most about 28; about 33 to come (the weapons list 25, 18b 8) |
 | 4 | The Combat tab's rounds and conditions, with Dazed and the rest applied to rolls; the audit's four open questions; action tracking (what you have done this Turn), with a rules read first | 90 (60–135) |
 | 5 | The resistance phase (its rules read is complete) | 55 (40–85) |
 | 6 | School Techniques, Kata and Kiho as modifiers, with Phase 6's SynergyEngine, Hotei's full scope and three Initiative bonuses | 100 (60–160) |
@@ -66,7 +67,7 @@ The order agreed on 9 December 2026, from Claude's [work order after Phase 15](h
 | 15 | Everything else in the work order, when you choose | about 610 |
 | 16 | A whole-project tidy-up: an audit for small faults missed along the way, then the fixes you choose | the audit about 40 (25–60) |
 
-Steps 3.4 and 3.5 are numbered so that the later steps keep the numbers used everywhere else. Steps 3.5 and 4 come to about 130 points, a little over a week of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Each step's description as agreed, with your words, is in its decision's entry in part 6, and the longer descriptions this table used until 16 December are in part 8.
+Steps 3.4 and 3.5 are numbered so that the later steps keep the numbers used everywhere else. The rest of step 3.5 and step 4 come to about 123 points, a little over a week of allowance; all 46 ideas in the work order to about 1,400 (920–2,100). Each step's description as agreed, with your words, is in its decision's entry in part 6, and the longer descriptions this table used until 16 December are in part 8.
 
 **Resistance question 9, if you change your mind.** You chose to leave out all 40 effects others put on a character (allies' spells, curses, a commander's help); the player types the bonus into "Something else…". The four options not chosen, with their pros and cons, are in the 9 December entry on step 1 in part 6 and in [the answers file](<AUDIT — Combat Groundwork 2026-12-09/OWNER-RESPONSES-RESISTANCE-AUDIT.md#question-9-the-options-weighed-and-the-owners-choice-9-december-2026>). The one worth its cost if players find themselves typing the same effect again and again: switch that effect on once, like a condition, on the Combat tab (step 4).
 
@@ -78,12 +79,13 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 
 | Work | When | Points |
 |---|---|---:|
+| Step 3.5 so far, starting equipment: its design round; release 18a from build through its device round, two qualification chains and go-live; the one weapons list board; these records | 17–18 Dec 2026 | at most about 28 |
 | Step 3.4, the Android app's export: the cause, Phase 0.7.1, three BlueStacks rounds and revision 1, qualification, go-live and these records | 16–17 Dec 2026 | at most about 21 |
 | Step 3, the Combat tab: its design; release 17a; release 17b's build, device round and board (its revisions were Codex's); the Unlucky check's correction, qualification and go-live; these records | 11–16 Dec 2026 | at most about 77 |
 | Step 2, the stats header: its design, Phase 16 from build through three device rounds and four qualification runs to go-live, and its records | 10–11 Dec 2026 | at most about 66 |
 | Step 1, combat groundwork: the read and audit (about 3), B19.1 from build to go-live, the resistance answers and its records | 9 Dec 2026 | at most about 16 |
 | The work order after Phase 15 and the order agreed, with the ledger page and the branch deletion | 9 Dec 2026 | at most about 5 |
-| **Since Phase 15, in all** | 9–17 Dec 2026 | **at most about 185** |
+| **Since Phase 15, in all** | 9–18 Dec 2026 | **at most about 213** |
 
 **Step 1** was estimated at 25 (14–43), and about 55 (35–80) once Claude took the read too. The meter read 8% when it began and 24% when it was recorded, on 9 December.
 
@@ -92,6 +94,8 @@ A point is 1% of the Claude Pro weekly allowance, read from the account's usage 
 **Step 3** was estimated at 75 (50–110) for both releases. Release 17a with the design used at most about 47 (29% to 76%). Release 17b used at most about 30: from 76% to at least 87% during its device round on 14 December, with no reading kept just before the 16 December reset (so at most 24), then 6% since the reset, these records included. Codex built 17b's revisions and ran its first qualification on its own allowance; its readings are in Phase 17's README and are not added in.
 
 **Step 3.4** was estimated at 15 (10–25). The meter read 6% when step 3 was recorded on 16 December and 27% as these records began on 17 December: at most about 21, these records included.
+
+**Step 3.5** was estimated at 40 (25–60), and at about 57 (45–75) once its design round had fixed the units. The meter read 27% when step 3.4 was recorded on 17 December and 54% as these records began on 18 December: at most about 28 so far, these records included. Release 18a's two qualification chains ran for about nine hours on the computer but used little of the meter.
 
 Each figure is the account-wide weekly meter, so other sessions' work in the same window is inside it.
 
@@ -352,6 +356,10 @@ Codex only: the original approved stage crossed a reset (conservative carry reco
 
 Open items, by the step they wait for. Each is written in full in its dated entry in part 6. Items settled since are in part 8. The lessons for later steps follow, then the items parked before Phase 15, as they were written.
 
+#### Waiting for the rest of step 3.5, starting equipment
+
+- **The one weapons list.** Your note after 18a's device round: one Weapons list, with + Add Weapon opening a window like Add armour (search by name or type) and an i on each weapon. The board's six cards wait for your answers ([round 2](https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC)). *Raised 17 Dec (18a device round).*
+
 #### Waiting for step 4, the Combat tab's rounds and conditions
 
 - **The combat audit's open questions.** Four of its nine questions wait: turn order, Center Stance, how a condition ends and Dazed's recovery roll. Two of its findings wait too: Center Stance's bonus is offered on attacks only, where the book allows any one roll in the next Turn; and undoing a Void spend still says to tell the GM if Touch of the Void left you Dazed, which goes once step 4 tracks Dazed ([the audit](<AUDIT — Combat Groundwork 2026-12-09/README.md>)). *Raised 24 Nov; read and audited 9 Dec.*
@@ -383,6 +391,7 @@ Open items, by the step they wait for. Each is written in full in its dated entr
 
 #### Not placed yet: your call
 
+- **The six 18a preview branches.** `claude/p18-2` to `claude/p18-7` are still on GitHub; earlier releases' preview branches were deleted once they were live, on your word. *Raised 18 Dec (18a).*
 - **The app's words after Open PDF to print.** In the Android app, after Open PDF to print, the sheet says "PDF opened. Use the PDF viewer’s Print command.", the website's words, though Android's print screen opened. The app could say "Print screen opened." instead, a small change in its page half. *Raised 16 Dec (step 3.4).*
 - **The Android export's checks in the web suite.** Phase 0.7.1's harness runs on its own ([its README](<Part F — Cross-Platform Delivery/PART F — Phase 0.7.1 Android File Export/README.md>)); whether the website's suite should run it too. *Raised 16 Dec (step 3.4).*
 - **GitHub's APK build fails now and then.** Runs #1009 and #1013 failed at "Build the signed APK" on code that had built before, and #1009 passed when run again. The log needs your GitHub sign-in; reading it would show why. *Raised 16–17 Dec (step 3.4).*
@@ -393,6 +402,7 @@ Open items, by the step they wait for. Each is written in full in its dated entr
 
 How checks and rounds are run, learnt the hard way. Each came from a stop or a miss, recorded in its entry in part 6.
 
+- **From release 18a.** A qualification's pass on the restored earlier release is that release's own retained list plus its units, never its candidate list: the two live-site checks run only on the live tree's own build, and chain 1 stopped on them. A list copied for a new release is compared, file for file, with the list it should equal.
 - **From step 3.4.** A laptop stand-in for a device proves only what it copies: every laptop check passed on two APKs that failed on a device (the page half never put in; a newer web view's own save picker), so a device round tries the newest Android first. And a qualification stage's pin names only what its command tests.
 - **From release 17b.** A check must not depend on when a background timer runs (History's first look, autosave): it checks what changed. And a runner copied from an earlier phase is compared with its original before use (three guards lost in copying were put back before 17b's full passes).
 - **From release 17a.** A device check names the preview it runs on and where that preview's flow stops. A board card that changes a button's size checks the sheet's size rules first.
@@ -551,6 +561,7 @@ The status of every phase, then the evidence for each, by status. The roadmap de
 | 15 | UI Consistency Pass | H | ✅ Done — Releases 15a and 15b, 58 units, live 4 November to 9 December 2026 |
 | 16 | Stats Header | H | ✅ Done — live 11 December 2026 (step 2 after Phase 15) |
 | 17 | Combat Tab: Actions and Wounds | H | ✅ Done — release 17a live 13 December, release 17b 16 December 2026 (step 3 after Phase 15) |
+| 18 | Starting Equipment | H | 🟡 Started — release 18a live 18 December 2026 (step 3.5 after Phase 15); the weapons list and 18b to come |
 | 4.5 | Modal-Configured Advantages/Disadvantages | I | ✅ Done — with 4.5.2 to 4.5.42; the last six in Cycle 5 |
 | 4.6 | Alternate Paths for All Character Types | I | ✅ Done |
 | 4.7 | Advanced Schools and Missing Basic Schools | I | ✅ Done |
@@ -1652,6 +1663,10 @@ Report failures by **test number** and **what you saw**.
 
 ### 🟡 Started, not finished
 
+#### Phase 18 — Starting Equipment · Part H
+
+Step 3.5 after Phase 15. Release 18a, seven units (built 17 December 2026, live 18 December, `main` `49cfd311`): the outfit read (a Daisho is a Katana and a Wakizashi, a Knife a Tanto, a Bow a Yumi with its arrows counted); Ashigaru and Riding armour; Apply School puts the outfit in Weapons you own, Armour you own, Koku and Zeni, equipping and wearing nothing; the wizard's Outfit step; a choice left open in the character check; Sort my outfit for older characters; Ruined City Survivor follows the outfit. Two full passes of 8,457/8,457 and 8,298/8,298; 7,983/7,983 and 22/22 on the live files. To come: the one weapons list (its board waits for your answers) and release 18b. [Its README](<Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/README.md>); [the design record](<Part H — Sheet UI-UX/PART H — Starting Equipment (Step 3.5)/README.md>).
+
 #### Phase 9 — Polish & Immersion · Part H
 
 **Built and verified:** Clan-themed UI skins — **17/17** checks, dropping to 16/17, 15/17 and
@@ -1716,6 +1731,34 @@ until that evening.)
 ## 6. The update log, newest first
 
 Every update as it was written, newest first. Since 23 November 2026 each update is one entry holding everything recorded that day; the entries from 2 to 23 November were gathered the same way when the ledger was reorganised, with labels for what had sat in parts 1 to 4. Figures in older entries were true when written; where they differ from parts 1 to 4, those parts are current.
+
+### 18 December 2026 — Claude: Step 3.5 after Phase 15 started: release 18a of Phase 18 (starting equipment) qualified and live
+
+**17 December 2026 · the design round (owner and Claude).** Claude read every School's outfit (105 Schools, 73 with a choice) and put 19 cards on [a board](https://claude.ai/artifact/SM9iRBDdufUGNzB7L9gyZM). The owner answered 18 as recommended and chose, on card 6, that the outfit equips and wears nothing: it only owns the weapons and armour. "number this as Phase 18 in Part H" (not chosen: Part K). Ten units in two releases: 18a (18.1 to 18.7) and 18b (18.8 to 18.10). [The design record](<Part H — Sheet UI-UX/PART H — Starting Equipment (Step 3.5)/README.md>) has every card, answer and option weighed.
+
+**17 December 2026 · release 18a built (Claude).** On "Yes, build 18a": seven removable units, each with its own fragment, marker (`PART H PHASE 18.1` to `18.7`), switch, checks and `ROLLBACK.md`. Own checks 86/86 on the build `451c53e4` and on each unit's own stage; removing all seven gives 17b as live byte for byte. Rehearsing the device round found three faults, fixed the same day. Three older wizard checks were made conditional on 18.4 and declared; the older suite passed 8,371/8,371. [Its README](<Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/README.md>).
+
+**17 December 2026 · the device round (owner).** 70 of 70 Pass on the iPhone and the laptop, Accept for all seven units. Outside the checklist the owner asked for one Weapons list: + Add Weapon opening a window like Add armour, with search, and an i on each weapon. Claude made [a round 2 board](https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC) the same day: units 18.11 to 18.15, about 25 points (18–34), proposed as the next release; it waits for the owner's answers.
+
+**17–18 December 2026 · qualified (Claude).** On "Yes, qualify 18a". Chain 1 passed its five stages (the fourfold CPU screen 242/242, 7,805 checks) and 18a's half of full pass 1 (8,457/8,457), then stopped in the restored-17b half: it had been given 17b's whole candidate list, which holds the two live-site checks that run only on the live tree's own build. A fault in the qualification folder's set-up, not in 18a or 17b; kept. The owner chose "Yes, full chain 2" (not chosen: rerunning only the full passes, which would have counted chain 1's stages). Chain 2 passed every stage the first time, 19:13 UTC on 17 December to 00:38 on 18 December: both full passes gave 8,457/8,457 in 269 files and 8,298/8,298 in 260, with 17b restored exactly ([the qualification notes](<Part H — Sheet UI-UX/PART H — Phase 18 Starting Equipment/qa/qualify-18a/README.md>)).
+
+**18 December 2026 · live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded from `55ba6bab` to `49cfd311` at 12:03:18 UTC without force (16 commits; `49cfd311` adds only the live check). Production: application `451c53e4…ba06ee`, page `91e9a8cc…c33e24` (18,289,447 bytes), service worker build `0f476dee709045cd`; 245 application harnesses passed 7,983/7,983 on the downloaded production files; the browser and offline test passed 22/22. The production record is `cd8b7e24`.
+
+*What was next:*
+
+**18 December 2026 · after release 18a (Claude).** The rest of step 3.5: the one weapons list once the owner answers its board, and release 18b (18.8 to 18.10); then step 4.
+
+*Cost:*
+
+**17–18 December 2026 · step 3.5 so far (Claude).** On a Pro plan: at most about 28 weekly points, against 40 (25–60) for the whole step, and about 57 (45–75) after the design. The meter read 27% when step 3.4 was recorded on 17 December and 54% as these records began on 18 December; the meter is account-wide.
+
+*Parked or left open:*
+
+**18 December 2026 · left from release 18a (Claude).** One item waiting for the owner's answers (the one weapons list board) and one for the owner's call (the six preview branches), in part 4; one lesson for later steps (part 4). Not checked: the APK from `main` after the push (the GitHub command line is not on this computer).
+
+*The summary at the top of the ledger then:*
+
+**18 December 2026 · Now (Claude).** Live: release 18a of Phase 18, starting equipment, on top of Phase 17 and the Android app's export (`main` `49cfd311`, application `451c53e4…ba06ee`; 7,983/7,983 in 245 harnesses and 22/22 on the live files). Steps 1 to 3.4 of the order after Phase 15 are done and step 3.5 is started. Waiting on you: the one weapons list board. Next: the rest of step 3.5. Cost since Phase 15: at most about 213 weekly points.
 
 ### 17 December 2026 — Claude: Step 3.4 after Phase 15 done (Phase 0.7.1, the Android app's export, qualified and live)
 
