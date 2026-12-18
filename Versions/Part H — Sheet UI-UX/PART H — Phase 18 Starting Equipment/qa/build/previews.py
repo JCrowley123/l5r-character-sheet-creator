@@ -1,4 +1,4 @@
-"""Phase 18 (Part H), release 18a: one preview branch per unit for the device round. Branch claude/p18-<n> holds units
+"""Phase 18 (Part H), releases 18a and 18b: one preview branch per unit for each release's device round. Branch claude/p18-<n> holds units
 18.1 to 18.n: a temporary git worktree is cut from this branch's HEAD, units after 18.n are taken off with their own
 removers (newest first), the build is checked against stages.json's stage n, and the result is committed on that
 branch. Unit 18.1 has nothing to see by itself, so it has no branch: its checks use 18.3's preview, where Apply School
@@ -7,6 +7,7 @@ never main.
    python -X utf8 -B previews.py            make the branches (local only)
    python -X utf8 -B previews.py --push     push them to origin (Cloudflare Pages builds each one)
    --only 18.3[,18.x]                       make or push only those units' branches
+Release 18b's round (18 December 2026) uses --only 18.11,18.12,18.13,18.14,18.15 (branches claude/p18-11 to -15).
 Copied from Phase 17's (Part H) previews.py, 17 December 2026."""
 import json, subprocess, sys, tempfile, shutil, hashlib
 from pathlib import Path
@@ -17,7 +18,7 @@ P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — P
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
 chain = list(U)
 units = [u for u in U if u['id'] != '18.1']
-PREFIX, ROUND = 'claude/p18-', 'the 18a device round'
+PREFIX = 'claude/p18-'
 branches = [PREFIX + u['id'].split('.')[1] for u in units]
 only = None
 if '--only' in sys.argv:
@@ -70,7 +71,7 @@ for u, b in zip(units, branches):
         assert stages[n]['after'] == u['id'] and got == want, (u['id'], got, want)
         if n < len(chain):
             git('add', '-A', str(P0_REL), cwd=wt)
-            git('-c', 'core.autocrlf=false', 'commit', '-q', '-m', f"Phase 18 (Part H) preview for {ROUND}: units 18.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
+            git('-c', 'core.autocrlf=false', 'commit', '-q', '-m', f"Phase 18 (Part H) preview for the {u['release']} device round: units 18.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
         print(b, git('rev-parse', '--short', 'HEAD', cwd=wt), got[:12], '->', 'https://' + alias(b) + '.l5r-character-sheet-creator.pages.dev/')
     finally:
         git('worktree', 'remove', '--force', str(wt), check=False)

@@ -17,8 +17,9 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   18b"), from the round 2 and round 3 boards (`../PART H — Starting Equipment (Step 3.5)/README.md`). Own checks 60/60
   on the full build (`5acd0dd4`) and on each unit's own stage; removal chain byte-identical through the live 18a build
   (`451c53e4`) to 17b's (`bc6fff00`). Older checks 8,457/8,457 on the final build, after ten checks in six older
-  harnesses were made conditional on 18.13 to 18.15 ("Older checks" below). Next, on the owner's word: the device
-  round.
+  harnesses were made conditional on 18.13 to 18.15 ("Older checks" below). Device round STARTED 18 December on the
+  owner's word ("Yes, start the round"): five previews, checklist Doc https://claude.ai/artifact/BpQsagBCR8GDsigwTaHcnF
+  (24 checks, mirrored in `DEVICE-CHECKS-18B.md`).
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -89,6 +90,7 @@ automatically; a number typed in Edit's Attack or Damage box is rolled exactly a
 | `harness-core.cjs`, `lib.cjs`, `flow.cjs` | The checks (one section per unit), opening the sheet, and the player's own flows (Clan & School pickers, the wizard). |
 | `kakita-old.json`, `make-fixture.cjs` | The older-save fixture: a Kakita Bushi made by hand on the live sheet (bc6fff00) before Phase 18. |
 | `probe-18b.cjs` | Release 18b's first look: each unit installed, the rows, the windows, with pictures to a folder given. |
+| `rehearse-18b.cjs`, `make-device-18b.cjs` | Release 18b's device round: walks the checklist's steps on stages 7 to 12 and prints the screen; writes the test character (a Kakita Bushi made on release 18a as live). |
 | `probe-reader.cjs` → `reader.json` | Every School's outfit as the reader reads it. `probe-wizard.cjs`, `probe-check.cjs`, `probe-sort.cjs` take look screenshots. |
 
 ## Measured at build (17 December 2026)
@@ -208,7 +210,12 @@ before. None is relaxed. Measured: each of the six harnesses passes in full on t
    Armour you own has. Release 18b = 18.11 to 18.15, about 26 points; to build on the owner's word. BUILT 18 December
    2026 on the owner's word ("Yes, build 18b"; "Measured at build, release 18b" above).
 4. The outfit's Advantages (18.8 to 18.10), now release 18c (round 2, card 6: the weapons list goes first, as 18b).
-5. Release 18b's device round, then its qualification and going live, each on the owner's word.
+5. Release 18b's device round, then its qualification and going live, each on the owner's word. Device round STARTED
+   18 December 2026 ("Yes, start the round"): `qa/build/rehearse-18b.cjs` walked every step on stages 7 to 12 (no
+   defect found); the five preview branches `claude/p18-11` to `claude/p18-15` were made from `333539ac` (each build
+   checked against `stages.json`) and pushed (`previews.py --only 18.11,…,18.15`, then `--push`); checklist Doc
+   https://claude.ai/artifact/BpQsagBCR8GDsigwTaHcnF, 24 checks, mirrored in `DEVICE-CHECKS-18B.md`; test character
+   `qa/device/P18b Kakita Aiko (made on release 18a).json`.
 
 ## Production (release 18a)
 
