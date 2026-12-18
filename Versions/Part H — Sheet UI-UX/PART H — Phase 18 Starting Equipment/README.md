@@ -10,8 +10,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
 - **Release 18a (units 18.1 to 18.7): built 17 December 2026**, branch `claude/step3-5-starting-equipment-cdf32e`.
   Own checks 86/86 on the full build (`451c53e4`) and on each unit's own stage; removal chain byte-identical to the
   live build. Three defects found by rehearsing the device round were fixed the same day (below). The device round
-  is done (17 December, 70/70). Not yet: qualification (chain 1 failed on a set-up fault; chain 2 waits for the
-  owner's word) and going live (on the owner's word).
+  is done (17 December, 70/70). **Qualified 18 December 2026** (chain 2, every stage the first time, after chain 1
+  failed on a set-up fault; `qa/qualify-18a/README.md`). Not yet: going live (on the owner's word).
 - **Release 18b (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built.
 
 ## Units (release 18a)
@@ -124,7 +124,10 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
    7,805 checks) and 18a passed 8,457/8,457, but the retained pass stopped at 8,298 because it was given 17b's whole
    candidate list, which holds the two live-site files (Cycle 5's `sw-checks.js` and `notice-checks.js`) that only run
    on the live tree's own build. A set-up fault, not a fault in 18a or 17b. The correction (retained = 17b's four
-   units plus 17b's retained runner, 8,298, as every release since 7a) and chain 2 wait for the owner's word
+   units plus 17b's retained runner, 8,298, as every release since 7a) was approved with a full chain 2 the same day
+   ("Yes, full chain 2"). Chain 2 PASSED, 19:13Z on 17 December to 00:38Z on 18 December, every stage the first
+   time: slowdown 242/242 (7,805 checks); in each of two full passes 18a 8,457/8,457 in 269 files, 17b restored
+   exactly, retained 8,298/8,298 in 260 files. 18a is QUALIFIED; going live waits for the owner's word
    (`qa/qualify-18a/README.md`).
 3. The owner's note after the device round (17 December 2026, outside the checklist): one weapons list, with + Add
    Weapon opening a window like Add armour. Mock-up board made the same day (round 2 in the design folder,

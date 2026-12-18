@@ -1,0 +1,20 @@
+{
+  "fingerprint": "8d7514a6a76d140c9a3a3f6bccff642547c65ea63374a044b6c4c52b36001957",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.14 — The Fight Kept\\qa\\fight-kept-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T23:49:20.709Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.14: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p18-final-k587bl27\\phase0\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS FK1714-INSTALLED\nPASS FK1714-NOTHING-OUT-OF-A-FIGHT\nPASS FK1714-SAVED-IN-A-FIGHT\nPASS FK1714-RELOAD-STARTS-FRESH\nPASS FK1714-FIGHT-BACK\nPASS FK1714-BANNER\nPASS FK1714-LOG-BACK\nPASS FK1714-ROUND-SPEND-HOLDS\nPASS FK1714-X-CLOSES\nPASS FK1714-SHOWN-AGAIN\nPASS FK1714-FIGHT-END-HIDES\nPASS FK1714-OUT-OF-A-FIGHT\nPASS FK1714-OLD-SAVE\nPASS FK1714-RESET-HIDES\nPASS FK1714-RESET-CLEARS\nPASS FK1714-LOG-ONLY\nPASS FK1714-INVALID-CLEARS\nPASS FK1714-NO-ERRORS\nPASS FK1714-TWO-SAVES\nPASS FK1714-OPEN-KUNI\nPASS FK1714-KUNI-SAVED-CLEAN\nPASS FK1714-KENJI-AGAIN\nPASS FK1714-KUNI-AGAIN\nPASS FK1714-NEW\nPASS FK1714-SWITCH-NO-ERRORS\nPASS FK1714-IMPORT\nPASS FK1714-IMPORT-NO-ERRORS\n27/27 checks passed\n",
+    "stderr": ""
+  }
+}

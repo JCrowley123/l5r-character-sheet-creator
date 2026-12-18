@@ -22,6 +22,9 @@ new folder and verifies its build and rollback in temporary copies.
 | [Restored 17b](retained-list.json) | 8,371 in 262 files | Exactly 17b's candidate list, file for file and argument for argument |
 | Fourfold CPU slowdown | 242 files | 17b's 235 plus the seven new files. Phases 16 and 17 keep all twenty-four unit harnesses by name, and the three older wizard harnesses below are named too (they were already picked) |
 
+Chain 1 used the "Restored 17b" row above, which was wrong (below). From chain 2 the restored-17b list is 8,298 in 260
+files: 17b's four unit files followed by 17b's retained list ("The correction, approved 17 December 2026").
+
 The older suite on this build gave 8,371 of 8,371 in 262 files (`../build/older-suite-451c53e4.log`). Each of the
 100 candidate and 93 retained entries in `changedHarnesses` occurs once in its list. Beyond 17b's 90, both pin the
 three older wizard harnesses made conditional on unit 18.4 at their full counts: Phase 11.2.1's step list (32),
@@ -103,3 +106,28 @@ would then have counted, which no earlier release has done). All five items abov
   exactly 17b's four unit files followed by 17b's retained list. As a set it is chain 1's list less the two live-site
   files and nothing else. The candidate list is unchanged (8,457 in 269 files). Each of the 93 retained
   `changedHarnesses` entries occurs exactly once. Every script passes a syntax check.
+
+## Chain 2 on 17–18 December 2026: passed. Release 18a is qualified
+
+The [stage record](qualification-451c53e4-chain2.json) is final (`"passed": true`). Every stage passed the first
+time, and no failure was allowed anywhere. The launch log is `qualify-launch-451c53e4-chain2.log`; the full passes'
+output is `full-launch-451c53e4-chain2.log`. The build is the same frozen `451c53e4` as chain 1.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 19:13–19:14 | Remove the seven units in reverse order | Passed. Every stage's build matched its pin, and removing 18.1 restored 17b exactly (`bc6fff00`, 18,211,009 bytes). `stages.json` unchanged |
+| 19:14–19:28 | Removal registry | Passed 11 of 11 |
+| 19:28–19:35 | Missing-feature checks | Matched all fourteen pinned cases |
+| 19:35 | Dependencies | Matched all seven units |
+| 19:35–21:25 | [Fourfold CPU slowdown](under-load-final-451c53e4-chain2/results.json) | Passed. 242 of 242 files, with 7,805 of 7,805 checks. The seven new files 16, 9, 16, 19, 8, 11 and 7 |
+| 21:25–22:54 | [Full pass 2](final-run-2/summary.json) | Passed. 18a 8,457 of 8,457 in 269 files (41.2 min); 17b restored exactly; retained 8,298 of 8,298 in 260 (46.8 min) |
+| 22:54–00:38 | [Full pass 3](final-run-3/summary.json) | Passed. 18a 8,457 of 8,457 in 269 files (54.0 min); 17b restored exactly; retained 8,298 of 8,298 in 260 (49.7 min) |
+
+In both full passes the scratch build matched the frozen candidate, every one of the 269 and 260 files ran afresh
+(none reused), and removing 18.7 to 18.1 restored 17b byte for byte (18,211,009 bytes). Every count matches its pin.
+The two live-site files ran in each 18a half (files 244 and 248) and exited 0; they are not in the retained list.
+`full-launched-451c53e4-chain2.txt` (21:25:24Z) is the single-use lock, now spent. The candidate's SHA-256 was
+unchanged afterwards.
+
+Going live is a fast-forward of `main` to this branch, on the owner's word only. `origin/main` (`55ba6bab`) is an
+ancestor of this branch, so nothing needs merging, and the qualified build stays `451c53e4`.

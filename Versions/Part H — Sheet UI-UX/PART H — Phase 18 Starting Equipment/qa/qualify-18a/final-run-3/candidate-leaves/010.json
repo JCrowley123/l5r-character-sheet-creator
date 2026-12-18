@@ -1,0 +1,20 @@
+{
+  "fingerprint": "b88ff020996c1d9f069202cb356a3c7fcfd74bccb3d673f8a16ff6a5a067bae2",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.13 — Rest\\qa\\rest-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T22:55:44.993Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.13: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670\nPASS RS1713-INSTALLED\nPASS RS1713-PHONE-PLACE\nPASS RS1713-DRAWN-LIKE-MANAGE\nPASS RS1713-WINDOW\nPASS RS1713-SAYS-WHAT-COMES-BACK\nPASS RS1713-CANCEL-SPENDS-NOTHING\nPASS RS1713-NIGHT\nPASS RS1713-UNDO\nPASS RS1713-IN-THE-LOG\nPASS RS1713-LOG-UNDO-PUTS-ALL-BACK\nPASS RS1713-FROM-HEAL\nPASS RS1713-GREYED-IN-A-FIGHT\nPASS RS1713-SAYS-WHY\nPASS RS1713-FIGHT-OVER\nPASS RS1713-SHORT-WITH-YUMEDO\nPASS RS1713-SHORT-SAYS\nPASS RS1713-SHORT-VOID-ONLY\nPASS RS1713-NO-ERRORS\nPASS RS1713-LAPTOP-PLACE\nPASS RS1713-SPELL-SLOTS-LISTED\nPASS RS1713-SLOTS-SUMMARY\nPASS RS1713-SPELL-SLOTS-BACK\nPASS RS1713-UNDO-SLOTS\nPASS RS1713-AIR-AND-VOID\n24/24 checks passed\n",
+    "stderr": ""
+  }
+}

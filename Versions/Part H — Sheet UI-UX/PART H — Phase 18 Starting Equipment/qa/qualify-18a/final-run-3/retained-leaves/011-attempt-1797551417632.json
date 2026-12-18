@@ -1,0 +1,20 @@
+{
+  "fingerprint": "8d7514a6a76d140c9a3a3f6bccff642547c65ea63374a044b6c4c52b36001957",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.7 — Armour With a Type\\qa\\armour-type-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T23:50:17.631Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.7: C:\\Users\\jcrow\\AppData\\Local\\Temp\\l5r-p18-final-k587bl27\\phase0\\l5r-character-sheet.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009\nPASS AR177-INSTALLED\nPASS AR177-OLD-ARMOUR-WORN\nPASS AR177-OWN-LINE\nPASS AR177-HEAVY-BOOK-NUMBERS\nPASS AR177-WEAR-WRITES-FIELDS\nPASS AR177-HEAVY-TN-RULE\nPASS AR177-LIGHT-TN-RULE\nPASS AR177-TYPED-FIELD-UPDATES\nPASS AR177-RELOAD-KEEPS\nPASS AR177-OLD-SAVE-HEAVY\nPASS AR177-TAKE-OFF\nPASS AR177-REMOVE-ON-ROW\nPASS AR177-REMOVE-ASKS\nPASS AR177-REMOVE-WORN-TAKES-OFF\nPASS AR177-EDIT-REMOVE-ASKS\nPASS AR177-NO-ERRORS\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

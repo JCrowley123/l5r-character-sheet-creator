@@ -1,0 +1,12 @@
+Phase 18 (Part H) 18.1: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-1uv1kokz\index.html bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf 18211009
+FAIL OR181-INSTALLED
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of undefined (reading 'readOutfit')
+    at eval (eval at evaluate (:311:30), <anonymous>:8:25)
+    at Array.forEach (<anonymous>)
+    at eval (eval at evaluate (:311:30), <anonymous>:8:10)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at T (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:13:29)
+    at SECTIONS.18.1 (C:\Users\jcrow\l5r-character-she
+FAIL EXPECTED-IDS {"missing":["OR181-EVERY-SCHOOL-READ","OR181-NO-GEAR-LEFT-AS-ITEM","OR181-DAISHO-TWO-SWORDS","OR181-KNIFE-IS-TANTO","OR181-BOW-IS-YUMI-ARROWS-COUNTED","OR181-MAGARI-YARI-AS-YARI","OR181-COUNT-IN-NOTES","OR181-PAIRS-AS-TWO","OR181-ANY-WEAPON-EVERY-WEAPON","OR181-TWO-PICKS","OR181-NARROW-KINDS","OR181-ARMOUR-BOOK-NUMBERS","OR181-MONEY-AND-ITEMS","OR181-PICKS","OR181-NO-ERRORS"],"extra":[],"count":1,"want":16}
+0/2 checks passed

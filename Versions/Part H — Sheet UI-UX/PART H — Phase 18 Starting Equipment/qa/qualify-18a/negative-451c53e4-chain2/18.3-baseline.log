@@ -1,0 +1,18 @@
+Phase 18 (Part H) 18.3: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-mpsl7_54\index.html 1b4b129d3ebd8fe26a0519764e72f925083bf4e93f75d804e135c5ab1f7313aa 18226686
+FAIL OP183-INSTALLED
+FAIL OP183-WEAPONS-OWNED-NOT-EQUIPPED []
+FAIL OP183-ARMOUR-OWNED-NOT-WORN {"owned":[],"worn":-1}
+FAIL OP183-KOKU-IN-KOKU ["0","0"]
+FAIL OP183-REST-IN-BELONGINGS [{"name":"Light Armor","qty":"1","notes":"Starting outfit","school":"Kakita Bushi"},{"name":"Sturdy Clothing","qty":"1","notes":"Starting outfit","school":"Kakita Bushi"},{"name":"Daisho","qty":"1","notes":"Starting outfit","school":"Kakita Bushi"},{"name":"any 1 weapon","qty":"1","notes":"Starting outfit","school":"Kakita Bushi"},{"name":"Traveling Pack","qty":"1","notes":"Starting outfit","schoo
+FAIL OP183-STATUS-SAYS-WHERE "Applied Kakita Bushi: +1 Reflexes (free), Honor 6.5, 6 skills added (1 \"choose one\" left for you), 6 outfit items added."
+FAIL OP183-RECEIPT null
+FAIL OP183-SHOWN-ON-EQUIPMENT {"equipped":"EQUIPPED MAIN HAND Empty hand CHANGE OFF HAND Empty hand CHANGE WORN No armour CHANGE Only what is equipped appears on Combat.","owned":"WEAPONS YOU OWN No weapons yet. + ADD WEAPON","armour":"ARMOUR YOU OWN No armour yet. + ADD ARMOUR"}
+FAIL OP183-ANOTHER-SCHOOL-TAKES-BACK {"weapons":[],"armour":{"owned":[],"worn":-1},"items":[{"name":"Light or Heavy Armor","qty":"1","notes":"Starting outfit","school":"Daidoji Iron Warrior [Bushi]"},{"name":"Sturdy Clothing","qty":"1","notes":"Starting outfit","school":"Daidoji Iron Warrior [Bushi]"},{"name":"Daisho","qty":"1","notes":"Starting outfit","school":"Daidoji Iron Warrior [Bushi]"},{"name":"Heavy Weapon or Polearm","qty":
+FAIL HARNESS-ERROR page.evaluate: TypeError: Cannot read properties of null (reading 'value')
+    at eval (eval at evaluate (:311:30), <anonymous>:2:75)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at T (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:13:29)
+    at SECTIONS.18.3 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Ph
+FAIL EXPECTED-IDS {"missing":["OP183-SAVED-AND-OPENED","OP183-STATUS-AFTER-RECALC","OP183-PHONE-NO-ERRORS","OP183-BOW-AND-ARROWS","OP183-TWO-PICKS-TWO-LINES","OP183-ZENI-IN-ZENI","OP183-LAPTOP-NO-ERRORS"],"extra":[],"count":9,"want":16}
+0/10 checks passed

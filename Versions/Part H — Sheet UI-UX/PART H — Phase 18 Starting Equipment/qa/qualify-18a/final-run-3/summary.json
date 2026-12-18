@@ -1,0 +1,68 @@
+{
+  "started_utc": "2026-12-17T22:53:51.779921+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8457,
+      "total": 8457,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8457,
+        "passed": 8457,
+        "total": 8457,
+        "leafTotal": 8457,
+        "wrapperCount": 129,
+        "leafCount": 269,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 269,
+        "fingerprint": "b88ff020996c1d9f069202cb356a3c7fcfd74bccb3d673f8a16ff6a5a067bae2",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 54.04
+    },
+    {
+      "label": "04-retained",
+      "passed": 8298,
+      "total": 8298,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8298,
+        "passed": 8298,
+        "total": 8298,
+        "leafTotal": 8298,
+        "wrapperCount": 114,
+        "leafCount": 260,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 260,
+        "fingerprint": "8d7514a6a76d140c9a3a3f6bccff642547c65ea63374a044b6c4c52b36001957",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 49.74
+    }
+  ],
+  "source_sha256": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+  "source_bytes": 18282670,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 18 Starting Equipment/18.7 \u2014 Ruined City Survivor Follows the Outfit",
+    "PART H \u2014 Phase 18 Starting Equipment/18.6 \u2014 Sort My Outfit",
+    "PART H \u2014 Phase 18 Starting Equipment/18.5 \u2014 Outfit Choices in the Check",
+    "PART H \u2014 Phase 18 Starting Equipment/18.4 \u2014 The Outfit Step in the Wizard",
+    "PART H \u2014 Phase 18 Starting Equipment/18.3 \u2014 The Outfit Where It Belongs",
+    "PART H \u2014 Phase 18 Starting Equipment/18.2 \u2014 Ashigaru and Riding Armour",
+    "PART H \u2014 Phase 18 Starting Equipment/18.1 \u2014 The Outfit Reader"
+  ],
+  "restoration": {
+    "sha256": "bc6fff009a98606b7344d031ab0482c1d742de28fca744156c556c58d168ebdf",
+    "bytes": 18211009,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-18T00:38:18.340725+00:00"
+}

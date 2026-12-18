@@ -1,0 +1,20 @@
+{
+  "fingerprint": "d3b83c892b14707ca0042c9f73d6a666d3977b93b04133eb1f2d61114aa025a4",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.1 — The Outfit Reader\\qa\\outfit-reader-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T21:25:35.590Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.1: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670\nPASS OR181-INSTALLED\nPASS OR181-EVERY-SCHOOL-READ\nPASS OR181-NO-GEAR-LEFT-AS-ITEM\nPASS OR181-DAISHO-TWO-SWORDS\nPASS OR181-KNIFE-IS-TANTO\nPASS OR181-BOW-IS-YUMI-ARROWS-COUNTED\nPASS OR181-MAGARI-YARI-AS-YARI\nPASS OR181-COUNT-IN-NOTES\nPASS OR181-PAIRS-AS-TWO\nPASS OR181-ANY-WEAPON-EVERY-WEAPON\nPASS OR181-TWO-PICKS\nPASS OR181-NARROW-KINDS\nPASS OR181-ARMOUR-BOOK-NUMBERS\nPASS OR181-MONEY-AND-ITEMS\nPASS OR181-PICKS\nPASS OR181-NO-ERRORS\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

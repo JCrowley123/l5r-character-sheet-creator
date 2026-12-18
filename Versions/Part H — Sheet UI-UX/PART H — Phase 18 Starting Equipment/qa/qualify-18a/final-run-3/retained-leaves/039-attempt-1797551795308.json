@@ -1,0 +1,20 @@
+{
+  "fingerprint": "8d7514a6a76d140c9a3a3f6bccff642547c65ea63374a044b6c4c52b36001957",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 15 Implementation\\Release 15b\\B06 — The School in One Line\\qa\\school-line-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18a",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-17T23:56:35.307Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS SL-SEAM-PHONE\nPASS SL-HINT-MANAGE-PHONE\nPASS SL-HINT-PLAY-PHONE\nPASS SL-LINE-MANAGE-PHONE\nPASS SL-LINE-PLAY-PHONE\nPASS SL-WINDOW-PHONE\nPASS SL-NOTHING-SAVED-PHONE\nPASS SL-FOLLOWS-PICKER-PHONE\nPASS SL-NOTHING-LOST-MONK-PHONE\nPASS SL-AFFINITY-STAYS-PHONE\nPASS SL-PRINT-UNCHANGED-PHONE\nPASS SL-NO-ERRORS-PHONE\nPASS SL-LINE-DESKTOP\nPASS SL-NO-ERRORS-DESKTOP\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

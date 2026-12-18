@@ -1,0 +1,13 @@
+Phase 17 (Part H) 17.9: C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part F — Cross-Platform Delivery\PART F — Phase 0 Source Reorganization for Maintainability\l5r-character-sheet.html 451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee 18282670
+PASS HM179-INSTALLED
+PASS HM179-ASKS
+PASS HM179-RAISES-LINE
+PASS HM179-HIT-ROLLS-DAMAGE
+PASS HM179-FEINT-ADDED
+PASS HM179-FOLLOWS-KEPT-DICE
+PASS HM179-INCREASED-DAMAGE-DICE
+PASS HM179-DICE-ONE-ROLL-ONLY
+PASS HM179-MISS-CLOSES
+PASS HM179-NOT-ON-SKILLS
+PASS HM179-NO-ERRORS
+11/11 checks passed

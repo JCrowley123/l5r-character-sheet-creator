@@ -1,0 +1,346 @@
+{
+  "checked_utc": "2026-12-17T19:28:37.834130+00:00",
+  "cases": [
+    {
+      "id": "18.1:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OR181-INSTALLED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OR181-INSTALLED"
+      ],
+      "counts": [
+        0,
+        2
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.2:baseline",
+      "expected_failures": [
+        "AT182-ASHIGARU-NO-RULE",
+        "AT182-BOOK-NUMBERS",
+        "AT182-EDIT-OFFERS-BOTH",
+        "AT182-INSTALLED",
+        "AT182-NO-ERRORS",
+        "AT182-RELOAD-KEEPS",
+        "AT182-RIDING-COUNTS-AS-HEAVY",
+        "AT182-RIDING-WORN-WRITES",
+        "AT182-TYPED-NUMBERS-READ"
+      ],
+      "actual_failures": [
+        "AT182-ASHIGARU-NO-RULE",
+        "AT182-BOOK-NUMBERS",
+        "AT182-EDIT-OFFERS-BOTH",
+        "AT182-INSTALLED",
+        "AT182-NO-ERRORS",
+        "AT182-RELOAD-KEEPS",
+        "AT182-RIDING-COUNTS-AS-HEAVY",
+        "AT182-RIDING-WORN-WRITES",
+        "AT182-TYPED-NUMBERS-READ"
+      ],
+      "counts": [
+        0,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.3:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OP183-ANOTHER-SCHOOL-TAKES-BACK",
+        "OP183-ARMOUR-OWNED-NOT-WORN",
+        "OP183-INSTALLED",
+        "OP183-KOKU-IN-KOKU",
+        "OP183-RECEIPT",
+        "OP183-REST-IN-BELONGINGS",
+        "OP183-SHOWN-ON-EQUIPMENT",
+        "OP183-STATUS-SAYS-WHERE",
+        "OP183-WEAPONS-OWNED-NOT-EQUIPPED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OP183-ANOTHER-SCHOOL-TAKES-BACK",
+        "OP183-ARMOUR-OWNED-NOT-WORN",
+        "OP183-INSTALLED",
+        "OP183-KOKU-IN-KOKU",
+        "OP183-RECEIPT",
+        "OP183-REST-IN-BELONGINGS",
+        "OP183-SHOWN-ON-EQUIPMENT",
+        "OP183-STATUS-SAYS-WHERE",
+        "OP183-WEAPONS-OWNED-NOT-EQUIPPED"
+      ],
+      "counts": [
+        0,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.4:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WO184-PHONE-INSTALLED",
+        "WO184-PHONE-JUST-BEFORE-REVIEW"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WO184-PHONE-INSTALLED",
+        "WO184-PHONE-JUST-BEFORE-REVIEW"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.5:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OC185-CHECK-NAMES-IT",
+        "OC185-INSTALLED",
+        "OC185-PLAY-LINE-NO-BUTTON"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OC185-CHECK-NAMES-IT",
+        "OC185-INSTALLED",
+        "OC185-PLAY-LINE-NO-BUTTON"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.6:baseline",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SO186-CHECK-OFFERS",
+        "SO186-INSTALLED",
+        "SO186-MANAGE-ONLY",
+        "SO186-ONE-REMINDER"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SO186-CHECK-OFFERS",
+        "SO186-INSTALLED",
+        "SO186-MANAGE-ONLY",
+        "SO186-ONE-REMINDER"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.7:baseline",
+      "expected_failures": [
+        "RS187-CHANGE-PUTS-BACK",
+        "RS187-EVERY-LINE-OFFERED",
+        "RS187-INSTALLED",
+        "RS187-LOST-NOT-TAKEN-TWICE",
+        "RS187-LOST-WHEREVER-THEY-WENT",
+        "RS187-SAVED-AND-OPENED"
+      ],
+      "actual_failures": [
+        "RS187-CHANGE-PUTS-BACK",
+        "RS187-EVERY-LINE-OFFERED",
+        "RS187-INSTALLED",
+        "RS187-LOST-NOT-TAKEN-TWICE",
+        "RS187-LOST-WHEREVER-THEY-WENT",
+        "RS187-SAVED-AND-OPENED"
+      ],
+      "counts": [
+        1,
+        7
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.1:disabled",
+      "expected_failures": [
+        "OR181-INSTALLED"
+      ],
+      "actual_failures": [
+        "OR181-INSTALLED"
+      ],
+      "counts": [
+        15,
+        16
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.2:disabled",
+      "expected_failures": [
+        "AT182-ASHIGARU-NO-RULE",
+        "AT182-BOOK-NUMBERS",
+        "AT182-EDIT-OFFERS-BOTH",
+        "AT182-INSTALLED",
+        "AT182-NO-ERRORS",
+        "AT182-RELOAD-KEEPS",
+        "AT182-RIDING-COUNTS-AS-HEAVY",
+        "AT182-RIDING-WORN-WRITES",
+        "AT182-TYPED-NUMBERS-READ"
+      ],
+      "actual_failures": [
+        "AT182-ASHIGARU-NO-RULE",
+        "AT182-BOOK-NUMBERS",
+        "AT182-EDIT-OFFERS-BOTH",
+        "AT182-INSTALLED",
+        "AT182-NO-ERRORS",
+        "AT182-RELOAD-KEEPS",
+        "AT182-RIDING-COUNTS-AS-HEAVY",
+        "AT182-RIDING-WORN-WRITES",
+        "AT182-TYPED-NUMBERS-READ"
+      ],
+      "counts": [
+        0,
+        9
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.3:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OP183-ANOTHER-SCHOOL-TAKES-BACK",
+        "OP183-ARMOUR-OWNED-NOT-WORN",
+        "OP183-INSTALLED",
+        "OP183-KOKU-IN-KOKU",
+        "OP183-RECEIPT",
+        "OP183-REST-IN-BELONGINGS",
+        "OP183-SHOWN-ON-EQUIPMENT",
+        "OP183-STATUS-SAYS-WHERE",
+        "OP183-WEAPONS-OWNED-NOT-EQUIPPED"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OP183-ANOTHER-SCHOOL-TAKES-BACK",
+        "OP183-ARMOUR-OWNED-NOT-WORN",
+        "OP183-INSTALLED",
+        "OP183-KOKU-IN-KOKU",
+        "OP183-RECEIPT",
+        "OP183-REST-IN-BELONGINGS",
+        "OP183-SHOWN-ON-EQUIPMENT",
+        "OP183-STATUS-SAYS-WHERE",
+        "OP183-WEAPONS-OWNED-NOT-EQUIPPED"
+      ],
+      "counts": [
+        0,
+        10
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.4:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WO184-PHONE-INSTALLED",
+        "WO184-PHONE-JUST-BEFORE-REVIEW"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "WO184-PHONE-INSTALLED",
+        "WO184-PHONE-JUST-BEFORE-REVIEW"
+      ],
+      "counts": [
+        0,
+        3
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.5:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OC185-CHECK-NAMES-IT",
+        "OC185-INSTALLED",
+        "OC185-PLAY-LINE-NO-BUTTON"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "OC185-CHECK-NAMES-IT",
+        "OC185-INSTALLED",
+        "OC185-PLAY-LINE-NO-BUTTON"
+      ],
+      "counts": [
+        0,
+        4
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.6:disabled",
+      "expected_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SO186-CHECK-OFFERS",
+        "SO186-INSTALLED",
+        "SO186-MANAGE-ONLY",
+        "SO186-ONE-REMINDER"
+      ],
+      "actual_failures": [
+        "EXPECTED-IDS",
+        "HARNESS-ERROR",
+        "SO186-CHECK-OFFERS",
+        "SO186-INSTALLED",
+        "SO186-MANAGE-ONLY",
+        "SO186-ONE-REMINDER"
+      ],
+      "counts": [
+        0,
+        5
+      ],
+      "exit": 1
+    },
+    {
+      "id": "18.7:disabled",
+      "expected_failures": [
+        "RS187-CHANGE-PUTS-BACK",
+        "RS187-EVERY-LINE-OFFERED",
+        "RS187-INSTALLED",
+        "RS187-LOST-NOT-TAKEN-TWICE",
+        "RS187-LOST-WHEREVER-THEY-WENT",
+        "RS187-SAVED-AND-OPENED"
+      ],
+      "actual_failures": [
+        "RS187-CHANGE-PUTS-BACK",
+        "RS187-EVERY-LINE-OFFERED",
+        "RS187-INSTALLED",
+        "RS187-LOST-NOT-TAKEN-TWICE",
+        "RS187-LOST-WHEREVER-THEY-WENT",
+        "RS187-SAVED-AND-OPENED"
+      ],
+      "counts": [
+        1,
+        7
+      ],
+      "exit": 1
+    }
+  ],
+  "passed": true
+}

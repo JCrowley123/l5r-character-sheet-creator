@@ -1,0 +1,12 @@
+Phase 18 (Part H) 18.5: C:\Users\jcrow\AppData\Local\Temp\l5r-p18-negative-ripudwdv\index.html e825d682aa9a147e2d5edb89d802b003c3e057a464f47f496b0cdf20a9272cf7 18251458
+FAIL OC185-INSTALLED
+FAIL OC185-CHECK-NAMES-IT []
+FAIL OC185-PLAY-LINE-NO-BUTTON {"buttons":0,"line":false}
+FAIL HARNESS-ERROR locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.oc185-open')[22m
+
+    at SECTIONS.18.5 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:262:34)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:406:9)
+FAIL EXPECTED-IDS {"missing":["OC185-WINDOW","OC185-CHOSEN-PLACED","OC185-NOT-WHILE-WIZARD","OC185-NO-ERRORS","OC185-AFTER-WIZARD"],"extra":[],"count":3,"want":8}
+0/4 checks passed
