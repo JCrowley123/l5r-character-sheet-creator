@@ -11,7 +11,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   Own checks 86/86 on the full build (`451c53e4`) and on each unit's own stage; removal chain byte-identical to the
   live build. Three defects found by rehearsing the device round were fixed the same day (below). The device round
   is done (17 December, 70/70). **Qualified 18 December 2026** (chain 2, every stage the first time, after chain 1
-  failed on a set-up fault; `qa/qualify-18a/README.md`). Not yet: going live (on the owner's word).
+  failed on a set-up fault; `qa/qualify-18a/README.md`). **Live, 18 December 2026** on the owner's word ("Yes, go
+  live"): `main` fast-forwarded to `49cfd311`; production 7,983/7,983, smoke 22/22 ("Production (release 18a)" below).
 - **Release 18b (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built.
 
 ## Units (release 18a)
@@ -127,10 +128,36 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
    units plus 17b's retained runner, 8,298, as every release since 7a) was approved with a full chain 2 the same day
    ("Yes, full chain 2"). Chain 2 PASSED, 19:13Z on 17 December to 00:38Z on 18 December, every stage the first
    time: slowdown 242/242 (7,805 checks); in each of two full passes 18a 8,457/8,457 in 269 files, 17b restored
-   exactly, retained 8,298/8,298 in 260 files. 18a is QUALIFIED; going live waits for the owner's word
-   (`qa/qualify-18a/README.md`).
+   exactly, retained 8,298/8,298 in 260 files. 18a is QUALIFIED (`qa/qualify-18a/README.md`). DONE: LIVE 18 December
+   2026 on the owner's word ("Production (release 18a)" below).
 3. The owner's note after the device round (17 December 2026, outside the checklist): one weapons list, with + Add
    Weapon opening a window like Add armour. Mock-up board made the same day (round 2 in the design folder,
    https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC): units 18.11 to 18.15, about 25 points, proposed as the next
    release; waiting for the owner's answers.
 4. Release 18b (18.8 to 18.10), or 18c if the weapons list goes first (round 2, card 6).
+
+## Production (release 18a)
+
+**18 December 2026 · Release 18a live (Claude).** On the owner's word ("Yes, go live"), `main` was fast-forwarded
+from `55ba6bab` to `49cfd311` at 12:03:18 UTC (16 commits, no new merge commit, no force). `49cfd311` adds only the
+live check's seven 18a units (`qa/verify-live.py`) to the qualified records; the application is unchanged.
+
+- **Files:** all seven deployed files match the qualified build. The deploy was current by about 12:05 UTC, about two
+  minutes after the push; the check's first three fetches still found 17b's page (three "waiting" lines).
+  - Application `451c53e4…ba06ee`; deployed page `91e9a8cc…c33e24`, 18,289,447 bytes (the application plus the
+    installable web app's 6,777); service worker build `0f476dee709045cd`.
+- **Harnesses:** 245 application harnesses passed **7,983/7,983** on the downloaded production files: 17b's go-live set
+  (238 harnesses, 7,897 checks) and the seven 18a units' own harnesses (18.1 16/16, 18.2 9/9, 18.3 16/16, 18.4 19/19,
+  18.5 8/8, 18.6 11/11, 18.7 7/7). The three older harnesses 18a made conditional on 18.4 were already in the set, and
+  passed at their full counts (Phase 11.2.1 32/32, Phase 11.2.2 52/52, Release 15a A01 31/31). The keystroke checks
+  passed (14 Search 62/62, B19.1 16/16).
+- **Browser/offline smoke:** **22/22**, no page errors.
+
+**Evidence:** [qa/live/live-verification.json](qa/live/live-verification.json), [qa/live/live-qa.log](qa/live/live-qa.log),
+[qa/live/live-browser-smoke.json](qa/live/live-browser-smoke.json); `qa/verify-live.log`, `qa/browser-smoke.log`.
+
+**How they ran:** `qa/verify-live.py` (Phase 17's script with the seven 18a units added; before the push, its seven new
+harnesses passed on `451c53e4` as it runs them, and `--local --files-only` matched all seven files and counted 245
+harnesses and 7,983 checks) and the Older School Choices browser smoke (`BUGFIX — Older School Choices/qa/live-browser-smoke.cjs`).
+
+The ledger, the roadmap and `Versions/CLAUDE.md` do not have these records yet.

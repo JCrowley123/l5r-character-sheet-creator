@@ -1,7 +1,9 @@
 # Starting equipment release 18a qualification
 
 **Set up 17 December 2026** on the owner's word ("Yes, qualify 18a"), after the device round (70 of 70 Pass, all
-seven units Accept). Going live is a separate word from the owner.
+seven units Accept). Going live is a separate word from the owner. **Qualified 18 December 2026** (chain 2, below).
+**Live, 18 December 2026** on the owner's word ("Yes, go live"): `main` fast-forwarded to `49cfd311`; production
+7,983/7,983, smoke 22/22 (Phase 18's README, "Production (release 18a)").
 
 ## Build and test lists
 
