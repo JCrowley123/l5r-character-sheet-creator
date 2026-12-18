@@ -21,7 +21,7 @@
 
   "source_build": "../../Part E — Monks/PART E — Feature 1.1 Monks & Kiho (Part D UI)/l5r-character-sheet part E feature 1.1 MONKS UI.html",
   "output": "l5r-character-sheet.html",
-  "expect_sha256": "5acd0dd49b3b7fc0f3cc019136961de0ddb89fe9d65500959caa3c3c5da7d075",
+  "expect_sha256": "fec55ff7200ab301bf1640452d6376500269f25f4fddf928e036da41c7e5c546",
 
   "fragments": [
     { "file": "src/shell/01-head-open.html",          "lines": [1, 9],
@@ -242,7 +242,6 @@
     { "file": "src/css/1216-sort-outfit.css", "note": "PART H PHASE 18.6 - Phase 18 (starting equipment) 18.6, an older character: Sort my outfit from the check, nothing moves until Done" },
     { "file": "src/css/1217-add-weapon-window.css", "note": "PART H PHASE 18.11 - Phase 18 (starting equipment) 18.11, + Add Weapon opens a window: Search, a Skill list, then the weapons" },
     { "file": "src/css/1218-weapon-facts.css", "note": "PART H PHASE 18.13 - Phase 18 (starting equipment) 18.13, each weapon's Attack, Damage, range and size on its row; its own rule in the Attack and Damage window" },
-    { "file": "src/css/1219-one-weapon-list.css", "note": "PART H PHASE 18.15 - Phase 18 (starting equipment) 18.15, one weapons list on screen: the Weapons card is not drawn, its i moves to Weapons you own" },
     { "file": "src/shell/02-style-close-head.html",   "lines": [2659, 2672],
       "note": "</style>, the noscript carousel-unwind block, </head>" },
 
@@ -659,8 +658,6 @@
     { "file": "src/sheet/209.9999999999999999999999311-feat-add-weapon-window.js", "note": "PART H PHASE 18.11 - Phase 18 (starting equipment) 18.11, + Add Weapon opens a window: Search, a Skill list, then the weapons" },
     { "file": "src/sheet/209.9999999999999999999999312-feat-own-weapon.js", "note": "PART H PHASE 18.12 - Phase 18 (starting equipment) 18.12, Something else... at the foot of the Add weapon window: a weapon of your own" },
     { "file": "src/sheet/209.9999999999999999999999313-feat-weapon-facts.js", "note": "PART H PHASE 18.13 - Phase 18 (starting equipment) 18.13, each weapon's Attack, Damage, range and size on its row; its own rule in the Attack and Damage window" },
-    { "file": "src/sheet/209.9999999999999999999999314-feat-edit-weapon.js", "note": "PART H PHASE 18.14 - Phase 18 (starting equipment) 18.14, Edit on each weapon, as armour has" },
-    { "file": "src/sheet/209.9999999999999999999999315-feat-one-weapon-list.js", "note": "PART H PHASE 18.15 - Phase 18 (starting equipment) 18.15, one weapons list on screen: the Weapons card is not drawn, its i moves to Weapons you own" },
    { "file": "src/sheet/210-test-seam-and-init.js",  "lines": [13191, 13346],
       "note": "window.__L5R_TEST__ surface, init, IIFE closes" },
 
