@@ -22,7 +22,8 @@ outfit read). "Number this as Phase 18 in Part H"; "Yes, build 18a" (17 December
   (24 checks, mirrored in `DEVICE-CHECKS-18B.md`). Round DONE 18 December: 44 of 48 Pass, check 13 Fail on the iPhone
   (the Yumi's ")" broke off its fact in 18.13's narrow column beside the buttons), check 14 left blank with a question;
   Accept 18.11, 18.12, 18.15; Revise 18.13, 18.14; comments on checks 7 and 16, and in the chat (Edit, Equip and Remove
-  beside the name on wide screens, weapons and armour). Next: the revision board, on the owner's word.
+  beside the name on wide screens, weapons and armour). Revision board made 18 December on the owner's word ("Yes,
+  make the board"): https://claude.ai/artifact/6F4XPA3H53SuB5vAqbyCS2, four cards; waiting for the answers.
 - **Release 18c (units 18.8 to 18.10: Stolen Identity sorted the same way, Ascetic, Daikoku):** agreed, not built
   (round 2, card 6: the weapons list first).
 
@@ -157,6 +158,35 @@ fix and passes after:
 | 18.3 | Applying a Hida Bushi said "6 outfit items added." though the outfit was placed: its +1 Stamina makes Apply School's recalculation write a status first, which used up the summary | only Apply School's own message takes the summary; the next Apply School clears it | `OP183-STATUS-AFTER-RECALC` |
 | 18.5 | A choice left for later in the wizard was not in the character check after Finish: the check had last been drawn while the wizard was open (when it leaves the line out) | the check is drawn again when the wizard closes (`CW112.close`, by property) | `OC185-AFTER-WIZARD` |
 | 18.6 | A character made before Phase 18 had two check lines for one outfit: "1 outfit choice still open" (Choose outfit) and "Your starting outfit is in Belongings as plain lines" (Sort my outfit), both able to choose the weapon | one reminder per thing (Release 15a's A01): while Sort my outfit is offered, its window holds the choice and 18.5's line waits | `SO186-ONE-REMINDER`, `SO186-THEN-THE-CHOICE` |
+
+## Revision board (release 18b), round 1 (18 December 2026)
+
+Made on the owner's word ("Yes, make the board"). **Phase 18 Release 18b Revisions Board**,
+https://claude.ai/artifact/6F4XPA3H53SuB5vAqbyCS2 (artifact `2a744718-6264-4157-9777-fed4b1f11dd7`, version
+`1797622083-415a` with `db` declared as round 3's board; answers save to its `answers` collection, empty when checked).
+One change per card, Now beside After; "Now" is the 18b build (`5acd0dd4`) or, for card 2's first pair, stage 10
+(`fec55ff7`, 18.11 to 18.13 only: preview claude-p18-13); "After" is drawn in the test browser only. Nothing is built
+until the owner answers.
+
+| Card | Unit | The change (recommended first) | Options weighed, kept for the record |
+|---|---|---|---|
+| 1 | 18.12 | "Give it a name." centred above Save, 13 → 15 px, semibold, in the wizard's error maroon (#7c2620, the real maroon, not the Clan colour) | **Also outline the Name box** in the same maroon (points at the box; one more red thing in a small window). Something else |
+| 2 | 18.13, and Armour you own | **A fact never splits across two lines, in both lists**: each fact moves to the next line whole; only a fact wider than its column breaks, and only before its bracket; each "·" stays with the fact before it. Weapons in 18.13; armour in card 4's new unit (or its own, if card 4 is not chosen) | **Weapons only** (armour's line keeps splitting "Athletics" / "and Stealth TN +5" on the iPhone). Something else |
+| 3 | 18.14 | Notes in Edit (and in Something else…'s form) a box that wraps and grows to fit the note | Something else |
+| 4 | new 18.16 | **Edit, Equip and Remove beside the name from 768 px wide, both lists**; one button width (88 px) so they form columns; the iPhone keeps them under the line | **Weapons only** (the two lists stop matching). Something else |
+
+Measured (`qa/mockup/cards-18b-r1.json`): check 13's break is 18.13's 148 px column beside Equip and Remove ("Damage 4k2
+(Willow Leaf" then ")"); from 18.14 the line has 318 px and stays whole. The Katana's note is 103 characters in a
+176 px box; the growing box is 144 px and the window 565 → 665 px. With three weapons and the Light Armor on the laptop:
+rows 110 → 55 px, Weapons you own 437 → 273 px, Armour you own 205 → 150 px (219 px less); iPad upright 288 and 165;
+the facts keep 366 px beside the buttons at 768. Size: cards 1 to 3 about 1 point each, card 4 about 3; about 6 in all.
+Noticed, not proposed: check 14's pictures are what it expected (a pass); the Weapons card's own Notes box also cuts
+its note, but from 18.15 that card is not on screen; Edit with Name emptied keeps the old name, with no message.
+
+Files: `qa/mockup/cards-18b-r1.cjs` (pictures and measurements), `qa/mockup/build_board_18b_r1.py` (asserts every claim
+before drawing; step 3.5 round 3's builder), `qa/mockup/board-template.html`, `check-board.cjs`, `run.sh` (copied from
+step 3.5's round 3), `qa/mockup/board-checks-18b-r1.json` (light checks: phone and laptop, light and dark, no errors,
+no sideways scroll, 14 pictures, 4 answer sets: pass), `mockups/18b-revisions-board.html` and `-page.html`.
 
 ## Older checks
 

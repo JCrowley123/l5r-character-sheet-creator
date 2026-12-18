@@ -1,0 +1,778 @@
+{
+ "build": {
+  "sha256": "5acd0dd49b3b7fc0f3cc019136961de0ddb89fe9d65500959caa3c3c5da7d075",
+  "bytes": 18316591
+ },
+ "stage10": {
+  "sha256": "fec55ff7200ab301bf1640452d6376500269f25f4fddf928e036da41c7e5c546",
+  "bytes": 18301716
+ },
+ "captured_utc": "2026-12-18T19:24:54.226Z",
+ "measured": {
+  "needNow": {
+   "text": "Give it a name.",
+   "shown": true,
+   "fontSize": "13px",
+   "color": "rgb(90, 79, 67)",
+   "weight": "400",
+   "align": "start",
+   "left": 22,
+   "width": 306,
+   "focused": "ow1812-name"
+  },
+  "needAfter": {
+   "text": "Give it a name.",
+   "shown": true,
+   "fontSize": "15px",
+   "color": "rgb(124, 38, 32)",
+   "weight": "600",
+   "align": "center",
+   "left": 22,
+   "width": 306,
+   "focused": "ow1812-name"
+  },
+  "s10Now": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 70,
+    "textW": 148,
+    "lines": [
+     "Kenjutsu · Attack 4k3 ·",
+     "Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 86,
+    "textW": 148,
+    "lines": [
+     "Kenjutsu · Attack 4k3 ·",
+     "Damage 4k2 ·",
+     "Range 20 ft · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 86,
+    "textW": 148,
+    "lines": [
+     "Kyujutsu · Attack 4k3 ·",
+     "Damage 4k2 (Willow Leaf",
+     ") · Range 250 ft · Large"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics",
+     "and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "s10After": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 70,
+    "textW": 148,
+    "lines": [
+     "Kenjutsu · Attack 4k3 ·",
+     "Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 86,
+    "textW": 148,
+    "lines": [
+     "Kenjutsu · Attack 4k3 ·",
+     "Damage 4k2 ·",
+     "Range 20 ft · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 102,
+    "textW": 148,
+    "lines": [
+     "Kyujutsu · Attack 4k3 ·",
+     "Damage 4k2",
+     "(Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics",
+     "and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "fullPhoneNow": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 110,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft ·",
+     "Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics",
+     "and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "armourAfter": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 110,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft ·",
+     "Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 ·",
+     "Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "notesNow": {
+   "tag": "INPUT",
+   "value": "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).",
+   "w": 176,
+   "h": 44,
+   "scrollW": 768,
+   "clientW": 174,
+   "cutOff": true,
+   "windowH": 565
+  },
+  "notesAfter": {
+   "tag": "TEXTAREA",
+   "value": "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).",
+   "w": 176,
+   "h": 144,
+   "scrollW": 174,
+   "clientW": 174,
+   "cutOff": false,
+   "windowH": 665
+  },
+  "rows_laptop_now": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 1108,
+    "h": 110,
+    "textW": 1108,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 1108,
+    "h": 110,
+    "textW": 1108,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 1108,
+    "h": 110,
+    "textW": 1108,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) · Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 1108,
+    "h": 110,
+    "textW": 1108,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_laptop_now": {
+   "oe175Owned": 437,
+   "ar177Armour": 205
+  },
+  "rows_laptop_after": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 1108,
+    "h": 55,
+    "textW": 818,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 1108,
+    "h": 55,
+    "textW": 818,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 1108,
+    "h": 55,
+    "textW": 818,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) · Range 250 ft · Large"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 1108,
+    "h": 55,
+    "textW": 818,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_laptop_after": {
+   "oe175Owned": 273,
+   "ar177Armour": 150
+  },
+  "rows_ipad_now": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 656,
+    "h": 110,
+    "textW": 656,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 656,
+    "h": 110,
+    "textW": 656,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 656,
+    "h": 110,
+    "textW": 656,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) · Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 656,
+    "h": 110,
+    "textW": 656,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_ipad_now": {
+   "oe175Owned": 437,
+   "ar177Armour": 205
+  },
+  "rows_ipad_after": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 656,
+    "h": 55,
+    "textW": 366,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 656,
+    "h": 55,
+    "textW": 366,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft · Medium"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 656,
+    "h": 70,
+    "textW": 366,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 656,
+    "h": 70,
+    "textW": 366,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 ·",
+     "Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": true,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_ipad_after": {
+   "oe175Owned": 288,
+   "ar177Armour": 165
+  },
+  "rows_phone_now": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 110,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft ·",
+     "Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 · Athletics",
+     "and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_phone_now": {
+   "oe175Owned": 469,
+   "ar177Armour": 221
+  },
+  "rows_phone_after": [
+   {
+    "list": "oe175Owned",
+    "name": "Katana",
+    "w": 318,
+    "h": 110,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Unequip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Wakizashi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kenjutsu · Attack 4k3 · Damage 4k2 · Range 20 ft ·",
+     "Medium"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "oe175Owned",
+    "name": "Yumi",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Kyujutsu · Attack 4k3 · Damage 4k2 (Willow Leaf) ·",
+     "Range 250 ft · Large"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Equip",
+     "Remove"
+    ]
+   },
+   {
+    "list": "ar177Armour",
+    "name": "Light Armor",
+    "w": 318,
+    "h": 126,
+    "textW": 318,
+    "lines": [
+     "Light armour · +5 Armor TN · Reduction 3 ·",
+     "Athletics and Stealth TN +5"
+    ],
+    "buttonsBeside": false,
+    "buttons": [
+     "Edit",
+     "Wear",
+     "Remove"
+    ]
+   }
+  ],
+  "lists_phone_after": {
+   "oe175Owned": 469,
+   "ar177Armour": 221
+  }
+ },
+ "pictures": [
+  "n1-need",
+  "a1-need",
+  "a1-need-outline",
+  "n2-s10",
+  "a2-s10",
+  "b2-full",
+  "n2-armour",
+  "a2-armour",
+  "n3-notes",
+  "a3-notes",
+  "n4-laptop",
+  "a4-laptop",
+  "a4-ipad",
+  "n4-phone"
+ ],
+ "errors": [],
+ "dialogs": []
+}
