@@ -133,8 +133,10 @@ tree was rebuilt during the run; they compare the sheet with the tree's build.
 3. The owner's note after the device round (17 December 2026, outside the checklist): one weapons list, with + Add
    Weapon opening a window like Add armour. Mock-up board made the same day (round 2 in the design folder,
    https://claude.ai/artifact/8uKk2SvtW7kznXrSRtjLMC): units 18.11 to 18.15, about 25 points, proposed as the next
-   release; waiting for the owner's answers.
-4. Release 18b (18.8 to 18.10), or 18c if the weapons list goes first (round 2, card 6).
+   release. Answered 18 December (design folder, "Round 2 answered"): weapons first, as 18b; card 4 (an i on each
+   weapon) to change. Round 3, one card of alternatives (https://claude.ai/artifact/LAJTsqLgrHyBWibJCtHk81), made
+   18 December; waiting for the owner's answer.
+4. The outfit's Advantages (18.8 to 18.10), now release 18c (round 2, card 6: the weapons list goes first, as 18b).
 
 ## Production (release 18a)
 

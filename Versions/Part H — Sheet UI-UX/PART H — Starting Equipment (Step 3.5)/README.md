@@ -128,6 +128,28 @@ The answers are in `qa/mockup-r2/answers.json` (from the board's `answers` colle
 So units 18.11, 18.12, 18.14 and 18.15 stand as proposed. Unit 18.13 (the i on each weapon) waits for an alternative
 the owner chooses: a one-card board of options comes first. Nothing is built yet.
 
+## Round 3: each weapon's information, without an i on every row (board made 18 December 2026; waiting for the owner's answer)
+
+On the owner's "Yes, make the card" (18 December). One card: round 2's design (an i beside each weapon) above four
+alternatives, each After beside the window it opens, one answer (or Something else with a note):
+
+| Option | What changes | For | Against |
+|---|---|---|---|
+| A | Tap the weapon's name (dotted underline) to open its window, as today | Nothing added to the row; the whole window | A tappable name is less plain than an i |
+| **B (recommended)** | Attack and Damage on the row's own second line ("Kenjutsu · Attack 4k3 · Damage 5k2 · Medium"); the heading's one i (round 2, card 1) gives each weapon's own rule under the sums | Play numbers visible with nothing to open; one info control per card | The working leaves Equipment (the roll preview still shows it, Phase 4 (Part G)); a weapon's rule sits in the heading's list |
+| C | The weapon's window at the top of its Edit window | No new control (Edit is not locked in Play: Equipment's rows are not registered with Phase 12's Play mode) | Reading means opening the edit form; the fields start lower |
+| D | The heading's one i opens every weapon's window, one after another | One control, nothing lost | One long window for one weapon; nothing more on the row |
+
+Read from the sheet first: each weapon's window is `showWeaponInfoModal` (`090-table-rows-weapons.js`), plain text
+through `appAlert`; a weapon's own rule is what follows its Damage working (the Katana's Void, the Wakizashi's throw;
+the Naginata has none), measured into `qa/mockup-r3/cards.json`. 18.13 stays about 2 points whichever is chosen (B and
+D about 3); 18b about 25.
+
+Board: https://claude.ai/artifact/LAJTsqLgrHyBWibJCtHk81 (artifact `9b2a1735-c73d-424a-b123-044247bd7372`, version
+`1797605348-ac38` with its `db` declared; answers in its `answers` collection, empty when checked),
+`mockups/step35-r3-board.html`, 1 card, 10 pictures from the 18a build (`451c53e4`) at 390 x 844; light checks pass on
+phone and laptop, light and dark (`qa/mockup-r3/board-checks.json`).
+
 ## The options weighed (the owner's choices, with the others kept)
 
 The approve cards (1, 4, 5, 7, 8) offered Approve or Change it; all approved. The question cards, with the options
@@ -256,4 +278,6 @@ about a point in 18.3. 18a alone, with its share of the rounds: about 45.
   `cards.json`, `board-checks.json`, `answers.json` (the owner's answers as read).
 - `qa/mockup-r2/` — round 2 (one weapons list): `cards.cjs`, `build_board.py`, `check-board.cjs`, `common.cjs`, `run.sh`,
   `board-template.html` (round 1's), `cards.json`, `board-checks.json`.
-- `mockups/` — the boards (`step35-board.html`, round 1; `step35-r2-board.html`, round 2).
+- `qa/mockup-r3/` — round 3 (each weapon's information): `cards.cjs`, `build_board.py`, `check-board.cjs`, `common.cjs`,
+  `run.sh`, `board-template.html` (round 2's), `cards.json`, `board-checks.json`.
+- `mockups/` — the boards (`step35-board.html`, round 1; `step35-r2-board.html`, round 2; `step35-r3-board.html`, round 3).

@@ -1,0 +1,284 @@
+{
+ "sha": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+ "bytes": 18282670,
+ "captured": "2026-12-18T14:45:59.739Z",
+ "shots": {
+  "n1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour",
+    "#weaponsDetails"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 582.703125
+   }
+  },
+  "a1-equipment": {
+   "sels": [
+    "#oe175Owned",
+    "#ar177Armour"
+   ],
+   "box": {
+    "x": 17,
+    "y": 521.078125,
+    "width": 356,
+    "height": 535.3125
+   }
+  },
+  "now-row-i": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 471.75
+   }
+  },
+  "a-name": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 448.921875
+   }
+  },
+  "a-window": {
+   "viewport": true
+  },
+  "b-facts": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 448.921875
+   }
+  },
+  "b-window": {
+   "viewport": true
+  },
+  "c-rows": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 448.921875
+   }
+  },
+  "c-edit-window": {
+   "viewport": true
+  },
+  "d-heading": {
+   "sels": [
+    "#oe175Owned"
+   ],
+   "box": {
+    "x": 17,
+    "y": 499.96875,
+    "width": 356,
+    "height": 448.921875
+   }
+  },
+  "d-window": {
+   "viewport": true
+  }
+ },
+ "start": [
+  [
+   "Katana",
+   "1"
+  ],
+  [
+   "Wakizashi",
+   "0"
+  ],
+  [
+   "Naginata",
+   "0"
+  ]
+ ],
+ "groups": [
+  {
+   "skill": "Kenjutsu",
+   "weapons": [
+    "Katana (3k2, Medium)",
+    "Ninja-to (2k2, Medium)",
+    "No-dachi (3k3, Large)",
+    "Parangu (2k2, Medium)",
+    "Scimitar (2k3, Medium)",
+    "Wakizashi (2k2, Medium)"
+   ]
+  },
+  {
+   "skill": "Knives",
+   "weapons": [
+    "Aiguchi (1k1, Small)",
+    "Tanto (1k1, Small)",
+    "Jitte (1k1, Small)",
+    "Sai (1k1, Small)",
+    "Kama (0k2, Small)"
+   ]
+  },
+  {
+   "skill": "Heavy Weapons",
+   "weapons": [
+    "Dai Tsuchi (5k2, Large)",
+    "Masakari (2k3, Medium)",
+    "Ono (0k4, Large)",
+    "Tetsubo (3k3, Large)"
+   ]
+  },
+  {
+   "skill": "Polearms",
+   "weapons": [
+    "Bisento (3k3, Large)",
+    "Nagamaki (2k3, Large)",
+    "Naginata (3k2, Large)",
+    "Sasumata (0k2, Large)",
+    "Sodegarami (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "Spears",
+   "weapons": [
+    "Kumade (1k1, Large)",
+    "Mai Chong (0k3, Large)",
+    "Lance (3k4, Large)",
+    "Nage-yari (1k2, Medium)",
+    "Yari (2k2, Large)"
+   ]
+  },
+  {
+   "skill": "Staves",
+   "weapons": [
+    "Bo (1k2, Large)",
+    "Jo (0k2, Medium)",
+    "Machi-kanshisha (0k2, Medium)",
+    "Nunchaku (1k2, Small)",
+    "Sang Kauw (Crescent Blade) (1k2, Medium)",
+    "Sang Kauw (Shield) (2k1, Medium)",
+    "Tonfa (0k3, Medium)"
+   ]
+  },
+  {
+   "skill": "Chain Weapons",
+   "weapons": [
+    "Kusarigama (0k2, Large)",
+    "Kyoketsu-shoge (0k1, Large)",
+    "Manrikigusari (1k1, Large)"
+   ]
+  },
+  {
+   "skill": "War Fan",
+   "weapons": [
+    "War Fan (Tessen) (0k1, Small)"
+   ]
+  },
+  {
+   "skill": "Kyujutsu",
+   "weapons": [
+    "Dai-kyu (Str 4, Arrow, Large)",
+    "Han-kyu (Str 1, Arrow, Small)",
+    "Yumi (Str 3, Arrow, Large)"
+   ]
+  },
+  {
+   "skill": "Ninjutsu",
+   "weapons": [
+    "Blowgun (0k0, Medium)",
+    "Shuriken (1k1, Small)",
+    "Tsubute (1k1, Small)",
+    "Nageteppo (Smoke) (1k1, Small)",
+    "Nageteppo (Incendiary) (3k2, Small)"
+   ]
+  },
+  {
+   "skill": "Firearms",
+   "weapons": [
+    "Pistol (3k2, Small)",
+    "Musket (4k3, Large)"
+   ]
+  },
+  {
+   "skill": "Cannon",
+   "weapons": [
+    "Cannon (10k10, Large)"
+   ]
+  },
+  {
+   "skill": "Jiujutsu",
+   "weapons": [
+    "Unarmed (0k1, Small)"
+   ]
+  }
+ ],
+ "cards": [
+  "oe175Equipped",
+  "oe175Owned",
+  "ar177Armour",
+  "weaponsDetails"
+ ],
+ "windows": {
+  "Katana": "Katana — Kenjutsu\nPrinted DR 3k2 · Keywords: Medium, Samurai\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 5k2\n• Katana base DR 3k2.\n• Strength +2 → 5k2.\n\nSpend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).",
+  "Wakizashi": "Wakizashi — Kenjutsu\nPrinted DR 2k2 · Keywords: Medium, Samurai\nRange: 20 ft\n\nATTACK ROLL — 4k3\nKenjutsu Rank 1 + Agility 3 = 4 rolled, keep 3 (Agility) → 4k3.\n\nDAMAGE ROLL — 4k2\n• Wakizashi base DR 2k2.\n• Strength +2 → 4k2.\n\nMay be thrown up to 20 feet.",
+  "Naginata": "Naginata — Polearms\nPrinted DR 3k2 · Keywords: Large, Samurai\n\nATTACK ROLL — 3k3\nUnskilled: no ranks in Polearms — roll and keep Agility 3 alone → 3k3.\n\nDAMAGE ROLL — 5k2\n• Naginata base DR 3k2.\n• Strength +2 → 5k2."
+ },
+ "subline": {
+  "tag": "SMALL",
+  "cls": "",
+  "text": "Kenjutsu · Medium"
+ },
+ "formula": "Attack = Weapon Skill Rank + Trait, keep Trait. Damage = weapon DR + Strength (Perception for gunpowder weapons; a bow's own Strength rating for bows), plus any Mastery bonus your Skill Rank has unlocked. Pick a weapon from the dropdown to fill its DR, Size and Skill automatically; typing over the Attack or Damage box switches that row to manual and rolls exactly what you typed.",
+ "ownRules": {
+  "Katana": [
+   "Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities)."
+  ],
+  "Wakizashi": [
+   "May be thrown up to 20 feet."
+  ],
+  "Naginata": []
+ },
+ "rows": [
+  {
+   "name": "Katana",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "5k2",
+   "size": "Medium"
+  },
+  {
+   "name": "Wakizashi",
+   "skill": "Kenjutsu",
+   "roll": "4k3",
+   "dmg": "4k2",
+   "size": "Medium"
+  },
+  {
+   "name": "Naginata",
+   "skill": "Polearms",
+   "roll": "3k3",
+   "dmg": "5k2",
+   "size": "Large"
+  }
+ ],
+ "bLines": [
+  "Kenjutsu · Attack 4k3 · Damage 5k2 · Medium",
+  "Kenjutsu · Attack 4k3 · Damage 4k2 · Medium",
+  "Polearms · Attack 3k3 · Damage 5k2 · Large"
+ ],
+ "sheetErrors": [],
+ "dialogs": []
+}
