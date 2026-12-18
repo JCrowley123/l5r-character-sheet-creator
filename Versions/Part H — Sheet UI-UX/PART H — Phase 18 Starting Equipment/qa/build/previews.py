@@ -8,6 +8,9 @@ never main.
    python -X utf8 -B previews.py --push     push them to origin (Cloudflare Pages builds each one)
    --only 18.3[,18.x]                       make or push only those units' branches
 Release 18b's round (18 December 2026) uses --only 18.11,18.12,18.13,18.14,18.15 (branches claude/p18-11 to -15).
+   --rev1                                   release 18b revision 1's device re-check (18 December 2026): branches
+                                            claude/p18br-<n> (new names, so the round's own branches are kept as they
+                                            were and nothing is force-pushed), with --only 18.12,18.13,18.14,18.16
 Copied from Phase 17's (Part H) previews.py, 17 December 2026."""
 import json, subprocess, sys, tempfile, shutil, hashlib
 from pathlib import Path
@@ -18,7 +21,8 @@ P0_REL = Path('Versions') / 'Part F — Cross-Platform Delivery' / 'PART F — P
 stages = json.loads(STAGES.read_text(encoding='utf-8'))
 chain = list(U)
 units = [u for u in U if u['id'] != '18.1']
-PREFIX = 'claude/p18-'
+REV1 = '--rev1' in sys.argv
+PREFIX, ROUND = ('claude/p18br-', 'the 18b revision 1 device re-check') if REV1 else ('claude/p18-', None)
 branches = [PREFIX + u['id'].split('.')[1] for u in units]
 only = None
 if '--only' in sys.argv:
@@ -71,7 +75,7 @@ for u, b in zip(units, branches):
         assert stages[n]['after'] == u['id'] and got == want, (u['id'], got, want)
         if n < len(chain):
             git('add', '-A', str(P0_REL), cwd=wt)
-            git('-c', 'core.autocrlf=false', 'commit', '-q', '-m', f"Phase 18 (Part H) preview for the {u['release']} device round: units 18.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
+            git('-c', 'core.autocrlf=false', 'commit', '-q', '-m', f"Phase 18 (Part H) preview for {ROUND or 'the ' + u['release'] + ' device round'}: units 18.1 to {u['id']} (later units taken off by their removers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=wt)
         print(b, git('rev-parse', '--short', 'HEAD', cwd=wt), got[:12], '->', 'https://' + alias(b) + '.l5r-character-sheet-creator.pages.dev/')
     finally:
         git('worktree', 'remove', '--force', str(wt), check=False)
