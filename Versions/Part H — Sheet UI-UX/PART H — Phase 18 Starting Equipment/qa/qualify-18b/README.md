@@ -162,3 +162,19 @@ Nothing here has been changed. Chain 2's records above stay as they are.
    while they run, which stops the idle timeout but not a closed lid; chains 1 and 2 were launched after the computer
    had already gone into standby on its own (23:02Z), so that request came too late. Afterwards the power records are
    checked for any standby during the chain, and the result is written here.
+
+## Chain 3, approved 19 December 2026
+
+The owner asked whether chain 3 was needed and whether it could be made faster, and was given four options: the full
+chain (about 5½ hours, as every release); skipping the four stages that had passed twice (about 5 hours, never done
+before); one full pass instead of two (about 4 hours, the biggest saving, but the restored-18a checks would run only
+once and two passes exist to catch checks that fail only sometimes); or both (about 3½ hours). Running the suite in
+parallel was ruled out because pages competing for the processor are what failed chain 2. The owner chose the full
+chain 3, and said that if it passes, release 18b goes live straight away without asking again ("run the full chain 3
+but upon its completion if it passes go straight to the go live, there is no need to ask me this time").
+
+Made as proposed: `qualified-chain.txt` is 3; `run-final-twice.py` accepts only chain 3, with runs 1 and 2 (lock
+`full-launched-20396fa0-chain3.txt`). Nothing else changed: scripts, lists, pins and the frozen build `20396fa0` are as
+in chain 2. Launched with the computer awake: the battery report's last state was "Active" (13:06:32Z), and a
+keep-awake request was held from 13:10Z until the chain's own took over. Record `qualification-20396fa0-chain3.json`,
+logs `qualify-launch-20396fa0-chain3.log` and `full-launch-20396fa0-chain3.log`.

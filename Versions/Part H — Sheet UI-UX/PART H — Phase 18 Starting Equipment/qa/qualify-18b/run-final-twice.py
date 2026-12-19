@@ -10,10 +10,10 @@ first = int(sys.argv[1])
 # Phase 18 (Part H), starting equipment, release 18b (with revision 1): one full qualification, runs 1 and 2, after the chain. Release 18a's run-final-twice.py,
 # opened only by this candidate's one chain record, which must have passed every stage, the 4x CPU screen included.
 # Each chain's records carry its number as well as the build's prefix, and each chain has its own lock, from chain 1.
-# Chain 1 stopped at the 4x CPU screen before any full pass (no lock, no final-run folder); chain 2 (owner's word,
-# 19 December 2026) runs final-run-1 and final-run-2 with its own lock.
+# Chain 1 stopped at the 4x CPU screen before any full pass (no lock, no final-run folder); so did chain 2 (the computer
+# in standby). Chain 3 (owner's word, 19 December 2026) runs final-run-1 and final-run-2 with its own lock.
 chain = (Q / 'qualified-chain.txt').read_text().strip()
-assert (chain, first) == ('2', 1), 'Release 18b chain 2: runs 1 and 2 only'
+assert (chain, first) == ('3', 1), 'Release 18b chain 3: runs 1 and 2 only'
 tag = (Q / 'qualified-sha256.txt').read_text().strip()[:8] + '-chain' + chain
 qualified = json.loads((Q / ('qualification-' + tag + '.json')).read_bytes())
 assert qualified.get('passed') is True
