@@ -1,0 +1,18 @@
+Power state around release 18b chains 1 and 2 (extract; powercfg /batteryreport, Recent usage, and the System log's Kernel-Power events). Times UTC.
+
+Recent usage since 18 Dec 2026 19:00Z (Timestamp, state, on mains):
+  2026-12-18T19:54:38Z  ConnectedStandby  Ac=1
+  2026-12-18T20:06:31Z  Active  Ac=1
+  2026-12-18T20:11:38Z  ConnectedStandby  Ac=1
+  2026-12-18T22:07:49Z  Active  Ac=1
+  2026-12-18T23:02:14Z  ConnectedStandby  Ac=1
+  2026-12-19T11:08:40Z  Active  Ac=1
+
+Kernel-Power 506/507 (entering/exiting Modern Standby) since 18 Dec 2026 19:00Z:
+  2026-12-18T19:54:38Z  506  The system is entering Modern Standby Reason: Idle Timeout.
+  2026-12-18T20:06:31Z  507  The system is exiting Modern Standby Reason: Input Mouse.
+  2026-12-18T20:11:38Z  506  The system is entering Modern Standby Reason: Idle Timeout.
+  2026-12-18T22:07:49Z  507  The system is exiting Modern Standby Reason: Input Mouse.
+  2026-12-18T23:02:14Z  506  The system is entering Modern Standby Reason: Idle Timeout.
+  2026-12-19T11:08:39Z  507  The system is exiting Modern Standby Reason: Lid.
+  2026-12-19T11:25:12Z  506  The system is entering Modern Standby Reason: Idle Timeout.

@@ -1,0 +1,22 @@
+== 18.11 exit 1, 7 line(s) outside its blocks
+   >>NOT 11 [PART H PHASE 18.12 +10] // Hooks: AW1811.extras (unit 18.11's list), makeWeaponRow and refreshAllWeaponRows (the Weapons
+   >>NOT 13 [PART H PHASE 18.12 +12] // DEPENDS ON unit 18.11 (AW1811), and on unit 17.5 (OE175) through it. Its window is unit 17.7'
+   >>NOT 20 [PART H PHASE 18.12 +19] return OWN_WEAPON_ENABLED === true && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed
+   >>NOT 79 [PART H PHASE 18.12 +78] AW1811.groups().forEach(function(g){ const o = el('option', '', g.skill); o.value = g.skill; ski
+   >>NOT 105 [PART H PHASE 18.12 +104] AW1811.extras.push(function(list){
+   >>NOT 13 [PART H PHASE 18.15 +12] // DEPENDS ON units 18.11 (AW1811) and 18.14 (EW1814): without a way to add and change weapons i
+   >>NOT 22 [PART H PHASE 18.15 +21] !!OE175.owned && typeof AW1811 === 'object' && !!AW1811 && AW1811.installed === true &&
+   MATCHES ITS PIN
+== 18.12 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+== 18.13 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+== 18.14 exit 1, 2 line(s) outside its blocks
+   >>NOT 13 [PART H PHASE 18.15 +12] // DEPENDS ON units 18.11 (AW1811) and 18.14 (EW1814): without a way to add and change weapons i
+   >>NOT 23 [PART H PHASE 18.15 +22] typeof EW1814 === 'object' && !!EW1814 && EW1814.installed === true && !!document.getElementById
+   MATCHES ITS PIN
+== 18.15 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+== 18.16 exit 0, 0 line(s) outside its blocks
+   MATCHES ITS PIN
+DEPENDENCIES PASSED: every unit matches its pin

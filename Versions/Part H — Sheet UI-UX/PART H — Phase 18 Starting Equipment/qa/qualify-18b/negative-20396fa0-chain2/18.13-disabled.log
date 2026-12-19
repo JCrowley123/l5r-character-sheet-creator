@@ -1,0 +1,16 @@
+Phase 18 (Part H) 18.13: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-nfxdvtmb\index.html 70bddb3b45a0788c01c592c77eaa3fbd472c32446c670c48df405e174b758a17 18328031
+FAIL WF1813-INSTALLED
+FAIL WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW [{"name":"Katana","sub":"Kenjutsu · Medium","buttons":["Edit","Equip","Remove"],"cls":"oe175-own ar177-own ew1814-own"},{"name":"Wakizashi","sub":"Kenjutsu · Medium","buttons":["Edit","Equip","Remove"],"cls":"oe175-own ar177-own ew1814-own"}]
+FAIL WF1813-EACH-FACT-KEPT-WHOLE [[],[]]
+PASS WF1813-NO-I-ON-THE-ROWS
+FAIL WF1813-FOLLOWS-THE-SHEET {"r2":"Kenjutsu · Medium","kat":{"name":"Katana","key":"Katana","skill":"Kenjutsu","roll":"5k4","dmg":"5k2","size":"Medium","notes":"Spend 1 Void Point to increase a katana damage roll by 1k1 (once only, even with extra-Void abilities).","manualAttack":"0","manualDamage":"0","on":"0"}}
+FAIL WF1813-A-BOW {"s":"Kyujutsu · Large","yumi":{"name":"Yumi","key":"Yumi","skill":"Kyujutsu","roll":"4k3","dmg":"4k2","size":"Large","notes":"+10 to the TN of all attack rolls if used from horseback.","manualAttack":"0","manualDamage":"0","on":"0"}}
+FAIL WF1813-NO-DAMAGE-DICE ["Ninjutsu · Medium","Polearms · Large",{"name":"Blowgun","key":"Blowgun","skill":"Ninjutsu","roll":"4k4","dmg":"","size":"Medium","notes":"DR is 1 Wound flat below Ninjutsu 3. Triple the target’s Armor TN bonus from armor. Reloading is a Free Action.","manualAttack":"0","manualDamage":"0","on":"0"},{"name":"Naginata","key":"Naginata","skill":"Polearms","roll":"4k4","dmg":"5k2","size":"Large","not
+FAIL WF1813-YOUR-OWN-AS-TYPED "Kenjutsu · Medium"
+FAIL WF1813-NARROW-COLUMN {"narrow":["Kyujutsu · Large"],"all":[["Kenjutsu · Medium"],["Kenjutsu · Medium"],["Kyujutsu · Large"],["Ninjutsu · Medium"],["Polearms · Large"],["Kenjutsu · Medium"]]}
+PASS WF1813-HANDS-WINDOW-SAME-LINE
+FAIL WF1813-OWN-RULES-AFTER-THE-SUMS {"title":"Attack & Damage","first":"Attack = Weapon Skill Rank + T","last":true,"head":null,"names":[],"texts":[]}
+PASS WF1813-TN-WINDOW-UNCHANGED
+PASS WF1813-NO-RULES-NO-LIST
+PASS WF1813-NO-ERRORS
+5/14 checks passed

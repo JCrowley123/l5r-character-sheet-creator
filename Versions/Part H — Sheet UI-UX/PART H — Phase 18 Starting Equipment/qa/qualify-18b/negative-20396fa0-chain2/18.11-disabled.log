@@ -1,0 +1,15 @@
+Phase 18 (Part H) 18.11: C:\Users\jcrow\AppData\Local\Temp\l5r-p18b-negative-80h5l7v0\index.html 208b5c7b8543c2687ae07f450f1be6f1bdd4a62b487f0b06b5dd1903620dc78c 18328031
+FAIL AW1811-INSTALLED
+FAIL AW1811-OPENS-WINDOW {"w":{"shown":false,"title":"Stance","sub":""},"card":{"open":true,"win":false}}
+PASS AW1811-FITS
+FAIL AW1811-EVERY-WEAPON-IN-ORDER {"n":0,"q":48}
+FAIL AW1811-SKILL-LIST []
+FAIL AW1811-EACH-WEAPON-SAYS {}
+FAIL HARNESS-ERROR page.selectOption: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#aw1811Win .aw1811-skill')[22m
+
+    at SECTIONS.18.11 (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:457:15)
+    at async Object.run (C:\Users\jcrow\l5r-character-sheet-creator\.claude\worktrees\step3-5-starting-equipment-cdf32e\Versions\Part H — Sheet UI-UX\PART H — Phase 18 Starting Equipment\qa\build\harness-core.cjs:760:9)
+FAIL EXPECTED-IDS {"missing":["AW1811-SKILL-NARROWS","AW1811-SEARCH-ANY-PART","AW1811-NOTHING-MATCHES","AW1811-ADDS-OWNED-NOT-EQUIPPED","AW1811-SAME-AS-QUICK-ADD","AW1811-ADD-WEAPON-OPENS-IT","AW1811-NO-ERRORS","AW1811-OPENS-WINDOW-LAPTOP","AW1811-FITS-LAPTOP","AW1811-NO-ERRORS-LAPTOP"],"extra":[],"count":6,"want":16}
+1/7 checks passed

@@ -109,3 +109,56 @@ Launched on 19 December 2026 after the correction's commit: `qualify-before-full
 `qualification-20396fa0-chain2.json`, log `qualify-launch-20396fa0-chain2.log`), then, only if every stage passed,
 `run-final-twice.py 1` (full passes 1 and 2, lock `full-launched-20396fa0-chain2.txt`, log
 `full-launch-20396fa0-chain2.log`).
+
+## Chain 2 on 19 December 2026: failed at the fourfold slowdown (246 of 248), with the computer in standby
+
+The [stage record](qualification-20396fa0-chain2.json) is final (`"passed": false`). The launch log is
+`qualify-launch-20396fa0-chain2.log`. The build is the frozen `20396fa0`.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 08:27–08:29 | Remove the thirteen units in reverse order | Passed. Removing 18.11 gave 18a as live exactly (`451c53e4`); removing 18.1 gave 17b exactly (`bc6fff00`). `stages.json` unchanged |
+| 08:29–08:47 | Removal registry | Passed 11 of 11 |
+| 08:47–08:54 | Missing-feature checks | Matched all twelve pinned cases |
+| 08:54 | Dependencies | Matched all six units |
+| 08:54–11:20 | [Fourfold CPU slowdown](under-load-final-20396fa0-chain2/results.json) | Failed. 246 of 248 files passed (7,878 of 7,880 checks). The six new files passed in full (16, 10, 14, 14, 11, 10). File 81, Release 15a A17's `splash-fill-harness.js`, 24 of 25: `SF-STAYS-THEN-LEAVES` (the splash had not left 20 s after the sheet was ready). File 131, Phase 4.5's (Part I) `adv-config-expansion-harness.js`, 47 of 48: the Luck check whose dice come from a fixed queue of numbers got "reroll 3" where it wants "reroll 2" (one number of the queue was used by something else first) |
+| — | Full passes 1 and 2 | Not run. No lock was made (`full-launched-20396fa0-chain2.txt` does not exist) and no `final-run` folder exists |
+
+## Why the slowdown stage failed: the computer was in standby
+
+- **Neither file had failed before.** Both passed in all 18 earlier fourfold screens kept in this repository, 18a's
+  chains 1 and 2 among them. Neither tests anything 18b changes. 18b's code calls no random numbers and does not touch
+  the splash.
+- **One slow stretch in the middle of the run.** Against 18a's chain 2 file by file: files 1 to 75 ran at 0.92 to
+  0.96 of 18a's time, files 76 to 200 at about 1.6 times, and files 201 to 248 at 1.0 again. The slow stretch ran from
+  about 09:31 to 11:07 UTC. Both failures fall in it (file 81 finished at 09:35, file 131 at 10:02), and each took
+  far longer than in 18a: 53.6 s against 22.0, and 25.3 s against 14.7.
+- **The computer was in connected standby.** Windows' log and battery report show it entered Modern Standby at 23:02
+  UTC on 18 December (idle timeout, on mains power) and left it only at 11:08:39 on 19 December, when the lid was
+  opened ("Reason: Lid") ([extract](standby-evidence-chain2.txt)). Chain 1 and chain 2 both ran in standby. The slow
+  stretch ended within two minutes of the lid being opened. Standby does not always slow the work (files 1 to 75 ran in
+  it at normal speed); in a long standby Windows may slow background work, which is consistent with the slow stretch,
+  but what started it at 09:31 is not recorded.
+- **Repeated after the lid was opened** (investigation only, counting toward nothing;
+  [results](investigate-chain2/results.json)): each of the two files, invoked exactly as the screen invoked it at CPU
+  ×4, three times on 18b (`20396fa0`) and three times on 18a as live (`451c53e4`, rebuilt by removing the six units),
+  11:22 to 11:26 UTC. All twelve runs passed in full: the splash file 25/25 in 23.0 to 24.2 s on both builds, the
+  Advantages file 48/48 in 16.3 to 17.2 s on both builds. The computer went back into standby at 11:25:12 (idle
+  timeout; this investigation held no keep-awake request), so the last four runs ran partly or wholly in a fresh
+  standby, and they too passed at the same speed.
+
+The failure is the computer's state, not 18b: the same files pass on 18b and on 18a at the same speed outside that slow
+stretch. The checks are right to fail when the page is that slow, and are not changed.
+
+## Proposed correction (needs the owner's word)
+
+Nothing here has been changed. Chain 2's records above stay as they are.
+
+1. Chain 3 runs exactly the same scripts, lists, pins and frozen build `20396fa0`, from the first stage.
+   `qualified-chain.txt` becomes 3, so chain 3 has its own record and lock (`full-launched-20396fa0-chain3.txt`), and
+   `run-final-twice.py` accepts only chain 3, with runs 1 and 2 (no full pass has run).
+2. It is launched only while the computer is awake (the battery report's last state "Active"), and the computer is left
+   awake with the lid open until it finishes. The chain's own scripts ask Windows to keep the system and display on
+   while they run, which stops the idle timeout but not a closed lid; chains 1 and 2 were launched after the computer
+   had already gone into standby on its own (23:02Z), so that request came too late. Afterwards the power records are
+   checked for any standby during the chain, and the result is written here.
