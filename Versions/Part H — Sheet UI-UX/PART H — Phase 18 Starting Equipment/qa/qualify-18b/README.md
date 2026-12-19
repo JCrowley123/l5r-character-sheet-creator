@@ -178,3 +178,34 @@ Made as proposed: `qualified-chain.txt` is 3; `run-final-twice.py` accepts only 
 in chain 2. Launched with the computer awake: the battery report's last state was "Active" (13:06:32Z), and a
 keep-awake request was held from 13:10Z until the chain's own took over. Record `qualification-20396fa0-chain3.json`,
 logs `qualify-launch-20396fa0-chain3.log` and `full-launch-20396fa0-chain3.log`.
+
+## Chain 3 on 19 December 2026: passed. Release 18b is qualified
+
+The [stage record](qualification-20396fa0-chain3.json) is final (`"passed": true`). Every stage passed the first time,
+and no failure was allowed anywhere. The launch log is `qualify-launch-20396fa0-chain3.log`; the full passes' output is
+`full-launch-20396fa0-chain3.log`. The build is the same frozen `20396fa0` as chains 1 and 2.
+
+| UTC | Stage | Outcome |
+|---|---|---|
+| 13:10–13:11 | Remove the thirteen units in reverse order | Passed. Every stage's build matched its pin; removing 18.11 gave 18a as live exactly (`451c53e4`, 18,282,670 bytes) and removing 18.1 gave 17b exactly (`bc6fff00`). `stages.json` unchanged |
+| 13:11–13:19 | Removal registry | Passed 11 of 11 |
+| 13:19–13:25 | Missing-feature checks | Matched all twelve pinned cases |
+| 13:25 | Dependencies | Matched all six units |
+| 13:25–15:02 | [Fourfold CPU slowdown](under-load-final-20396fa0-chain3/results.json) | Passed. 248 of 248 files, with 7,880 of 7,880 checks (96 min). The six new files 16, 10, 14, 14, 11 and 10 |
+| 15:02–16:24 | [Full pass 1](final-run-1/summary.json) | Passed. 18b 8,532 of 8,532 in 275 files (42.1 min); 18a restored exactly; retained 8,384 of 8,384 in 267 (39.1 min) |
+| 16:24–17:45 | [Full pass 2](final-run-2/summary.json) | Passed. 18b 8,532 of 8,532 in 275 files (42.3 min); 18a restored exactly; retained 8,384 of 8,384 in 267 (39.1 min) |
+
+In both full passes the scratch build matched the frozen candidate, every one of the 275 and 267 files ran afresh (none
+reused), and removing 18.16 to 18.11 restored 18a byte for byte (18,282,670 bytes). Every count matches its pin. The two
+live-site files ran in each 18b half and passed; they are not in the retained list. `full-launched-20396fa0-chain3.txt`
+(15:02:18Z) is the single-use lock, now spent. The candidate's SHA-256 was unchanged afterwards.
+
+The computer stayed awake throughout: the power records show it Active from 13:06:32Z with no standby until after the
+chain finished ([extract](standby-evidence-chain3.txt)).
+
+Going live is a fast-forward of `main` to this branch. The owner gave that word in advance with chain 3 ("if it passes go
+straight to the go live, there is no need to ask me this time"). Before the push, the live check `../verify-live.py`
+took the six 18b units (18a's script with their markers and harnesses added); its six new harnesses passed on `20396fa0`
+as it runs them (16/16, 10/10, 14/14, 14/14, 11/11, 10/10; `../pre-push-18b-own.log`), and `--local --files-only`
+matched all seven files and counted 251 harnesses and 8,058 checks (`../pre-push-18b-files-only.log`,
+`../local/files-only.json`).

@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1bf243c3bb5a565be2c18312a027665ec571fb52b227a30ad25084349979ae78",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.13 — Each Weapon's Facts on Its Row\\qa\\weapon-facts-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T16:24:35.333Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.13: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9 18328030\nPASS WF1813-INSTALLED\nPASS WF1813-ATTACK-AND-DAMAGE-ON-THE-ROW\nPASS WF1813-EACH-FACT-KEPT-WHOLE\nPASS WF1813-NO-I-ON-THE-ROWS\nPASS WF1813-FOLLOWS-THE-SHEET\nPASS WF1813-A-BOW\nPASS WF1813-NO-DAMAGE-DICE\nPASS WF1813-YOUR-OWN-AS-TYPED\nPASS WF1813-NARROW-COLUMN\nPASS WF1813-HANDS-WINDOW-SAME-LINE\nPASS WF1813-OWN-RULES-AFTER-THE-SUMS\nPASS WF1813-TN-WINDOW-UNCHANGED\nPASS WF1813-NO-RULES-NO-LIST\nPASS WF1813-NO-ERRORS\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

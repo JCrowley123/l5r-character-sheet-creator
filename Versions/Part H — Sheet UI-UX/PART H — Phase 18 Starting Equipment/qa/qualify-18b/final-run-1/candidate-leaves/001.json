@@ -1,0 +1,20 @@
+{
+  "fingerprint": "83104bbcd5e737bdea54ca558285a8b9652f491f85fdadc5b73b85b8454f718d",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.11 — The Add Weapon Window\\qa\\add-weapon-window-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T15:02:41.455Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.11: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9 18328030\nPASS AW1811-INSTALLED\nPASS AW1811-OPENS-WINDOW\nPASS AW1811-FITS\nPASS AW1811-EVERY-WEAPON-IN-ORDER\nPASS AW1811-SKILL-LIST\nPASS AW1811-EACH-WEAPON-SAYS\nPASS AW1811-SKILL-NARROWS\nPASS AW1811-SEARCH-ANY-PART\nPASS AW1811-NOTHING-MATCHES\nPASS AW1811-ADDS-OWNED-NOT-EQUIPPED\nPASS AW1811-SAME-AS-QUICK-ADD\nPASS AW1811-ADD-WEAPON-OPENS-IT\nPASS AW1811-NO-ERRORS\nPASS AW1811-OPENS-WINDOW-LAPTOP\nPASS AW1811-FITS-LAPTOP\nPASS AW1811-NO-ERRORS-LAPTOP\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

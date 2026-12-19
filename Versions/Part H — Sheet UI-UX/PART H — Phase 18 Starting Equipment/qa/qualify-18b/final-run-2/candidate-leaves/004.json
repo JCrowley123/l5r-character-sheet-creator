@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1bf243c3bb5a565be2c18312a027665ec571fb52b227a30ad25084349979ae78",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.14 — Edit on Each Weapon\\qa\\edit-weapon-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T16:24:47.307Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.14: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9 18328030\nPASS EW1814-INSTALLED\nPASS EW1814-BUTTONS-UNDER-THE-NAME\nPASS EW1814-FORM\nPASS EW1814-NOTES-SHOWS-ALL\nPASS EW1814-NOTHING-CHANGED-NOTHING-MOVES\nPASS EW1814-NOTES-ONE-LINE-AND-SHRINKS\nPASS EW1814-TYPED-IS-USED\nPASS EW1814-EMPTY-IS-WORKED-OUT\nPASS EW1814-RENAMED-STAYS-THE-WEAPON\nPASS EW1814-A-LIST-NAME-IS-THAT-WEAPON\nPASS EW1814-YOUR-OWN-WEAPON\nPASS EW1814-REMOVE-ASKS-FIRST\nPASS EW1814-SAVED-AND-OPENED\nPASS EW1814-NO-ERRORS\n14/14 checks passed\n",
+    "stderr": ""
+  }
+}

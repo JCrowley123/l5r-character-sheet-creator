@@ -1,4 +1,10 @@
-"""Phase 18 (Part H) deployment checks (starting equipment, release 18a, on top of Phase 17's 17b), Phase 17's verify-live.py
+"""Phase 18 (Part H) deployment checks (starting equipment, release 18b with revision 1, on top of 18a), 18a's verify-live.py
+with release 18b added (19 December 2026, Claude): each of the six 18b units (18.11 to 18.16) present in the deployed page
+(found by its marker) adds its own harness (its count from its own pinned list), run with its own folder as the working
+folder, as 18a's are. The seven older harnesses 18b changed (16.5's, 17.5's, 17.7's, B12.3's, B18's, A20's and Printed
+Weapon Columns', made conditional and declared in Phase 18's README, "Older checks") are already run here at their full
+counts, so they add nothing; nothing else changed. Before that, Phase 18 (Part H) deployment checks (starting equipment,
+release 18a, on top of Phase 17's 17b), Phase 17's verify-live.py
 with release 18a added (18 December 2026, Claude): each of the seven 18a units present in the deployed page (found by its
 marker) adds its own harness (its count from its own pinned list), run with its own folder as the working folder, as Phase
 17's are. The three older harnesses 18a changed (Phase 11.2.1's step list, Phase 11.2.2's and Release 15a A01's, made
@@ -113,7 +119,9 @@ UNITS = [('A04', 'PART H PHASE 15.1.4'), ('A15', 'PART H PHASE 15.1.15'), ('A16'
          ('17.11', 'PART H PHASE 17.11'), ('17.12', 'PART H PHASE 17.12'), ('17.13', 'PART H PHASE 17.13'),
          ('17.14', 'PART H PHASE 17.14'),
          ('18.1', 'PART H PHASE 18.1'), ('18.2', 'PART H PHASE 18.2'), ('18.3', 'PART H PHASE 18.3'), ('18.4', 'PART H PHASE 18.4'),
-         ('18.5', 'PART H PHASE 18.5'), ('18.6', 'PART H PHASE 18.6'), ('18.7', 'PART H PHASE 18.7')]
+         ('18.5', 'PART H PHASE 18.5'), ('18.6', 'PART H PHASE 18.6'), ('18.7', 'PART H PHASE 18.7'),
+         ('18.11', 'PART H PHASE 18.11'), ('18.12', 'PART H PHASE 18.12'), ('18.13', 'PART H PHASE 18.13'),
+         ('18.14', 'PART H PHASE 18.14'), ('18.15', 'PART H PHASE 18.15'), ('18.16', 'PART H PHASE 18.16')]
 TOUCHED = {
     'A04': [(R15A / 'A04 — One Information Pattern/qa/info-pattern-harness.js', 35),
             (V / 'PART I — Phase 4.5.4 Configuration UX Pass/qa/adv-config-ux-harness.js', 28),
@@ -427,7 +435,14 @@ P18_HARNESS = {'18.1': P18 / '18.1 — The Outfit Reader/qa/outfit-reader-harnes
                '18.4': P18 / '18.4 — The Outfit Step in the Wizard/qa/wizard-outfit-harness.cjs',
                '18.5': P18 / '18.5 — Outfit Choices in the Check/qa/outfit-choices-harness.cjs',
                '18.6': P18 / '18.6 — Sort My Outfit/qa/sort-outfit-harness.cjs',
-               '18.7': P18 / '18.7 — Ruined City Survivor Follows the Outfit/qa/survivor-outfit-harness.cjs'}
+               '18.7': P18 / '18.7 — Ruined City Survivor Follows the Outfit/qa/survivor-outfit-harness.cjs',
+               # release 18b (with revision 1); the older harnesses it changed are all run above already
+               '18.11': P18 / '18.11 — The Add Weapon Window/qa/add-weapon-window-harness.cjs',
+               '18.12': P18 / '18.12 — A Weapon of Your Own/qa/own-weapon-harness.cjs',
+               '18.13': P18 / "18.13 — Each Weapon's Facts on Its Row/qa/weapon-facts-harness.cjs",
+               '18.14': P18 / '18.14 — Edit on Each Weapon/qa/edit-weapon-harness.cjs',
+               '18.15': P18 / '18.15 — One Weapons List/qa/one-weapon-list-harness.cjs',
+               '18.16': P18 / '18.16 — Buttons Beside the Name on Wider Screens/qa/buttons-beside-harness.cjs'}
 P18_COUNT = {u: _pinned(h) for u, h in P18_HARNESS.items()}
 for _unit in P18_HARNESS:
     TOUCHED[_unit] = []                       # run in main(), after Phase 17's

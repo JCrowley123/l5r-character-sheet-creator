@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1bf243c3bb5a565be2c18312a027665ec571fb52b227a30ad25084349979ae78",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\18.12 — A Weapon of Your Own\\qa\\own-weapon-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T16:24:28.918Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 18 (Part H) 18.12: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9 18328030\nPASS OW1812-INSTALLED\nPASS OW1812-AT-THE-FOOT\nPASS OW1812-FORM\nPASS OW1812-NEEDS-A-NAME\nPASS OW1812-NAME-MESSAGE-STANDS-OUT\nPASS OW1812-NOTES-GROWS\nPASS OW1812-ADDS-OWNED-NOT-EQUIPPED\nPASS OW1812-ROLLS-WHAT-YOU-GAVE\nPASS OW1812-SAVED-AND-OPENED\nPASS OW1812-NO-ERRORS\n10/10 checks passed\n",
+    "stderr": ""
+  }
+}

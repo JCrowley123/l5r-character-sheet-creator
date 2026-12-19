@@ -1,0 +1,7 @@
+Power state during release 18b chain 3 (launched 13:10:17Z, finished 17:45:49Z, 19 December 2026). Extract of powercfg /batteryreport (Recent usage) and the System log's Kernel-Power 506/507 events since 13:00Z. Times UTC.
+
+Recent usage:
+  2026-12-19T13:06:32Z  Active  Ac=1
+
+Kernel-Power 506/507 (entering/exiting Modern Standby):
+  2026-12-19T13:06:32Z  507  The system is exiting Modern Standby Reason: Input Keyboard.

@@ -1,0 +1,9 @@
+preloads: ['navigation-budget.cjs', 'splash-fast.cjs']
+sheet 20396fa0
+PASS add-weapon-window-harness.cjs ('16', '16') pinned 16
+PASS own-weapon-harness.cjs ('10', '10') pinned 10
+PASS weapon-facts-harness.cjs ('14', '14') pinned 14
+PASS edit-weapon-harness.cjs ('14', '14') pinned 14
+PASS one-weapon-list-harness.cjs ('11', '11') pinned 11
+PASS buttons-beside-harness.cjs ('10', '10') pinned 10
+six own: 75

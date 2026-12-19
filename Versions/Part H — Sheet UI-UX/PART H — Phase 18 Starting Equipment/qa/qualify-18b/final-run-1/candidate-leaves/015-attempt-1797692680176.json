@@ -1,0 +1,20 @@
+{
+  "fingerprint": "83104bbcd5e737bdea54ca558285a8b9652f491f85fdadc5b73b85b8454f718d",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 17 Combat Tab Actions and Wounds\\17.12 — The Wound Log\\qa\\wound-log-harness.cjs",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T15:04:40.176Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "Phase 17 (Part H) 17.12: C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part F — Cross-Platform Delivery\\PART F — Phase 0 Source Reorganization for Maintainability\\l5r-character-sheet.html 20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9 18328030\nPASS WL1712-INSTALLED\nPASS WL1712-IN-WINDOW\nPASS WL1712-REPLACES-SLIDER\nPASS WL1712-LINES-NEWEST-FIRST\nPASS WL1712-UNDO-LATEST-ONLY\nPASS WL1712-UNDO\nPASS WL1712-ROUND-AND-VOID\nPASS WL1712-VOID-NOTED\nPASS WL1712-UNDO-GIVES-VOID-BACK\nPASS WL1712-ADJUST-OPENS\nPASS WL1712-ADJUST-LOGGED\nPASS WL1712-ONE-CORRECTION\nPASS WL1712-HEAL-UPDATED\nPASS WL1712-CLEARS-AT-NO-WOUNDS\nPASS WL1712-NEW-LOG\nPASS WL1712-KEEPS-TEN\nPASS WL1712-CLOSE-RETURNS-CONTROLS\nPASS WL1712-CLOSE-LOGGED\nPASS WL1712-UNDO-THEN-TAKE\nPASS WL1712-OPEN-ANOTHER-CLEARS\nPASS WL1712-PRINT\nPASS WL1712-NO-ERRORS\nPASS WL1712-NO-EMPTY-SAVE\n23/23 checks passed\n",
+    "stderr": ""
+  }
+}

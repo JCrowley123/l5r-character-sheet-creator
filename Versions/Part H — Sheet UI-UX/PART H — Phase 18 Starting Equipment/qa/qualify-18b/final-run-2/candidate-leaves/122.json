@@ -1,0 +1,20 @@
+{
+  "fingerprint": "1bf243c3bb5a565be2c18312a027665ec571fb52b227a30ad25084349979ae78",
+  "invocation": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\BUGFIX — Hotei Where the Sheet Spends Void\\qa\\hotei-auto-harness.js",
+      "<sheet-bytes>"
+    ],
+    "cwd": "C:\\Users\\jcrow\\l5r-character-sheet-creator\\.claude\\worktrees\\step3-5-starting-equipment-cdf32e\\Versions\\Part H — Sheet UI-UX\\PART H — Phase 18 Starting Equipment\\qa\\qualify-18b",
+    "timeout": 7200000,
+    "maxBuffer": 67108864
+  },
+  "checkedUtc": "2026-12-19T16:44:42.931Z",
+  "result": {
+    "status": 0,
+    "signal": null,
+    "stdout": "PASS HT-CURSED\nPASS HT-PARAGON-PRICE\nPASS HT-PARAGON-SHORT\nPASS HT-PARAGON-CHARGE\nPASS HT-PARAGON-PLAIN\nPASS HT-PARAGON-TEXT\nPASS HT-ANC-PAY\nPASS HT-ANC-SHORT\nPASS HT-ANC-PLAIN\nPASS HT-ANC-NOTE\nPASS HT-OUTCOME\nPASS HT-ROW-NOTE\nPASS HT-STATUS\nPASS HT-STATUS-PLAIN\nPASS HT-BUTTON\nPASS HT-NO-ERRORS\n16/16 checks passed\n",
+    "stderr": ""
+  }
+}

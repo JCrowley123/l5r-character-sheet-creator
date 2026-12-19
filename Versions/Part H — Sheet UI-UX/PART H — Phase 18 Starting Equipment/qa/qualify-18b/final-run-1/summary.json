@@ -1,0 +1,67 @@
+{
+  "started_utc": "2026-12-19T15:02:18.554220+00:00",
+  "cases": [
+    {
+      "label": "01-full",
+      "passed": 8532,
+      "total": 8532,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8532,
+        "passed": 8532,
+        "total": 8532,
+        "leafTotal": 8532,
+        "wrapperCount": 130,
+        "leafCount": 275,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 275,
+        "fingerprint": "83104bbcd5e737bdea54ca558285a8b9652f491f85fdadc5b73b85b8454f718d",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 42.1
+    },
+    {
+      "label": "04-retained",
+      "passed": 8384,
+      "total": 8384,
+      "allowed_failure": null,
+      "orchestration": {
+        "expected": 8384,
+        "passed": 8384,
+        "total": 8384,
+        "leafTotal": 8384,
+        "wrapperCount": 115,
+        "leafCount": 267,
+        "leafFailures": 0,
+        "reused": 0,
+        "executed": 267,
+        "fingerprint": "c5ce97537f187970482e773702a6869d4cb36383457c99612d58689744eed423",
+        "navigationTimeoutMs": 60000,
+        "pass": true,
+        "allowedFailure": null
+      },
+      "minutes": 39.13
+    }
+  ],
+  "source_sha256": "20396fa0a7c5922c84e8d0742dc7b1ae607d38eb69281f18b0a93e126e3422b9",
+  "source_bytes": 18328030,
+  "scratch_build_matches_frozen_source": true,
+  "removed": [
+    "PART H \u2014 Phase 18 Starting Equipment/18.16 \u2014 Buttons Beside the Name on Wider Screens",
+    "PART H \u2014 Phase 18 Starting Equipment/18.15 \u2014 One Weapons List",
+    "PART H \u2014 Phase 18 Starting Equipment/18.14 \u2014 Edit on Each Weapon",
+    "PART H \u2014 Phase 18 Starting Equipment/18.13 \u2014 Each Weapon's Facts on Its Row",
+    "PART H \u2014 Phase 18 Starting Equipment/18.12 \u2014 A Weapon of Your Own",
+    "PART H \u2014 Phase 18 Starting Equipment/18.11 \u2014 The Add Weapon Window"
+  ],
+  "restoration": {
+    "sha256": "451c53e4f37b445cbb22ed4a513d8f279c26d0d23581435feb0b8931b0aa06ee",
+    "bytes": 18282670,
+    "exact": true
+  },
+  "passed": true,
+  "finished_utc": "2026-12-19T16:24:01.968632+00:00"
+}
