@@ -86,3 +86,26 @@ Nothing here has been changed. Chain 1's records above stay as they are.
 3. Before launch, the slowdown script's own check is run in full on the saved list, without launching any file, as
    well as `--count`.
 4. Chain 2 runs every stage again from the start, as 18a's chain 2 did. The frozen build stays `20396fa0`.
+
+## The correction, approved 19 December 2026
+
+The owner chose "make the correction and run a full chain 2" over running only the remaining stages (about 35 minutes
+shorter, but chain 1's four passed stages would then have counted, which no earlier release has allowed). All four
+items above are made as proposed:
+
+- `run-under-load.py`: the second copy of `owned-equipped-harness.cjs` and `armour-type-harness.cjs` is out of
+  `EARLIER`, which now has 38 entries and 38 distinct names. The check itself is unchanged.
+- `qualified-chain.txt` is 2. `qualify-before-full.py` already takes the lock from the chain's number
+  (`full-launched-20396fa0-chain2.txt`); `run-final-twice.py` accepts only chain 2, with runs 1 and 2.
+- The slowdown script's own code, up to and including its self-check, was run on the saved candidate list without
+  making a folder or launching any file ([log](pre-run-under-load-selfcheck-chain2.log)): 248 picked (248 expected),
+  the six new files 6 of 6, the named files 38 of 38. Every script passes a syntax check.
+- Nothing else changed: the candidate list, the retained list, the pins and the frozen build `20396fa0` are as in
+  chain 1.
+
+## Chain 2
+
+Launched on 19 December 2026 after the correction's commit: `qualify-before-full.py` (record
+`qualification-20396fa0-chain2.json`, log `qualify-launch-20396fa0-chain2.log`), then, only if every stage passed,
+`run-final-twice.py 1` (full passes 1 and 2, lock `full-launched-20396fa0-chain2.txt`, log
+`full-launch-20396fa0-chain2.log`).

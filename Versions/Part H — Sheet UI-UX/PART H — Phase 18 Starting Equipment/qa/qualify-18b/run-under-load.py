@@ -14,11 +14,13 @@ RATE = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith('--') els
 OWN = ('add-weapon-window-harness.cjs', 'own-weapon-harness.cjs', 'weapon-facts-harness.cjs', 'edit-weapon-harness.cjs',
        'one-weapon-list-harness.cjs', 'buttons-beside-harness.cjs')
 # Phase 16 and Phase 17 have shared harness cores: keep all twenty-four by name (17b's four now among them), and the three
-# older wizard harnesses 18a made conditional on 18.4; 18a's seven units; the seven older harnesses 18b made conditional
-# (16.5's, 17.5's, 17.7's, B12.3's, B18's, A20's and Printed Weapon Columns').
+# older wizard harnesses 18a made conditional on 18.4; 18a's seven units; the seven older harnesses 18b made conditional:
+# 16.5's, 17.5's and 17.7's are among Phase 16's and 17's named below, so only B12.3's, B18's, A20's and Printed Weapon
+# Columns' are added. Chain 1 (18 December 2026) also wrote 17.5's and 17.7's here, so those two names appeared twice and
+# the check below counted 38 against 40; the repeats were taken out for chain 2 on the owner's word.
 EARLIER = ('outfit-reader-harness.cjs', 'more-armour-types-harness.cjs', 'outfit-placed-harness.cjs', 'wizard-outfit-harness.cjs',
            'outfit-choices-harness.cjs', 'sort-outfit-harness.cjs', 'survivor-outfit-harness.cjs',
-           'owned-equipped-harness.cjs', 'armour-type-harness.cjs', 'screen-hints-harness.js', 'button-names-harness.js',
+           'screen-hints-harness.js', 'button-names-harness.js',
            'skill-trait-choice-harness.js', 'printed-weapon-columns-harness.js',
            'wounds-window-harness.cjs', 'wound-log-harness.cjs', 'rest-harness.cjs', 'fight-kept-harness.cjs',
            'wizard2-harness.js', 'wizard3-harness.js', 'review-reminder-harness.js', 'stats-header-harness.cjs', 'stat-tap-harness.cjs', 'quick-access-goes-harness.cjs', 'fight-line-harness.cjs', 'combat-i-end-harness.cjs', 'one-stance-i-harness.cjs', 'initiative-without-wounds-harness.cjs', 'initiative-bonuses-harness.cjs', 'save-in-menu-harness.cjs', 'character-picture-harness.cjs', 'actions-card-harness.cjs', 'spells-in-list-harness.cjs', 'kata-kiho-in-list-harness.cjs', 'move-in-list-harness.cjs', 'owned-equipped-harness.cjs', 'hand-slots-harness.cjs', 'armour-type-harness.cjs', 'raises-harness.cjs', 'hit-or-miss-harness.cjs', 'ranged-in-list-harness.cjs')
